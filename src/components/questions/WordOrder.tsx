@@ -1,5 +1,7 @@
 import { useState, useMemo, useEffect } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faVolumeHigh, faRotate } from '@fortawesome/free-solid-svg-icons'
 import {
   DndContext,
   closestCenter,
@@ -23,10 +25,9 @@ import { CSS } from '@dnd-kit/utilities'
 
 import type { Question } from '../../types'
 import { Button } from '../ui/Button'
-import { QuestionHeader } from './QuestionHeader'
 import { SortableItemUI } from './SortableItemUI'
 import { shuffleArray } from '../../utils/shuffle'
-import { speak, cancelSpeech } from '../../speak'
+import { speak, cancelSpeech, useSpeechStatus } from '../../speak'
 import { useSettingsStore } from '../../store/settingsStore'
 
 interface WordOrderProps {
@@ -88,11 +89,36 @@ export function WordOrder({ question, onAnswer, onPlaySound, disabled }: WordOrd
 
   const speechSpeed = useSettingsStore((s) => s.speechSpeed)
   const ttsVolume = useSettingsStore((s) => s.volume.tts)
+  const speechStatus = useSpeechStatus()
+  const isSpeaking = speechStatus === 'speaking'
+  const [showCorrect, setShowCorrect] = useState(false)
 
+  // Target text to speak: prefer structured segments, fall back to the
+  // assembled correct_answer string.
+  const speakTarget = question.tts.length > 0 ? question.tts : question.correct_answer
+
+  const replaySentence = () => {
+    if (isSpeaking || isChecking) return
+    speak(speakTarget, {
+      defaultLang: 'en',
+      volume: ttsVolume,
+      rate: speechSpeed,
+    })
+  }
+
+  // Play the target sentence once when the question mounts (first listen),
+  // like Duolingo — the student hears the target before arranging words.
+  // The component is keyed by question.id in QuestionRenderer so state and
+  // effects reset on every new question.
   useEffect(() => {
+    const t = setTimeout(() => {
+      replaySentence()
+    }, 400)
     return () => {
+      clearTimeout(t)
       cancelSpeech()
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const { setNodeRef: setBankNodeRef } = useDroppable({
@@ -185,9 +211,8 @@ export function WordOrder({ question, onAnswer, onPlaySound, disabled }: WordOrd
 
     if (isCorrect) {
       onPlaySound?.('correct')
-      // Speak the assembled sentence (structured data.tts from the DB, or the
-      // user's answer as a fallback). Volume and rate come from settings.
-      speak(question.tts.length > 0 ? question.tts : currentSentence, {
+      // Speak the assembled sentence. Volume and rate come from settings.
+      speak(speakTarget, {
         defaultLang: 'en',
         volume: ttsVolume,
         rate: speechSpeed,
@@ -198,7 +223,6 @@ export function WordOrder({ question, onAnswer, onPlaySound, disabled }: WordOrd
           }, 300)
         },
         onError: () => {
-          // If audio fails, still advance after a short delay.
           setTimeout(() => {
             onAnswer(isCorrect)
             setIsChecking(false)
@@ -207,10 +231,25 @@ export function WordOrder({ question, onAnswer, onPlaySound, disabled }: WordOrd
       })
     } else {
       onPlaySound?.('wrong')
-      setTimeout(() => {
-        onAnswer(isCorrect)
-        setIsChecking(false)
-      }, 1500)
+      setShowCorrect(true)
+      // Speak the correct answer so the student hears the right phrase.
+      speak(speakTarget, {
+        defaultLang: 'en',
+        volume: ttsVolume,
+        rate: speechSpeed,
+        onEnd: () => {
+          setTimeout(() => {
+            onAnswer(isCorrect)
+            setIsChecking(false)
+          }, 400)
+        },
+        onError: () => {
+          setTimeout(() => {
+            onAnswer(isCorrect)
+            setIsChecking(false)
+          }, 500)
+        },
+      })
     }
   }
 
@@ -234,10 +273,43 @@ export function WordOrder({ question, onAnswer, onPlaySound, disabled }: WordOrd
       onDragCancel={handleDragCancel}
     >
       <div className="flex flex-col gap-3 sm:gap-4 w-full max-w-2xl mx-auto h-full px-1 sm:px-4 flex-1 overflow-y-auto no-scrollbar pb-6">
-        {/* QUESTION HEADER (outside dropzone like Duolingo) */}
-        <div className="w-full flex flex-col mb-1 sm:mb-2 pt-4 px-2">
-          <QuestionHeader question={question} />
+        {/* QUESTION HEADER — no spoiler quote; shows the instruction + replay */}
+        <div className="w-full flex flex-col items-start gap-3 mb-1 sm:mb-2 pt-4 px-2">
+          <div className="flex items-center gap-3 w-full">
+            <p className="text-lg sm:text-xl font-black text-pb-dark flex-1">
+              Ordena las palabras en inglés
+            </p>
+            <motion.button
+              onClick={replaySentence}
+              disabled={isSpeaking || isChecking}
+              aria-label="Escuchar de nuevo"
+              className="shrink-0 w-11 h-11 rounded-full bg-white border-2 border-b-4 border-slate-200 text-pb-text-light flex items-center justify-center active:border-b-2 active:translate-y-[2px] transition-all cursor-pointer disabled:opacity-50"
+              whileTap={{ scale: 0.92 }}
+            >
+              <FontAwesomeIcon icon={isSpeaking ? faVolumeHigh : faRotate} className="text-lg" />
+            </motion.button>
+          </div>
+          {question.hint && (
+            <p className="text-sm text-pb-text-light font-semibold">{question.hint}</p>
+          )}
         </div>
+
+        {/* Correct-answer feedback after wrong answer */}
+        <AnimatePresence>
+          {showCorrect && (
+            <motion.div
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0 }}
+              className="w-full bg-red-50 border-2 border-[#ea2b2b]/30 rounded-2xl px-4 py-3 text-left mx-2"
+            >
+              <p className="text-sm font-bold text-[#ea2b2b]">
+                Respuesta correcta:{' '}
+                <span className="text-[#58cc02]">{question.correct_answer}</span>
+              </p>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
         {/* DROP ZONE */}
         <div className="w-full relative min-h-32 sm:min-h-40 flex flex-col justify-start mt-2 mb-10">

@@ -168,6 +168,19 @@ export function Listening({
         ))}
       </div>
 
+      {/* Correct-answer feedback after wrong answer */}
+      {answered && selectedAnswer !== question.correct_answer && (
+        <motion.div
+          initial={{ opacity: 0, y: -8 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="w-full bg-red-50 border-2 border-[#ea2b2b]/30 rounded-2xl px-4 py-3 text-left"
+        >
+          <p className="text-sm font-bold text-[#ea2b2b]">
+            Respuesta correcta: <span className="text-[#58cc02]">{question.correct_answer}</span>
+          </p>
+        </motion.div>
+      )}
+
       <div className="mt-4 w-full max-w-sm mx-auto">
         <Button
           onClick={handleComprobar}

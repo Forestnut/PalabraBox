@@ -24,6 +24,7 @@ interface RangeSliderProps {
   value: number
   onChange: (val: number) => void
   icon: typeof faBell
+  disabled?: boolean
 }
 
 /** Small status pill shown next to each language in the audio test card. */
@@ -44,11 +45,11 @@ function StatusBadge({ label, ok }: { label: string; ok: boolean }) {
 /**
  * Reusable labeled slider used for audio-related preference controls.
  */
-function RangeSlider({ label, value, onChange, icon }: RangeSliderProps) {
+function RangeSlider({ label, value, onChange, icon, disabled }: RangeSliderProps) {
   const sliderId = `slider-${label.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`
 
   return (
-    <div className="flex flex-col gap-3 w-full">
+    <div className={cn('flex flex-col gap-3 w-full', disabled && 'opacity-50 pointer-events-none')}>
       <div className="flex justify-between items-center">
         <label
           htmlFor={sliderId}
@@ -68,6 +69,7 @@ function RangeSlider({ label, value, onChange, icon }: RangeSliderProps) {
         max={1}
         step={0.05}
         value={value}
+        disabled={disabled}
         aria-valuetext={`${Math.round(value * 100)}%`}
         onChange={(e) => onChange(parseFloat(e.target.value))}
         className="w-full"
@@ -193,6 +195,7 @@ export default function SettingsScreen() {
             value={volume.tts}
             onChange={setTtsVolume}
             icon={faCommentDots}
+            disabled={isSpeaking}
           />
         </Card>
 
@@ -202,11 +205,17 @@ export default function SettingsScreen() {
             Velocidad del Lector
           </div>
 
-          <div className="grid grid-cols-5 gap-2 mt-1">
+          <div
+            className={cn(
+              'grid grid-cols-5 gap-2 mt-1',
+              isSpeaking && 'opacity-50 pointer-events-none',
+            )}
+          >
             {speeds.map((s) => (
               <button
                 key={s}
                 onClick={() => setSpeechSpeed(s)}
+                disabled={isSpeaking}
                 className={cn(
                   'py-3 rounded-xl font-black text-xs sm:text-sm transition-all duration-200 focus:outline-none cursor-pointer',
                   speechSpeed === s

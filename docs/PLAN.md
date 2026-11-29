@@ -307,7 +307,8 @@ Skrypt `npm run db:types` (`supabase gen types`); `src/types/db.ts` generowany; 
 
 ## Faza 3 — TTS
 
-> ✅ **UKOŃCZONE (2026-10-19)** — 5 commitów, 41 nowych testów (122 razem); ADR-0004. Do weryfikacji ręcznej na Chrome/Firefox/Safari 🙋.
+> ✅ **UKOŃCZONE (2026-10-19)** — 6 commitów, 41 nowych testów (122 razem); ADR-0004. Do weryfikacji ręcznej na Chrome/Firefox/Safari 🙋.
+> Poprawki UX po przeglądzie ręcznym (`fix(tts): UX polish from manual review`): blokada suwaków TTS w ustawieniach podczas odtwarzania testu audio; czerwone bannery „Respuesta correcta: …" po złej odpowiedzi we wszystkich typach pytań (FillInBlank, Listening, MultipleChoice, WordOrder); autoplay zdania w WordOrder na wejściu + przycisk „Escuchar de nuevo" + usunięcie spojlerującego nagłówka z cytatem odpowiedzi; po złej odpowiedzi w WordOrder odtwarzana jest poprawna odpowiedź; FillInBlank pokazuje poprawne słowo na zielono w luce po błędzie + czytelniejsza etykieta instrukcji.
 
 ### F1 — Moduł mowy: fundament — **M**
 
