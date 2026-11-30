@@ -19,6 +19,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
+      - run: npm run content:lint
       - run: npm run typecheck
       - run: npm run test
       - run: npm run build
@@ -28,6 +29,11 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
       - name: Install PostgreSQL 16 and pgTAP
         run: sudo apt-get update -q && sudo apt-get install -y -q postgresql-16 postgresql-16-pgtap
       - name: Start a throwaway cluster
@@ -36,6 +42,12 @@ jobs:
           /usr/lib/postgresql/16/bin/pg_ctl -D "$RUNNER_TEMP/pg" -o "-p 54399 -k /tmp" -w start
       - name: Migrate and run pgTAP tests
         run: scripts/db/test-local.sh
+        env:
+          PGHOST: /tmp
+          PGPORT: '54399'
+          PGUSER: postgres
+      - name: Sync the content into the migrated database and verify it
+        run: scripts/db/test-content-sync.sh
         env:
           PGHOST: /tmp
           PGPORT: '54399'
