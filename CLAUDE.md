@@ -6,7 +6,8 @@ Goal: Transform it from an MVP prototype into a polished, responsive, pedagogica
 
 ## Core Architecture & Language Matrix
 - **Target matrix:** Scalable 3x3 language system (**Spanish, English, Polish** — learning any of the 3 from any of the 3).
-- **Current priority:** Polish the **Spanish for English speakers** (EN -> ES) course first to gold standard, while designing the DB schema, i18n, and content pipeline so adding PL/EN/ES pairs requires zero structural refactoring.
+- **Current priority:** polish the **English for Spanish speakers** (ES -> EN) course first to gold standard (Spanish from Spain, `es-ES`), while designing the DB schema, i18n, and content pipeline so adding other pairs (PL -> EN, EN -> ES, ...) requires zero structural refactoring. More languages may follow in the distant future.
+- **Zero-cost constraint:** the project must stay 100% free (Supabase Free, Vercel Hobby, browser Web Speech TTS). Paid features (pre-generated voice audio, ads, paid plans) are only prepared for, never enabled, until the owner decides otherwise.
 - **No hardcoded strings or mixed languages:** UI language (`ui_lang`), source language (`source_lang`), and target language (`target_lang`) must be strictly separated in both code and Supabase.
 
 ## Database (Supabase) & Auth
@@ -22,7 +23,7 @@ Goal: Transform it from an MVP prototype into a polished, responsive, pedagogica
 - **Aesthetic:** Clean cartoon-minimalism. Keep the warmth and clarity of Boxik, add life without visual clutter.
 - **Icons & Graphics:** Replace all raw emojis (locks, flags, icons) with a consistent icon library (`lucide-react`) and custom SVGs for Boxik's emotional states (happy, thinking, cheering, sad, sleeping).
 - **Motion:** Use `framer-motion` (or CSS micro-interactions) for card flips, button presses, progress fills, streak celebrations, and Boxik reactions.
-- **Thematic Gamification:** Replace generic "XP/lightning" with Boxik-themed mechanics (e.g., **Packing Tape / Taśma** for streaks/combo, **Mini-Boxes / Boxiki** or **Stamps / Pieczątki** for mastery/currency).
+- **Thematic Gamification:** Replace generic "XP/lightning" with Boxik-themed mechanics (**Tape / Taśma** for streaks/combo, **Boxcoins** as currency spent in a Boxik outfit shop, **Stamps / Pieczątki** for lesson mastery; lives stay).
 - **Responsiveness:** Must feel native on **mobile, tablet, laptop, and wide desktop** (no giant empty whitespace on desktop; proper max-width containers and adaptive grids).
 
 ## Agent Workflow Rules
