@@ -164,7 +164,9 @@ Złożoność: **S** ≤ ½ dnia · **M** ≤ 2 dni · **L** ≤ 1 tydz.
 
 ### Etap 0 — Higiena przed startem (1 branch, S)
 
-**`chore/sync-prod-drift`**
+**`chore/sync-prod-drift`** — ✅ **wykonane (2026-11-30)**: obie migracje produkcyjne są w repo; odtworzenie bazy z `supabase/migrations/` na czystym Postgresie 16 daje te same skróty treści co produkcja (pytania, tłumaczenia słów, scenariusze). Dodany keep-alive, README zamrożonych bloków i zasada „zmiana na prod = najpierw migracja w repo” (CONTRIBUTING). Host Supabase dopisany do środowiska agentów.
+
+**Znalezisko z weryfikacji:** `words.id` i `word_translations.id` powstają z `gen_random_uuid()`, więc **każde odtworzenie bazy daje inne UUID-y słów** (generator obiecywał deterministyczne ID tylko dla scenariuszy i pytań). Dlatego w Etapie 1 wszystkie encje dostają deterministyczne UUID z `slug` (tak jak zapisano w 1.2), a porównania treści robimy po kluczach, nie po UUID-ach.
 
 - Zaciągnąć do repo 2 brakujące migracje produkcyjne (dla historii — i tak zostaną zastąpione wyzerowaniem w Etapie 1) (`20261130185926_*`, `20261130190407_*`) 1:1 z `supabase_migrations.schema_migrations`, aby `db reset` = produkcja.
 - Oznaczyć `scripts/content_blocks/` jako zamrożone (README: „legacy, nie edytować — zastępowane w Etapie 1”).

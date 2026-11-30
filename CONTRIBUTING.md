@@ -42,7 +42,7 @@ Thanks for helping improve PalabraBox! 📦
 - **Components** in `src/components` are presentational; data logic lives in hooks (`src/hooks`) and services (`src/services`).
 - **Tests**: new pure logic (utils, stores, services) ships with unit tests (Vitest). UI changes get a screenshot in the PR.
 - **Docs**: if your change affects architecture, database or setup, update the relevant file in `docs/` in the same PR.
-- **Database**: schema/content changes go through SQL migrations in `supabase/migrations/` — never edit the remote DB by hand.
+- **Database**: schema/content changes go through SQL migrations in `supabase/migrations/` — never edit the remote DB by hand. This includes the Supabase MCP/SQL editor: every change applied to production must first exist as a migration file in the repo (a hand-applied change caused the repo/production drift documented in ROADMAP.md).
 - **Dependencies**: adding a dependency requires justification in the PR (actively maintained, free, no dupes).
 
 ## Naming conventions
