@@ -1,0 +1,474 @@
+[
+  {
+    "slug": "a",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["article"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "a"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "un / una",
+          "note": "antes de un sonido de consonante: a book"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "an",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["article"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "an"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "un / una",
+          "note": "antes de un sonido de vocal: an apple"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "book",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "book",
+          "plural": "books"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "libro",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pen",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "pen",
+          "plural": "pens"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bolígrafo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "apple",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "apple",
+          "plural": "apples"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "manzana",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "egg",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "egg",
+          "plural": "eggs"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "huevo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bag",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bag",
+          "plural": "bags"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bolsa",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "table",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "table",
+          "plural": "tables"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mesa",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "chair",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "chair",
+          "plural": "chairs"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "silla",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "door",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "door",
+          "plural": "doors"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "puerta",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "window",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "window",
+          "plural": "windows"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ventana",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "car",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "car",
+          "plural": "cars"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "coche",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "phone",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["object"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "phone",
+          "plural": "phones"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "teléfono",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["near-sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "this"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "este / esta / esto"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "that",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["far-sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "that"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ese / esa / eso"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "these",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["near-pl"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "these"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "estos / estas"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "those",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["far-pl"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "those"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "esos / esas / aquellos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "red",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["colour"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "red"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "rojo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "blue",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["colour"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "blue"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "azul"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "green",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["colour"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "green"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "verde"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yellow",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["colour"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "yellow"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "amarillo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "black",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["colour"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "black"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "negro"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "white",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["colour"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "white"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "blanco"
+        }
+      ]
+    }
+  }
+]

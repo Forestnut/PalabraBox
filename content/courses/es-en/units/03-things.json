@@ -1,0 +1,475 @@
+{
+  "slug": "things",
+  "cefr": "A1",
+  "icon": "box",
+  "title": {
+    "es": "Cosas a tu alrededor",
+    "en": "Things around you"
+  },
+  "description": {
+    "es": "Nombra objetos, di cuántos hay y de qué color son.",
+    "en": "Name objects, say how many there are and what colour they are."
+  },
+  "lessons": [
+    {
+      "slug": "a-an",
+      "kind": "learn",
+      "title": {
+        "es": "Un, una: a y an",
+        "en": "A and an"
+      },
+      "introduces": ["a", "an", "book", "pen", "apple", "egg", "bag"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "A o an: depende del sonido"
+          },
+          "body_md": {
+            "es": "Usamos *a* antes de un sonido de consonante (*a book*) y *an* antes de un sonido de vocal (*an apple*). En español *un/una* cambia con el género; en inglés no existe el género: siempre *a/an*."
+          },
+          "examples": [
+            {
+              "source": "Es un libro.",
+              "target": "It is a book."
+            },
+            {
+              "source": "Es una manzana.",
+              "target": "It is an apple."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "En inglés, siempre «it»"
+          },
+          "body_md": {
+            "es": "En español dices *Es un libro* sin sujeto. En inglés hace falta *it*: *It is a book*. (Para un objeto o animal usa *it*, no *he/she*.)"
+          },
+          "examples": [
+            {
+              "source": "Es un bolígrafo.",
+              "target": "It is a pen."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "book",
+          "distractors": ["pen", "apple", "egg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "apple",
+          "distractors": ["egg", "pen", "bag"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "egg",
+          "distractors": ["apple", "book", "bag"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "pen",
+          "distractors": ["book", "bag", "apple"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "bag",
+          "distractors": ["book", "pen", "apple"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-a-book",
+          "payload": {
+            "extra_tokens": {
+              "en": ["an", "the", "apple"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-an-apple",
+          "payload": {
+            "extra_tokens": {
+              "en": ["a", "the", "book"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-an-egg",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-a-pen",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "it-is-a-bag"
+        }
+      ]
+    },
+    {
+      "slug": "plurals",
+      "kind": "practice",
+      "title": {
+        "es": "Más de uno: el plural",
+        "en": "Plurals"
+      },
+      "introduces": ["table", "chair", "door", "window", "car", "phone"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "El plural lleva -s"
+          },
+          "body_md": {
+            "es": "Para hablar de varias cosas se añade *-s*: *book → books*, *chair → chairs*. Si acaba en *s, x, ch, sh* se añade *-es*: *box → boxes*. Y con varios objetos, el verbo es *are*: *They are books*."
+          },
+          "examples": [
+            {
+              "source": "Son sillas.",
+              "target": "They are chairs."
+            },
+            {
+              "source": "Son ventanas.",
+              "target": "They are windows."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "es": "Cuidado: no hay «el/la» en el nombre"
+          },
+          "body_md": {
+            "es": "Los nombres no tienen género: *a table*, *a car*. Solo cambian entre uno y varios."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "table",
+          "distractors": ["chair", "door", "window"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "chair",
+          "distractors": ["table", "door", "car"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "door",
+          "distractors": ["window", "table", "phone"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "window",
+          "distractors": ["door", "car", "chair"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "car",
+          "distractors": ["phone", "table", "door"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "they-are-chairs",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "chair", "a"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "they-are-windows",
+          "payload": {
+            "extra_tokens": {
+              "en": ["it", "window", "a"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-are-phones",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-are-cars",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "they-are-books"
+        }
+      ]
+    },
+    {
+      "slug": "this-that",
+      "kind": "practice",
+      "title": {
+        "es": "Esto, eso, estos, esos",
+        "en": "This, that, these, those"
+      },
+      "introduces": ["this", "that", "these", "those"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Cerca o lejos, uno o varios"
+          },
+          "body_md": {
+            "es": "*This* (esto) y *these* (estos) señalan algo **cerca**; *that* (eso) y *those* (esos) algo **lejos**. *This/that* son para uno y *these/those* para varios."
+          },
+          "examples": [
+            {
+              "source": "Este es un libro.",
+              "target": "This is a book."
+            },
+            {
+              "source": "Esos son huevos.",
+              "target": "Those are eggs."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Solo dos distancias"
+          },
+          "body_md": {
+            "es": "El español tiene tres (*este, ese, aquel*); el inglés solo dos: *that* sirve para *ese* y para *aquel*."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "this",
+          "distractors": ["that", "these", "those"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "these",
+          "distractors": ["this", "those", "that"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "this-is-a-book",
+          "subject": "this",
+          "distractors": ["that", "these", "those"],
+          "blank_slot": "near-sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "that-is-a-pen",
+          "subject": "that",
+          "distractors": ["this", "these", "those"],
+          "blank_slot": "far-sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "these-are-apples",
+          "subject": "these",
+          "distractors": ["this", "that", "those"],
+          "blank_slot": "near-pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "those-are-eggs",
+          "subject": "those",
+          "distractors": ["this", "that", "these"],
+          "blank_slot": "far-pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "these-are-apples",
+          "payload": {
+            "extra_tokens": {
+              "en": ["this", "is", "apple"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "those-are-eggs",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "that-is-a-pen",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "this-is-a-book"
+        }
+      ]
+    },
+    {
+      "slug": "colours",
+      "kind": "learn",
+      "title": {
+        "es": "Los colores",
+        "en": "Colours"
+      },
+      "introduces": ["red", "blue", "green", "yellow", "black", "white"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "El adjetivo va antes del nombre"
+          },
+          "body_md": {
+            "es": "En inglés el adjetivo se coloca **antes** del nombre y nunca cambia: *a red book* (no *a book red*), *red books* (no *reds*)."
+          },
+          "examples": [
+            {
+              "source": "Es un libro rojo.",
+              "target": "It is a red book."
+            },
+            {
+              "source": "Es una bolsa amarilla.",
+              "target": "It is a yellow bag."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "red",
+          "distractors": ["blue", "green", "yellow"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "blue",
+          "distractors": ["black", "white", "red"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "green",
+          "distractors": ["yellow", "red", "blue"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "white",
+          "distractors": ["black", "blue", "green"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "black",
+          "distractors": ["white", "red", "yellow"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-a-red-book",
+          "payload": {
+            "extra_tokens": {
+              "en": ["blue", "white"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-a-green-apple",
+          "payload": {
+            "extra_tokens": {
+              "en": ["yellow", "red"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-a-blue-pen",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-a-white-car",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "it-is-a-black-phone"
+        }
+      ]
+    }
+  ]
+}
