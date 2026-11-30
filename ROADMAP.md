@@ -250,7 +250,9 @@ content/
 
 **DoD:** sync na pustą bazę i ponowny sync = 0 zmian; linter łapie wszystkie przypadki z A3.3 (testy na fiksturach z obecnych błędów).
 
-#### 1.3 `feat/content-es-en-a1` — kurs ES→EN, A1 (L, iteracyjnie)
+#### 1.3 `feat/content-es-en-a1` — kurs ES→EN, A1 → A2 (L, iteracyjnie)
+
+> 🚧 **W toku.** Decyzja właściciela (2026-11-30): zakres **A1/A2** („od początku do końca"), najpierw próbka, potem reszta. Program 16 jednostek: `docs/CURRICULUM.md`. Gotowe: jednostka 1 (powitania) i jednostka 2 (to be, próbka) — lint ścisły czysty. Schemat v2 jest już na produkcji (wdrożony przez integrację Supabase po merge); treść trafia na produkcję workflowem `content-sync.yml` po dodaniu sekretu `SUPABASE_DB_URL`. Poniżej pierwotny szkic A1 (zastąpiony programem w CURRICULUM.md).
 
 Uczeń: hiszpańskojęzyczny (`es-ES`), cel: angielski A1. Treść pisana pod **typowe problemy Hiszpanów**: obowiązkowy podmiot (_I am_, nie _am_), `do/does`, szyk przymiotnika, _there is/are_, wymowa samogłosek i _th_, **false friends** (_embarazada ≠ embarrassed, actually ≠ actualmente, library ≠ librería_) — trafiają do tabeli `confusables` i do dystraktorów.
 
