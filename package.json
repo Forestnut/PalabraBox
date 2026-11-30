@@ -14,6 +14,7 @@
     "content:generate": "node scripts/generate-sql.mjs",
     "content:check": "node scripts/verify-content.mjs",
     "db:types": "npx supabase gen types typescript --local | npx prettier --parser typescript > src/types/db.ts",
+    "db:test": "scripts/db/test-local.sh",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
