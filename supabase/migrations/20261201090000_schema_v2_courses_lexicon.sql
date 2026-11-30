@@ -49,6 +49,7 @@ as $$
         when 'match_pairs' then case
           when jsonb_typeof(p_payload -> 'pair_count') = 'number'
             then (p_payload ->> 'pair_count')::numeric between 3 and 6
+             and (p_payload ->> 'pair_count')::numeric = trunc((p_payload ->> 'pair_count')::numeric)
           else false end
         when 'conjugate' then jsonb_typeof(p_payload -> 'features') = 'object'
         when 'dialogue' then case

@@ -115,6 +115,9 @@ select is(public.exercise_payload_valid('word_bank', '{"extra_tokens": {"en": ["
 select is(public.exercise_payload_valid('word_bank', '{}'), false, 'word_bank requires extra_tokens');
 select is(public.exercise_payload_valid('fill_blank', '{"blank_token_index": 2}'), true, 'fill_blank with blank index');
 select is(public.exercise_payload_valid('fill_blank', '{"blank_token_index": -1}'), false, 'fill_blank rejects negative index');
+select is(public.exercise_payload_valid('match_pairs', '{"pair_count": 4}'), true, 'match_pairs accepts a whole pair count');
+select is(public.exercise_payload_valid('match_pairs', '{"pair_count": 3.5}'), false, 'match_pairs rejects a fractional pair count');
+select is(public.exercise_payload_valid('match_pairs', '{"pair_count": 7}'), false, 'match_pairs rejects a pair count above 6');
 select is(public.exercise_payload_valid('dialogue', '{"turns": [{"speaker": "a"}]}'), false, 'dialogue needs at least two turns');
 select is(public.exercise_payload_valid('picture_choice', '[]'), false, 'payload must be a JSON object');
 
