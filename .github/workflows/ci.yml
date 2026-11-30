@@ -24,7 +24,8 @@ jobs:
       - run: npm run build
   db:
     name: database tests (pgTAP)
-    runs-on: ubuntu-latest
+    # Pinned: postgresql-16 + pgtap come from the distro repos of Ubuntu 24.04 (not of newer images).
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - name: Install PostgreSQL 16 and pgTAP
