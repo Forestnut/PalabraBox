@@ -1,0 +1,44 @@
+name: Content sync (production)
+# Syncs content/ into the production database. Needs the repository secret SUPABASE_DB_URL
+# (Supabase -> Connect -> "Session pooler" connection string; GitHub runners are IPv4-only).
+# Without the secret the job only validates the content and says so.
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'scripts/content/**']
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Preview only (transaction is rolled back)'
+        type: boolean
+        default: true
+concurrency:
+  group: content-sync
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  sync:
+    name: lint and sync content
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run content:lint
+      - name: Preview (dry run)
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then echo "::notice::SUPABASE_DB_URL is not set - content validated but not synced."; exit 0; fi
+          npm run content:sync -- --target prod --dry-run
+      - name: Sync to production
+        if: ${{ github.event_name == 'push' || inputs.dry_run == false }}
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then exit 0; fi
+          npm run content:sync -- --target prod --yes
