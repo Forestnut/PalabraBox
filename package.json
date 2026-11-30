@@ -13,8 +13,11 @@
     "typecheck": "tsc -b",
     "content:generate": "node scripts/generate-sql.mjs",
     "content:check": "node scripts/verify-content.mjs",
+    "content:lint": "node scripts/content/cli.mjs lint --strict",
+    "content:build": "node scripts/content/cli.mjs build",
+    "content:sync": "node scripts/content/cli.mjs sync",
     "db:types": "npx supabase gen types typescript --local | npx prettier --parser typescript > src/types/db.ts",
-    "db:test": "scripts/db/test-local.sh",
+    "db:test": "scripts/db/test-local.sh && scripts/db/test-content-sync.sh",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },

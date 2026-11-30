@@ -54,3 +54,6 @@ build_out.txt
 # Local
 local_*
 local/
+
+# generated content sync SQL
+content/.build/
