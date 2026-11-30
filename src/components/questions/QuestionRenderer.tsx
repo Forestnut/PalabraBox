@@ -12,6 +12,8 @@ export interface QuestionRendererProps {
   onPlaySound?: (type: 'click' | 'correct' | 'wrong') => void
   disabled?: boolean
   scenarioLanguage?: string | null
+  /** True when English TTS is available in this browser. */
+  ttsAvailable?: boolean
 }
 
 export function QuestionRenderer({
@@ -20,11 +22,15 @@ export function QuestionRenderer({
   onPlaySound,
   disabled,
   scenarioLanguage,
+  ttsAvailable = true,
 }: QuestionRendererProps) {
+  // Key every question by id so local state (selected answer, showCorrect,
+  // etc.) and effects reset cleanly between questions.
   switch (question.type) {
     case 'multiple_choice':
       return (
         <MultipleChoice
+          key={question.id}
           question={question}
           onAnswer={onAnswered}
           onPlaySound={onPlaySound}
@@ -34,6 +40,7 @@ export function QuestionRenderer({
     case 'image_match':
       return (
         <ImageMatch
+          key={question.id}
           question={question}
           onAnswer={onAnswered}
           onPlaySound={onPlaySound}
@@ -43,16 +50,18 @@ export function QuestionRenderer({
     case 'listening':
       return (
         <Listening
+          key={question.id}
           question={question}
           onAnswer={onAnswered}
           onPlaySound={onPlaySound}
           disabled={disabled}
-          scenarioLanguage={scenarioLanguage}
+          ttsAvailable={ttsAvailable}
         />
       )
     case 'fill_blank':
       return (
         <FillInBlank
+          key={question.id}
           question={question}
           onAnswer={onAnswered}
           onPlaySound={onPlaySound}
@@ -63,11 +72,11 @@ export function QuestionRenderer({
     case 'word_order':
       return (
         <WordOrder
+          key={question.id}
           question={question}
           onAnswer={onAnswered}
           onPlaySound={onPlaySound}
           disabled={disabled}
-          scenarioLanguage={scenarioLanguage}
         />
       )
 

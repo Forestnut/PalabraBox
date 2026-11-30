@@ -40,6 +40,21 @@ export function FillInBlank({ question, onAnswer, onPlaySound, disabled }: Props
 
   const parts = question.question_text?.split('___') ?? [question.question_text]
 
+  // After a wrong answer the blank itself reveals the correct word in green.
+  const displayWord = answered
+    ? selectedWord === question.correct_answer
+      ? selectedWord
+      : question.correct_answer
+    : selectedWord
+
+  const wordStyle = answered
+    ? selectedWord === question.correct_answer
+      ? 'border-[#58cc02] bg-[#d7ffb8] text-[#58cc02]'
+      : 'border-[#58cc02] bg-[#d7ffb8] text-[#58cc02]'
+    : selectedWord
+      ? 'border-pb-amber bg-amber-50 text-pb-dark'
+      : 'border-slate-300 bg-slate-100 border-dashed text-slate-300'
+
   const blankFeedback = answered
     ? selectedWord === question.correct_answer
       ? 'ring-2 ring-pb-success/40 bg-emerald-50'
@@ -50,37 +65,53 @@ export function FillInBlank({ question, onAnswer, onPlaySound, disabled }: Props
 
   return (
     <div className="flex flex-col gap-6 w-full text-center flex-1 items-center">
+      {/* Instruction label */}
+      <p className="text-sm font-bold text-pb-text-light uppercase tracking-wide pt-2">
+        Selecciona la palabra en inglés que completa la frase
+      </p>
+
       <div className="flex items-center justify-center min-h-24 py-4">
         <h2 className="text-xl sm:text-2xl font-black text-pb-dark leading-relaxed px-2 tracking-tight flex flex-wrap items-baseline justify-center gap-x-1">
           {parts[0]}
           <span
             className={cn(
               'inline-flex items-center justify-center min-w-32 py-1.5 px-3 rounded-2xl border-2 border-b-4 transition-all duration-300 text-lg sm:text-xl mx-2 shadow-sm',
-              selectedWord
-                ? 'border-pb-amber bg-amber-50'
-                : 'border-slate-300 bg-slate-100 border-dashed',
+              wordStyle,
               blankFeedback,
             )}
           >
             <AnimatePresence mode="wait">
-              {selectedWord ? (
+              {displayWord ? (
                 <motion.span
-                  key={selectedWord}
+                  key={displayWord}
                   initial={{ opacity: 0, y: 6 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
-                  className="font-black text-pb-dark"
+                  className="font-black"
                 >
-                  {selectedWord}
+                  {displayWord}
                 </motion.span>
               ) : (
-                <span className="text-slate-300 font-bold tracking-widest">___</span>
+                <span className="font-bold tracking-widest">___</span>
               )}
             </AnimatePresence>
           </span>
           {parts[1] && parts[1]}
         </h2>
       </div>
+
+      {/* Correct-answer feedback after wrong answer */}
+      {answered && selectedWord !== question.correct_answer && (
+        <motion.div
+          initial={{ opacity: 0, y: -8 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="w-full max-w-md bg-red-50 border-2 border-[#ea2b2b]/30 rounded-2xl px-4 py-3 text-left"
+        >
+          <p className="text-sm font-bold text-[#ea2b2b]">
+            Respuesta correcta: <span className="text-[#58cc02]">{question.correct_answer}</span>
+          </p>
+        </motion.div>
+      )}
 
       <div className="flex flex-wrap justify-center gap-3 w-full">
         {wordOptions.map((word: string, index: number) => (
