@@ -227,6 +227,8 @@ confusables(lang, a_form_id, b_form_id, reason 'gender'|'false_friend'|'ser_esta
 
 #### 1.2 `feat/content-pipeline-v2` — pipeline treści (M)
 
+> ✅ **Wykonane** (`scripts/content/`, `content/`, `docs/CONTENT_GUIDE.md`). **Odstępstwa od szkicu:** (1) format **JSON** zamiast YAML — zero nowych zależności (loader jest wydzielony, zmiana formatu to kilka linijek; `yaml` czeka na Twoją zgodę); (2) `content:sync` nie łączy się z bazą sam — generuje jeden idempotentny skrypt SQL i przekazuje go do `psql` (prod: `SUPABASE_DB_URL` ze środowiska + `--yes`); (3) sprawdzenie niejednoznaczności luk opiera się na **tagach semantycznych** (`blank_slot`) — uczciwe tagowanie jest obowiązkiem autora; (4) treść startowa to 12 słów i 2 lekcje powitań (ES→EN) — dowód działania pipeline'u, pełne A1 to 1.3.
+
 ```
 content/
   lexicon/*.yaml          # lexemes + formy w en/es/pl (+ rodzaj, l.mn., IPA, przykład)
