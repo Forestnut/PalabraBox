@@ -1,0 +1,23 @@
+name: Supabase keep-alive
+# Supabase Free pauses a project after ~1 week without activity.
+# A cheap read against the public REST API every 3 days keeps it awake.
+# Uses only the publishable (anon) key, which is public by design — it ships in the client bundle.
+on:
+  schedule:
+    - cron: '17 6 */3 * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Query scenarios
+        env:
+          SUPABASE_URL: https://vdfgmujjkyhirlfwycwe.supabase.co
+          SUPABASE_KEY: sb_publishable_VrR3uS2gd_oIgUpRMijN2g_4tGP6eL-
+        run: |
+          status=$(curl -s -o /dev/null -w '%{http_code}' --retry 3 --retry-delay 5 \
+            "$SUPABASE_URL/rest/v1/scenarios?select=id&limit=1" \
+            -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY")
+          echo "HTTP $status"
+          test "$status" = "200"
