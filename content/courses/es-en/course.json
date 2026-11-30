@@ -1,0 +1,16 @@
+{
+  "slug": "es-en",
+  "source_lang": "es",
+  "target_lang": "en",
+  "source_dialect": "es-ES",
+  "target_dialect": "en-GB",
+  "status": "beta",
+  "title": {
+    "es": "Inglés para hispanohablantes",
+    "en": "English for Spanish speakers"
+  },
+  "description": {
+    "es": "Aprende inglés desde cero con Boxik, paso a paso.",
+    "en": "Learn English from scratch with Boxik, step by step."
+  }
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "hello-sentence",
+    "cefr": "A1",
+    "lexemes": ["hello"],
+    "texts": {
+      "en": [
+        {
+          "text": "Hello!",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Hola!"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "goodbye-sentence",
+    "cefr": "A1",
+    "lexemes": ["goodbye"],
+    "texts": {
+      "en": [
+        {
+          "text": "Goodbye!",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Adiós!"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yes-please",
+    "cefr": "A1",
+    "lexemes": ["yes", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "Yes, please.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Sí, por favor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "no-thank-you",
+    "cefr": "A1",
+    "lexemes": ["no", "thank-you"],
+    "texts": {
+      "en": [
+        {
+          "text": "No, thank you.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "No, gracias."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "thank-you-very-much",
+    "cefr": "A1",
+    "lexemes": ["thank-you"],
+    "texts": {
+      "en": [
+        {
+          "text": "Thank you very much.",
+          "variants": ["Thanks very much.", "Thanks a lot.", "Thank you so much."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Muchas gracias."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sorry-sentence",
+    "cefr": "A1",
+    "lexemes": ["sorry"],
+    "texts": {
+      "en": [
+        {
+          "text": "Sorry!",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Lo siento!"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "good-morning-sentence",
+    "cefr": "A1",
+    "lexemes": ["good-morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "Good morning!",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Buenos días!"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "good-night-sentence",
+    "cefr": "A1",
+    "lexemes": ["good-night"],
+    "texts": {
+      "en": [
+        {
+          "text": "Good night!",
+          "variants": ["Goodnight!"]
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Buenas noches!"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "see-you-later-sentence",
+    "cefr": "A1",
+    "lexemes": ["see-you-later"],
+    "texts": {
+      "en": [
+        {
+          "text": "See you later!",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Hasta luego!"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "nice-to-meet-you-sentence",
+    "cefr": "A1",
+    "lexemes": ["nice-to-meet-you"],
+    "texts": {
+      "en": [
+        {
+          "text": "Nice to meet you.",
+          "variants": ["Pleased to meet you."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mucho gusto."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "excuse-me-sentence",
+    "cefr": "A1",
+    "lexemes": ["excuse-me"],
+    "texts": {
+      "en": [
+        {
+          "text": "Excuse me!",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¡Perdón!"
+        }
+      ]
+    }
+  }
+]

@@ -1,5 +1,7 @@
 # HANDOFF — PalabraBox, po mergu PR #14 (Faza 3 TTS)
 
+> **Superseded (2026-11-30):** the master plan is now [`ROADMAP.md`](../ROADMAP.md). This file is kept as history of phases F0–F3.
+
 > Data: 2026-10-19
 > Branch z ktorego mergowano: `arena/8cf4e90e-palabrabox`
 > Ostatnie zielone commity na tym branchu (starszy -> nowszy):

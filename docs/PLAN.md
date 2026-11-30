@@ -1,5 +1,7 @@
 # PalabraBox — Plan prac (Etap 2)
 
+> **Superseded (2026-11-30):** the master plan is now [`ROADMAP.md`](../ROADMAP.md). This file is kept as history of phases F0–F3.
+
 **Data:** 2026-10-07 · **Status:** zatwierdzony do realizacji · **Wejście:** [AUDIT.md](./AUDIT.md)
 
 ---

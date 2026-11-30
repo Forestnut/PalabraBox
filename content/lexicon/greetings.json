@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "hello",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["greeting"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hello",
+          "ipa": "/həˈləʊ/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hola"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "goodbye",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["farewell"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "goodbye",
+          "ipa": "/ɡʊdˈbaɪ/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "adiós"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yes",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["affirmation"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "yes",
+          "ipa": "/jes/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "sí"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "no",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["negation"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "no",
+          "ipa": "/nəʊ/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "please",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["polite-marker"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "please",
+          "ipa": "/pliːz/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "por favor"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "thank-you",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["gratitude"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "thank you",
+          "ipa": "/ˈθæŋk juː/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "gracias"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sorry",
+    "pos": "interjection",
+    "cefr": "A1",
+    "tags": ["apology"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sorry",
+          "ipa": "/ˈsɒri/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "lo siento"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "good-morning",
+    "pos": "phrase",
+    "cefr": "A1",
+    "tags": ["greeting"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "good morning",
+          "ipa": "/ɡʊd ˈmɔːnɪŋ/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "buenos días"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "good-night",
+    "pos": "phrase",
+    "cefr": "A1",
+    "tags": ["farewell"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "good night",
+          "ipa": "/ɡʊd ˈnaɪt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "buenas noches"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "see-you-later",
+    "pos": "phrase",
+    "cefr": "A1",
+    "tags": ["farewell"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "see you later",
+          "ipa": "/siː juː ˈleɪtə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hasta luego"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "nice-to-meet-you",
+    "pos": "phrase",
+    "cefr": "A1",
+    "tags": ["greeting"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "nice to meet you",
+          "ipa": "/naɪs tə ˈmiːt juː/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mucho gusto"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "excuse-me",
+    "pos": "phrase",
+    "cefr": "A1",
+    "tags": ["apology"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "excuse me",
+          "ipa": "/ɪkˈskjuːz miː/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "perdón"
+        }
+      ]
+    }
+  }
+]
