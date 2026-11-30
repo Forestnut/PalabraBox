@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "i-am-happy",
+    "cefr": "A1",
+    "lexemes": ["i", "am", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am happy.",
+          "variants": ["I'm happy."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estoy contento."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-are-tired",
+    "cefr": "A1",
+    "lexemes": ["you", "are", "tired"],
+    "texts": {
+      "en": [
+        {
+          "text": "You are tired.",
+          "variants": ["You're tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estás cansado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-happy",
+    "cefr": "A1",
+    "lexemes": ["he", "is", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is happy.",
+          "variants": ["He's happy."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él está contento."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-tired",
+    "cefr": "A1",
+    "lexemes": ["she", "is", "tired"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is tired.",
+          "variants": ["She's tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella está cansada."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "want-to-be-happy",
+    "cefr": "A1",
+    "lexemes": ["i", "be", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "I want to be happy.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quiero ser feliz."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-are-friends",
+    "cefr": "A1",
+    "lexemes": ["we", "are", "friend"],
+    "texts": {
+      "en": [
+        {
+          "text": "We are friends.",
+          "variants": ["We're friends."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Somos amigos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-tired",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "tired"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are tired.",
+          "variants": ["They're tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos están cansados."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-teachers",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "teacher"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are teachers.",
+          "variants": ["They're teachers."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos son profesores."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-are-happy",
+    "cefr": "A1",
+    "lexemes": ["we", "are", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "We are happy.",
+          "variants": ["We're happy."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estamos contentos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ana-tom-they",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "friend", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "Ana and Tom are friends. They are happy.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ana y Tom son amigos. Ellos están contentos."
+        }
+      ]
+    }
+  }
+]

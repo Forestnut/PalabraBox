@@ -1,0 +1,274 @@
+[
+  {
+    "slug": "i",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-1sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "I"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "yo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-2sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "you"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tú"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-3sg-m"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "he"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "él"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-3sg-f"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "she"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ella"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-1pl"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "we"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "nosotros"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-3pl"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "they"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ellos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "am",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-1sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "am"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "soy / estoy"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "is",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "is"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "es / está"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "are",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-2sg", "be-plural"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "are"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "eres / estás / somos / son / están"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "be",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-infinitive"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "be"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ser / estar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "happy",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["feeling"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "happy"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "contento"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tired",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["feeling"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "tired"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cansado"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "friend",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "friend",
+          "plural": "friends"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "amigo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "teacher",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "teacher",
+          "plural": "teachers"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "profesor",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  }
+]

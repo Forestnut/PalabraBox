@@ -1,0 +1,289 @@
+{
+  "slug": "to-be",
+  "cefr": "A1",
+  "icon": "user",
+  "title": {
+    "es": "Ser y estar: to be",
+    "en": "To be"
+  },
+  "description": {
+    "es": "Presentarte y hablar de cómo estás: I am, you are, he is…",
+    "en": "Introduce yourself and say how you feel: I am, you are, he is…"
+  },
+  "lessons": [
+    {
+      "slug": "i-am-you-are",
+      "kind": "learn",
+      "title": {
+        "es": "Yo soy, tú eres",
+        "en": "I am, you are"
+      },
+      "introduces": ["i", "you", "he", "she", "am", "is", "are", "be", "happy", "tired"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "En inglés el sujeto es obligatorio"
+          },
+          "body_md": {
+            "es": "En español puedes decir *Estoy cansado* sin *yo*. En inglés **siempre** hace falta el sujeto: *I am tired*, nunca *Am tired*."
+          },
+          "examples": [
+            {
+              "source": "Estoy contento.",
+              "target": "I am happy."
+            },
+            {
+              "source": "Estás cansado.",
+              "target": "You are tired."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "To be = ser y estar"
+          },
+          "body_md": {
+            "es": "El verbo *to be* significa a la vez *ser* y *estar*. Sus formas más usadas: *I **am***, *you **are***, *he/she **is***."
+          },
+          "examples": [
+            {
+              "source": "Él está contento.",
+              "target": "He is happy."
+            },
+            {
+              "source": "Ella está cansada.",
+              "target": "She is tired."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "i",
+          "distractors": ["you", "he", "she"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "she",
+          "distractors": ["he", "you", "i"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "he",
+          "distractors": ["she", "you", "i"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-happy",
+          "subject": "am",
+          "distractors": ["is", "are", "be"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "you-are-tired",
+          "subject": "are",
+          "distractors": ["am", "is", "be"],
+          "blank_slot": "be-2sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "he-is-happy",
+          "subject": "is",
+          "distractors": ["am", "are", "be"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-is-tired",
+          "subject": "she",
+          "distractors": ["i", "you", "he"],
+          "blank_slot": "subj-3sg-f",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-am-happy",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-is-tired",
+          "payload": {
+            "extra_tokens": {
+              "en": ["am", "are", "he"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "you-are-tired",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-is-happy"
+        }
+      ]
+    },
+    {
+      "slug": "we-are-they-are",
+      "kind": "practice",
+      "title": {
+        "es": "Nosotros somos, ellos son",
+        "en": "We are, they are"
+      },
+      "introduces": ["we", "they", "friend", "teacher"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Plurales con -s y el verbo are"
+          },
+          "body_md": {
+            "es": "Para el plural se añade *-s*: *friend → friends*. Con *we* y *they* usamos siempre **are**."
+          },
+          "examples": [
+            {
+              "source": "Somos amigos.",
+              "target": "We are friends."
+            },
+            {
+              "source": "Ellos son profesores.",
+              "target": "They are teachers."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "es": "You: tú, usted, vosotros y ustedes"
+          },
+          "body_md": {
+            "es": "En inglés *you* sirve para *tú*, *usted*, *vosotros* y *ustedes*. ¡Una sola palabra para todos!"
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "we",
+          "distractors": ["they", "you", "i"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "they",
+          "distractors": ["we", "he", "she"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "we",
+          "distractors": ["they", "you", "he"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-are-friends",
+          "subject": "are",
+          "distractors": ["am", "is", "be"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-are-tired",
+          "subject": "are",
+          "distractors": ["am", "is", "be"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "ana-tom-they",
+          "subject": "they",
+          "distractors": ["i", "he", "she"],
+          "blank_slot": "subj-3pl",
+          "payload": {
+            "blank_token_index": 5
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-are-friends",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "am", "friend"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "they-are-tired",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "am", "he"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-are-happy",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-are-teachers",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-are-friends"
+        }
+      ]
+    }
+  ]
+}
