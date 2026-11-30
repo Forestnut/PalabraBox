@@ -11,6 +11,7 @@ source scripts/db/lib.sh
 DB=pb_sync
 pb_rebuild_db "$DB"
 export PB_LOCAL_DB_URL="postgresql://${PGUSER:-postgres}@/${DB}?host=${PGHOST:-/tmp}&port=${PGPORT:-5432}"
+FIXTURE=scripts/db/fixtures/content # small frozen content set: assertions below do not change as the real course grows
 SYNC="node scripts/content/cli.mjs sync --target local"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
@@ -29,7 +30,7 @@ fingerprint() {
 }
 
 # 1. first sync
-$SYNC > "$TMP/sync1.out"
+$SYNC --content "$FIXTURE" > "$TMP/sync1.out"
 check "lexemes synced" 12 "$(q 'select count(*) from lexemes')"
 check "lexeme forms synced" 24 "$(q 'select count(*) from lexeme_forms')"
 check "sentences synced" 11 "$(q 'select count(*) from sentences')"
@@ -41,7 +42,7 @@ check "audio_path is never written" 0 "$(q 'select count(*) from lexeme_forms wh
 
 # 2. idempotence: a second sync must not touch a single row
 fp1=$(fingerprint)
-$SYNC > "$TMP/sync2.out"
+$SYNC --content "$FIXTURE" > "$TMP/sync2.out"
 check "second sync changes nothing (row fingerprints incl. xmin)" "$fp1" "$(fingerprint)"
 
 # 3. client RPCs see the synced course as an anonymous user
@@ -51,7 +52,7 @@ check "get_course_tree lists both lessons for anon" 2 \
   "$(q "set role anon; select jsonb_array_length(public.get_course_tree(id, 'es')->'units'->0->'lessons') from public.courses where slug='es-en'" | tail -n1)"
 
 # 4. reordering lessons must not violate UNIQUE (unit_id, sort)
-cp -r content "$TMP/content"
+cp -r "$FIXTURE" "$TMP/content"
 python3 - "$TMP/content/courses/es-en/units/01-greetings.json" <<'PY'
 import json, sys
 p = sys.argv[1]; d = json.load(open(p)); d['lessons'].reverse(); json.dump(d, open(p, 'w'), ensure_ascii=False)
@@ -80,10 +81,14 @@ check "prune removed its exercises" 10 "$(q 'select count(*) from exercises')"
 check "prune removed lexemes that left the content" 7 "$(q 'select count(*) from lexemes')"
 check "prune removed orphan sentences" 6 "$(q 'select count(*) from sentences')"
 
-# 6. back to the full content
-$SYNC > "$TMP/sync6.out"
+# 6. back to the full fixture
+$SYNC --content "$FIXTURE" > "$TMP/sync6.out"
 check "re-sync restores the dropped lesson" 2 "$(q 'select count(*) from lessons')"
 expected_id=$(node -e "import('./scripts/content/ids.mjs').then(m => console.log(m.contentId('lesson', 'es-en/greetings/hello-goodbye')))")
 check "lesson ids are the deterministic UUIDv5 of their slug path" "$expected_id" "$(q "select id from lessons where slug='hello-goodbye'")"
+
+# 7. the real course content syncs cleanly (no count assertions: it grows with every unit)
+if $SYNC > "$TMP/sync7.out" 2>&1; then echo "ok - real content/ syncs without errors"; else echo "not ok - real content/ failed to sync"; cat "$TMP/sync7.out"; failures=$((failures + 1)); fi
+check "real content: every lesson has exercises" 0 "$(q 'select count(*) from lessons l where not exists (select 1 from exercises x where x.lesson_id = l.id)')"
 
 [ "$failures" -eq 0 ] && echo "# all content sync checks passed" || { echo "# $failures content sync check(s) failed"; exit 1; }

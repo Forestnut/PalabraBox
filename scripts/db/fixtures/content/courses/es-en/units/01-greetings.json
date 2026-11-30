@@ -1,0 +1,275 @@
+{
+  "slug": "greetings",
+  "cefr": "A1",
+  "icon": "wave",
+  "title": {
+    "es": "Saludos y cortesía",
+    "en": "Greetings and politeness"
+  },
+  "description": {
+    "es": "Saluda, despídete y sé amable en inglés.",
+    "en": "Say hello, goodbye and be polite in English."
+  },
+  "lessons": [
+    {
+      "slug": "hello-goodbye",
+      "kind": "learn",
+      "title": {
+        "es": "Hola y adiós",
+        "en": "Hello and goodbye"
+      },
+      "introduces": ["hello", "goodbye", "yes", "no", "please", "thank-you", "sorry"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Saluda como un nativo"
+          },
+          "body_md": {
+            "es": "*Hello* sirve para saludar a cualquiera, a cualquier hora del día: ni muy formal ni demasiado informal. Para despedirte, usa *goodbye*."
+          },
+          "examples": [
+            {
+              "source": "Hola.",
+              "target": "Hello."
+            },
+            {
+              "source": "Adiós.",
+              "target": "Goodbye."
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "La h inglesa sí suena"
+          },
+          "body_md": {
+            "es": "En español la *h* es muda, pero en inglés se pronuncia: *hello* empieza con un soplido suave, parecido a una *j* muy suave. ¡Dilo en voz alta!"
+          },
+          "examples": [
+            {
+              "source": "Hola.",
+              "target": "Hello. /həˈləʊ/"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Gracias y por favor"
+          },
+          "body_md": {
+            "es": "Para dar las gracias se dice *thank you* (o *thanks*, más informal). *Please* suele ir al final de la petición."
+          },
+          "examples": [
+            {
+              "source": "Sí, por favor.",
+              "target": "Yes, please."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "hello",
+          "distractors": ["goodbye", "please", "sorry"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "thank-you",
+          "distractors": ["please", "sorry", "goodbye"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "goodbye",
+          "distractors": ["hello", "yes", "no"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sorry",
+          "distractors": ["please", "thank-you", "yes"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "thank-you-very-much",
+          "payload": {
+            "extra_tokens": {
+              "en": ["thanks", "many"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "no-thank-you",
+          "payload": {
+            "extra_tokens": {
+              "en": ["yes", "please", "sorry"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "yes-please",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "thank-you-very-much",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "no-thank-you"
+        },
+        {
+          "type": "listen_choice",
+          "subject": "please",
+          "distractors": ["thank-you", "yes", "no"]
+        }
+      ]
+    },
+    {
+      "slug": "good-morning-good-night",
+      "kind": "practice",
+      "title": {
+        "es": "Buenos días, buenas noches",
+        "en": "Good morning, good night"
+      },
+      "introduces": [
+        "good-morning",
+        "good-night",
+        "see-you-later",
+        "nice-to-meet-you",
+        "excuse-me"
+      ],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Buenos días, buenas noches"
+          },
+          "body_md": {
+            "es": "*Good morning* se usa hasta el mediodía. *Good night* es solo para despedirte antes de dormir; para saludar por la noche se dice *good evening*."
+          },
+          "examples": [
+            {
+              "source": "¡Buenos días!",
+              "target": "Good morning!"
+            },
+            {
+              "source": "¡Buenas noches!",
+              "target": "Good night!"
+            }
+          ]
+        },
+        {
+          "kind": "culture",
+          "boxik_mood": "cheering",
+          "title": {
+            "es": "Hasta luego y mucho gusto"
+          },
+          "body_md": {
+            "es": "*See you later* es una despedida muy habitual, incluso si no vas a ver a la persona después. *Nice to meet you* solo se dice la primera vez que conoces a alguien."
+          },
+          "examples": [
+            {
+              "source": "Mucho gusto.",
+              "target": "Nice to meet you."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "good-morning",
+          "distractors": ["good-night", "see-you-later", "nice-to-meet-you"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "good-night",
+          "distractors": ["good-morning", "see-you-later", "excuse-me"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "see-you-later",
+          "distractors": ["good-morning", "good-night", "excuse-me"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "excuse-me",
+          "distractors": ["nice-to-meet-you", "good-night", "see-you-later"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "nice-to-meet-you",
+          "distractors": ["excuse-me", "good-morning", "see-you-later"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "good-morning-sentence",
+          "payload": {
+            "extra_tokens": {
+              "en": ["evening", "hello"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "see-you-later-sentence",
+          "payload": {
+            "extra_tokens": {
+              "en": ["soon", "tomorrow", "night"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "good-night-sentence",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "nice-to-meet-you-sentence",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "excuse-me-sentence"
+        }
+      ]
+    }
+  ]
+}
