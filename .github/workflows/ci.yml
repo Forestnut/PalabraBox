@@ -22,3 +22,20 @@ jobs:
       - run: npm run typecheck
       - run: npm run test
       - run: npm run build
+  db:
+    name: database tests (pgTAP)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install PostgreSQL 16 and pgTAP
+        run: sudo apt-get update -q && sudo apt-get install -y -q postgresql-16 postgresql-16-pgtap
+      - name: Start a throwaway cluster
+        run: |
+          /usr/lib/postgresql/16/bin/initdb -D "$RUNNER_TEMP/pg" -A trust -U postgres >/dev/null
+          /usr/lib/postgresql/16/bin/pg_ctl -D "$RUNNER_TEMP/pg" -o "-p 54399 -k /tmp" -w start
+      - name: Migrate and run pgTAP tests
+        run: scripts/db/test-local.sh
+        env:
+          PGHOST: /tmp
+          PGPORT: '54399'
+          PGUSER: postgres
