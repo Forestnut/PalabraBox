@@ -52,6 +52,52 @@ Production content is not worth migrating. The E5 content migration wipes all co
 
 ---
 
+## Schema v2 — language matrix (additive, not yet used by the app)
+
+Migration `20261201090000_schema_v2_courses_lexicon.sql` adds the 3×3 model (ROADMAP stage 1.1). The legacy
+tables below keep serving the live app until the lesson engine switches over; then they are dropped.
+
+```mermaid
+erDiagram
+    LANGUAGES ||--o{ COURSES : "source / target"
+    COURSES ||--o{ UNITS : has
+    UNITS ||--o{ LESSONS : has
+    LESSONS ||--o{ EXPLANATIONS : "Boxik micro-lessons"
+    LESSONS ||--o{ EXERCISES : has
+    EXERCISES }o--o| SENTENCES : "prompt sentence"
+    EXERCISES ||--o{ EXERCISE_LEXEMES : "subject / distractor"
+    LEXEMES ||--o{ EXERCISE_LEXEMES : used_in
+    LEXEMES ||--|{ LEXEME_FORMS : "per language + dialect"
+    LEXEME_FORMS ||--o{ INFLECTIONS : has
+    LEXEME_FORMS ||--o{ CONFUSABLES : "typical mistakes"
+    SENTENCES ||--|{ SENTENCE_TEXTS : "per language + dialect"
+    SENTENCES ||--o{ SENTENCE_LEXEMES : uses
+    LEXEMES ||--o{ SENTENCE_LEXEMES : in
+```
+
+Design rules:
+
+- **Languages are separate axes.** A course is `(source_lang, target_lang)`; the UI language (`ui_lang`) is a
+  request parameter of the RPCs, never stored on content. Dialects (`es-ES`, `en-GB`) are explicit columns.
+- **Content is language-neutral.** An exercise links lexemes/sentences; prompts and answers come from the
+  per-language forms/texts, so the same exercise serves every pair that has those forms.
+- **UI titles** live in typed `*_translations` tables (real FKs). Lookup order: requested UI language → the
+  course's source language → English → anything (`lang_rank`).
+- **Exercise payloads** are validated in the database by `exercise_payload_valid(type, payload)`
+  (a CHECK constraint); lexeme/distractor links are real rows in `exercise_lexemes` (FK-protected).
+- **RLS:** course tree rows are readable only when the course is `beta`/`live`; the shared lexicon is public;
+  writes are `service_role` only. Clients read through `get_course_tree(course_id, ui_lang)` and
+  `get_lesson(lesson_id, ui_lang)` (SECURITY INVOKER — a draft course simply yields `NULL`).
+- **IDs:** the content sync script derives deterministic UUIDs from slugs; column defaults are a fallback only.
+
+Tests: `supabase/tests/database/*.test.sql` (pgTAP). Run `npm run db:test` against any local Postgres that has
+the `pgtap` extension (`PGHOST=/tmp PGPORT=54399 PGUSER=postgres npm run db:test`); CI runs the same script.
+`src/types/db.ts` is regenerated (`npm run db:types`) when the app starts reading the v2 tables.
+
+---
+
+## Legacy schema (live app, to be replaced)
+
 ## Schema
 
 Five tables in the `public` schema. Language-independent entities (`scenarios`,

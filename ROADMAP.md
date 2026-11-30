@@ -182,6 +182,8 @@ Złożoność: **S** ≤ ½ dnia · **M** ≤ 2 dni · **L** ≤ 1 tydz.
 
 #### 1.1 `feat/db-schema-v2` — schemat (L)
 
+> ✅ **Wykonane** (migracja `20261201090000_schema_v2_courses_lexicon.sql`, 81 testów pgTAP, szczegóły w `docs/DATABASE.md`). **Odstępstwa od szkicu poniżej:** (1) typowane tabele `*_translations` zamiast jednej `localized_texts` — prawdziwe klucze obce; (2) walidacja payloadu funkcją SQL `exercise_payload_valid` zamiast rozszerzenia `pg_jsonschema` (mniej zależności, testowalna lokalnie); (3) dystraktory i podmioty ćwiczeń w tabeli `exercise_lexemes` zamiast `uuid[]` (FK); (4) typy TS (`db:types`) regenerujemy, gdy aplikacja zacznie czytać v2.
+
 Model trójwarstwowy: **języki i kursy → struktura kursu → leksykon/zdania niezależne od kursu**.
 
 ```
