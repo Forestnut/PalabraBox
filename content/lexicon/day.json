@@ -1,0 +1,603 @@
+[
+  {
+    "slug": "wake-up",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "wake up"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "despertarse"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eat",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eat"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "comer"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "drink",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "drink"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "beber"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "work",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "work"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "trabajar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "study",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "study"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "estudiar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sleep",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sleep"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dormir"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "go",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "go"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ir"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "read",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "read"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "leer"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "water",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["drink"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "water"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "agua",
+          "gender": "f",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "one",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "one"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "uno"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "two",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "two"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "three",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "three"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tres"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "four",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "four"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cuatro"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "five",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "five"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cinco"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "six",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "six"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "seis"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "seven",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "seven"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "siete"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eight",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eight"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ocho"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "nine",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "nine"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "nueve"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ten",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "ten"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "diez"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eleven",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eleven"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "once"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "twelve",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "twelve"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "doce"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "morning",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["time-of-day"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "morning"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mañana",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "afternoon",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["time-of-day"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "afternoon"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tarde",
+          "gender": "f",
+          "article": "la",
+          "note": "hasta las 6 más o menos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "evening",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["time-of-day"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "evening"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tarde-noche",
+          "gender": "f",
+          "article": "la",
+          "note": "desde las 6 hasta ir a dormir"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "night",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["time-of-day"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "night"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "noche",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "works",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "works"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "trabaja"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eats",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eats"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "come"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sleeps",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sleeps"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "duerme"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "goes",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "goes"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "va"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["aux-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "do"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hacer (auxiliar)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "does",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["aux-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "does"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hace (auxiliar)"
+        }
+      ]
+    }
+  }
+]
