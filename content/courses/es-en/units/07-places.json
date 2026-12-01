@@ -1,0 +1,488 @@
+{
+  "slug": "places",
+  "cefr": "A1",
+  "icon": "map",
+  "title": {
+    "es": "Lugares y direcciones",
+    "en": "Places and directions"
+  },
+  "description": {
+    "es": "Di dónde están las cosas y pregunta cómo llegar.",
+    "en": "Say where things are and ask for directions."
+  },
+  "lessons": [
+    {
+      "slug": "places-in-town",
+      "kind": "learn",
+      "title": {
+        "es": "Lugares de la ciudad",
+        "en": "Places in town"
+      },
+      "introduces": [
+        "school",
+        "shop",
+        "bank",
+        "park",
+        "hotel",
+        "station",
+        "hospital",
+        "supermarket"
+      ],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Un lugar, un «a»"
+          },
+          "body_md": {
+            "es": "Con los lugares usamos *a* (*a bank, a park*). Recuerda: *an* solo ante sonido de vocal. *Shop* es tienda pequeña; *supermarket*, el supermercado."
+          },
+          "examples": [
+            {
+              "source": "Es un banco.",
+              "target": "It is a bank."
+            },
+            {
+              "source": "Es un parque.",
+              "target": "It is a park."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "bank",
+          "distractors": ["shop", "school", "park"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "park",
+          "distractors": ["hotel", "bank", "school"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "hospital",
+          "distractors": ["station", "hotel", "bank"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "station",
+          "distractors": ["shop", "supermarket", "hospital"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "supermarket",
+          "distractors": ["shop", "bank", "hotel"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "shop",
+          "distractors": ["bank", "hotel", "station"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-a-bank",
+          "payload": {
+            "extra_tokens": {
+              "en": ["an", "the"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-a-hotel",
+          "payload": {
+            "extra_tokens": {
+              "en": ["an", "hospital"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-a-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-a-supermarket",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "it-is-a-station"
+        }
+      ]
+    },
+    {
+      "slug": "there-is-there-are",
+      "kind": "learn",
+      "title": {
+        "es": "Hay: there is y there are",
+        "en": "There is and there are"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Hay se dice de dos formas"
+          },
+          "body_md": {
+            "es": "En español *hay* vale para uno y para varios. En inglés: **there is** + uno (*There is a bank*) y **there are** + varios (*There are two hotels*). En preguntas se invierte: *Is there a hospital?* / *Are there any shops?*"
+          },
+          "examples": [
+            {
+              "source": "Hay un banco.",
+              "target": "There is a bank."
+            },
+            {
+              "source": "Hay dos hoteles.",
+              "target": "There are two hotels."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "No confundas there is con it is"
+          },
+          "body_md": {
+            "es": "*It is a bank* dice qué es algo; *there is a bank* dice que **existe** uno (¡hay!)."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "sentence": "there-is-a-bank",
+          "subject": "is",
+          "distractors": ["are", "am", "be"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "there-are-two-hotels",
+          "subject": "are",
+          "distractors": ["is", "am", "be"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "there-are-three-shops",
+          "subject": "are",
+          "distractors": ["is", "am", "be"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "there-is-a-bank",
+          "payload": {
+            "extra_tokens": {
+              "en": ["it", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "there-are-two-hotels",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "it"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "there-is-a-park",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "there-are-three-shops",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "is-there-a-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "are-there-any-shops"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "there-are-two-hotels"
+        }
+      ]
+    },
+    {
+      "slug": "in-on-under",
+      "kind": "practice",
+      "title": {
+        "es": "Dentro, sobre, debajo",
+        "en": "In, on, under"
+      },
+      "introduces": ["in", "on", "under", "behind", "next-to", "cat"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "A veces el español dice solo «en»"
+          },
+          "body_md": {
+            "es": "Donde el español usa *en*, el inglés elige: **in** (dentro), **on** (sobre una superficie), **under** (debajo), **behind** (detrás), **next to** (al lado)."
+          },
+          "examples": [
+            {
+              "source": "El libro está dentro de la bolsa.",
+              "target": "The book is in the bag."
+            },
+            {
+              "source": "El teléfono está sobre la mesa.",
+              "target": "The phone is on the table."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "in",
+          "distractors": ["on", "under", "behind"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "under",
+          "distractors": ["behind", "in", "on"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "behind",
+          "distractors": ["under", "in", "on"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "on",
+          "distractors": ["in", "under", "behind"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-book-is-in-the-bag",
+          "subject": "in",
+          "distractors": ["on", "under", "behind"],
+          "blank_slot": "place-inside",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-phone-is-on-the-table",
+          "subject": "on",
+          "distractors": ["in", "under", "next-to"],
+          "blank_slot": "place-surface",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-cat-is-under-the-chair",
+          "subject": "under",
+          "distractors": ["in", "on", "behind"],
+          "blank_slot": "place-below",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-car-is-behind-the-bank",
+          "subject": "behind",
+          "distractors": ["in", "on", "next-to"],
+          "blank_slot": "place-back",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-bank-is-next-to-the-shop",
+          "payload": {
+            "extra_tokens": {
+              "en": ["in", "on"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-book-is-in-the-bag",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-bank-is-next-to-the-shop",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "the-cat-is-under-the-chair"
+        }
+      ]
+    },
+    {
+      "slug": "where-is-it",
+      "kind": "practice",
+      "title": {
+        "es": "¿Dónde está? Izquierda y derecha",
+        "en": "Where is it?"
+      },
+      "introduces": ["where", "turn", "left", "right", "straight"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Pedir y dar direcciones"
+          },
+          "body_md": {
+            "es": "Pregunta con **Where is…?** y responde con órdenes sin sujeto: *Turn left*, *Turn right*, *Go straight*. Para decir dónde está algo: *It is on the left*."
+          },
+          "examples": [
+            {
+              "source": "¿Dónde está el banco?",
+              "target": "Where is the bank?"
+            },
+            {
+              "source": "Gira a la izquierda.",
+              "target": "Turn left."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "left",
+          "distractors": ["right", "straight", "where"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "right",
+          "distractors": ["left", "straight", "where"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "straight",
+          "distractors": ["left", "right", "where"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "where",
+          "distractors": ["straight", "left", "right"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "turn-left",
+          "subject": "left",
+          "distractors": ["right", "straight", "where"],
+          "blank_slot": "dir-left",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "turn-right",
+          "subject": "right",
+          "distractors": ["left", "straight", "where"],
+          "blank_slot": "dir-right",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "where-is-the-bank",
+          "payload": {
+            "extra_tokens": {
+              "en": ["are", "it"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-bank-is-on-the-left",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-park-is-on-the-right",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "excuse-me-where-is-the-station"
+        }
+      ]
+    }
+  ]
+}

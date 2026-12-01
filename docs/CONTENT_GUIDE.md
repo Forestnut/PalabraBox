@@ -69,3 +69,7 @@ an explicit `--yes`; always run `--dry-run` first.
 2. Lexemes/sentences for both languages (reuse existing lexemes — a lexeme is language-neutral).
 3. Units with lessons: 1–3 Boxik explanations, then 8–15 exercises of at least 3 types.
 4. `npm run content:lint`, then a dry-run sync, then `beta`, then (after review) `live`.
+
+## Authoring helpers
+
+`scripts/content/authoring/lib.py` contains small Python helpers (`lx`, `st`, `tc`, `lc`, `wb`, `tt`, `lt`, `fb`, `ex`, `lesson`, `unit`) that generate the JSON files; usage is in its docstring. They are optional: the JSON in `content/` is the source of truth.

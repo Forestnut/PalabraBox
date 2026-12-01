@@ -1,0 +1,552 @@
+[
+  {
+    "slug": "thirteen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "thirteen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "trece"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "fourteen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "fourteen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "catorce"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "fifteen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "fifteen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "quince"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sixteen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sixteen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dieciséis"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "seventeen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "seventeen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "diecisiete"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eighteen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eighteen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dieciocho"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "nineteen",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "nineteen"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "diecinueve"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "twenty",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "twenty"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "veinte"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "thirty",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "thirty"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "treinta"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "fifty",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "fifty"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cincuenta"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hundred",
+    "pos": "numeral",
+    "cefr": "A1",
+    "tags": ["number"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hundred"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cien"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "year",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["time"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "year"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "año",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "old",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["age"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "old"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "viejo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "money",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["money"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "money"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dinero",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "price",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["money"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "price"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "precio",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "euro",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["money"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "euro"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "euro",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cheap",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["price"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cheap"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "barato"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "expensive",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["price"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "expensive"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "caro"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "buy",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "buy"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "comprar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pay",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "pay"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "pagar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "shirt",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["clothes"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "shirt"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "camisa",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jacket",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["clothes"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "jacket"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "chaqueta",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dress",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["clothes"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "dress"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "vestido",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hat",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["clothes"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hat"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "sombrero",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "shoes",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["clothes"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "shoes"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "zapatos",
+          "gender": "m",
+          "article": "los"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "big",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["size"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "big"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "grande"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "small",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["size"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "small"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "pequeño"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "new",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["age"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "new"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "nuevo"
+        }
+      ]
+    }
+  }
+]

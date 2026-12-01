@@ -1,0 +1,453 @@
+[
+  {
+    "slug": "bread",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["food"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bread"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "pan",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "milk",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["drink"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "milk"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "leche",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "coffee",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["drink"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "coffee"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "café",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tea",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["drink"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "tea"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "té",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "juice",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["drink"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "juice"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "zumo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cheese",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["food"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cheese"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "queso",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "rice",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["food"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "rice"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "arroz",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "fish",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["food"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "fish"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "pescado",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "chicken",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["food"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "chicken"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "pollo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "some",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["quantity-some"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "some"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "algo de / unos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "any",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["quantity-any"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "any"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "algún / ningún"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "want",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "want"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "querer"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "like",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "like"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "gustar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hungry",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["hunger"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hungry"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tener hambre"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "thirsty",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["thirst"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "thirsty"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tener sed"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "menu",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["restaurant"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "menu"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "carta",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bill",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["restaurant"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bill"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cuenta",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "waiter",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["restaurant"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "waiter"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "camarero",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "restaurant",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["restaurant"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "restaurant"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "restaurante",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "breakfast",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["meal"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "breakfast"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "desayuno",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "lunch",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["meal"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "lunch"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "comida",
+          "gender": "f",
+          "article": "la",
+          "note": "la del mediodía"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dinner",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["meal"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "dinner"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cena",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  }
+]

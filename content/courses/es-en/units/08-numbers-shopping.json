@@ -1,0 +1,502 @@
+{
+  "slug": "numbers-shopping",
+  "cefr": "A1",
+  "icon": "shopping-bag",
+  "title": {
+    "es": "Números, edad y compras",
+    "en": "Numbers, age and shopping"
+  },
+  "description": {
+    "es": "Cuenta hasta cien, di tu edad y compra ropa.",
+    "en": "Count to a hundred, say your age and buy clothes."
+  },
+  "lessons": [
+    {
+      "slug": "numbers-13-100",
+      "kind": "learn",
+      "title": {
+        "es": "Números del 13 al 100",
+        "en": "Numbers 13 to 100"
+      },
+      "introduces": [
+        "thirteen",
+        "fourteen",
+        "fifteen",
+        "sixteen",
+        "seventeen",
+        "eighteen",
+        "nineteen",
+        "twenty",
+        "thirty",
+        "fifty",
+        "hundred"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "-teen o -ty: cuidado con el acento"
+          },
+          "body_md": {
+            "es": "*Thirteen…nineteen* acaban en **-teen** y se acentúan al final (*thir-TEEN*). Las decenas acaban en **-ty** y se acentúan al principio (*THIR-ty*). Por eso *thirteen* y *thirty* suenan distintos."
+          },
+          "examples": [
+            {
+              "source": "Tenemos trece huevos.",
+              "target": "We have thirteen eggs."
+            },
+            {
+              "source": "Tengo treinta libros.",
+              "target": "I have thirty books."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "thirteen",
+          "distractors": ["fourteen", "fifteen", "sixteen"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "seventeen",
+          "distractors": ["eighteen", "nineteen", "twenty"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "fifteen",
+          "distractors": ["thirteen", "fourteen", "sixteen"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "twenty",
+          "distractors": ["nineteen", "thirty", "fifty"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "thirty",
+          "distractors": ["twenty", "fifty", "hundred"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hundred",
+          "distractors": ["fifty", "thirty", "twenty"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-have-thirteen-eggs",
+          "payload": {
+            "extra_tokens": {
+              "en": ["fourteen", "has"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-has-twenty-bags",
+          "payload": {
+            "extra_tokens": {
+              "en": ["thirty", "have"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-have-fourteen-books",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-has-sixteen-apples",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-have-seventeen-chairs",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-has-fifty-cars",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-have-eighteen-phones"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-have-nineteen-cars"
+        }
+      ]
+    },
+    {
+      "slug": "age",
+      "kind": "learn",
+      "title": {
+        "es": "La edad: I am twenty",
+        "en": "Age"
+      },
+      "introduces": ["year", "old"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "En inglés no se «tiene» edad, se «es»"
+          },
+          "body_md": {
+            "es": "En español *tienes* veinte años. En inglés *eres* veinte años: **I am twenty years old**. Nunca *I have twenty years*. Para preguntar: *How old are you?*"
+          },
+          "examples": [
+            {
+              "source": "Tengo veinte años.",
+              "target": "I am twenty years old."
+            },
+            {
+              "source": "¿Cuántos años tienes?",
+              "target": "How old are you?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "year",
+          "distractors": ["mother", "friend", "teacher"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "old",
+          "distractors": ["happy", "tired", "hungry"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-twenty-years-old",
+          "subject": "am",
+          "distractors": ["have", "are", "be"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-is-thirty-years-old",
+          "subject": "is",
+          "distractors": ["has", "are", "am"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "he-is-fifteen-years-old",
+          "subject": "is",
+          "distractors": ["has", "are", "be"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-are-sixteen-years-old",
+          "subject": "are",
+          "distractors": ["have", "is", "am"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-am-twenty-years-old",
+          "payload": {
+            "extra_tokens": {
+              "en": ["have", "is"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "how-old-are-you",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "am"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-brother-is-eighteen-years-old",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-is-thirty-years-old",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "how-old-are-you"
+        }
+      ]
+    },
+    {
+      "slug": "money",
+      "kind": "learn",
+      "title": {
+        "es": "Dinero y precios",
+        "en": "Money and prices"
+      },
+      "introduces": ["money", "price", "euro", "cheap", "expensive", "buy", "pay"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Preguntar el precio"
+          },
+          "body_md": {
+            "es": "Pregunta *How much is it?* y responde con la cantidad y la moneda: *It is ten euros*. Con una sola unidad: *one euro*; con varias: *euros*."
+          },
+          "examples": [
+            {
+              "source": "Son diez euros.",
+              "target": "It is ten euros."
+            },
+            {
+              "source": "Es caro.",
+              "target": "It is expensive."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "money",
+          "distractors": ["price", "euro", "bill"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "price",
+          "distractors": ["money", "euro", "menu"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "euro",
+          "distractors": ["money", "price", "bill"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cheap",
+          "distractors": ["expensive", "happy", "tired"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "expensive",
+          "distractors": ["cheap", "hungry", "thirsty"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "buy",
+          "distractors": ["pay", "want", "like"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "pay",
+          "distractors": ["buy", "want", "like"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-fifty-euros",
+          "payload": {
+            "extra_tokens": {
+              "en": ["has", "a"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-ten-euros",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-price-is-twelve-euros",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-do-not-have-any-money"
+        }
+      ]
+    },
+    {
+      "slug": "clothes",
+      "kind": "practice",
+      "title": {
+        "es": "Ropa y compras",
+        "en": "Clothes and shopping"
+      },
+      "introduces": ["shirt", "jacket", "dress", "hat", "shoes", "big", "small", "new"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Adjetivo antes del nombre, sin cambiar"
+          },
+          "body_md": {
+            "es": "Recuerda: *a red shirt*, *a new dress*, *a big hat*. El adjetivo va delante y no concuerda: *small shoes* (no *shoes smalls*)."
+          },
+          "examples": [
+            {
+              "source": "Quiero una camisa roja.",
+              "target": "I want a red shirt."
+            },
+            {
+              "source": "Ella tiene un vestido nuevo.",
+              "target": "She has a new dress."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "shirt",
+          "distractors": ["jacket", "dress", "hat"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "shoes",
+          "distractors": ["hat", "dress", "jacket"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "dress",
+          "distractors": ["shirt", "jacket", "hat"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "big",
+          "distractors": ["small", "new", "old"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "new",
+          "distractors": ["old", "big", "small"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "small",
+          "distractors": ["big", "new", "old"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-want-a-red-shirt",
+          "payload": {
+            "extra_tokens": {
+              "en": ["the", "blue"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-shoes-are-cheap",
+          "payload": {
+            "extra_tokens": {
+              "en": ["is", "expensive"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-a-new-dress",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-jacket-is-expensive",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "how-much-is-the-shirt"
+        }
+      ]
+    }
+  ]
+}

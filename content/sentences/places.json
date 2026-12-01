@@ -1,0 +1,470 @@
+[
+  {
+    "slug": "it-is-a-bank",
+    "cefr": "A1",
+    "lexemes": ["a", "bank"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a bank.",
+          "variants": ["It's a bank."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un banco."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-park",
+    "cefr": "A1",
+    "lexemes": ["a", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a park.",
+          "variants": ["It's a park."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-hotel",
+    "cefr": "A1",
+    "lexemes": ["a", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a hotel.",
+          "variants": ["It's a hotel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un hotel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-school",
+    "cefr": "A1",
+    "lexemes": ["a", "school"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a school.",
+          "variants": ["It's a school."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una escuela."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-shop",
+    "cefr": "A1",
+    "lexemes": ["a", "shop"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a shop.",
+          "variants": ["It's a shop."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una tienda."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-station",
+    "cefr": "A1",
+    "lexemes": ["a", "station"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a station.",
+          "variants": ["It's a station."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una estación."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-hospital",
+    "cefr": "A1",
+    "lexemes": ["a", "hospital"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a hospital.",
+          "variants": ["It's a hospital."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un hospital."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-supermarket",
+    "cefr": "A1",
+    "lexemes": ["a", "supermarket"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a supermarket.",
+          "variants": ["It's a supermarket."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un supermercado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "there-is-a-bank",
+    "cefr": "A1",
+    "lexemes": ["a", "bank"],
+    "texts": {
+      "en": [
+        {
+          "text": "There is a bank.",
+          "variants": ["There's a bank."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hay un banco."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "there-is-a-park",
+    "cefr": "A1",
+    "lexemes": ["a", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "There is a park.",
+          "variants": ["There's a park."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hay un parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "there-are-two-hotels",
+    "cefr": "A1",
+    "lexemes": ["two", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "There are two hotels.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Hay dos hoteles."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "there-are-three-shops",
+    "cefr": "A1",
+    "lexemes": ["three", "shop"],
+    "texts": {
+      "en": [
+        {
+          "text": "There are three shops.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Hay tres tiendas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "is-there-a-hospital",
+    "cefr": "A1",
+    "lexemes": ["a", "hospital"],
+    "texts": {
+      "en": [
+        {
+          "text": "Is there a hospital?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Hay un hospital?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "are-there-any-shops",
+    "cefr": "A1",
+    "lexemes": ["any", "shop"],
+    "texts": {
+      "en": [
+        {
+          "text": "Are there any shops?",
+          "variants": ["Are there shops?"]
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Hay tiendas?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-book-is-in-the-bag",
+    "cefr": "A1",
+    "lexemes": ["book", "is", "in", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "The book is in the bag.",
+          "variants": ["The book's in the bag."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El libro está dentro de la bolsa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-phone-is-on-the-table",
+    "cefr": "A1",
+    "lexemes": ["phone", "is", "on", "table"],
+    "texts": {
+      "en": [
+        {
+          "text": "The phone is on the table.",
+          "variants": ["The phone's on the table."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El teléfono está sobre la mesa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-cat-is-under-the-chair",
+    "cefr": "A1",
+    "lexemes": ["cat", "is", "under", "chair"],
+    "texts": {
+      "en": [
+        {
+          "text": "The cat is under the chair.",
+          "variants": ["The cat's under the chair."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El gato está debajo de la silla."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-car-is-behind-the-bank",
+    "cefr": "A1",
+    "lexemes": ["car", "is", "behind", "bank"],
+    "texts": {
+      "en": [
+        {
+          "text": "The car is behind the bank.",
+          "variants": ["The car's behind the bank."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El coche está detrás del banco."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-bank-is-next-to-the-shop",
+    "cefr": "A1",
+    "lexemes": ["bank", "is", "next-to", "shop"],
+    "texts": {
+      "en": [
+        {
+          "text": "The bank is next to the shop.",
+          "variants": ["The bank's next to the shop."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El banco está al lado de la tienda."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "where-is-the-bank",
+    "cefr": "A1",
+    "lexemes": ["where", "is", "bank"],
+    "texts": {
+      "en": [
+        {
+          "text": "Where is the bank?",
+          "variants": ["Where's the bank?"]
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Dónde está el banco?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "turn-left",
+    "cefr": "A1",
+    "lexemes": ["turn", "left"],
+    "texts": {
+      "en": [
+        {
+          "text": "Turn left.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Gira a la izquierda."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "turn-right",
+    "cefr": "A1",
+    "lexemes": ["turn", "right"],
+    "texts": {
+      "en": [
+        {
+          "text": "Turn right.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Gira a la derecha."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "go-straight",
+    "cefr": "A1",
+    "lexemes": ["go", "straight"],
+    "texts": {
+      "en": [
+        {
+          "text": "Go straight.",
+          "variants": ["Go straight on."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Sigue todo recto."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-bank-is-on-the-left",
+    "cefr": "A1",
+    "lexemes": ["bank", "is", "left"],
+    "texts": {
+      "en": [
+        {
+          "text": "The bank is on the left.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El banco está a la izquierda."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-park-is-on-the-right",
+    "cefr": "A1",
+    "lexemes": ["park", "is", "right"],
+    "texts": {
+      "en": [
+        {
+          "text": "The park is on the right.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El parque está a la derecha."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "excuse-me-where-is-the-station",
+    "cefr": "A1",
+    "lexemes": ["excuse-me", "where", "is", "station"],
+    "texts": {
+      "en": [
+        {
+          "text": "Excuse me, where is the station?",
+          "variants": ["Excuse me, where's the station?"]
+        }
+      ],
+      "es": [
+        {
+          "text": "Perdone, ¿dónde está la estación?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,530 @@
+{
+  "slug": "food",
+  "cefr": "A1",
+  "icon": "utensils",
+  "title": {
+    "es": "Comida y bebida",
+    "en": "Food and drink"
+  },
+  "description": {
+    "es": "Habla de lo que comes y bebes y pide en un restaurante.",
+    "en": "Talk about what you eat and drink and order in a restaurant."
+  },
+  "lessons": [
+    {
+      "slug": "food-and-drink",
+      "kind": "learn",
+      "title": {
+        "es": "Comida y bebida",
+        "en": "Food and drink"
+      },
+      "introduces": [
+        "bread",
+        "milk",
+        "coffee",
+        "tea",
+        "juice",
+        "cheese",
+        "rice",
+        "fish",
+        "chicken"
+      ],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Sin artículo con lo que comes y bebes"
+          },
+          "body_md": {
+            "es": "En español dices *el café* o *el pan*; en inglés, hablando en general, no se usa artículo: *I drink coffee*, *I eat bread*."
+          },
+          "examples": [
+            {
+              "source": "Bebo café.",
+              "target": "I drink coffee."
+            },
+            {
+              "source": "Como pan.",
+              "target": "I eat bread."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "bread",
+          "distractors": ["cheese", "rice", "fish"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "milk",
+          "distractors": ["tea", "juice", "coffee"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "coffee",
+          "distractors": ["tea", "juice", "milk"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cheese",
+          "distractors": ["bread", "rice", "fish"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "chicken",
+          "distractors": ["fish", "rice", "bread"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-eat-bread",
+          "payload": {
+            "extra_tokens": {
+              "en": ["drink", "a"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-drinks-tea",
+          "payload": {
+            "extra_tokens": {
+              "en": ["eats", "coffee"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-eat-fish",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-drink-juice",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-eats-rice"
+        }
+      ]
+    },
+    {
+      "slug": "some-any",
+      "kind": "practice",
+      "title": {
+        "es": "Algo de y ninguno: some y any",
+        "en": "Some and any"
+      },
+      "introduces": ["some", "any"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Some en afirmativas, any en preguntas y negaciones"
+          },
+          "body_md": {
+            "es": "Con cosas que no se cuentan (*milk, rice, bread*) usamos **some** en frases afirmativas: *I have some milk*. En preguntas y negaciones usamos **any**: *Do you have any milk?*, *I do not have any cheese*."
+          },
+          "examples": [
+            {
+              "source": "Tengo leche.",
+              "target": "I have some milk."
+            },
+            {
+              "source": "¿Tienes leche?",
+              "target": "Do you have any milk?"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Sin «a» con lo que no se cuenta"
+          },
+          "body_md": {
+            "es": "Hablando en general, *milk*, *rice* o *bread* no llevan *a/an*: no se cuentan de uno en uno. (Al pedir en un bar sí se dice *a coffee*: una taza de café.)"
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "some",
+          "distractors": ["any", "these", "those"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "any",
+          "distractors": ["some", "this", "that"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-some-milk",
+          "subject": "some",
+          "distractors": ["these", "those", "an"],
+          "blank_slot": "quantity-some",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-has-some-bread",
+          "subject": "some",
+          "distractors": ["these", "those", "an"],
+          "blank_slot": "quantity-some",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "do-you-have-any-milk",
+          "subject": "any",
+          "distractors": ["these", "those", "an"],
+          "blank_slot": "quantity-any",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-do-not-have-any-cheese",
+          "subject": "any",
+          "distractors": ["these", "those", "an"],
+          "blank_slot": "quantity-any",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-some-milk",
+          "payload": {
+            "extra_tokens": {
+              "en": ["any", "a"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-have-some-rice",
+          "payload": {
+            "extra_tokens": {
+              "en": ["any", "these"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-some-bread",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "do-they-have-any-juice",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "do-you-have-any-milk"
+        }
+      ]
+    },
+    {
+      "slug": "want-like-hungry",
+      "kind": "practice",
+      "title": {
+        "es": "Quiero, me gusta, tengo hambre",
+        "en": "Want, like, hungry"
+      },
+      "introduces": ["want", "like", "hungry", "thirsty"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "«Tengo hambre» es «I am hungry»"
+          },
+          "body_md": {
+            "es": "En español *tienes* hambre o sed; en inglés *eres* hambriento o sediento: **I am hungry**, **I am thirsty**. Nunca *I have hunger*."
+          },
+          "examples": [
+            {
+              "source": "Tengo hambre.",
+              "target": "I am hungry."
+            },
+            {
+              "source": "Tengo sed.",
+              "target": "I am thirsty."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "I like: el sujeto es quien disfruta"
+          },
+          "body_md": {
+            "es": "*Me gusta el té* se dice *I like tea*, con *I* como sujeto. *I want* es *quiero*."
+          },
+          "examples": [
+            {
+              "source": "Me gusta el té.",
+              "target": "I like tea."
+            },
+            {
+              "source": "Quiero café.",
+              "target": "I want coffee."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "hungry",
+          "distractors": ["thirsty", "tired", "happy"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "thirsty",
+          "distractors": ["hungry", "tired", "happy"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "want",
+          "distractors": ["like", "eat", "drink"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "like",
+          "distractors": ["want", "eat", "drink"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-hungry",
+          "subject": "hungry",
+          "distractors": ["thirsty", "tired", "happy"],
+          "blank_slot": "hunger",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-thirsty",
+          "subject": "thirsty",
+          "distractors": ["hungry", "tired", "happy"],
+          "blank_slot": "thirst",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-want-coffee",
+          "payload": {
+            "extra_tokens": {
+              "en": ["like", "am"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-like-tea",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-is-hungry",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "do-you-want-some-juice"
+        }
+      ]
+    },
+    {
+      "slug": "at-the-restaurant",
+      "kind": "practice",
+      "title": {
+        "es": "En el restaurante",
+        "en": "At the restaurant"
+      },
+      "introduces": ["menu", "bill", "waiter", "restaurant", "breakfast", "lunch", "dinner"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Pide con educación"
+          },
+          "body_md": {
+            "es": "Para pedir, *Can I have…?* y *I would like…* son corteses. *Give me…* suena brusco. Añade *please*: *Can I have a coffee, please?*"
+          },
+          "examples": [
+            {
+              "source": "¿Me pones un café, por favor?",
+              "target": "Can I have a coffee, please?"
+            },
+            {
+              "source": "Quisiera un té, por favor.",
+              "target": "I would like a tea, please."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "es": "Tres comidas"
+          },
+          "body_md": {
+            "es": "*Breakfast* (desayuno), *lunch* (comida del mediodía) y *dinner* (cena). Con las comidas no se usa artículo: *I eat lunch at one*."
+          },
+          "examples": []
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "The = el, la, los, las"
+          },
+          "body_md": {
+            "es": "*The* es el artículo definido: sirve para *el, la, los* y *las* y **nunca cambia**: *the bill*, *the menu*, *the shoes*."
+          },
+          "examples": [
+            {
+              "source": "La cuenta, por favor.",
+              "target": "The bill, please."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Pedir una consumición lleva «a»"
+          },
+          "body_md": {
+            "es": "En general no usamos *a* con bebidas (*I drink coffee*), pero al pedir una unidad sí: *a coffee* = un café, *a tea* = un té."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "menu",
+          "distractors": ["bill", "waiter", "table"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "waiter",
+          "distractors": ["menu", "bill", "restaurant"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "restaurant",
+          "distractors": ["table", "menu", "bill"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "bill",
+          "distractors": ["menu", "waiter", "table"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "breakfast",
+          "distractors": ["lunch", "dinner", "bill"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "dinner",
+          "distractors": ["breakfast", "lunch", "menu"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "can-i-have-a-coffee-please",
+          "payload": {
+            "extra_tokens": {
+              "en": ["give", "the"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-would-like-a-tea-please",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-table-for-two-please",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "the-bill-please"
+        }
+      ]
+    }
+  ]
+}

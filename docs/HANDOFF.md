@@ -3,15 +3,14 @@
 > Updated 2026-12-01 (stage 3.1 first cut: the app plays the v2 course). Older handoff = git history. Master plan: [`ROADMAP.md`](../ROADMAP.md).
 > Language with the owner: **Polish**. Code, DB names, commits, technical docs: **English**.
 
-## Who/what
+## Who and what
 
-PalabraBox: free, cartoon-minimalist language-learning PWA (React 19, Vite, TS, Tailwind 4, Supabase, Vercel Hobby),
-mascot **Boxik**. Goal: a polished Duolingo-class app. First course: **ES→EN** (Spanish speakers learn English,
-`es-ES` source, `en-GB` target); architecture is a 3×3 matrix (es/en/pl). The owner is not a language expert and
-trusts the agent's engineering and content decisions (does spot checks). **Everything must stay 100% free.**
-Owner's decisions are listed at the top of `ROADMAP.md`; `CLAUDE.md` holds the standing product rules.
+PalabraBox: a free, cartoon-minimalist language-learning PWA (React 19, Vite, TS, Tailwind 4, Supabase, Vercel Hobby) with the mascot
+**Boxik**. Goal: a polished Duolingo-class app. First course **ES→EN** (Spanish speakers learn English; `es-ES` source, `en-GB` target),
+architecture is a 3×3 matrix (es/en/pl). The owner is not a language expert and trusts the agent's engineering and content decisions
+(does spot checks, wants visible progress). **Everything must stay 100% free.** Owner decisions: top of `ROADMAP.md`; product rules: `CLAUDE.md`.
 
-## State (all merged to `main` via PR #20 unless noted)
+## State (verify first — it may have moved)
 
 - Stage 0 done (repo = production). Stage 1.1 done: schema v2 (languages/courses/units/lessons/lexemes/forms/
   sentences/explanations/exercises + RPCs `get_course_tree`, `get_lesson`, RLS: only `beta`/`live` courses readable).
