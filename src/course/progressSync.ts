@@ -1,7 +1,7 @@
 // Lesson progress between this device and the database.
 //
 // The database (complete_lesson / lesson_progress) is the source of truth for signed-in users and
-// guests (anonymous users); the local store stays as the instant, offline-capable cache. Writes are
+// signed-in users; guests have no account and the local store stays as the instant, offline-capable cache. Writes are
 // best effort here — a proper retry queue is the "offline sync" part of stage 2.
 
 import type { SupabaseClient } from '@supabase/supabase-js'

@@ -141,11 +141,21 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
     if (!finished || recorded.current) return
     recorded.current = true
     recordLesson(lesson.id, summary.accuracy)
-    void reportLesson(supabase as unknown as SupabaseClient, lesson.id, summary)
+    if (auth.userId) void reportLesson(supabase as unknown as SupabaseClient, lesson.id, summary)
     updateStreak()
     playSound('celebration')
     if (nextId) prefetchLesson(nextId, uiLang)
-  }, [finished, lesson.id, nextId, playSound, recordLesson, summary, uiLang, updateStreak])
+  }, [
+    auth.userId,
+    finished,
+    lesson.id,
+    nextId,
+    playSound,
+    recordLesson,
+    summary,
+    uiLang,
+    updateStreak,
+  ])
 
   const progress = lessonProgress(state)
 

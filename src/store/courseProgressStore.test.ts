@@ -56,4 +56,13 @@ describe('courseProgressStore', () => {
     expect(useCourseProgressStore.getState().ownerId).toBe('user-a')
     expect(Object.keys(useCourseProgressStore.getState().lessons)).toEqual(['l1'])
   })
+
+  it('forgets everything on sign-out', () => {
+    const { recordLesson, switchOwner, resetLocal } = useCourseProgressStore.getState()
+    switchOwner('user-a')
+    recordLesson('l1', 1, '2026-12-01T10:00:00Z')
+    resetLocal()
+    expect(useCourseProgressStore.getState().lessons).toEqual({})
+    expect(useCourseProgressStore.getState().ownerId).toBeNull()
+  })
 })

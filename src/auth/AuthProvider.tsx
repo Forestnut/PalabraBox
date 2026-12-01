@@ -1,12 +1,13 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import type { Session } from '@supabase/supabase-js'
 import { isSupabaseConfigured, supabase } from '../lib/supabase'
-import { ensureSession, sendMagicLink, signInWithGoogle, type ActionResult } from './authActions'
+import { currentSession, sendMagicLink, signInWithGoogle, type ActionResult } from './authActions'
+import { useCourseProgressStore } from '../store/courseProgressStore'
 
-export type AuthStatus = 'loading' | 'guest' | 'account' | 'local'
+export type AuthStatus = 'loading' | 'guest' | 'account'
 
 interface AuthContextValue {
-  /** `local` = no Supabase session available (offline, or anonymous sign-ins disabled): progress stays on this device. */
+  /** `guest` = no account: public content, progress kept only in this browser. */
   status: AuthStatus
   session: Session | null
   userId: string | null
@@ -19,8 +20,7 @@ interface AuthContextValue {
 const AuthContext = createContext<AuthContextValue | null>(null)
 
 function statusOf(session: Session | null): AuthStatus {
-  if (!session) return 'local'
-  return session.user.is_anonymous ? 'guest' : 'account'
+  return session ? 'account' : 'guest'
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -33,7 +33,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const { data: sub } = supabase.auth.onAuthStateChange((_event, next) => {
       if (alive) setSession(next)
     })
-    void ensureSession(supabase.auth).then((s) => {
+    void currentSession(supabase.auth).then((s) => {
       if (!alive) return
       setSession(s)
       setReady(true)
@@ -45,19 +45,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [])
 
   const value = useMemo<AuthContextValue>(() => {
-    const isGuest = session?.user.is_anonymous ?? false
     const redirectTo = `${window.location.origin}/menu`
     return {
       status: ready ? statusOf(session) : 'loading',
       session,
       userId: session?.user.id ?? null,
       email: session?.user.email ?? null,
-      signInWithGoogle: () => signInWithGoogle(supabase.auth, isGuest, redirectTo),
-      sendMagicLink: (email) => sendMagicLink(supabase.auth, isGuest, email, redirectTo),
+      signInWithGoogle: () => signInWithGoogle(supabase.auth, redirectTo),
+      sendMagicLink: (email) => sendMagicLink(supabase.auth, email, redirectTo),
       signOut: async () => {
         await supabase.auth.signOut()
-        // The next visit starts a fresh guest; this one falls back to a new anonymous session.
-        setSession(await ensureSession(supabase.auth))
+        // Back to guest: the account's cached progress must not stay visible on a shared device.
+        useCourseProgressStore.getState().resetLocal()
+        setSession(null)
       },
     }
   }, [session, ready])
