@@ -48,7 +48,7 @@
       ],
       "es": [
         {
-          "text": "Son hermanos."
+          "text": "Son hermanos (los dos son chicos)."
         }
       ]
     }
@@ -74,17 +74,17 @@
   {
     "slug": "she-is-a-daughter",
     "cefr": "A1",
-    "lexemes": ["she", "is", "a", "daughter"],
+    "lexemes": ["she", "is", "my", "daughter"],
     "texts": {
       "en": [
         {
-          "text": "She is a daughter.",
-          "variants": ["She's a daughter."]
+          "text": "She is my daughter.",
+          "variants": ["She's my daughter."]
         }
       ],
       "es": [
         {
-          "text": "Ella es hija."
+          "text": "Ella es mi hija."
         }
       ]
     }
@@ -92,17 +92,17 @@
   {
     "slug": "he-is-a-son",
     "cefr": "A1",
-    "lexemes": ["he", "is", "a", "son"],
+    "lexemes": ["he", "is", "my", "son"],
     "texts": {
       "en": [
         {
-          "text": "He is a son.",
-          "variants": ["He's a son."]
+          "text": "He is my son.",
+          "variants": ["He's my son."]
         }
       ],
       "es": [
         {
-          "text": "Él es hijo."
+          "text": "Él es mi hijo."
         }
       ]
     }

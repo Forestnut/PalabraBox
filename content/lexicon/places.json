@@ -1,0 +1,381 @@
+[
+  {
+    "slug": "cat",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["animal"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cat"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "gato",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "school",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "school"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "escuela",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "shop",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "shop"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tienda",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bank",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bank"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "banco",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "park",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "park"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "parque",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hotel",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hotel"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hotel",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "station",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "station"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "estación",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hospital",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hospital"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hospital",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "supermarket",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "supermarket"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "supermercado",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "in",
+    "pos": "preposition",
+    "cefr": "A1",
+    "tags": ["place-inside"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "in"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dentro de"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "on",
+    "pos": "preposition",
+    "cefr": "A1",
+    "tags": ["place-surface"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "on"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "sobre / encima de"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "under",
+    "pos": "preposition",
+    "cefr": "A1",
+    "tags": ["place-below"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "under"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "debajo de"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "behind",
+    "pos": "preposition",
+    "cefr": "A1",
+    "tags": ["place-back"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "behind"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "detrás de"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "next-to",
+    "pos": "preposition",
+    "cefr": "A1",
+    "tags": ["place-beside"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "next to"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "al lado de"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "where",
+    "pos": "adverb",
+    "cefr": "A1",
+    "tags": ["question-place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "where"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dónde"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "turn",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "turn"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "girar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "left",
+    "pos": "adverb",
+    "cefr": "A1",
+    "tags": ["dir-left"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "left"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "izquierda"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "right",
+    "pos": "adverb",
+    "cefr": "A1",
+    "tags": ["dir-right"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "right"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "derecha"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "straight",
+    "pos": "adverb",
+    "cefr": "A1",
+    "tags": ["dir-straight"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "straight"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "todo recto"
+        }
+      ]
+    }
+  }
+]

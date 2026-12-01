@@ -1,0 +1,601 @@
+[
+  {
+    "slug": "we-have-thirteen-eggs",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "thirteen", "egg"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have thirteen eggs.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos trece huevos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-fourteen-books",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "fourteen", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have fourteen books.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo catorce libros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-fifteen-pens",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "fifteen", "pen"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has fifteen pens.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene quince bolígrafos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-has-sixteen-apples",
+    "cefr": "A1",
+    "lexemes": ["he", "has", "sixteen", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "He has sixteen apples.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él tiene dieciséis manzanas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-seventeen-chairs",
+    "cefr": "A1",
+    "lexemes": ["they", "have", "seventeen", "chair"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have seventeen chairs.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos tienen diecisiete sillas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-eighteen-phones",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "eighteen", "phone"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have eighteen phones.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo dieciocho teléfonos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-nineteen-cars",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "nineteen", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have nineteen cars.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos diecinueve coches."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-twenty-bags",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "twenty", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has twenty bags.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene veinte bolsas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-thirty-books",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "thirty", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have thirty books.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo treinta libros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-has-fifty-cars",
+    "cefr": "A1",
+    "lexemes": ["he", "has", "fifty", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "He has fifty cars.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él tiene cincuenta coches."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-one-hundred-books",
+    "cefr": "A1",
+    "lexemes": ["they", "have", "one", "hundred", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have one hundred books.",
+          "variants": ["They have a hundred books."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos tienen cien libros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-twenty-years-old",
+    "cefr": "A1",
+    "lexemes": ["i", "am", "twenty", "year", "old"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am twenty years old.",
+          "variants": ["I'm twenty years old.", "I am twenty."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo veinte años."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-thirty-years-old",
+    "cefr": "A1",
+    "lexemes": ["she", "is", "thirty", "year", "old"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is thirty years old.",
+          "variants": ["She's thirty years old.", "She is thirty."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene treinta años."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-fifteen-years-old",
+    "cefr": "A1",
+    "lexemes": ["he", "is", "fifteen", "year", "old"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is fifteen years old.",
+          "variants": ["He's fifteen years old.", "He is fifteen."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él tiene quince años."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-sixteen-years-old",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "sixteen", "year", "old"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are sixteen years old.",
+          "variants": ["They're sixteen years old.", "They are sixteen."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos tienen dieciséis años."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-brother-is-eighteen-years-old",
+    "cefr": "A1",
+    "lexemes": ["my", "brother", "is", "eighteen", "year", "old"],
+    "texts": {
+      "en": [
+        {
+          "text": "My brother is eighteen years old.",
+          "variants": ["My brother's eighteen years old.", "My brother is eighteen."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi hermano tiene dieciocho años."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how-old-are-you",
+    "cefr": "A1",
+    "lexemes": ["old", "you", "are"],
+    "texts": {
+      "en": [
+        {
+          "text": "How old are you?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Cuántos años tienes?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-fifty-euros",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "fifty", "euro"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have fifty euros.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo cincuenta euros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-ten-euros",
+    "cefr": "A1",
+    "lexemes": ["ten", "euro"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is ten euros.",
+          "variants": ["It's ten euros."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son diez euros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-cheap",
+    "cefr": "A1",
+    "lexemes": ["cheap"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is cheap.",
+          "variants": ["It's cheap."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es barato."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-expensive",
+    "cefr": "A1",
+    "lexemes": ["expensive"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is expensive.",
+          "variants": ["It's expensive."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es caro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-want-to-buy-a-bag",
+    "cefr": "A1",
+    "lexemes": ["i", "want", "buy", "a", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "I want to buy a bag.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quiero comprar una bolsa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-pay-twenty-euros",
+    "cefr": "A1",
+    "lexemes": ["i", "pay", "twenty", "euro"],
+    "texts": {
+      "en": [
+        {
+          "text": "I pay twenty euros.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Pago veinte euros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-price-is-twelve-euros",
+    "cefr": "A1",
+    "lexemes": ["price", "is", "twelve", "euro"],
+    "texts": {
+      "en": [
+        {
+          "text": "The price is twelve euros.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El precio es de doce euros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-do-not-have-any-money",
+    "cefr": "A1",
+    "lexemes": ["i", "do", "have", "any", "money"],
+    "texts": {
+      "en": [
+        {
+          "text": "I do not have any money.",
+          "variants": [
+            "I don't have any money.",
+            "I have no money.",
+            "I do not have money.",
+            "I don't have money."
+          ]
+        }
+      ],
+      "es": [
+        {
+          "text": "No tengo dinero."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-want-a-red-shirt",
+    "cefr": "A1",
+    "lexemes": ["i", "want", "a", "red", "shirt"],
+    "texts": {
+      "en": [
+        {
+          "text": "I want a red shirt.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quiero una camisa roja."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-blue-jacket",
+    "cefr": "A1",
+    "lexemes": ["a", "blue", "jacket"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a blue jacket.",
+          "variants": ["It's a blue jacket."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una chaqueta azul."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-a-new-dress",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "a", "new", "dress"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has a new dress.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene un vestido nuevo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-has-a-big-hat",
+    "cefr": "A1",
+    "lexemes": ["he", "has", "a", "big", "hat"],
+    "texts": {
+      "en": [
+        {
+          "text": "He has a big hat.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él tiene un sombrero grande."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-want-small-shoes",
+    "cefr": "A1",
+    "lexemes": ["i", "want", "small", "shoes"],
+    "texts": {
+      "en": [
+        {
+          "text": "I want small shoes.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quiero zapatos pequeños."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how-much-is-the-shirt",
+    "cefr": "A1",
+    "lexemes": ["is", "shirt"],
+    "texts": {
+      "en": [
+        {
+          "text": "How much is the shirt?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Cuánto cuesta la camisa?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-jacket-is-expensive",
+    "cefr": "A1",
+    "lexemes": ["jacket", "is", "expensive"],
+    "texts": {
+      "en": [
+        {
+          "text": "The jacket is expensive.",
+          "variants": ["The jacket's expensive."]
+        }
+      ],
+      "es": [
+        {
+          "text": "La chaqueta es cara."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-shoes-are-cheap",
+    "cefr": "A1",
+    "lexemes": ["shoes", "are", "cheap"],
+    "texts": {
+      "en": [
+        {
+          "text": "The shoes are cheap.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Los zapatos son baratos."
+        }
+      ]
+    }
+  }
+]
