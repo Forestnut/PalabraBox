@@ -1,0 +1,398 @@
+[
+  {
+    "slug": "he-is-a-father",
+    "cefr": "A1",
+    "lexemes": ["he", "is", "a", "father"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is a father.",
+          "variants": ["He's a father."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él es padre."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-a-mother",
+    "cefr": "A1",
+    "lexemes": ["she", "is", "a", "mother"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is a mother.",
+          "variants": ["She's a mother."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella es madre."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-brothers",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "brother"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are brothers.",
+          "variants": ["They're brothers."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son hermanos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-sisters",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "sister"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are sisters.",
+          "variants": ["They're sisters."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son hermanas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-a-daughter",
+    "cefr": "A1",
+    "lexemes": ["she", "is", "a", "daughter"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is a daughter.",
+          "variants": ["She's a daughter."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella es hija."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-a-son",
+    "cefr": "A1",
+    "lexemes": ["he", "is", "a", "son"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is a son.",
+          "variants": ["He's a son."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él es hijo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-a-brother",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "a", "brother"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have a brother.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo un hermano."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-a-sister",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "a", "sister"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has a sister.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene una hermana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-a-car",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "a", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have a car.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos un coche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-has-a-phone",
+    "cefr": "A1",
+    "lexemes": ["he", "has", "a", "phone"],
+    "texts": {
+      "en": [
+        {
+          "text": "He has a phone.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él tiene un teléfono."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-a-bag",
+    "cefr": "A1",
+    "lexemes": ["they", "have", "a", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have a bag.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos tienen una bolsa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-have-a-book",
+    "cefr": "A1",
+    "lexemes": ["you", "have", "a", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "You have a book.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tienes un libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-mother-is-a-teacher",
+    "cefr": "A1",
+    "lexemes": ["my", "mother", "is", "a", "teacher"],
+    "texts": {
+      "en": [
+        {
+          "text": "My mother is a teacher.",
+          "variants": ["My mother's a teacher."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi madre es profesora."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "your-brother-is-happy",
+    "cefr": "A1",
+    "lexemes": ["your", "brother", "is", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "Your brother is happy.",
+          "variants": ["Your brother's happy."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Tu hermano está contento."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "his-sister-is-tired",
+    "cefr": "A1",
+    "lexemes": ["his", "sister", "is", "tired"],
+    "texts": {
+      "en": [
+        {
+          "text": "His sister is tired.",
+          "variants": ["His sister's tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "La hermana de él está cansada."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "her-father-is-a-teacher",
+    "cefr": "A1",
+    "lexemes": ["her", "father", "is", "a", "teacher"],
+    "texts": {
+      "en": [
+        {
+          "text": "Her father is a teacher.",
+          "variants": ["Her father's a teacher."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El padre de ella es profesor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-is-anas-book",
+    "cefr": "A1",
+    "lexemes": ["this", "is", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "This is Ana's book.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este es el libro de Ana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "that-is-toms-car",
+    "cefr": "A1",
+    "lexemes": ["that", "is", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "That is Tom's car.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ese es el coche de Tom."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "anas-brother-is-happy",
+    "cefr": "A1",
+    "lexemes": ["brother", "is", "happy"],
+    "texts": {
+      "en": [
+        {
+          "text": "Ana's brother is happy.",
+          "variants": ["Ana's brother's happy."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El hermano de Ana está contento."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "toms-sister-is-tired",
+    "cefr": "A1",
+    "lexemes": ["sister", "is", "tired"],
+    "texts": {
+      "en": [
+        {
+          "text": "Tom's sister is tired.",
+          "variants": ["Tom's sister's tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "La hermana de Tom está cansada."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "these-are-anas-pens",
+    "cefr": "A1",
+    "lexemes": ["these", "are", "pen"],
+    "texts": {
+      "en": [
+        {
+          "text": "These are Ana's pens.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estos son los bolígrafos de Ana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "those-are-toms-bags",
+    "cefr": "A1",
+    "lexemes": ["those", "are", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "Those are Tom's bags.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Esas son las bolsas de Tom."
+        }
+      ]
+    }
+  }
+]

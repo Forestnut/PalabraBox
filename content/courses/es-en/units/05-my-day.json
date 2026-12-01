@@ -1,0 +1,616 @@
+{
+  "slug": "my-day",
+  "cefr": "A1",
+  "icon": "clock",
+  "title": {
+    "es": "Mi día",
+    "en": "My day"
+  },
+  "description": {
+    "es": "Habla de tu rutina: qué haces y a qué hora.",
+    "en": "Talk about your routine: what you do and when."
+  },
+  "lessons": [
+    {
+      "slug": "daily-verbs",
+      "kind": "learn",
+      "title": {
+        "es": "Verbos de cada día",
+        "en": "Daily verbs"
+      },
+      "introduces": ["wake-up", "eat", "drink", "work", "study", "sleep", "go", "read", "water"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Presente simple: la forma base"
+          },
+          "body_md": {
+            "es": "Para hablar de lo que haces cada día usa el verbo tal cual (*I work*, *I eat*) con *I, you, we, they*. En español cada persona cambia la terminación; en inglés casi nunca."
+          },
+          "examples": [
+            {
+              "source": "Trabajo.",
+              "target": "I work."
+            },
+            {
+              "source": "Bebo agua.",
+              "target": "I drink water."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "eat",
+          "distractors": ["drink", "sleep", "work"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sleep",
+          "distractors": ["read", "go", "study"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "go",
+          "distractors": ["work", "read", "eat"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "drink",
+          "distractors": ["eat", "study", "wake-up"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "read",
+          "distractors": ["study", "sleep", "go"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-drink-water",
+          "payload": {
+            "extra_tokens": {
+              "en": ["eat", "a"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-eat-an-apple",
+          "payload": {
+            "extra_tokens": {
+              "en": ["drink", "a"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-read-a-book",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-go-to-school",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-study-english"
+        }
+      ]
+    },
+    {
+      "slug": "numbers-1-12",
+      "kind": "learn",
+      "title": {
+        "es": "Números del 1 al 12",
+        "en": "Numbers 1 to 12"
+      },
+      "introduces": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "eleven",
+        "twelve"
+      ],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "es": "Cuenta hasta doce"
+          },
+          "body_md": {
+            "es": "Aprende *one, two, three… twelve*. Los necesitas para decir la hora y cuántas cosas tienes. ¡Con *have* y *has* ya sabes decirlo!"
+          },
+          "examples": [
+            {
+              "source": "Tengo dos hermanos.",
+              "target": "I have two brothers."
+            },
+            {
+              "source": "Tenemos doce huevos.",
+              "target": "We have twelve eggs."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "one",
+          "distractors": ["two", "three", "four"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "five",
+          "distractors": ["six", "seven", "eight"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "nine",
+          "distractors": ["ten", "eight", "seven"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "eleven",
+          "distractors": ["twelve", "ten", "nine"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "twelve",
+          "distractors": ["eleven", "ten", "one"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-have-two-brothers",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-have-three-cars",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-has-four-bags",
+          "payload": {
+            "extra_tokens": {
+              "en": ["five", "have"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-five-books",
+          "payload": {
+            "extra_tokens": {
+              "en": ["four", "has"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-has-six-pens",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-have-seven-apples",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-have-eight-eggs"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-have-nine-chairs"
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-ten-phones",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "time-of-day",
+      "kind": "practice",
+      "title": {
+        "es": "Por la mañana, a las siete",
+        "en": "Time of day"
+      },
+      "introduces": ["morning", "afternoon", "evening", "night"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "In the morning, pero at night"
+          },
+          "body_md": {
+            "es": "Con las partes del día se usa *in the* (*in the morning, in the afternoon, in the evening*), pero con la noche se usa **at night**. Y para la hora, *at*: *at seven*."
+          },
+          "examples": [
+            {
+              "source": "Trabajo por la mañana.",
+              "target": "I work in the morning."
+            },
+            {
+              "source": "Duermo por la noche.",
+              "target": "I sleep at night."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Tres «tardes» en una"
+          },
+          "body_md": {
+            "es": "El español tiene *tarde* para dos momentos; el inglés distingue *afternoon* (hasta las seis más o menos) y *evening* (hasta ir a dormir)."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "morning",
+          "distractors": ["afternoon", "evening", "night"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "night",
+          "distractors": ["morning", "afternoon", "evening"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "afternoon",
+          "distractors": ["morning", "evening", "night"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "evening",
+          "distractors": ["night", "morning", "afternoon"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-work-in-the-morning",
+          "payload": {
+            "extra_tokens": {
+              "en": ["at", "on"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-sleep-at-night",
+          "payload": {
+            "extra_tokens": {
+              "en": ["in", "on"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-study-in-the-afternoon",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-wake-up-at-seven",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-go-to-school-at-eight",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-eat-at-twelve"
+        }
+      ]
+    },
+    {
+      "slug": "he-works",
+      "kind": "learn",
+      "title": {
+        "es": "Él trabaja: la -s",
+        "en": "He works"
+      },
+      "introduces": ["works", "eats", "sleeps", "goes"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Con he, she y it, el verbo añade -s"
+          },
+          "body_md": {
+            "es": "*I work* pero *she **works***. Si acaba en *-o* o en *s, sh, ch, x* se añade *-es*: *go → goes*. Con *I, you, we, they* el verbo no cambia: *they work*."
+          },
+          "examples": [
+            {
+              "source": "Ella trabaja por la mañana.",
+              "target": "She works in the morning."
+            },
+            {
+              "source": "Él va a la escuela.",
+              "target": "He goes to school."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "works",
+          "distractors": ["eats", "sleeps", "goes"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "goes",
+          "distractors": ["works", "eats", "sleeps"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "sleeps",
+          "distractors": ["works", "eats", "goes"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-works-in-the-morning",
+          "subject": "works",
+          "distractors": ["work", "eat", "sleep"],
+          "blank_slot": "verb-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "he-eats-an-apple",
+          "subject": "eats",
+          "distractors": ["eat", "work", "go"],
+          "blank_slot": "verb-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-sleeps-at-night",
+          "subject": "sleeps",
+          "distractors": ["sleep", "eat", "go"],
+          "blank_slot": "verb-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "he-goes-to-school",
+          "subject": "goes",
+          "distractors": ["go", "work", "sleep"],
+          "blank_slot": "verb-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-work-in-the-afternoon",
+          "subject": "work",
+          "distractors": ["works", "eats", "sleeps"],
+          "blank_slot": "verb-base",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-works-in-the-morning",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-eats-an-apple"
+        }
+      ]
+    },
+    {
+      "slug": "do-does",
+      "kind": "practice",
+      "title": {
+        "es": "Do y does: preguntas y negaciones",
+        "en": "Do and does"
+      },
+      "introduces": ["do", "does"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "En inglés hace falta un auxiliar"
+          },
+          "body_md": {
+            "es": "En español basta con *¿Trabajas?* o *No trabajo*. En inglés se usa **do**: *Do you work?*, *I do not work*. Con he/she, **does**: *Does she work?* Y el verbo vuelve a la forma base: *does she work* (no *works*)."
+          },
+          "examples": [
+            {
+              "source": "¿Trabajas por la mañana?",
+              "target": "Do you work in the morning?"
+            },
+            {
+              "source": "Ella no duerme por la mañana.",
+              "target": "She does not sleep in the morning."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Forma corta"
+          },
+          "body_md": {
+            "es": "*do not* se puede abreviar *don't* y *does not*, *doesn't*: *I don't work*, *she doesn't work*."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "sentence": "do-you-work-in-the-morning",
+          "subject": "do",
+          "distractors": ["does", "are", "is"],
+          "blank_slot": "aux-base",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "does-she-work-in-the-afternoon",
+          "subject": "does",
+          "distractors": ["do", "are", "is"],
+          "blank_slot": "aux-3sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "do-they-eat-at-twelve",
+          "subject": "do",
+          "distractors": ["does", "are", "is"],
+          "blank_slot": "aux-base",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "do-you-work-in-the-morning",
+          "payload": {
+            "extra_tokens": {
+              "en": ["does", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "does-she-work-in-the-afternoon",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "is"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-do-not-work-at-night",
+          "payload": {
+            "extra_tokens": {
+              "en": ["does", "am"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-does-not-sleep-in-the-morning",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-do-not-study-at-night",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "do-they-eat-at-twelve",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "does-she-work-in-the-afternoon"
+        }
+      ]
+    }
+  ]
+}

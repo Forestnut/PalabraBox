@@ -22,7 +22,7 @@ Owner's decisions are listed at the top of `ROADMAP.md`; `CLAUDE.md` holds the s
 - The app (`src/`) still reads the **legacy** tables; v2 is not used by the UI yet (that is stage 3).
 - Production content tables (v2) are still **empty** — content reaches prod through `.github/workflows/content-sync.yml`
   once the owner adds the GitHub secret `SUPABASE_DB_URL` (pooler connection string).
-- In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`), sample unit first, owner reviews, then the rest.
+- In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`). Done and lint-clean: units 1–4 (greetings, to be, things, family & have). Next: units 5–8 (A1), then A2 (9–16). Generator scripts for units live only in the author's scratch space; write units as JSON in `content/` (helpers: see existing files), run `npm run content:lint`.
 
 ## Workflow rules
 

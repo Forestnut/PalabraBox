@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "mother",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person", "family"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "mother",
+          "plural": "mothers"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "madre",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "father",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person", "family"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "father",
+          "plural": "fathers"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "padre",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "brother",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person", "family"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "brother",
+          "plural": "brothers"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hermano",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sister",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person", "family"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sister",
+          "plural": "sisters"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hermana",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "son",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person", "family"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "son",
+          "plural": "sons"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hijo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "daughter",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person", "family"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "daughter",
+          "plural": "daughters"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hija",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "have",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "have"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tengo / tienes / tenemos / tienen"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "has",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "has"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tiene"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["poss-1sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "my"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mi / mis"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "your",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["poss-2sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "your"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tu / tus"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "his",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["poss-3sg-m"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "his"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "su (de él)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "her",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["poss-3sg-f"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "her"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "su (de ella)"
+        }
+      ]
+    }
+  }
+]

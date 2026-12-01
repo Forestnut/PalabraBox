@@ -1,0 +1,416 @@
+[
+  {
+    "slug": "it-is-a-book",
+    "cefr": "A1",
+    "lexemes": ["a", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a book.",
+          "variants": ["It's a book."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-an-apple",
+    "cefr": "A1",
+    "lexemes": ["an", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is an apple.",
+          "variants": ["It's an apple."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una manzana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-an-egg",
+    "cefr": "A1",
+    "lexemes": ["an", "egg"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is an egg.",
+          "variants": ["It's an egg."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un huevo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-pen",
+    "cefr": "A1",
+    "lexemes": ["a", "pen"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a pen.",
+          "variants": ["It's a pen."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un bolígrafo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-bag",
+    "cefr": "A1",
+    "lexemes": ["a", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a bag.",
+          "variants": ["It's a bag."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una bolsa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-books",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are books.",
+          "variants": ["They're books."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son libros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-table",
+    "cefr": "A1",
+    "lexemes": ["a", "table"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a table.",
+          "variants": ["It's a table."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una mesa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-chairs",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "chair"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are chairs.",
+          "variants": ["They're chairs."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son sillas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-door",
+    "cefr": "A1",
+    "lexemes": ["a", "door"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a door.",
+          "variants": ["It's a door."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una puerta."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-windows",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "window"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are windows.",
+          "variants": ["They're windows."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son ventanas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-car",
+    "cefr": "A1",
+    "lexemes": ["a", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a car.",
+          "variants": ["It's a car."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un coche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-cars",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are cars.",
+          "variants": ["They're cars."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son coches."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-phones",
+    "cefr": "A1",
+    "lexemes": ["they", "are", "phone"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are phones.",
+          "variants": ["They're phones."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Son teléfonos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-is-a-book",
+    "cefr": "A1",
+    "lexemes": ["this", "a", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "This is a book.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este es un libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "that-is-a-pen",
+    "cefr": "A1",
+    "lexemes": ["that", "a", "pen"],
+    "texts": {
+      "en": [
+        {
+          "text": "That is a pen.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ese es un bolígrafo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "these-are-apples",
+    "cefr": "A1",
+    "lexemes": ["these", "are", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "These are apples.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estas son manzanas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "those-are-eggs",
+    "cefr": "A1",
+    "lexemes": ["those", "are", "egg"],
+    "texts": {
+      "en": [
+        {
+          "text": "Those are eggs.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Esos son huevos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-red-book",
+    "cefr": "A1",
+    "lexemes": ["a", "red", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a red book.",
+          "variants": ["It's a red book."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un libro rojo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-green-apple",
+    "cefr": "A1",
+    "lexemes": ["a", "green", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a green apple.",
+          "variants": ["It's a green apple."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una manzana verde."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-blue-pen",
+    "cefr": "A1",
+    "lexemes": ["a", "blue", "pen"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a blue pen.",
+          "variants": ["It's a blue pen."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un bolígrafo azul."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-white-car",
+    "cefr": "A1",
+    "lexemes": ["a", "white", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a white car.",
+          "variants": ["It's a white car."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un coche blanco."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-black-phone",
+    "cefr": "A1",
+    "lexemes": ["a", "black", "phone"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a black phone.",
+          "variants": ["It's a black phone."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es un teléfono negro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-a-yellow-bag",
+    "cefr": "A1",
+    "lexemes": ["a", "yellow", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is a yellow bag.",
+          "variants": ["It's a yellow bag."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Es una bolsa amarilla."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,484 @@
+{
+  "slug": "family",
+  "cefr": "A1",
+  "icon": "users",
+  "title": {
+    "es": "Familia y tener",
+    "en": "Family and have"
+  },
+  "description": {
+    "es": "Habla de tu familia y de lo que tienes.",
+    "en": "Talk about your family and what you have."
+  },
+  "lessons": [
+    {
+      "slug": "family-members",
+      "kind": "learn",
+      "title": {
+        "es": "Mi familia",
+        "en": "My family"
+      },
+      "introduces": ["mother", "father", "brother", "sister", "son", "daughter"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Familia en inglés"
+          },
+          "body_md": {
+            "es": "*Mother* y *father* son madre y padre; en la vida diaria se dice *mum/mom* y *dad*. *Brother* es hermano y *sister* hermana; ¡en inglés no hay género en el plural: *brothers* puede ser solo chicos o mixto!"
+          },
+          "examples": [
+            {
+              "source": "Son hermanos.",
+              "target": "They are brothers."
+            },
+            {
+              "source": "Ella es madre.",
+              "target": "She is a mother."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "mother",
+          "distractors": ["father", "sister", "brother"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "brother",
+          "distractors": ["sister", "son", "daughter"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "father",
+          "distractors": ["mother", "son", "brother"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "daughter",
+          "distractors": ["sister", "mother", "son"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "son",
+          "distractors": ["daughter", "brother", "father"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "he-is-a-father",
+          "payload": {
+            "extra_tokens": {
+              "en": ["she", "mother"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-is-a-mother",
+          "payload": {
+            "extra_tokens": {
+              "en": ["he", "father"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-are-brothers",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-are-sisters",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-is-a-son"
+        }
+      ]
+    },
+    {
+      "slug": "have-has",
+      "kind": "learn",
+      "title": {
+        "es": "Tener: have y has",
+        "en": "Have and has"
+      },
+      "introduces": ["have", "has"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Have con casi todos, has con he/she"
+          },
+          "body_md": {
+            "es": "Para *tener* usamos *have* (*I have, you have, we have, they have*) y **has** con *he*, *she* e *it*: *She has a sister*, *It has a door*. Nunca *she have* ni *it have*."
+          },
+          "examples": [
+            {
+              "source": "Tengo un hermano.",
+              "target": "I have a brother."
+            },
+            {
+              "source": "Ella tiene una hermana.",
+              "target": "She has a sister."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Have = tener, pero no para la edad"
+          },
+          "body_md": {
+            "es": "Ojo: en inglés *tener* una edad no es *have* sino *to be* (*I am twenty*). Lo veremos con los números."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "have",
+          "distractors": ["has", "am", "are"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "has",
+          "distractors": ["have", "is", "am"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-a-brother",
+          "subject": "have",
+          "distractors": ["has", "are", "be"],
+          "blank_slot": "have-base",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-has-a-sister",
+          "subject": "has",
+          "distractors": ["have", "am", "are"],
+          "blank_slot": "have-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-have-a-car",
+          "subject": "have",
+          "distractors": ["has", "is", "be"],
+          "blank_slot": "have-base",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "he-has-a-phone",
+          "subject": "has",
+          "distractors": ["have", "am", "are"],
+          "blank_slot": "have-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-a-brother",
+          "payload": {
+            "extra_tokens": {
+              "en": ["has", "am"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-has-a-sister",
+          "payload": {
+            "extra_tokens": {
+              "en": ["have", "am"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-have-a-bag",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "you-have-a-book"
+        }
+      ]
+    },
+    {
+      "slug": "my-your-his-her",
+      "kind": "practice",
+      "title": {
+        "es": "Mi, tu, su",
+        "en": "My, your, his, her"
+      },
+      "introduces": ["my", "your", "his", "her"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Un posesivo por cada persona"
+          },
+          "body_md": {
+            "es": "*My* (mi), *your* (tu), *his* (su, de él), *her* (su, de ella). No cambian con el número: *my brother*, *my brothers*. Y distinguen *de él* y *de ella*, que en español es el mismo *su*."
+          },
+          "examples": [
+            {
+              "source": "Tu hermano está contento.",
+              "target": "Your brother is happy."
+            },
+            {
+              "source": "El padre de ella es profesor.",
+              "target": "Her father is a teacher."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "my",
+          "distractors": ["your", "his", "her"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "her",
+          "distractors": ["his", "my", "your"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "his",
+          "distractors": ["her", "my", "your"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "my-mother-is-a-teacher",
+          "subject": "my",
+          "distractors": ["your", "his", "her"],
+          "blank_slot": "poss-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "your-brother-is-happy",
+          "subject": "your",
+          "distractors": ["my", "his", "her"],
+          "blank_slot": "poss-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "his-sister-is-tired",
+          "subject": "his",
+          "distractors": ["my", "your", "her"],
+          "blank_slot": "poss-3sg-m",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "her-father-is-a-teacher",
+          "subject": "her",
+          "distractors": ["my", "your", "his"],
+          "blank_slot": "poss-3sg-f",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "my-mother-is-a-teacher",
+          "payload": {
+            "extra_tokens": {
+              "en": ["your", "he"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "his-sister-is-tired",
+          "payload": {
+            "extra_tokens": {
+              "en": ["her", "he"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "her-father-is-a-teacher",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "your-brother-is-happy"
+        }
+      ]
+    },
+    {
+      "slug": "apostrophe-s",
+      "kind": "practice",
+      "title": {
+        "es": "El libro de Ana: 's",
+        "en": "Possessive 's"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "De Ana = Ana's"
+          },
+          "body_md": {
+            "es": "En inglés no se dice *the book of Ana*. Se pone el poseedor primero y se añade *'s*: **Ana's book**."
+          },
+          "examples": [
+            {
+              "source": "Este es el libro de Ana.",
+              "target": "This is Ana's book."
+            },
+            {
+              "source": "Ese es el coche de Tom.",
+              "target": "That is Tom's car."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "es": "Misma forma para todos"
+          },
+          "body_md": {
+            "es": "*'s* se usa igual con nombres y personas: *Tom's sister*, *my mother's car*."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "type": "word_bank",
+          "sentence": "this-is-anas-book",
+          "payload": {
+            "extra_tokens": {
+              "en": ["of", "the"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "that-is-toms-car",
+          "payload": {
+            "extra_tokens": {
+              "en": ["of", "the"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "anas-brother-is-happy",
+          "payload": {
+            "extra_tokens": {
+              "en": ["of", "the"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "this-is-anas-book",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "that-is-toms-car",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "anas-brother-is-happy",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "toms-sister-is-tired",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "these-are-anas-pens",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "those-are-toms-bags"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "anas-brother-is-happy"
+        }
+      ]
+    }
+  ]
+}

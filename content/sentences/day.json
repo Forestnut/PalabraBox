@@ -1,0 +1,686 @@
+[
+  {
+    "slug": "i-work",
+    "cefr": "A1",
+    "lexemes": ["i", "work"],
+    "texts": {
+      "en": [
+        {
+          "text": "I work.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Trabajo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-wake-up",
+    "cefr": "A1",
+    "lexemes": ["i", "wake-up"],
+    "texts": {
+      "en": [
+        {
+          "text": "I wake up.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Me despierto."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-drink-water",
+    "cefr": "A1",
+    "lexemes": ["i", "drink", "water"],
+    "texts": {
+      "en": [
+        {
+          "text": "I drink water.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Bebo agua."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-read-a-book",
+    "cefr": "A1",
+    "lexemes": ["i", "read", "a", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "I read a book.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Leo un libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-study-english",
+    "cefr": "A1",
+    "lexemes": ["i", "study"],
+    "texts": {
+      "en": [
+        {
+          "text": "I study English.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estudio inglés."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-sleep",
+    "cefr": "A1",
+    "lexemes": ["i", "sleep"],
+    "texts": {
+      "en": [
+        {
+          "text": "I sleep.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Duermo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-go-to-school",
+    "cefr": "A1",
+    "lexemes": ["i", "go"],
+    "texts": {
+      "en": [
+        {
+          "text": "I go to school.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Voy a la escuela."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-eat-an-apple",
+    "cefr": "A1",
+    "lexemes": ["i", "eat", "an", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "I eat an apple.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Como una manzana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-one-sister",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "one", "sister"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have one sister.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo una hermana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-two-brothers",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "two", "brother"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have two brothers.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo dos hermanos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-three-cars",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "three", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have three cars.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos tres coches."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-four-bags",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "four", "bag"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has four bags.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene cuatro bolsas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-five-books",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "five", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have five books.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo cinco libros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-has-six-pens",
+    "cefr": "A1",
+    "lexemes": ["he", "has", "six", "pen"],
+    "texts": {
+      "en": [
+        {
+          "text": "He has six pens.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él tiene seis bolígrafos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-seven-apples",
+    "cefr": "A1",
+    "lexemes": ["they", "have", "seven", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have seven apples.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos tienen siete manzanas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-eight-eggs",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "eight", "egg"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have eight eggs.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo ocho huevos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-nine-chairs",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "nine", "chair"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have nine chairs.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos nueve sillas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-ten-phones",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "ten", "phone"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has ten phones.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene diez teléfonos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-eleven-books",
+    "cefr": "A1",
+    "lexemes": ["they", "have", "eleven", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have eleven books.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos tienen once libros."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-twelve-eggs",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "twelve", "egg"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have twelve eggs.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos doce huevos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-work-in-the-morning",
+    "cefr": "A1",
+    "lexemes": ["i", "work", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "I work in the morning.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Trabajo por la mañana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-study-in-the-afternoon",
+    "cefr": "A1",
+    "lexemes": ["i", "study", "afternoon"],
+    "texts": {
+      "en": [
+        {
+          "text": "I study in the afternoon.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estudio por la tarde."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-read-in-the-evening",
+    "cefr": "A1",
+    "lexemes": ["i", "read", "evening"],
+    "texts": {
+      "en": [
+        {
+          "text": "I read in the evening.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Leo al final de la tarde."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-sleep-at-night",
+    "cefr": "A1",
+    "lexemes": ["i", "sleep", "night"],
+    "texts": {
+      "en": [
+        {
+          "text": "I sleep at night.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Duermo por la noche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-wake-up-at-seven",
+    "cefr": "A1",
+    "lexemes": ["i", "wake-up", "seven"],
+    "texts": {
+      "en": [
+        {
+          "text": "I wake up at seven.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Me despierto a las siete."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-go-to-school-at-eight",
+    "cefr": "A1",
+    "lexemes": ["i", "go", "eight"],
+    "texts": {
+      "en": [
+        {
+          "text": "I go to school at eight.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Voy a la escuela a las ocho."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-eat-at-twelve",
+    "cefr": "A1",
+    "lexemes": ["i", "eat", "twelve"],
+    "texts": {
+      "en": [
+        {
+          "text": "I eat at twelve.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Como a las doce."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-works-in-the-morning",
+    "cefr": "A1",
+    "lexemes": ["she", "works", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "She works in the morning.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella trabaja por la mañana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-eats-an-apple",
+    "cefr": "A1",
+    "lexemes": ["he", "eats", "an", "apple"],
+    "texts": {
+      "en": [
+        {
+          "text": "He eats an apple.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él come una manzana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-sleeps-at-night",
+    "cefr": "A1",
+    "lexemes": ["she", "sleeps", "night"],
+    "texts": {
+      "en": [
+        {
+          "text": "She sleeps at night.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella duerme por la noche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-goes-to-school",
+    "cefr": "A1",
+    "lexemes": ["he", "goes"],
+    "texts": {
+      "en": [
+        {
+          "text": "He goes to school.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él va a la escuela."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-work-in-the-afternoon",
+    "cefr": "A1",
+    "lexemes": ["they", "work", "afternoon"],
+    "texts": {
+      "en": [
+        {
+          "text": "They work in the afternoon.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos trabajan por la tarde."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do-you-work-in-the-morning",
+    "cefr": "A1",
+    "lexemes": ["do", "you", "work", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "Do you work in the morning?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Trabajas por la mañana?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "does-she-work-in-the-afternoon",
+    "cefr": "A1",
+    "lexemes": ["does", "she", "work", "afternoon"],
+    "texts": {
+      "en": [
+        {
+          "text": "Does she work in the afternoon?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Trabaja ella por la tarde?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do-they-eat-at-twelve",
+    "cefr": "A1",
+    "lexemes": ["do", "they", "eat", "twelve"],
+    "texts": {
+      "en": [
+        {
+          "text": "Do they eat at twelve?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Comen ellos a las doce?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-do-not-work-at-night",
+    "cefr": "A1",
+    "lexemes": ["i", "do", "work", "night"],
+    "texts": {
+      "en": [
+        {
+          "text": "I do not work at night.",
+          "variants": ["I don't work at night."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No trabajo por la noche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-does-not-sleep-in-the-morning",
+    "cefr": "A1",
+    "lexemes": ["she", "does", "sleep", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "She does not sleep in the morning.",
+          "variants": ["She doesn't sleep in the morning."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella no duerme por la mañana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-do-not-study-at-night",
+    "cefr": "A1",
+    "lexemes": ["we", "do", "study", "night"],
+    "texts": {
+      "en": [
+        {
+          "text": "We do not study at night.",
+          "variants": ["We don't study at night."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No estudiamos por la noche."
+        }
+      ]
+    }
+  }
+]
