@@ -13,6 +13,9 @@ insert into public.lessons (id, unit_id, slug, sort) values
   ('30000000-0000-4000-8000-000000000001', '20000000-0000-4000-8000-000000000001', 'hello', 1),
   ('30000000-0000-4000-8000-000000000003', '20000000-0000-4000-8000-000000000003', 'hola', 1);
 
+insert into public.exercises (lesson_id, sort, type, payload)
+  select '30000000-0000-4000-8000-000000000001', g, 'picture_choice', '{}' from generate_series(1, 10) g;
+
 insert into auth.users (id, is_anonymous) values
   ('a0000000-0000-4000-8000-00000000000a', true),
   ('b0000000-0000-4000-8000-00000000000b', false);
@@ -49,6 +52,7 @@ select is((select lessons_done from public.daily_activity), 4, 'every run counts
 
 -- inconsistent / invalid results are rejected
 select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 11, "total": 10}')$$, '22023', null, 'correct > total rejected');
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 11, "total": 11}')$$, '22023', null, 'total above the lesson exercise count rejected');
 select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 0, "total": 0}')$$, '22023', null, 'empty run rejected');
 select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": -1, "total": 5}')$$, '22023', null, 'negative rejected');
 select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"total": 5}')$$, '22023', null, 'missing field rejected');

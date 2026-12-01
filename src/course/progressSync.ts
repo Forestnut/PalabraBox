@@ -83,7 +83,9 @@ export async function syncProgress(
     const { merged, toPush } = mergeProgress(local, rows)
     for (const id of toPush) {
       const acc = local[id].bestAccuracy
-      await reportLesson(db, id, { total: 10, firstTryCorrect: Math.round(acc * 10) })
+      // The server caps a run at the lesson's exercise count, so a short lesson gets a coarser retry.
+      const ok = await reportLesson(db, id, { total: 10, firstTryCorrect: Math.round(acc * 10) })
+      if (!ok) await reportLesson(db, id, { total: 1, firstTryCorrect: acc >= 0.8 ? 1 : 0 })
     }
     return merged
   } catch {

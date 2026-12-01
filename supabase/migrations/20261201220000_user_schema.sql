@@ -155,6 +155,13 @@ begin
     raise exception 'lesson not found' using errcode = 'P0002';
   end if;
 
+  -- A run can never claim more answers than the lesson has exercises (a lesson with none counts as 1).
+  -- Answers are graded on the device, so this bounds, but cannot prove, the claimed score; the coin
+  -- payout is capped per lesson (10 first time + at most two 5-coin stamp upgrades) so farming does not scale.
+  if v_total > greatest((select count(*) from public.exercises where lesson_id = p_lesson_id), 1) then
+    raise exception 'inconsistent results' using errcode = '22023';
+  end if;
+
   v_accuracy := round(v_correct::numeric / v_total, 3);
   v_stamp := case when v_accuracy >= 0.95 then 'gold' when v_accuracy >= 0.8 then 'silver' else 'bronze' end;
 
