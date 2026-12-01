@@ -1,0 +1,107 @@
+// Lesson flow as a pure reducer (no React, no timers): Boxik's explanations, then the exercises.
+// A missed exercise comes back at the end of the lesson until it is answered correctly, like
+// Duolingo. Accuracy counts first attempts only.
+
+export type LessonPhase = 'intro' | 'exercise' | 'summary'
+
+export interface LessonState {
+  phase: LessonPhase
+  introIndex: number
+  introCount: number
+  /** Exercise ids in play order; grows when an exercise is missed. */
+  queue: string[]
+  position: number
+  feedback: { correct: boolean } | null
+  /** Result of the first attempt per exercise. */
+  firstTry: Record<string, boolean>
+  solved: string[]
+  total: number
+}
+
+export type LessonAction =
+  | { type: 'next_intro' }
+  | { type: 'skip_intro' }
+  | { type: 'answer'; correct: boolean }
+  | { type: 'continue' }
+
+export function createLessonState(exerciseIds: string[], introCount: number): LessonState {
+  return {
+    phase: exerciseIds.length === 0 ? 'summary' : introCount > 0 ? 'intro' : 'exercise',
+    introIndex: 0,
+    introCount,
+    queue: [...exerciseIds],
+    position: 0,
+    feedback: null,
+    firstTry: {},
+    solved: [],
+    total: exerciseIds.length,
+  }
+}
+
+export function lessonReducer(state: LessonState, action: LessonAction): LessonState {
+  switch (action.type) {
+    case 'next_intro': {
+      if (state.phase !== 'intro') return state
+      const introIndex = state.introIndex + 1
+      return introIndex >= state.introCount
+        ? { ...state, phase: 'exercise' }
+        : { ...state, introIndex }
+    }
+    case 'skip_intro':
+      return state.phase === 'intro' ? { ...state, phase: 'exercise' } : state
+    case 'answer': {
+      if (state.phase !== 'exercise' || state.feedback) return state
+      const id = state.queue[state.position]
+      const firstTry =
+        id in state.firstTry ? state.firstTry : { ...state.firstTry, [id]: action.correct }
+      if (action.correct) {
+        return {
+          ...state,
+          feedback: { correct: true },
+          firstTry,
+          solved: state.solved.includes(id) ? state.solved : [...state.solved, id],
+        }
+      }
+      const queuedLater = state.queue.indexOf(id, state.position + 1) !== -1
+      return {
+        ...state,
+        feedback: { correct: false },
+        firstTry,
+        queue: queuedLater ? state.queue : [...state.queue, id],
+      }
+    }
+    case 'continue': {
+      if (state.phase !== 'exercise' || !state.feedback) return state
+      const position = state.position + 1
+      return {
+        ...state,
+        feedback: null,
+        position,
+        phase: position >= state.queue.length ? 'summary' : 'exercise',
+      }
+    }
+  }
+}
+
+/** 0..1 — share of exercises answered correctly at least once. */
+export function lessonProgress(state: LessonState): number {
+  return state.total === 0 ? 1 : state.solved.length / state.total
+}
+
+export interface LessonSummary {
+  total: number
+  firstTryCorrect: number
+  accuracy: number
+  missed: string[]
+}
+
+export function lessonSummary(state: LessonState): LessonSummary {
+  const ids = Object.keys(state.firstTry)
+  const firstTryCorrect = ids.filter((id) => state.firstTry[id]).length
+  return {
+    total: state.total,
+    firstTryCorrect,
+    accuracy: state.total === 0 ? 1 : firstTryCorrect / state.total,
+    missed: ids.filter((id) => !state.firstTry[id]),
+  }
+}
