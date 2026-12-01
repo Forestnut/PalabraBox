@@ -13,6 +13,7 @@ import {
 import { buildExercise, type ExerciseView } from '../course/exercises'
 import {
   createLessonState,
+  isLessonComplete,
   lessonProgress,
   lessonReducer,
   lessonSummary,
@@ -126,27 +127,17 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   const view = currentId ? (views.get(currentId) ?? null) : null
   const nextId = nextLessonId(tree, lesson.id)
 
-  const finished = state.phase === 'summary'
+  const finished = isLessonComplete(state)
   const summary = useMemo(() => lessonSummary(state), [state])
   const recorded = useRef(false)
   useEffect(() => {
-    if (!finished || recorded.current || state.total === 0) return
+    if (!finished || recorded.current) return
     recorded.current = true
     recordLesson(lesson.id, summary.accuracy)
     updateStreak()
     playSound('celebration')
     if (nextId) prefetchLesson(nextId, uiLang)
-  }, [
-    finished,
-    lesson.id,
-    nextId,
-    playSound,
-    recordLesson,
-    state.total,
-    summary.accuracy,
-    uiLang,
-    updateStreak,
-  ])
+  }, [finished, lesson.id, nextId, playSound, recordLesson, summary.accuracy, uiLang, updateStreak])
 
   const progress = lessonProgress(state)
 

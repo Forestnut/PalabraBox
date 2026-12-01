@@ -105,3 +105,11 @@ export function lessonSummary(state: LessonState): LessonSummary {
     missed: ids.filter((id) => !state.firstTry[id]),
   }
 }
+
+/**
+ * The lesson counts as finished: either every exercise was solved, or it had no exercise the app can
+ * play yet (unsupported types). Recording the latter keeps the path from locking behind it.
+ */
+export function isLessonComplete(state: LessonState): boolean {
+  return state.phase === 'summary'
+}

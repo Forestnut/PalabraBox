@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   createLessonState,
+  isLessonComplete,
   lessonReducer,
   lessonProgress,
   lessonSummary,
@@ -90,5 +91,14 @@ describe('lesson state machine', () => {
 
   it('treats an empty lesson as finished', () => {
     expect(createLessonState([], 0).phase).toBe('summary')
+  })
+})
+
+describe('isLessonComplete', () => {
+  it('counts a lesson without playable exercises as complete, so the path does not get stuck', () => {
+    expect(isLessonComplete(createLessonState([], 2))).toBe(true)
+  })
+  it('is false while exercises remain', () => {
+    expect(isLessonComplete(createLessonState(['a'], 0))).toBe(false)
   })
 })
