@@ -45,9 +45,9 @@ export function LessonSummary({ summary, title, onBack, onNext, t }: LessonSumma
           <p className="text-3xl font-black text-pb-dark">{summary.missed.length}</p>
         </motion.div>
       </div>
-      <div className="flex flex-col sm:flex-row gap-3 w-full max-w-sm">
+      <div className="flex flex-col sm:flex-row gap-3 w-full max-w-md">
         {onNext && (
-          <Button size="lg" className="flex-1" onClick={onNext} autoFocus>
+          <Button size="lg" className="flex-1 whitespace-nowrap" onClick={onNext} autoFocus>
             {t('nextLesson')}
           </Button>
         )}
