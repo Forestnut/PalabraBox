@@ -21,7 +21,7 @@ Owner's decisions are listed at the top of `ROADMAP.md`; `CLAUDE.md` holds the s
   sync builder, CLI `content:lint|build|sync`). Guide: `docs/CONTENT_GUIDE.md`.
 - The app (`src/`) still reads the **legacy** tables; v2 is not used by the UI yet (that is stage 3).
 - Production content (v2) is synced by `.github/workflows/content-sync.yml` on every merge to `main` that touches `content/` (secret `SUPABASE_DB_URL` is set; first sync done: 92 lexemes, 177 exercises, course `beta`).
-- In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`). Done and lint-clean: units 1–7 (greetings, to be, things, family & have, my day, food & drink, places & directions). Units 1–5 are in production (beta). Next: unit 8 (numbers 13+, money, shopping, age with _to be_) to finish A1, then A2 (9–16). Generator scripts for units live only in the author's scratch space; write units as JSON in `content/` (helpers: see existing files), run `npm run content:lint`.
+- In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`). Done and lint-clean: units 1–8 = **all of A1** (greetings, to be, things, family & have, my day, food & drink, places & directions, numbers/age/money/clothes). Units 1–5 are in production (beta); 6–8 reach production when the PR with them is merged. Next: independent second-pass review of the Spanish/English (see CURRICULUM quality gate), owner spot check, then A2 (units 9–16). Generator scripts for units live only in the author's scratch space; write units as JSON in `content/` (helpers: see existing files), run `npm run content:lint`.
 
 ## Workflow rules
 
