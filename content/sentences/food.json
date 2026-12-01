@@ -1,0 +1,578 @@
+[
+  {
+    "slug": "i-drink-coffee",
+    "cefr": "A1",
+    "lexemes": ["i", "drink", "coffee"],
+    "texts": {
+      "en": [
+        {
+          "text": "I drink coffee.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Bebo café."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-eat-bread",
+    "cefr": "A1",
+    "lexemes": ["i", "eat", "bread"],
+    "texts": {
+      "en": [
+        {
+          "text": "I eat bread.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Como pan."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-drinks-tea",
+    "cefr": "A1",
+    "lexemes": ["she", "drink", "tea"],
+    "texts": {
+      "en": [
+        {
+          "text": "She drinks tea.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella bebe té."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-eats-rice",
+    "cefr": "A1",
+    "lexemes": ["he", "eats", "rice"],
+    "texts": {
+      "en": [
+        {
+          "text": "He eats rice.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Él come arroz."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-eat-fish",
+    "cefr": "A1",
+    "lexemes": ["we", "eat", "fish"],
+    "texts": {
+      "en": [
+        {
+          "text": "We eat fish.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Comemos pescado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-drink-juice",
+    "cefr": "A1",
+    "lexemes": ["they", "drink", "juice"],
+    "texts": {
+      "en": [
+        {
+          "text": "They drink juice.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ellos beben zumo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-eat-cheese",
+    "cefr": "A1",
+    "lexemes": ["i", "eat", "cheese"],
+    "texts": {
+      "en": [
+        {
+          "text": "I eat cheese.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Como queso."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-eat-chicken",
+    "cefr": "A1",
+    "lexemes": ["i", "eat", "chicken"],
+    "texts": {
+      "en": [
+        {
+          "text": "I eat chicken.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Como pollo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-drink-milk",
+    "cefr": "A1",
+    "lexemes": ["i", "drink", "milk"],
+    "texts": {
+      "en": [
+        {
+          "text": "I drink milk.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Bebo leche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-some-milk",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "some", "milk"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have some milk.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo leche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-some-bread",
+    "cefr": "A1",
+    "lexemes": ["she", "has", "some", "bread"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has some bread.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene pan."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-some-rice",
+    "cefr": "A1",
+    "lexemes": ["we", "have", "some", "rice"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have some rice.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tenemos arroz."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do-you-have-any-milk",
+    "cefr": "A1",
+    "lexemes": ["do", "you", "have", "any", "milk"],
+    "texts": {
+      "en": [
+        {
+          "text": "Do you have any milk?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Tienes leche?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-do-not-have-any-cheese",
+    "cefr": "A1",
+    "lexemes": ["i", "do", "have", "any", "cheese"],
+    "texts": {
+      "en": [
+        {
+          "text": "I do not have any cheese.",
+          "variants": ["I don't have any cheese."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No tengo queso."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do-they-have-any-juice",
+    "cefr": "A1",
+    "lexemes": ["do", "they", "have", "any", "juice"],
+    "texts": {
+      "en": [
+        {
+          "text": "Do they have any juice?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Tienen zumo?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-hungry",
+    "cefr": "A1",
+    "lexemes": ["i", "am", "hungry"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am hungry.",
+          "variants": ["I'm hungry."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo hambre."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-thirsty",
+    "cefr": "A1",
+    "lexemes": ["i", "am", "thirsty"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am thirsty.",
+          "variants": ["I'm thirsty."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo sed."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-hungry",
+    "cefr": "A1",
+    "lexemes": ["she", "is", "hungry"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is hungry.",
+          "variants": ["She's hungry."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene hambre."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-want-coffee",
+    "cefr": "A1",
+    "lexemes": ["i", "want", "coffee"],
+    "texts": {
+      "en": [
+        {
+          "text": "I want coffee.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quiero café."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-want-some-water",
+    "cefr": "A1",
+    "lexemes": ["i", "want", "some", "water"],
+    "texts": {
+      "en": [
+        {
+          "text": "I want some water.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quiero un poco de agua."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-like-tea",
+    "cefr": "A1",
+    "lexemes": ["i", "like", "tea"],
+    "texts": {
+      "en": [
+        {
+          "text": "I like tea.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Me gusta el té."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do-you-want-some-juice",
+    "cefr": "A1",
+    "lexemes": ["do", "you", "want", "some", "juice"],
+    "texts": {
+      "en": [
+        {
+          "text": "Do you want some juice?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Quieres zumo?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-i-have-a-coffee-please",
+    "cefr": "A1",
+    "lexemes": ["i", "have", "a", "coffee", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can I have a coffee, please?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Me pones un café, por favor?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-would-like-a-tea-please",
+    "cefr": "A1",
+    "lexemes": ["i", "like", "a", "tea", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "I would like a tea, please.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quisiera un té, por favor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-table-for-two-please",
+    "cefr": "A1",
+    "lexemes": ["a", "table", "two", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "A table for two, please.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Una mesa para dos, por favor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-bill-please",
+    "cefr": "A1",
+    "lexemes": ["bill", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "The bill, please.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "La cuenta, por favor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-menu-please",
+    "cefr": "A1",
+    "lexemes": ["menu", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "The menu, please.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "La carta, por favor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-a-waiter",
+    "cefr": "A1",
+    "lexemes": ["he", "is", "a", "waiter"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is a waiter.",
+          "variants": ["He's a waiter."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él es camarero."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-go-to-a-restaurant",
+    "cefr": "A1",
+    "lexemes": ["we", "go", "a", "restaurant"],
+    "texts": {
+      "en": [
+        {
+          "text": "We go to a restaurant.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Vamos a un restaurante."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-eat-breakfast-at-eight",
+    "cefr": "A1",
+    "lexemes": ["we", "eat", "breakfast", "eight"],
+    "texts": {
+      "en": [
+        {
+          "text": "We eat breakfast at eight.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Desayunamos a las ocho."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-eat-lunch-at-one",
+    "cefr": "A1",
+    "lexemes": ["i", "eat", "lunch", "one"],
+    "texts": {
+      "en": [
+        {
+          "text": "I eat lunch at one.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Como a la una."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-eat-dinner-at-eight",
+    "cefr": "A1",
+    "lexemes": ["we", "eat", "dinner", "eight"],
+    "texts": {
+      "en": [
+        {
+          "text": "We eat dinner at eight.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Cenamos a las ocho."
+        }
+      ]
+    }
+  }
+]
