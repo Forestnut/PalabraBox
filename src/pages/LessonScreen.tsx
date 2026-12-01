@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import type { SupabaseClient } from '@supabase/supabase-js'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faXmark } from '@fortawesome/free-solid-svg-icons'
@@ -32,6 +33,10 @@ import { TypeExerciseHint } from '../components/lesson/TypeExerciseHint'
 import { Button } from '../components/ui/Button'
 import { Mascot, type MascotMood } from '../components/ui/Mascot'
 import { useAudio } from '../hooks/useAudio'
+import { supabase } from '../lib/supabase'
+import { useAuth } from '../auth/AuthProvider'
+import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
+import { reportLesson } from '../course/progressSync'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { useProgressStore } from '../store/progressStore'
 import { shuffleArray } from '../utils/shuffle'
@@ -108,6 +113,8 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   const { playSound } = useAudio()
   const recordLesson = useCourseProgressStore((s) => s.recordLesson)
   const updateStreak = useProgressStore((s) => s.updateStreak)
+  const auth = useAuth()
+  const [sheetOpen, setSheetOpen] = useState(false)
 
   const views = useMemo(() => {
     const map = new Map<string, ExerciseView>()
@@ -134,10 +141,11 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
     if (!finished || recorded.current) return
     recorded.current = true
     recordLesson(lesson.id, summary.accuracy)
+    void reportLesson(supabase as unknown as SupabaseClient, lesson.id, summary)
     updateStreak()
     playSound('celebration')
     if (nextId) prefetchLesson(nextId, uiLang)
-  }, [finished, lesson.id, nextId, playSound, recordLesson, summary.accuracy, uiLang, updateStreak])
+  }, [finished, lesson.id, nextId, playSound, recordLesson, summary, uiLang, updateStreak])
 
   const progress = lessonProgress(state)
 
@@ -217,6 +225,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
         />
       )}
 
+      <SaveProgressSheet open={sheetOpen} onClose={() => setSheetOpen(false)} uiLang={uiLang} />
       {finished && (
         <main className="flex-1 overflow-y-auto flex flex-col">
           <LessonSummary
@@ -224,6 +233,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
             title={lesson.title}
             onBack={() => navigate('/learn')}
             onNext={nextId ? () => navigate(`/lesson/${nextId}`) : null}
+            onSaveProgress={auth.status === 'guest' ? () => setSheetOpen(true) : null}
             t={t}
           />
           {skipped > 0 && (

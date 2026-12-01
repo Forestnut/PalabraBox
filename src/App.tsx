@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { Suspense, lazy, useEffect, useState } from 'react'
 import { sfxService } from './services/sfxService'
 import { runMigrations } from './services/migrationService'
+import { useProgressSync } from './auth/useProgressSync'
 
 import { ErrorBoundary } from './components/ui/ErrorBoundary'
 import { LoaderOverlay } from './components/ui/LoaderOverlay'
@@ -57,6 +58,7 @@ function AppRoutes() {
 }
 
 export default function App() {
+  useProgressSync()
   const [isInitializing, setIsInitializing] = useState(true)
 
   useEffect(() => {

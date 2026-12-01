@@ -14,6 +14,11 @@ export interface LessonProgress {
 
 interface CourseProgressState {
   lessons: Record<string, LessonProgress>
+  /** Auth user this cache belongs to (null until a session existed). */
+  ownerId: string | null
+  /** Called when the signed-in user changes: another user's cache is dropped, the first owner adopts it. */
+  switchOwner: (userId: string | null) => void
+  replaceLessons: (lessons: Record<string, LessonProgress>) => void
   recordLesson: (lessonId: string, accuracy: number, at?: string) => void
 }
 
@@ -21,6 +26,14 @@ export const useCourseProgressStore = create<CourseProgressState>()(
   persist(
     (set) => ({
       lessons: {},
+      ownerId: null,
+      switchOwner: (userId) =>
+        set((state) => {
+          if (userId === null || userId === state.ownerId) return state
+          // First session adopts whatever was played before sign-in; a different user starts clean.
+          return state.ownerId === null ? { ownerId: userId } : { ownerId: userId, lessons: {} }
+        }),
+      replaceLessons: (lessons) => set({ lessons }),
       recordLesson: (lessonId, accuracy, at = new Date().toISOString()) =>
         set((state) => {
           const prev = state.lessons[lessonId]
