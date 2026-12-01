@@ -20,9 +20,8 @@ Owner's decisions are listed at the top of `ROADMAP.md`; `CLAUDE.md` holds the s
 - Stage 1.2 done: content pipeline `scripts/content/*` (JSON in `content/`, zod schema, pedagogical linter, idempotent SQL
   sync builder, CLI `content:lint|build|sync`). Guide: `docs/CONTENT_GUIDE.md`.
 - The app (`src/`) still reads the **legacy** tables; v2 is not used by the UI yet (that is stage 3).
-- Production content tables (v2) are still **empty** — content reaches prod through `.github/workflows/content-sync.yml`
-  once the owner adds the GitHub secret `SUPABASE_DB_URL` (pooler connection string).
-- In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`). Done and lint-clean: units 1–4 (greetings, to be, things, family & have). Next: units 5–8 (A1), then A2 (9–16). Generator scripts for units live only in the author's scratch space; write units as JSON in `content/` (helpers: see existing files), run `npm run content:lint`.
+- Production content (v2) is synced by `.github/workflows/content-sync.yml` on every merge to `main` that touches `content/` (secret `SUPABASE_DB_URL` is set; first sync done: 92 lexemes, 177 exercises, course `beta`).
+- In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`). Done and lint-clean: units 1–6 (greetings, to be, things, family & have, my day, food & drink). Units 1–5 are in production (beta). Next: units 7 (places & directions) and 8 (numbers 13+, money, shopping, age with _to be_) to finish A1, then A2 (9–16). Generator scripts for units live only in the author's scratch space; write units as JSON in `content/` (helpers: see existing files), run `npm run content:lint`.
 
 ## Workflow rules
 
