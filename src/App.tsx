@@ -17,6 +17,8 @@ const GameScreen = lazy(() => import('./pages/GameScreen'))
 const CardsDeck = lazy(() => import('./pages/CardsDeck'))
 const ResultsScreen = lazy(() => import('./pages/ResultsScreen'))
 const SettingsScreen = lazy(() => import('./pages/SettingsScreen'))
+const CoursePath = lazy(() => import('./pages/CoursePath'))
+const LessonScreen = lazy(() => import('./pages/LessonScreen'))
 
 function RouteLoader() {
   return (
@@ -37,6 +39,8 @@ function AppRoutes() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<Navigate to="/menu" replace />} />
             <Route path="/menu" element={<MainMenu />} />
+            <Route path="/learn" element={<CoursePath />} />
+            <Route path="/lesson/:lessonId" element={<LessonScreen />} />
             <Route path="/scenarios" element={<ScenarioSelect />} />
             <Route path="/game/:scenarioId" element={<GameScreen />} />
             <Route path="/cards" element={<CardsDeck />} />
