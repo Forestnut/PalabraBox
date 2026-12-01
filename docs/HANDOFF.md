@@ -1,6 +1,6 @@
 # HANDOFF — read this first when starting a new session
 
-> Updated 2026-11-30 (end of stage 1.2 + prod rollout). Older handoff = git history. Master plan: [`ROADMAP.md`](../ROADMAP.md).
+> Updated 2026-12-01 (stage 3.1 first cut: the app plays the v2 course). Older handoff = git history. Master plan: [`ROADMAP.md`](../ROADMAP.md).
 > Language with the owner: **Polish**. Code, DB names, commits, technical docs: **English**.
 
 ## Who/what
@@ -19,14 +19,20 @@ Owner's decisions are listed at the top of `ROADMAP.md`; `CLAUDE.md` holds the s
   `main`; verified by structural fingerprints identical to a local rebuild).
 - Stage 1.2 done: content pipeline `scripts/content/*` (JSON in `content/`, zod schema, pedagogical linter, idempotent SQL
   sync builder, CLI `content:lint|build|sync`). Guide: `docs/CONTENT_GUIDE.md`.
-- The app (`src/`) still reads the **legacy** tables; v2 is not used by the UI yet (that is stage 3).
-- Production content tables (v2) are still **empty** — content reaches prod through `.github/workflows/content-sync.yml`
-  once the owner adds the GitHub secret `SUPABASE_DB_URL` (pooler connection string).
+- Stage 3.1 first cut (branch `claude/project-thread-un9vhg`): the app plays the v2 course. `src/course/` = zod-validated
+  RPC client (`api.ts`), exercise view models (`exercises.ts`, language rules mirror `scripts/content/lint.mjs`),
+  answer grading (`text.ts`: accents/typos), lesson reducer (`lessonMachine.ts`), path unlocking, UI strings per
+  `ui_lang` (`strings.ts`). Screens `/learn` (CoursePath) and `/lesson/:lessonId` (LessonScreen); "JUGAR" opens `/learn`.
+  Lesson progress is local (`store/courseProgressStore.ts`) until stage 2. Legacy screens still exist until the legacy drop.
+- Owner's order of work (2026-12-01): 3.1 lesson engine → stage 2 accounts/guest → A2 content (units 9–16).
+- Content reaches prod through `.github/workflows/content-sync.yml` (secret `SUPABASE_DB_URL` is set; units 1–5 were
+  live on 2026-12-01, units 6–8 arrive with PR #23).
 - In progress: stage 1.3 — course ES→EN A1→A2 (`docs/CURRICULUM.md`). Done and lint-clean: units 1–4 (greetings, to be, things, family & have). Next: units 5–8 (A1), then A2 (9–16). Generator scripts for units live only in the author's scratch space; write units as JSON in `content/` (helpers: see existing files), run `npm run content:lint`.
 
 ## Workflow rules
 
-- Work on branch `claude/quirky-hypatia-eb40n7` (session-restricted); after a merge, fast-forward it to `main`.
+- Work on the branch your session is restricted to (it changes per session: `claude/quirky-hypatia-eb40n7`,
+  later `claude/project-thread-un9vhg`); after a merge, fast-forward it to `main`.
   Conventional Commits, atomic, end with the Co-Authored-By/Claude-Session trailers the harness gives.
 - Open PRs against `main` when a chunk is done (the owner allowed it); watch them (`subscribe_pr_activity`). The Codex bot
   reviews PRs: verify its findings, fix with a test first, reply on the thread (with the Claude Code footer), resolve it.
@@ -44,6 +50,10 @@ npm run content:lint`; DB changes also `npm run db:test`.
   `postgres`: `initdb -D /var/tmp/pbpg/data -A trust`, `pg_ctl ... -o '-p 54399 -k /tmp' start`
   (root cannot run Postgres; data dir must be outside `/tmp/claude-*`). Run
   `PGHOST=/tmp PGPORT=54399 PGUSER=postgres npm run db:test`. Docker is not available.
+- Visual QA without prod access: sync content into the local Postgres (`pb_rebuild_db pb_dev` from
+  `scripts/db/lib.sh`, then `content:sync --target local`), run `vite` with a `.env.local` pointing at the real project
+  URL, and in Playwright `page.route('**/rest/v1/**')` answer `courses`/`rpc/get_*` by running the same SQL via `psql`
+  (`set role anon` first). The sandbox cannot reach `*.supabase.co`.
 - Large MCP results land in `~/.claude/projects/.../tool-results/*.txt` — parse with Python instead of re-reading.
 - `psql -c "a; b"` runs one transaction: pass several `-c` flags when a statement cannot run in a transaction (CREATE DATABASE).
 - `ubuntu-latest` on GitHub has no `postgresql-16` package: the CI db job is pinned to `ubuntu-24.04`.
