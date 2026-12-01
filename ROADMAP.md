@@ -306,6 +306,8 @@ shop_items(id, key, kind 'outfit'|'hat'|'scarf'|'background', price_boxcoins) / 
 
 #### 3.1 `refactor/exercise-engine` — rdzeń (L)
 
+> 🟡 **Pierwsza wersja wykonana (2026-12-01, `src/course/`, `/learn`, `/lesson/:id`)**: aplikacja czyta kurs z `get_course_tree`/`get_lesson`, ścieżka jednostek z odblokowywaniem lekcji, mikro-lekcje Boxika, 6 typów ćwiczeń z A1 (`translate_choice`, `listen_choice`, `fill_blank`, `word_bank`, `type_translation`, `listen_type`), dolny arkusz feedbacku, powtórka błędów na końcu lekcji, podsumowanie, ocenianie z tolerancją akcentu i literówki, skróty 1–4/Enter, cache + prefetch następnej lekcji. Postęp lekcji lokalnie (`courseProgressStore`) do czasu Etapu 2. **Jeszcze nie:** rejestr typów jako osobne moduły (na razie jeden `buildExercise` + 3 komponenty), tryb offline poza cache w pamięci, test komponentów (brak `@testing-library/react` — wymaga zgody), e2e. Stary przepływ (`/language` → scenariusze) zostaje w kodzie do `refactor/db-drop-legacy`, „JUGAR” prowadzi już do nowego kursu.
+
 - **Rejestr ćwiczeń** (DRY): każdy typ to moduł `{ type, schema (zod), Component, grade(answer, payload, ctx), describe(ui_lang) }`. Wspólny `ExerciseShell` (instrukcja, audio, Boxik, dolny arkusz feedbacku, przycisk Sprawdź/Dalej, skróty klawiaturowe 1–4/Enter) — usuwa 5 zduplikowanych implementacji.
 - **Maszyna stanów lekcji** (czysty reducer TS + zustand, testowalna bez DOM): `intro → exercise → feedback → … → mistakes-review → summary`. Błędne ćwiczenia wracają na koniec lekcji (jak Duolingo).
 - **Ocenianie odpowiedzi tekstowych:** normalizacja (wielkość liter, spacje, interpunkcja ¿¡), tolerancja akcentów z komunikatem „Uważaj na akcent: _está_”, Levenshtein ≤1 dla literówek („prawie!”), lista `accepted_variants`.

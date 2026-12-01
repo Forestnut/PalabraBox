@@ -54,7 +54,7 @@ export default function MainMenu() {
 
         {/* Action Buttons */}
         <div className="w-full flex flex-col gap-3">
-          <Button size="lg" onClick={() => navigate('/language')}>
+          <Button size="lg" onClick={() => navigate('/learn')}>
             <FontAwesomeIcon icon={faPlay} className="text-base" />
             JUGAR
           </Button>

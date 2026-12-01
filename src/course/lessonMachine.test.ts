@@ -1,0 +1,104 @@
+import { describe, expect, it } from 'vitest'
+import {
+  createLessonState,
+  isLessonComplete,
+  lessonReducer,
+  lessonProgress,
+  lessonSummary,
+  type LessonAction,
+  type LessonState,
+} from './lessonMachine'
+
+const run = (state: LessonState, ...actions: LessonAction[]) => actions.reduce(lessonReducer, state)
+const right: LessonAction = { type: 'answer', correct: true }
+const wrong: LessonAction = { type: 'answer', correct: false }
+const next: LessonAction = { type: 'continue' }
+
+describe('lesson state machine', () => {
+  it('starts with Boxik explanations when there are any', () => {
+    const s = createLessonState(['a', 'b'], 2)
+    expect(s.phase).toBe('intro')
+    const s2 = run(s, { type: 'next_intro' })
+    expect(s2).toMatchObject({ phase: 'intro', introIndex: 1 })
+    expect(run(s2, { type: 'next_intro' }).phase).toBe('exercise')
+  })
+
+  it('can skip the explanations', () => {
+    expect(run(createLessonState(['a'], 3), { type: 'skip_intro' }).phase).toBe('exercise')
+  })
+
+  it('goes straight to exercises without explanations', () => {
+    expect(createLessonState(['a'], 0).phase).toBe('exercise')
+  })
+
+  it('shows feedback after an answer and moves on after continue', () => {
+    const s = run(createLessonState(['a', 'b'], 0), right)
+    expect(s.feedback).toEqual({ correct: true })
+    const s2 = run(s, next)
+    expect(s2.feedback).toBeNull()
+    expect(s2.queue[s2.position]).toBe('b')
+  })
+
+  it('ignores a second answer while feedback is shown', () => {
+    const s = run(createLessonState(['a', 'b'], 0), right, wrong)
+    expect(s.feedback).toEqual({ correct: true })
+  })
+
+  it('brings a missed exercise back at the end until it is answered correctly', () => {
+    let s = run(createLessonState(['a', 'b'], 0), wrong, next) // a missed
+    expect(s.queue).toEqual(['a', 'b', 'a'])
+    s = run(s, right, next) // b
+    expect(s.queue[s.position]).toBe('a')
+    s = run(s, wrong, next) // a missed again
+    expect(s.queue).toEqual(['a', 'b', 'a', 'a'])
+    s = run(s, right, next)
+    expect(s.phase).toBe('summary')
+  })
+
+  it('counts progress by exercises solved, not by attempts', () => {
+    let s = createLessonState(['a', 'b'], 0)
+    expect(lessonProgress(s)).toBe(0)
+    s = run(s, wrong, next)
+    expect(lessonProgress(s)).toBe(0)
+    s = run(s, right, next)
+    expect(lessonProgress(s)).toBe(0.5)
+    s = run(s, right, next)
+    expect(lessonProgress(s)).toBe(1)
+  })
+
+  it('summarises first-try accuracy and the mistakes', () => {
+    const s = run(
+      createLessonState(['a', 'b', 'c', 'd'], 0),
+      wrong,
+      next,
+      right,
+      next,
+      right,
+      next,
+      right,
+      next,
+      right,
+      next,
+    )
+    expect(s.phase).toBe('summary')
+    expect(lessonSummary(s)).toEqual({
+      total: 4,
+      firstTryCorrect: 3,
+      accuracy: 0.75,
+      missed: ['a'],
+    })
+  })
+
+  it('treats an empty lesson as finished', () => {
+    expect(createLessonState([], 0).phase).toBe('summary')
+  })
+})
+
+describe('isLessonComplete', () => {
+  it('counts a lesson without playable exercises as complete, so the path does not get stuck', () => {
+    expect(isLessonComplete(createLessonState([], 2))).toBe(true)
+  })
+  it('is false while exercises remain', () => {
+    expect(isLessonComplete(createLessonState(['a'], 0))).toBe(false)
+  })
+})
