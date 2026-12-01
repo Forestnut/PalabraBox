@@ -16,13 +16,28 @@ export function ChoiceExercise({ view, selectedId, answered, onSelect, t }: Choi
   useEffect(() => {
     if (answered) return
     const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
+      const ids = view.options.map((o) => o.id)
       const n = Number(e.key)
-      if (n >= 1 && n <= view.options.length) onSelect(view.options[n - 1].id)
+      if (n >= 1 && n <= ids.length) {
+        onSelect(ids[n - 1])
+      } else if (['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft'].includes(e.key)) {
+        e.preventDefault()
+        const forward = e.key === 'ArrowDown' || e.key === 'ArrowRight'
+        const at = selectedId ? ids.indexOf(selectedId) : -1
+        const next =
+          at === -1
+            ? forward
+              ? 0
+              : ids.length - 1
+            : (at + (forward ? 1 : -1) + ids.length) % ids.length
+        onSelect(ids[next])
+      }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [answered, onSelect, view.options])
+  }, [answered, onSelect, selectedId, view.options])
 
   const stateOf = (id: string): OptionState => {
     if (!answered) return id === selectedId ? 'selected' : 'idle'

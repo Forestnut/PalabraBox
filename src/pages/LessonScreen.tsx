@@ -299,7 +299,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
   // Enter = check / continue. Buttons and the text field handle Enter themselves.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Enter') return
+      if (e.key !== 'Enter' || e.defaultPrevented) return
       if (e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLButtonElement) return
       submit()
     }

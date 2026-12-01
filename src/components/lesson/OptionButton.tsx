@@ -25,7 +25,11 @@ export function OptionButton({ label, hotkey, state, disabled, lang, onClick }: 
       type="button"
       lang={lang}
       disabled={disabled}
-      onClick={onClick}
+      onClick={(e) => {
+        // Release focus so Enter means "check" (the lesson's shortcut), not "press this button again".
+        e.currentTarget.blur()
+        onClick()
+      }}
       aria-pressed={state === 'selected'}
       className={cn(
         'w-full min-h-14 flex items-center gap-3 rounded-2xl px-4 py-3 text-left ring-2 font-extrabold text-lg text-pb-dark transition-all cursor-pointer',
