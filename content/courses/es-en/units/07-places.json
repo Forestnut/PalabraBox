@@ -259,13 +259,13 @@
         "es": "Dentro, sobre, debajo",
         "en": "In, on, under"
       },
-      "introduces": ["in", "on", "under", "behind", "next-to"],
+      "introduces": ["in", "on", "under", "behind", "next-to", "cat"],
       "explanations": [
         {
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "El español dice «en» para todo"
+            "es": "A veces el español dice solo «en»"
           },
           "body_md": {
             "es": "Donde el español usa *en*, el inglés elige: **in** (dentro), **on** (sobre una superficie), **under** (debajo), **behind** (detrás), **next to** (al lado)."

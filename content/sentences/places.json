@@ -241,7 +241,7 @@
       "en": [
         {
           "text": "Are there any shops?",
-          "variants": []
+          "variants": ["Are there shops?"]
         }
       ],
       "es": [
@@ -462,7 +462,7 @@
       ],
       "es": [
         {
-          "text": "Perdón, ¿dónde está la estación?"
+          "text": "Perdone, ¿dónde está la estación?"
         }
       ]
     }

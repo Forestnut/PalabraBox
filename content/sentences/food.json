@@ -169,7 +169,7 @@
       "en": [
         {
           "text": "I have some milk.",
-          "variants": []
+          "variants": ["I have milk."]
         }
       ],
       "es": [
@@ -187,7 +187,7 @@
       "en": [
         {
           "text": "She has some bread.",
-          "variants": []
+          "variants": ["She has bread."]
         }
       ],
       "es": [
@@ -205,7 +205,7 @@
       "en": [
         {
           "text": "We have some rice.",
-          "variants": []
+          "variants": ["We have rice."]
         }
       ],
       "es": [
@@ -223,7 +223,7 @@
       "en": [
         {
           "text": "Do you have any milk?",
-          "variants": []
+          "variants": ["Do you have milk?"]
         }
       ],
       "es": [
@@ -241,7 +241,7 @@
       "en": [
         {
           "text": "I do not have any cheese.",
-          "variants": ["I don't have any cheese."]
+          "variants": ["I don't have any cheese.", "I do not have cheese.", "I don't have cheese."]
         }
       ],
       "es": [
@@ -259,7 +259,7 @@
       "en": [
         {
           "text": "Do they have any juice?",
-          "variants": []
+          "variants": ["Do they have juice?"]
         }
       ],
       "es": [
@@ -421,7 +421,7 @@
       "en": [
         {
           "text": "I would like a tea, please.",
-          "variants": []
+          "variants": ["I'd like a tea, please."]
         }
       ],
       "es": [
@@ -547,7 +547,7 @@
       "en": [
         {
           "text": "I eat lunch at one.",
-          "variants": []
+          "variants": ["I eat at one."]
         }
       ],
       "es": [

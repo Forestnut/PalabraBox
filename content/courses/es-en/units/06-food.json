@@ -157,10 +157,10 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Nunca «a milk»"
+            "es": "Sin «a» con lo que no se cuenta"
           },
           "body_md": {
-            "es": "*Milk*, *rice* o *bread* no llevan *a/an*: no se cuentan de uno en uno."
+            "es": "Hablando en general, *milk*, *rice* o *bread* no llevan *a/an*: no se cuentan de uno en uno. (Al pedir en un bar sí se dice *a coffee*: una taza de café.)"
           },
           "examples": []
         }
@@ -425,6 +425,33 @@
             "es": "*Breakfast* (desayuno), *lunch* (comida del mediodía) y *dinner* (cena). Con las comidas no se usa artículo: *I eat lunch at one*."
           },
           "examples": []
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "The = el, la, los, las"
+          },
+          "body_md": {
+            "es": "*The* es el artículo definido: sirve para *el, la, los* y *las* y **nunca cambia**: *the bill*, *the menu*, *the shoes*."
+          },
+          "examples": [
+            {
+              "source": "La cuenta, por favor.",
+              "target": "The bill, please."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Pedir una consumición lleva «a»"
+          },
+          "body_md": {
+            "es": "En general no usamos *a* con bebidas (*I drink coffee*), pero al pedir una unidad sí: *a coffee* = un café, *a tea* = un té."
+          },
+          "examples": []
         }
       ],
       "exercises": [
@@ -475,7 +502,7 @@
           "sentence": "can-i-have-a-coffee-please",
           "payload": {
             "extra_tokens": {
-              "en": ["could", "some"]
+              "en": ["give", "the"]
             }
           }
         },

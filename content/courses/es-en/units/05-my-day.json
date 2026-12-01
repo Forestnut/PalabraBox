@@ -39,6 +39,22 @@
               "target": "I drink water."
             }
           ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Ir a un sitio: go to"
+          },
+          "body_md": {
+            "es": "Con *go* y un lugar usamos **to**: *I go to school* (voy a la escuela)."
+          },
+          "examples": [
+            {
+              "source": "Voy a la escuela.",
+              "target": "I go to school."
+            }
+          ]
         }
       ],
       "exercises": [
@@ -291,12 +307,28 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Tres «tardes» en una"
+            "es": "Una «tarde», dos palabras"
           },
           "body_md": {
             "es": "El español tiene *tarde* para dos momentos; el inglés distingue *afternoon* (hasta las seis más o menos) y *evening* (hasta ir a dormir)."
           },
           "examples": []
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "The = el, la, los, las"
+          },
+          "body_md": {
+            "es": "En *in the morning* aparece *the*, el artículo definido. Equivale a *el, la, los, las* y nunca cambia."
+          },
+          "examples": [
+            {
+              "source": "Trabajo por la mañana.",
+              "target": "I work in the morning."
+            }
+          ]
         }
       ],
       "exercises": [

@@ -385,7 +385,7 @@
       "en": [
         {
           "text": "I study in the afternoon.",
-          "variants": []
+          "variants": ["I study in the evening."]
         }
       ],
       "es": [
@@ -408,7 +408,7 @@
       ],
       "es": [
         {
-          "text": "Leo al final de la tarde."
+          "text": "Leo al anochecer."
         }
       ]
     }
@@ -565,7 +565,7 @@
       "en": [
         {
           "text": "They work in the afternoon.",
-          "variants": []
+          "variants": ["They work in the evening."]
         }
       ],
       "es": [
@@ -601,7 +601,7 @@
       "en": [
         {
           "text": "Does she work in the afternoon?",
-          "variants": []
+          "variants": ["Does she work in the evening?"]
         }
       ],
       "es": [
