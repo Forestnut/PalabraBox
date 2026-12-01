@@ -2,11 +2,14 @@ import { useEffect, useRef } from 'react'
 import type { TypeView } from '../../course/exercises'
 import { languageName, type StringKey } from '../../course/strings'
 import { SpeakButton } from './SpeakButton'
+import { PromptBubble } from './PromptBubble'
+import type { MascotMood } from '../ui/Mascot'
 
 interface TypeExerciseProps {
   view: TypeView
   value: string
   answered: boolean
+  mood: MascotMood
   uiLang: string
   onChange: (value: string) => void
   onSubmit: () => void
@@ -17,6 +20,7 @@ export function TypeExercise({
   view,
   value,
   answered,
+  mood,
   uiLang,
   onChange,
   onSubmit,
@@ -30,21 +34,25 @@ export function TypeExercise({
   return (
     <div className="flex flex-col gap-6 w-full">
       {view.listen && !view.prompt && (
-        <div className="flex items-end justify-center gap-4 py-2">
-          <SpeakButton speakable={view.listen} label={t('listen')} size="lg" />
-          <SpeakButton speakable={view.listen} label={t('listenSlow')} size="lg" slow />
-        </div>
+        <PromptBubble mood={mood}>
+          <div className="flex items-end justify-center gap-4">
+            <SpeakButton speakable={view.listen} label={t('listen')} size="lg" />
+            <SpeakButton speakable={view.listen} label={t('listenSlow')} size="lg" slow />
+          </div>
+        </PromptBubble>
       )}
       {view.prompt && (
-        <div className="flex items-center gap-3">
-          {view.listen && <SpeakButton speakable={view.listen} label={t('listen')} />}
-          <p
-            lang={view.prompt.lang}
-            className="text-2xl sm:text-3xl font-black text-pb-dark leading-snug"
-          >
-            {view.prompt.text}
-          </p>
-        </div>
+        <PromptBubble mood={mood}>
+          <div className="flex items-center gap-3">
+            {view.listen && <SpeakButton speakable={view.listen} label={t('listen')} />}
+            <p
+              lang={view.prompt.lang}
+              className="text-2xl sm:text-3xl font-black text-pb-dark leading-snug"
+            >
+              {view.prompt.text}
+            </p>
+          </div>
+        </PromptBubble>
       )}
       <textarea
         ref={input}

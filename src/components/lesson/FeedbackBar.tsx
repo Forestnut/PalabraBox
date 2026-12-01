@@ -34,7 +34,7 @@ export function FeedbackBar({ feedback, canCheck, onCheck, onContinue, t }: Feed
         feedback && !feedback.correct && 'bg-red-50 border-red-200',
       )}
     >
-      <div className="max-w-3xl mx-auto px-5 sm:px-8 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] flex flex-col sm:flex-row sm:items-center gap-4">
+      <div className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] flex flex-col sm:flex-row sm:items-center gap-4">
         <AnimatePresence mode="wait">
           {feedback && (
             <motion.div

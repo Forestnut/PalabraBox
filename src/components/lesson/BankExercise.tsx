@@ -25,11 +25,14 @@ import { insertAt, resolveTyped } from '../../course/bankInput'
 import type { BankView } from '../../course/exercises'
 import type { StringKey } from '../../course/strings'
 import { cn } from '../../utils/cn'
+import { PromptBubble } from './PromptBubble'
+import type { MascotMood } from '../ui/Mascot'
 
 interface BankExerciseProps {
   view: BankView
   picked: string[]
   answered: boolean
+  mood: MascotMood
   onChange: (picked: string[]) => void
   t: (key: StringKey) => string
 }
@@ -113,7 +116,7 @@ function AnswerTile({
 }
 
 /** Sentence building: tap, drag (also to reorder) or just type the words, like Duolingo. */
-export function BankExercise({ view, picked, answered, onChange, t }: BankExerciseProps) {
+export function BankExercise({ view, picked, answered, mood, onChange, t }: BankExerciseProps) {
   const byId = new Map(view.tiles.map((tl) => [tl.id, tl]))
   const [activeId, setActiveId] = useState<string | null>(null)
   const [typed, setTyped] = useState('')
@@ -187,12 +190,14 @@ export function BankExercise({ view, picked, answered, onChange, t }: BankExerci
 
   return (
     <div className="flex flex-col gap-6 w-full">
-      <p
-        lang={view.prompt.lang}
-        className="text-2xl sm:text-3xl font-black text-pb-dark leading-snug"
-      >
-        {view.prompt.text}
-      </p>
+      <PromptBubble mood={mood}>
+        <p
+          lang={view.prompt.lang}
+          className="text-2xl sm:text-3xl font-black text-pb-dark leading-snug"
+        >
+          {view.prompt.text}
+        </p>
+      </PromptBubble>
 
       <DndContext
         sensors={sensors}
@@ -234,12 +239,10 @@ export function BankExercise({ view, picked, answered, onChange, t }: BankExerci
         <div ref={poolRef} className="flex flex-wrap justify-center gap-2 min-h-16">
           {view.tiles.map((tl) =>
             picked.includes(tl.id) ? (
-              <span
-                key={tl.id}
-                aria-hidden
-                className="px-4 py-2.5 rounded-xl bg-black/5 text-transparent font-extrabold text-lg sm:text-xl select-none"
-              >
-                {tl.text}
+              <span key={tl.id} aria-hidden className="inline-flex rounded-xl bg-black/5">
+                <span className="invisible">
+                  <TileFace text={tl.text} />
+                </span>
               </span>
             ) : (
               <PoolTile

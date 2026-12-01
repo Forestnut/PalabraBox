@@ -3,16 +3,26 @@ import type { ChoiceView } from '../../course/exercises'
 import type { StringKey } from '../../course/strings'
 import { OptionButton, type OptionState } from './OptionButton'
 import { SpeakButton } from './SpeakButton'
+import { PromptBubble } from './PromptBubble'
+import type { MascotMood } from '../ui/Mascot'
 
 interface ChoiceExerciseProps {
   view: ChoiceView
   selectedId: string | null
   answered: boolean
+  mood: MascotMood
   onSelect: (id: string) => void
   t: (key: StringKey) => string
 }
 
-export function ChoiceExercise({ view, selectedId, answered, onSelect, t }: ChoiceExerciseProps) {
+export function ChoiceExercise({
+  view,
+  selectedId,
+  answered,
+  mood,
+  onSelect,
+  t,
+}: ChoiceExerciseProps) {
   useEffect(() => {
     if (answered) return
     const onKey = (e: KeyboardEvent) => {
@@ -49,34 +59,40 @@ export function ChoiceExercise({ view, selectedId, answered, onSelect, t }: Choi
   return (
     <div className="flex flex-col gap-6 w-full">
       {view.listen && !view.prompt && (
-        <div className="flex items-end justify-center gap-4 py-4">
-          <SpeakButton speakable={view.listen} label={t('listen')} size="lg" />
-          <SpeakButton speakable={view.listen} label={t('listenSlow')} size="lg" slow />
-        </div>
+        <PromptBubble mood={mood}>
+          <div className="flex items-end justify-center gap-4">
+            <SpeakButton speakable={view.listen} label={t('listen')} size="lg" />
+            <SpeakButton speakable={view.listen} label={t('listenSlow')} size="lg" slow />
+          </div>
+        </PromptBubble>
       )}
 
       {view.prompt && (
-        <div className="flex items-center gap-3">
-          {view.listen && <SpeakButton speakable={view.listen} label={t('listen')} />}
-          <p lang={view.prompt.lang} className="text-3xl sm:text-4xl font-black text-pb-dark">
-            {view.prompt.text}
-          </p>
-        </div>
+        <PromptBubble mood={mood}>
+          <div className="flex items-center gap-3">
+            {view.listen && <SpeakButton speakable={view.listen} label={t('listen')} />}
+            <p lang={view.prompt.lang} className="text-3xl sm:text-4xl font-black text-pb-dark">
+              {view.prompt.text}
+            </p>
+          </div>
+        </PromptBubble>
       )}
 
       {view.blank && (
-        <div className="flex flex-col gap-2">
+        <PromptBubble mood={mood}>
           <p className="text-2xl sm:text-3xl font-black text-pb-dark leading-snug">
             {view.blank.before}
             <span className="inline-block min-w-20 mx-1 border-b-4 border-pb-amber text-center text-pb-amber">
               {answered
                 ? view.options.find((o) => o.id === view.answerId)?.text
-                : (view.options.find((o) => o.id === selectedId)?.text ?? ' ')}
+                : (view.options.find((o) => o.id === selectedId)?.text ?? '\u00a0')}
             </span>
             {view.blank.after}
           </p>
-          {view.hint && <p className="text-base text-pb-text-light font-semibold">{view.hint}</p>}
-        </div>
+          {view.hint && (
+            <p className="mt-2 text-base text-pb-text-light font-semibold">{view.hint}</p>
+          )}
+        </PromptBubble>
       )}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

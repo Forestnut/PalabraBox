@@ -30,7 +30,7 @@ import { LessonSummary } from '../components/lesson/LessonSummary'
 import { TypeExercise } from '../components/lesson/TypeExercise'
 import { TypeExerciseHint } from '../components/lesson/TypeExerciseHint'
 import { Button } from '../components/ui/Button'
-import { Mascot } from '../components/ui/Mascot'
+import { Mascot, type MascotMood } from '../components/ui/Mascot'
 import { useAudio } from '../hooks/useAudio'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { useProgressStore } from '../store/progressStore'
@@ -144,7 +144,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   return (
     <div className="h-dvh w-full flex flex-col bg-pb-bg overflow-hidden">
       {!finished && (
-        <header className="shrink-0 w-full max-w-3xl mx-auto px-5 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-2 flex items-center gap-4">
+        <header className="shrink-0 w-full max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-2 flex items-center gap-4">
           <button
             type="button"
             onClick={() => navigate('/learn')}
@@ -175,7 +175,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
       {state.phase === 'intro' && (
         <>
           <main className="flex-1 overflow-y-auto">
-            <div className="max-w-3xl mx-auto px-5 sm:px-8 py-6 sm:py-10">
+            <div className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-6 sm:py-10">
               <ExplanationCard
                 explanation={lesson.explanations[state.introIndex]}
                 sourceLang={lesson.course.source_lang}
@@ -185,7 +185,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
             </div>
           </main>
           <div className="shrink-0 border-t-2 border-black/5 bg-white/70">
-            <div className="max-w-3xl mx-auto px-5 sm:px-8 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] flex items-center gap-3">
+            <div className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] flex items-center gap-3">
               <Button variant="ghost" onClick={() => dispatch({ type: 'skip_intro' })}>
                 {t('skipIntro')}
               </Button>
@@ -307,6 +307,8 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
     return () => window.removeEventListener('keydown', onKey)
   }, [submit])
 
+  const mood: MascotMood = !feedback ? 'idle' : feedback.correct ? 'happy' : 'sad'
+
   const instruction = t(`instruction_${view.instruction}`, {
     lang: view.kind === 'type' ? languageName(uiLang, view.answerLang) : '',
   })
@@ -318,7 +320,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
           initial={{ opacity: 0, x: 24 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.22 }}
-          className="max-w-3xl mx-auto px-5 sm:px-8 py-6 sm:py-10 flex flex-col gap-6"
+          className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-6 sm:py-10 lg:py-14 flex flex-col gap-6 lg:gap-8 min-h-full justify-start lg:justify-center"
         >
           <h1 className="text-lg sm:text-xl font-black text-pb-text-light">{instruction}</h1>
           {view.kind === 'choice' && (
@@ -326,6 +328,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
               view={view}
               selectedId={selectedId}
               answered={!!feedback}
+              mood={mood}
               onSelect={(id) => {
                 setSelectedId(id)
                 playSound('click')
@@ -338,6 +341,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
               view={view}
               picked={picked}
               answered={!!feedback}
+              mood={mood}
               onChange={setPicked}
               t={t}
             />
@@ -348,6 +352,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
                 view={view}
                 value={typed}
                 answered={!!feedback}
+                mood={mood}
                 uiLang={uiLang}
                 onChange={setTyped}
                 onSubmit={submit}
