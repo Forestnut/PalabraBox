@@ -23,7 +23,10 @@ export function ExplanationCard({ explanation, targetLang, t }: ExplanationCardP
       transition={{ duration: 0.25 }}
       className="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-8 w-full"
     >
-      <div className="shrink-0">
+      <div className="shrink-0 md:hidden">
+        <Mascot mood={mascotMood(explanation.boxik_mood)} size="md" />
+      </div>
+      <div className="shrink-0 hidden md:block">
         <Mascot mood={mascotMood(explanation.boxik_mood)} size="lg" />
       </div>
       <div className="relative w-full bg-white rounded-3xl p-5 sm:p-6 shadow-glass ring-1 ring-black/5">
