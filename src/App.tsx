@@ -21,6 +21,7 @@ const SettingsScreen = lazy(() => import('./pages/SettingsScreen'))
 const CoursePath = lazy(() => import('./pages/CoursePath'))
 const LessonScreen = lazy(() => import('./pages/LessonScreen'))
 const LegalPage = lazy(() => import('./pages/LegalPage'))
+const ProfilePage = lazy(() => import('./pages/ProfilePage'))
 
 function RouteLoader() {
   return (
@@ -47,6 +48,7 @@ function AppRoutes() {
             <Route path="/game/:scenarioId" element={<GameScreen />} />
             <Route path="/cards" element={<CardsDeck />} />
             <Route path="/results" element={<ResultsScreen />} />
+            <Route path="/profile" element={<ProfilePage />} />
             <Route path="/privacy" element={<LegalPage kind="privacy" />} />
             <Route path="/terms" element={<LegalPage kind="terms" />} />
             <Route path="/settings" element={<SettingsScreen />} />
