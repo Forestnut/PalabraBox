@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
@@ -65,19 +65,21 @@ export default function CardsDeck() {
   const byId = useMemo(() => new Map(cards.map((c) => [c.id, c])), [cards])
   const ids = useMemo(() => cards.map((c) => c.id), [cards])
 
-  // The session queue is decided once per deck load; grading edits it locally.
-  const [queue, setQueue] = useState<string[] | null>(null)
+  // The queue is rebuilt whenever the deck itself changes (e.g. server progress arrives after
+  // sign-in); grading only edits it locally, so a study session is never reset mid-way.
+  const [session, setSession] = useState<{ key: string; queue: string[]; total: number } | null>(
+    null,
+  )
   const [flipped, setFlipped] = useState(false)
-  const [total, setTotal] = useState(0)
-  const started = useRef(false)
+  const idsKey = ids.join(',')
 
-  useEffect(() => {
-    if (deck.status !== 'ready' || started.current) return
-    started.current = true
-    const q = dueIds(ids, states, new Date())
-    setQueue(q)
-    setTotal(q.length)
-  }, [deck.status, ids, states])
+  if (deck.status === 'ready' && session?.key !== idsKey) {
+    const q = dueIds(ids, useCardsStore.getState().states, new Date())
+    setSession({ key: idsKey, queue: q, total: q.length })
+    setFlipped(false)
+  }
+  const queue = session?.queue ?? null
+  const total = session?.total ?? 0
 
   useEffect(() => cancelSpeech, [])
 
@@ -98,7 +100,9 @@ export default function CardsDeck() {
       const [id, ...rest] = queue
       review(id, result)
       // A missed card comes back at the end of this session; the rest leave the queue.
-      setQueue(result === 'again' ? [...rest, id] : rest)
+      setSession((cur) =>
+        cur ? { ...cur, queue: result === 'again' ? [...rest, id] : rest } : cur,
+      )
       setFlipped(false)
     },
     [queue, review],
