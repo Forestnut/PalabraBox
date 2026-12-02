@@ -33,6 +33,8 @@ export default function ProfilePage() {
   const [name, setName] = useState('')
   const [goal, setGoal] = useState(1)
   const [loaded, setLoaded] = useState(false)
+  const [loadFailed, setLoadFailed] = useState(false)
+  const [reloadKey, setReloadKey] = useState(0)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState<Notice>(null)
   const [confirmDelete, setConfirmDelete] = useState(false)
@@ -46,13 +48,17 @@ export default function ProfilePage() {
       if (p) {
         setName(p.displayName ?? '')
         setGoal(p.dailyGoal)
+        setLoadFailed(false)
+        setLoaded(true)
+      } else {
+        // Never let the defaults overwrite a profile we could not read.
+        setLoadFailed(true)
       }
-      setLoaded(true)
     })
     return () => {
       alive = false
     }
-  }, [auth.status])
+  }, [auth.status, reloadKey])
 
   async function onSave(e: React.FormEvent) {
     e.preventDefault()
@@ -123,6 +129,23 @@ export default function ProfilePage() {
               </p>
               <p className="text-base font-extrabold text-pb-dark break-all">{auth.email}</p>
             </Card>
+
+            {loadFailed && (
+              <Card className="flex flex-col gap-3">
+                <p role="alert" className="text-sm font-bold text-pb-error">
+                  {t('loadError')}
+                </p>
+                <Button
+                  variant="ghost"
+                  onClick={() => {
+                    setLoadFailed(false)
+                    setReloadKey((k) => k + 1)
+                  }}
+                >
+                  {t('retry')}
+                </Button>
+              </Card>
+            )}
 
             <form onSubmit={onSave} className="flex flex-col gap-4">
               <Card className="flex flex-col gap-4">

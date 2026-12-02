@@ -14,7 +14,7 @@ function fakeDb(
   calls: string[] = [],
 ) {
   const chain: Record<string, unknown> = {}
-  for (const m of ['select', 'update', 'eq', 'order', 'maybeSingle', 'single']) {
+  for (const m of ['select', 'update', 'eq', 'order', 'range', 'maybeSingle', 'single']) {
     chain[m] = (...args: unknown[]) => {
       calls.push(`${m}(${args.map((a) => JSON.stringify(a)).join(',')})`)
       return chain
@@ -88,6 +88,31 @@ describe('exportMyData', () => {
       'wallet_ledger',
     ])
     expect(calls.filter((c) => c.startsWith('from(')).length).toBe(5)
+  })
+  it('pages through tables larger than the API row cap', async () => {
+    const ranges: string[] = []
+    const pages = [Array(1000).fill({ a: 1 }), Array(5).fill({ a: 1 })]
+    let i = 0
+    const chain: Record<string, unknown> = {}
+    chain.select = () => chain
+    chain.order = () => chain
+    chain.range = (a: number, b: number) => {
+      ranges.push(`${a}-${b}`)
+      return Promise.resolve({ data: pages[i++] ?? [], error: null })
+    }
+    const db = {
+      from: (t: string) =>
+        t === 'daily_activity'
+          ? chain
+          : {
+              select: () => ({
+                order: () => ({ range: () => Promise.resolve({ data: [], error: null }) }),
+              }),
+            },
+    } as unknown as SupabaseClient
+    const out = await exportMyData(db)
+    expect(out?.tables.daily_activity).toHaveLength(1005)
+    expect(ranges).toEqual(['0-999', '1000-1999'])
   })
   it('returns null when any table fails', async () => {
     expect(await exportMyData(fakeDb({ error: { message: 'x' } }).db)).toBeNull()

@@ -76,6 +76,16 @@ const EXPORT_TABLES = [
   'wallet_ledger',
 ] as const
 
+const EXPORT_PAGE = 1000
+/** A stable key per table so pages never overlap or skip rows. */
+const EXPORT_ORDER: Record<(typeof EXPORT_TABLES)[number], string> = {
+  profiles: 'id',
+  enrollments: 'course_id',
+  lesson_progress: 'lesson_id',
+  daily_activity: 'local_date',
+  wallet_ledger: 'id',
+}
+
 /** Everything the app stores about the signed-in user (RLS limits each table to their own rows). */
 export async function exportMyData(
   db: SupabaseClient,
@@ -83,9 +93,20 @@ export async function exportMyData(
   try {
     const tables: Record<string, unknown[]> = {}
     for (const name of EXPORT_TABLES) {
-      const { data, error } = await db.from(name).select('*')
-      if (error) return null
-      tables[name] = (data as unknown[] | null) ?? []
+      const rows: unknown[] = []
+      // The API caps one response (max_rows = 1000), so read page by page until a short page.
+      for (let from = 0; ; from += EXPORT_PAGE) {
+        const { data, error } = await db
+          .from(name)
+          .select('*')
+          .order(EXPORT_ORDER[name], { ascending: true })
+          .range(from, from + EXPORT_PAGE - 1)
+        if (error) return null
+        const page = (data as unknown[] | null) ?? []
+        rows.push(...page)
+        if (page.length < EXPORT_PAGE) break
+      }
+      tables[name] = rows
     }
     return { exportedAt: new Date().toISOString(), tables }
   } catch {
