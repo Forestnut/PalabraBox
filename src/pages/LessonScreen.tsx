@@ -36,7 +36,10 @@ import { useAudio } from '../hooks/useAudio'
 import { supabase } from '../lib/supabase'
 import { useAuth } from '../auth/AuthProvider'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
-import { reportLesson } from '../course/progressSync'
+import { reportLesson, type LessonAnswer } from '../course/progressSync'
+import { adminCompleteLesson } from '../admin/adminApi'
+import { useIsAdmin } from '../admin/useIsAdmin'
+import { AdminLessonBar } from '../components/admin/AdminLessonBar'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { useProgressStore } from '../store/progressStore'
 import { shuffleArray } from '../utils/shuffle'
@@ -115,6 +118,10 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   const updateStreak = useProgressStore((s) => s.updateStreak)
   const auth = useAuth()
   const [sheetOpen, setSheetOpen] = useState(false)
+  const isAdmin = useIsAdmin()
+  // First attempt per exercise, which the server grades; an owner shortcut flags the run.
+  const firstAnswers = useRef(new Map<string, string>())
+  const adminAssisted = useRef(false)
 
   const views = useMemo(() => {
     const map = new Map<string, ExerciseView>()
@@ -141,7 +148,18 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
     if (!finished || recorded.current) return
     recorded.current = true
     recordLesson(lesson.id, summary.accuracy)
-    if (auth.userId) void reportLesson(supabase as unknown as SupabaseClient, lesson.id, summary)
+    if (auth.userId) {
+      const db = supabase as unknown as SupabaseClient
+      if (adminAssisted.current) {
+        void adminCompleteLesson(db, lesson.id)
+      } else {
+        const answers: LessonAnswer[] = [...firstAnswers.current].map(([exercise_id, answer]) => ({
+          exercise_id,
+          answer,
+        }))
+        void reportLesson(db, lesson.id, answers)
+      }
+    }
     updateStreak()
     playSound('celebration')
     if (nextId) prefetchLesson(nextId, uiLang)
@@ -152,7 +170,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
     nextId,
     playSound,
     recordLesson,
-    summary,
+    summary.accuracy,
     uiLang,
     updateStreak,
   ])
@@ -230,11 +248,31 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
           view={view}
           uiLang={uiLang}
           t={t}
-          onAnswer={(correct) => dispatch({ type: 'answer', correct })}
+          onAnswer={(correct, answer) => {
+            if (!firstAnswers.current.has(view.id)) firstAnswers.current.set(view.id, answer)
+            dispatch({ type: 'answer', correct })
+          }}
           onContinue={() => dispatch({ type: 'continue' })}
         />
       )}
 
+      {isAdmin && !finished && (
+        <AdminLessonBar
+          key={state.position}
+          t={t}
+          solution={state.phase === 'exercise' && view ? view.solution : null}
+          canPass={state.phase === 'exercise'}
+          onPass={() => {
+            adminAssisted.current = true
+            if (!state.feedback) dispatch({ type: 'answer', correct: true })
+            dispatch({ type: 'continue' })
+          }}
+          onFinish={() => {
+            adminAssisted.current = true
+            dispatch({ type: 'finish' })
+          }}
+        />
+      )}
       <SaveProgressSheet open={sheetOpen} onClose={() => setSheetOpen(false)} uiLang={uiLang} />
       {finished && (
         <main className="flex-1 overflow-y-auto flex flex-col">
@@ -259,7 +297,7 @@ interface ExerciseStageProps {
   view: ExerciseView
   uiLang: string
   t: Strings
-  onAnswer: (correct: boolean) => void
+  onAnswer: (correct: boolean, answer: string) => void
   onContinue: () => void
 }
 
@@ -292,15 +330,19 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
   const check = useCallback(() => {
     if (!canCheck) return
     let correct: boolean
+    let answer: string
     let note: string | null = null
     if (view.kind === 'choice') {
       correct = selectedId === view.answerId
+      answer = selectedId ?? ''
     } else if (view.kind === 'bank') {
       const text = picked.map((id) => view.tiles.find((tl) => tl.id === id)?.text ?? '').join(' ')
       // Tiles are whole words: only an exact sentence counts.
       correct = gradeText(text, view.accepted).verdict === 'correct'
+      answer = text
     } else {
       const grade = gradeText(typed, view.accepted)
+      answer = typed
       correct = isPass(grade.verdict)
       if (grade.verdict === 'accent') note = t('accentNote', { answer: grade.matched })
       if (grade.verdict === 'typo') note = t('typoNote', { answer: grade.matched })
@@ -308,7 +350,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
     setFeedback({ correct, note, solution: view.solution, solutionAudio: view.solutionAudio })
     playSound(correct ? 'correct' : 'wrong')
     say(view.solutionAudio)
-    onAnswer(correct)
+    onAnswer(correct, answer)
   }, [canCheck, view, selectedId, picked, typed, t, playSound, say, onAnswer])
 
   const submit = useCallback(

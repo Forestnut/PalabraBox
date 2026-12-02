@@ -102,3 +102,17 @@ describe('isLessonComplete', () => {
     expect(isLessonComplete(createLessonState(['a'], 0))).toBe(false)
   })
 })
+
+describe('finish (owner test tool)', () => {
+  it('ends the lesson and keeps the first attempts that already happened', () => {
+    const s = run(createLessonState(['a', 'b', 'c'], 0), wrong, next, { type: 'finish' })
+    expect(s.phase).toBe('summary')
+    expect(isLessonComplete(s)).toBe(true)
+    expect(s.firstTry).toEqual({ a: false, b: true, c: true })
+  })
+
+  it('does nothing once the lesson is over', () => {
+    const done = run(createLessonState(['a'], 0), right, next)
+    expect(lessonReducer(done, { type: 'finish' })).toBe(done)
+  })
+})
