@@ -1,0 +1,357 @@
+[
+  {
+    "slug": "can",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-can"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "can",
+          "ipa": "/kæn/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "poder / saber"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cant",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-cant"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "can't",
+          "ipa": "/kɑːnt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no poder / no saber"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "swim",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "swim"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "nadar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sing",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sing"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cantar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cook",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cook"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cocinar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dance",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "dance"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bailar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "drive",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "drive"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "conducir"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "play",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["play-activity"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "play"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "jugar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "football",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["hobby", "game-ball"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "football"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "fútbol",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "music",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["hobby"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "music"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "música",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "film",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["hobby"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "film",
+          "plural": "films"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "película",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sport",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["hobby"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sport",
+          "plural": "sports"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "deporte",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "help",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "help"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ayudar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "me",
+    "pos": "pronoun",
+    "cefr": "A2",
+    "tags": ["obj-1sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "me"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "me / mí"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "could-i-have",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["request"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "could I have…?"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "¿podría tomar…?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-i-have",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["request"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "can I have…?",
+          "register": "informal"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "¿me pones…?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "would-you-like",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["request"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "would you like…?"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "¿te gustaría…?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "could-you-help-me",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["request"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "could you help me?"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "¿podrías ayudarme?"
+        }
+      ]
+    }
+  }
+]

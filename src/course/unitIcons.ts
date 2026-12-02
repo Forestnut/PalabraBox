@@ -3,6 +3,7 @@ import {
   faBagShopping,
   faBox,
   faClock,
+  faDumbbell,
   faHand,
   faMap,
   faStar,
@@ -21,6 +22,7 @@ const icons: Record<string, IconDefinition> = {
   utensils: faUtensils,
   map: faMap,
   'shopping-bag': faBagShopping,
+  dumbbell: faDumbbell,
 }
 
 export function unitIcon(key: string | null | undefined): IconDefinition {
