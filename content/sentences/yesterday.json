@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "i-was-tired-yesterday",
+    "cefr": "A2",
+    "lexemes": ["i", "was", "tired", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "I was tired yesterday.",
+          "variants": ["Yesterday I was tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ayer estaba cansado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-was-at-home-yesterday",
+    "cefr": "A2",
+    "lexemes": ["she", "was", "home", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "She was at home yesterday.",
+          "variants": ["Yesterday she was at home."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ayer estuvo en casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-were-happy-yesterday",
+    "cefr": "A2",
+    "lexemes": ["they", "were", "happy", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "They were happy yesterday.",
+          "variants": ["Yesterday they were happy."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ayer estaban contentos."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-were-in-the-park-yesterday",
+    "cefr": "A2",
+    "lexemes": ["we", "were", "in", "park", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "We were in the park yesterday.",
+          "variants": ["Yesterday we were in the park."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ayer estuvimos en el parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-worked-yesterday",
+    "cefr": "A2",
+    "lexemes": ["i", "worked", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "I worked yesterday.",
+          "variants": ["Yesterday I worked."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ayer trabajé."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-cooked-dinner",
+    "cefr": "A2",
+    "lexemes": ["she", "cooked", "dinner"],
+    "texts": {
+      "en": [
+        {
+          "text": "She cooked dinner.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella cocinó la cena."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-played-football-yesterday",
+    "cefr": "A2",
+    "lexemes": ["we", "played", "football", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "We played football yesterday.",
+          "variants": ["Yesterday we played football."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ayer jugamos al fútbol."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-studied-in-the-morning",
+    "cefr": "A2",
+    "lexemes": ["they", "studied", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "They studied in the morning.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estudiaron por la mañana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-danced-yesterday",
+    "cefr": "A2",
+    "lexemes": ["he", "danced", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "He danced yesterday.",
+          "variants": ["Yesterday he danced."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él bailó ayer."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-wanted-coffee",
+    "cefr": "A2",
+    "lexemes": ["i", "wanted", "coffee"],
+    "texts": {
+      "en": [
+        {
+          "text": "I wanted coffee.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Quería café."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-wanted-a-coffee",
+    "cefr": "A2",
+    "lexemes": ["she", "wanted", "a", "coffee"],
+    "texts": {
+      "en": [
+        {
+          "text": "She wanted a coffee.",
+          "variants": ["She wanted coffee."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella quería un café."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-studied-two-days-ago",
+    "cefr": "A2",
+    "lexemes": ["i", "studied", "two", "day", "ago"],
+    "texts": {
+      "en": [
+        {
+          "text": "I studied two days ago.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estudié hace dos días."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-was-tired-last-night",
+    "cefr": "A2",
+    "lexemes": ["she", "was", "tired", "last-night"],
+    "texts": {
+      "en": [
+        {
+          "text": "She was tired last night.",
+          "variants": ["Last night she was tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Anoche estaba cansada."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-worked-last-week",
+    "cefr": "A2",
+    "lexemes": ["we", "worked", "last-week"],
+    "texts": {
+      "en": [
+        {
+          "text": "We worked last week.",
+          "variants": ["Last week we worked."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Trabajamos la semana pasada."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-were-in-the-hotel-last-week",
+    "cefr": "A2",
+    "lexemes": ["they", "were", "in", "hotel", "last-week"],
+    "texts": {
+      "en": [
+        {
+          "text": "They were in the hotel last week.",
+          "variants": ["Last week they were in the hotel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estuvieron en el hotel la semana pasada."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-work-two-days-a-week",
+    "cefr": "A2",
+    "lexemes": ["i", "work", "two", "day", "week"],
+    "texts": {
+      "en": [
+        {
+          "text": "I work two days a week.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Trabajo dos días a la semana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-was-not-in-the-park",
+    "cefr": "A2",
+    "lexemes": ["he", "was", "in", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "He was not in the park.",
+          "variants": ["He wasn't in the park."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él no estaba en el parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "were-you-at-home-yesterday",
+    "cefr": "A2",
+    "lexemes": ["were", "you", "home", "yesterday"],
+    "texts": {
+      "en": [
+        {
+          "text": "Were you at home yesterday?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Estuviste en casa ayer?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "was-she-tired-last-night",
+    "cefr": "A2",
+    "lexemes": ["was", "she", "tired", "last-night"],
+    "texts": {
+      "en": [
+        {
+          "text": "Was she tired last night?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Estaba cansada anoche?"
+        }
+      ]
+    }
+  }
+]

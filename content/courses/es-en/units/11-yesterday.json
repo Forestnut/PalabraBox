@@ -1,0 +1,667 @@
+{
+  "slug": "yesterday",
+  "cefr": "A2",
+  "icon": "clock-rotate-left",
+  "title": {
+    "es": "Ayer",
+    "en": "Yesterday"
+  },
+  "description": {
+    "es": "Cuenta lo que pasó ayer con was, were y los verbos en -ed.",
+    "en": "Tell what happened yesterday with was, were and verbs ending in -ed."
+  },
+  "lessons": [
+    {
+      "slug": "was-were",
+      "kind": "learn",
+      "title": {
+        "es": "Ayer: was y were",
+        "en": "Yesterday: was and were"
+      },
+      "introduces": ["yesterday", "was", "were", "home"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "El pasado de to be"
+          },
+          "body_md": {
+            "es": "*Am* e *is* pasan a **was**; *are* pasa a **were**. *I was tired*, *she was at home*, *they were happy*. Solo hay dos formas, ¡mucho más fácil que *estaba, estuve, era, fui…*!"
+          },
+          "examples": [
+            {
+              "source": "Ayer estaba cansado.",
+              "target": "I was tired yesterday."
+            },
+            {
+              "source": "Ayer estaban contentos.",
+              "target": "They were happy yesterday."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Ayer = yesterday"
+          },
+          "body_md": {
+            "es": "*Yesterday* se puede poner al final o al principio: *I was tired yesterday* = *Yesterday I was tired*. Para decir \"en casa\" usa *at home* (sin artículo)."
+          },
+          "examples": [
+            {
+              "source": "Ayer estuvo en casa.",
+              "target": "She was at home yesterday."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "yesterday",
+          "distractors": ["now", "today", "always"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "was",
+          "distractors": ["am", "is", "were"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "were",
+          "distractors": ["was", "are", "is"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "home",
+          "distractors": ["school", "shop", "bank"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "was",
+          "distractors": ["were", "am", "is"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-was-tired-yesterday",
+          "subject": "was",
+          "distractors": ["am", "are", "is"],
+          "blank_slot": "be-past-sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-were-happy-yesterday",
+          "subject": "were",
+          "distractors": ["am", "is", "has"],
+          "blank_slot": "be-past-pl",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-was-tired-yesterday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["am", "were"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-were-in-the-park-yesterday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["was", "are"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-was-tired-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-were-happy-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-was-at-home-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-were-in-the-park-yesterday"
+        }
+      ]
+    },
+    {
+      "slug": "regular-ed",
+      "kind": "learn",
+      "title": {
+        "es": "Verbos regulares: -ed",
+        "en": "Regular verbs: -ed"
+      },
+      "introduces": ["worked", "played", "cooked", "studied", "danced"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Verbo + -ed para todos"
+          },
+          "body_md": {
+            "es": "El pasado de los verbos regulares es el verbo + **-ed**, igual para todas las personas: *I worked, she worked, they worked*. Si acaba en **-e**, solo añades *-d* (*dance → danced*). Si acaba en consonante + **y**, cambia a *-ied* (*study → studied*)."
+          },
+          "examples": [
+            {
+              "source": "Ayer trabajé.",
+              "target": "I worked yesterday."
+            },
+            {
+              "source": "Ella cocinó la cena.",
+              "target": "She cooked dinner."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "worked",
+          "distractors": ["played", "cooked", "studied"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "played",
+          "distractors": ["worked", "cooked", "danced"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cooked",
+          "distractors": ["worked", "played", "studied"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "studied",
+          "distractors": ["worked", "played", "danced"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "danced",
+          "distractors": ["cooked", "played", "worked"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-worked-yesterday",
+          "subject": "worked",
+          "distractors": ["work", "working", "works"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-cooked-dinner",
+          "subject": "cooked",
+          "distractors": ["cook", "cooking", "dance"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-worked-yesterday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["work", "did"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-played-football-yesterday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["play", "did"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-worked-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-cooked-dinner",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-played-football-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "they-studied-in-the-morning"
+        }
+      ]
+    },
+    {
+      "slug": "ed-sounds",
+      "kind": "learn",
+      "title": {
+        "es": "Cómo suena -ed",
+        "en": "How -ed sounds"
+      },
+      "introduces": ["wanted"],
+      "explanations": [
+        {
+          "kind": "pronunciation",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Tres sonidos para -ed"
+          },
+          "body_md": {
+            "es": "La **-e** de *-ed* casi nunca se pronuncia. Suena **/t/** (*worked* /wɜːkt/, *danced*), **/d/** (*played* /pleɪd/, *studied*) o, solo tras *t* o *d*, **/ɪd/** (*wanted* /ˈwɒntɪd/). No digas *work-ed*."
+          },
+          "examples": [
+            {
+              "source": "Ayer trabajé.",
+              "target": "I worked /wɜːkt/ yesterday."
+            },
+            {
+              "source": "Quería café.",
+              "target": "I wanted /ˈwɒntɪd/ coffee."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "listen_choice",
+          "subject": "worked",
+          "distractors": ["played", "wanted", "danced"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "played",
+          "distractors": ["worked", "wanted", "cooked"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "wanted",
+          "distractors": ["worked", "played", "studied"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "wanted",
+          "distractors": ["worked", "played", "danced"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "danced",
+          "distractors": ["wanted", "cooked", "studied"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-wanted-coffee",
+          "subject": "wanted",
+          "distractors": ["want", "like", "buy"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-wanted-coffee",
+          "payload": {
+            "extra_tokens": {
+              "en": ["want", "did"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-wanted-a-coffee",
+          "payload": {
+            "extra_tokens": {
+              "en": ["want", "did"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-wanted-coffee",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-wanted-a-coffee",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-wanted-coffee"
+        }
+      ]
+    },
+    {
+      "slug": "past-time",
+      "kind": "learn",
+      "title": {
+        "es": "Hace dos días, la semana pasada",
+        "en": "Time in the past"
+      },
+      "introduces": ["day", "week", "ago", "last-night", "last-week"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Ago va detrás"
+          },
+          "body_md": {
+            "es": "*Hace dos días* se dice **two days ago**: *ago* va **después** de la cantidad. Y *anoche* es *last night*, *la semana pasada* es *last week* (sin *the* ni *in*)."
+          },
+          "examples": [
+            {
+              "source": "Estudié hace dos días.",
+              "target": "I studied two days ago."
+            },
+            {
+              "source": "Trabajamos la semana pasada.",
+              "target": "We worked last week."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Cuidado: el orden"
+          },
+          "body_md": {
+            "es": "En inglés: **cantidad + sustantivo + ago**. ✗ *ago two days*. Puedes poner la expresión de tiempo al principio o al final de la frase."
+          },
+          "examples": [
+            {
+              "source": "Anoche estaba cansada.",
+              "target": "She was tired last night."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "day",
+          "distractors": ["week", "year", "morning"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "week",
+          "distractors": ["day", "year", "night"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ago",
+          "distractors": ["now", "today", "yesterday"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "last-night",
+          "distractors": ["good-night", "good-morning", "see-you-later"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "last-week",
+          "distractors": ["last-night", "good-night", "excuse-me"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-studied-two-days-ago",
+          "subject": "ago",
+          "distractors": ["now", "today", "yesterday"],
+          "blank_slot": "time-ago",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-worked-last-week",
+          "payload": {
+            "extra_tokens": {
+              "en": ["were", "did"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-studied-two-days-ago",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-was-tired-last-night",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-worked-last-week",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-were-in-the-hotel-last-week",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "she-was-tired-last-night"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-studied-two-days-ago"
+        }
+      ]
+    },
+    {
+      "slug": "past-practice",
+      "kind": "practice",
+      "title": {
+        "es": "Practica el pasado",
+        "en": "Past practice"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "Preguntas y negaciones con was/were"
+          },
+          "body_md": {
+            "es": "Con *was/were* no hace falta ningún auxiliar: **inviertes** para preguntar (*Were you at home?*) y añades **not** para negar (*He was not in the park*, o *wasn't*)."
+          },
+          "examples": [
+            {
+              "source": "¿Estuviste en casa ayer?",
+              "target": "Were you at home yesterday?"
+            },
+            {
+              "source": "Él no estaba en el parque.",
+              "target": "He was not in the park."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "sentence": "were-you-at-home-yesterday",
+          "subject": "were",
+          "distractors": ["am", "is", "was"],
+          "blank_slot": "be-past-pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "was-she-tired-last-night",
+          "subject": "was",
+          "distractors": ["am", "is", "were"],
+          "blank_slot": "be-past-sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "were-you-at-home-yesterday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["did", "was"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "was-she-tired-last-night",
+          "payload": {
+            "extra_tokens": {
+              "en": ["did", "were"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "he-was-not-in-the-park",
+          "payload": {
+            "extra_tokens": {
+              "en": ["did", "were"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "were-you-at-home-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "was-she-tired-last-night",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-was-not-in-the-park",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-danced-yesterday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "were-you-at-home-yesterday"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-was-not-in-the-park"
+        }
+      ]
+    }
+  ]
+}
