@@ -1,0 +1,310 @@
+[
+  {
+    "slug": "tomorrow",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["time-future"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "tomorrow"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mañana",
+          "note": "el día siguiente a hoy"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "next-week",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["time-future"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "next week"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "la semana que viene"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "train",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["transport"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "train",
+          "plural": "trains"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tren",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bus",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["transport"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bus",
+          "plural": "buses"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "autobús",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "plane",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["transport"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "plane",
+          "plural": "planes"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "avión",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "taxi",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["transport"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "taxi",
+          "plural": "taxis"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "taxi",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ticket",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["travel"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "ticket",
+          "plural": "tickets"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "billete",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "airport",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "airport",
+          "plural": "airports"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "aeropuerto",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "to",
+    "pos": "preposition",
+    "cefr": "A2",
+    "tags": ["direction"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "to"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "a"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "from",
+    "pos": "preposition",
+    "cefr": "A2",
+    "tags": ["origin"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "from"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "de / desde"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "by",
+    "pos": "preposition",
+    "cefr": "A2",
+    "tags": ["transport-by"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "by",
+          "note": "by bus, by train, by car (sin artículo)."
+        }
+      ],
+      "es": [
+        {
+          "lemma": "en (medio de transporte)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "going-to",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["future-going"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "going to",
+          "ipa": "/ˈɡəʊɪŋ tə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "voy a / vas a / va a"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "travel",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-base"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "travel"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "viajar"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "will",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-will"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "will",
+          "ipa": "/wɪl/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "futuro (-aré, -ará)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "wont",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-wont"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "won't",
+          "ipa": "/wəʊnt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no (futuro)"
+        }
+      ]
+    }
+  }
+]

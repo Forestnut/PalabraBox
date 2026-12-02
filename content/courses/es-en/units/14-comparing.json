@@ -1,0 +1,854 @@
+{
+  "slug": "comparing",
+  "cefr": "A2",
+  "icon": "scale-balanced",
+  "title": {
+    "es": "Comparar",
+    "en": "Comparing"
+  },
+  "description": {
+    "es": "Compara cosas con -er, more, the -est y as … as, y habla de tu salud.",
+    "en": "Compare things with -er, more, the -est and as … as, and talk about your health."
+  },
+  "lessons": [
+    {
+      "slug": "comparatives-er",
+      "kind": "learn",
+      "title": {
+        "es": "Más que: -er than",
+        "en": "More than: -er than"
+      },
+      "introduces": ["than", "bigger", "smaller", "cheaper", "older", "colder"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Adjetivo corto + -er + than"
+          },
+          "body_md": {
+            "es": "Con adjetivos **cortos** (una sílaba) se añade **-er** y se usa **than** (\"que\"): *cheap → cheaper than*, *old → older than*. Si acaba en consonante tras vocal corta, se duplica: *big → **bigg**er*. ✗ *more bigger*."
+          },
+          "examples": [
+            {
+              "source": "Mi coche es más grande que tu coche.",
+              "target": "My car is bigger than your car."
+            },
+            {
+              "source": "Mi hermano es mayor que yo.",
+              "target": "My brother is older than me."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "bigger",
+          "distractors": ["smaller", "cheaper", "older"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "smaller",
+          "distractors": ["bigger", "colder", "older"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cheaper",
+          "distractors": ["bigger", "older", "colder"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "older",
+          "distractors": ["bigger", "cheaper", "smaller"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "colder",
+          "distractors": ["older", "cheaper", "bigger"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "my-car-is-bigger-than-your-car",
+          "subject": "bigger",
+          "distractors": ["big", "small", "old"],
+          "blank_slot": "adj-comp",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "this-bag-is-cheaper-than-that-bag",
+          "subject": "cheaper",
+          "distractors": ["cheap", "new", "big"],
+          "blank_slot": "adj-comp",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-water-is-colder-than-the-tea",
+          "subject": "colder",
+          "distractors": ["cold", "hot", "new"],
+          "blank_slot": "adj-comp",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "my-car-is-bigger-than-your-car",
+          "payload": {
+            "extra_tokens": {
+              "en": ["more", "big"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "this-bag-is-cheaper-than-that-bag",
+          "payload": {
+            "extra_tokens": {
+              "en": ["more", "cheap"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-car-is-bigger-than-your-car",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-brother-is-older-than-me",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-hotel-is-smaller-than-the-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "this-bag-is-cheaper-than-that-bag"
+        }
+      ]
+    },
+    {
+      "slug": "more-adjective",
+      "kind": "learn",
+      "title": {
+        "es": "Adjetivos largos: more",
+        "en": "Long adjectives: more"
+      },
+      "introduces": ["more", "beautiful", "difficult"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "More + adjetivo largo"
+          },
+          "body_md": {
+            "es": "Con adjetivos **largos** (dos o más sílabas) no se añade *-er*: se pone **more** delante: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*."
+          },
+          "examples": [
+            {
+              "source": "El teléfono es más caro que el libro.",
+              "target": "The phone is more expensive than the book."
+            },
+            {
+              "source": "El libro es más difícil que la película.",
+              "target": "The book is more difficult than the film."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "more",
+          "distractors": ["never", "often", "always"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "beautiful",
+          "distractors": ["difficult", "expensive", "happy"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "difficult",
+          "distractors": ["beautiful", "expensive", "happy"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "beautiful",
+          "distractors": ["difficult", "expensive", "hungry"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-phone-is-more-expensive-than-the-book",
+          "subject": "more",
+          "distractors": ["never", "often", "always"],
+          "blank_slot": "compare",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "this-dress-is-more-beautiful-than-that-dress",
+          "subject": "beautiful",
+          "distractors": ["big", "small", "new"],
+          "blank_slot": "adj-long",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-book-is-more-difficult-than-the-film",
+          "subject": "difficult",
+          "distractors": ["cheap", "old", "cold"],
+          "blank_slot": "adj-long",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-phone-is-more-expensive-than-the-book",
+          "payload": {
+            "extra_tokens": {
+              "en": ["expensiver", "most"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "this-dress-is-more-beautiful-than-that-dress",
+          "payload": {
+            "extra_tokens": {
+              "en": ["beautifuller", "most"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-phone-is-more-expensive-than-the-book",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "this-dress-is-more-beautiful-than-that-dress",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-book-is-more-difficult-than-the-film",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "the-phone-is-more-expensive-than-the-book"
+        }
+      ]
+    },
+    {
+      "slug": "good-better",
+      "kind": "learn",
+      "title": {
+        "es": "Los irregulares: better y worse",
+        "en": "The irregular ones: better and worse"
+      },
+      "introduces": ["good", "better", "bad", "worse"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Good → better, bad → worse"
+          },
+          "body_md": {
+            "es": "Dos comparativos son **irregulares** y hay que aprenderlos: *good → **better***, *bad → **worse***. Se usan con *than* como los demás: *The rice is better than the fish*. ✗ *gooder*, *more good*."
+          },
+          "examples": [
+            {
+              "source": "El arroz está mejor que el pescado.",
+              "target": "The rice is better than the fish."
+            },
+            {
+              "source": "El té está peor que el café.",
+              "target": "The tea is worse than the coffee."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "good",
+          "distractors": ["bad", "big", "new"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "better",
+          "distractors": ["worse", "bigger", "older"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "bad",
+          "distractors": ["good", "big", "old"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "worse",
+          "distractors": ["better", "smaller", "colder"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "better",
+          "distractors": ["worse", "bigger", "colder"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-rice-is-better-than-the-fish",
+          "subject": "better",
+          "distractors": ["good", "bad", "big"],
+          "blank_slot": "adj-better",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-tea-is-worse-than-the-coffee",
+          "subject": "worse",
+          "distractors": ["good", "bad", "big"],
+          "blank_slot": "adj-worse",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-rice-is-better-than-the-fish",
+          "payload": {
+            "extra_tokens": {
+              "en": ["gooder", "more"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-tea-is-worse-than-the-coffee",
+          "payload": {
+            "extra_tokens": {
+              "en": ["badder", "more"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-fish-is-good",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-coffee-is-bad",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-rice-is-better-than-the-fish",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-tea-is-worse-than-the-coffee",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "the-coffee-is-bad"
+        }
+      ]
+    },
+    {
+      "slug": "superlatives",
+      "kind": "learn",
+      "title": {
+        "es": "El más…: the -est",
+        "en": "The most: the -est"
+      },
+      "introduces": ["biggest", "cheapest", "oldest", "best", "most"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "The + -est / the most"
+          },
+          "body_md": {
+            "es": "Para \"el más…\" usa **the + adjetivo corto + -est** (*the cheapest*, *the oldest*) o **the most + adjetivo largo** (*the most expensive*). Irregular: *good → the **best***. Siempre con **the**."
+          },
+          "examples": [
+            {
+              "source": "Este bolso es el más barato.",
+              "target": "This bag is the cheapest."
+            },
+            {
+              "source": "Este es el hotel más caro.",
+              "target": "This is the most expensive hotel."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "biggest",
+          "distractors": ["cheapest", "oldest", "best"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cheapest",
+          "distractors": ["biggest", "oldest", "best"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "oldest",
+          "distractors": ["biggest", "cheapest", "best"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "best",
+          "distractors": ["biggest", "cheapest", "oldest"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "most",
+          "distractors": ["never", "often", "always"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "biggest",
+          "distractors": ["cheapest", "oldest", "best"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "this-is-the-biggest-hotel",
+          "subject": "biggest",
+          "distractors": ["big", "small", "cheap"],
+          "blank_slot": "adj-sup",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "my-father-is-the-oldest",
+          "subject": "oldest",
+          "distractors": ["old", "new", "big"],
+          "blank_slot": "adj-sup",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "this-is-the-best-restaurant",
+          "subject": "best",
+          "distractors": ["good", "bad", "big"],
+          "blank_slot": "adj-best",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "this-is-the-most-expensive-hotel",
+          "subject": "most",
+          "distractors": ["never", "often", "always"],
+          "blank_slot": "superlative",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "this-bag-is-the-cheapest",
+          "payload": {
+            "extra_tokens": {
+              "en": ["cheaper", "more"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "this-is-the-biggest-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "this-bag-is-the-cheapest",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-father-is-the-oldest",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "this-is-the-best-restaurant"
+        }
+      ]
+    },
+    {
+      "slug": "as-as",
+      "kind": "learn",
+      "title": {
+        "es": "Tan… como: as … as",
+        "en": "As … as"
+      },
+      "introduces": ["as"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "As + adjetivo + as"
+          },
+          "body_md": {
+            "es": "Para decir que dos cosas son **iguales**, usa **as + adjetivo + as**: *My phone is as big as your phone* = \"tan grande como\". Para negar: **not as … as** = \"no tan… como\": *The tea is not as hot as the coffee*. El adjetivo no cambia (✗ *as bigger as*)."
+          },
+          "examples": [
+            {
+              "source": "Mi móvil es tan grande como tu móvil.",
+              "target": "My phone is as big as your phone."
+            },
+            {
+              "source": "Estoy tan cansado como tú.",
+              "target": "I am as tired as you."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "as",
+          "distractors": ["never", "often", "always"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "as",
+          "distractors": ["never", "often", "always"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-as-tired-as-you",
+          "subject": "am",
+          "distractors": ["is", "are", "has"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "my-phone-is-as-big-as-your-phone",
+          "payload": {
+            "extra_tokens": {
+              "en": ["bigger", "than"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "this-bag-is-as-cheap-as-that-bag",
+          "payload": {
+            "extra_tokens": {
+              "en": ["cheaper", "than"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-tea-is-not-as-hot-as-the-coffee",
+          "payload": {
+            "extra_tokens": {
+              "en": ["hotter", "than"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-phone-is-as-big-as-your-phone",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "this-bag-is-as-cheap-as-that-bag",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-as-tired-as-you",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-tea-is-not-as-hot-as-the-coffee",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-is-not-as-old-as-my-mother",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "my-phone-is-as-big-as-your-phone"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-am-as-tired-as-you"
+        }
+      ]
+    },
+    {
+      "slug": "body-health",
+      "kind": "learn",
+      "title": {
+        "es": "El cuerpo y la salud",
+        "en": "Body and health"
+      },
+      "introduces": ["head", "hand", "leg", "doctor", "ill", "headache"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Estoy enfermo y me duele…"
+          },
+          "body_md": {
+            "es": "Para estar enfermo usa **be ill**: *I am ill today*. El dolor de cabeza es **a headache** y se dice con *have*: *I have a headache* (no *I have pain of head*). Con las partes del cuerpo usa **my / your / her…**: *my hand*, *her hand*."
+          },
+          "examples": [
+            {
+              "source": "Hoy estoy enfermo.",
+              "target": "I am ill today."
+            },
+            {
+              "source": "Me duele la cabeza.",
+              "target": "I have a headache."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "head",
+          "distractors": ["hand", "leg", "doctor"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hand",
+          "distractors": ["head", "leg", "doctor"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "leg",
+          "distractors": ["head", "hand", "headache"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "doctor",
+          "distractors": ["teacher", "waiter", "headache"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ill",
+          "distractors": ["tired", "hungry", "thirsty"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "headache",
+          "distractors": ["head", "hand", "leg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "headache",
+          "distractors": ["head", "hand", "leg"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-a-headache",
+          "payload": {
+            "extra_tokens": {
+              "en": ["has", "pain"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "her-hand-is-smaller-than-my-hand",
+          "payload": {
+            "extra_tokens": {
+              "en": ["more", "smallest"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-have-a-headache",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-hand-is-cold",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-ill-today",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-doctor-is-at-the-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-better-today",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-am-ill-today"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "now",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["time-now"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "now"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ahora"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "today",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["time-today"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "today"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hoy"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "working",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "working"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "trabajando"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eating",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eating"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "comiendo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "reading",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "reading"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "leyendo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cooking",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cooking"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cocinando"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sleeping",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sleeping"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "durmiendo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "swimming",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "swimming"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "nadando"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dancing",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "dancing"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bailando"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "driving",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "driving"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "conduciendo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "raining",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-ing"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "raining"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "lloviendo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hot",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["weather"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hot"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hace calor"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cold",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["weather"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cold"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hace frío"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sunny",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["weather"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sunny"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "soleado"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "rainy",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["weather"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "rainy"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "lluvioso"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "always",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["frequency"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "always"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "siempre"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "usually",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["frequency"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "usually"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "normalmente"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "often",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["frequency"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "often"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "a menudo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sometimes",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["frequency"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "sometimes"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "a veces"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "never",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["frequency"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "never"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "nunca"
+        }
+      ]
+    }
+  }
+]

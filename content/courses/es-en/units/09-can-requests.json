@@ -1,0 +1,698 @@
+{
+  "slug": "can-requests",
+  "cefr": "A2",
+  "icon": "dumbbell",
+  "title": {
+    "es": "Puedo y pido",
+    "en": "Can and requests"
+  },
+  "description": {
+    "es": "Di lo que sabes hacer y pide cosas con educación.",
+    "en": "Say what you can do and ask politely."
+  },
+  "lessons": [
+    {
+      "slug": "can-abilities",
+      "kind": "learn",
+      "title": {
+        "es": "Lo que sé hacer: can",
+        "en": "What I can do"
+      },
+      "introduces": ["can", "swim", "sing", "cook", "dance", "drive"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Can = saber o poder"
+          },
+          "body_md": {
+            "es": "*Can* dice lo que sabes hacer: *I can swim* = *Sé nadar*. También sirve para *poder*. Después de *can* el verbo va **sin _to_ y sin -s**: *she can sing* (no *she cans* ni *she can to sing*)."
+          },
+          "examples": [
+            {
+              "source": "Sé nadar.",
+              "target": "I can swim."
+            },
+            {
+              "source": "Ella sabe cantar.",
+              "target": "She can sing."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Un solo can para todos"
+          },
+          "body_md": {
+            "es": "*I can, you can, he can, we can, they can*: **nunca cambia**. ¡Más fácil que *sé, sabes, sabe, sabemos…*!"
+          },
+          "examples": [
+            {
+              "source": "Sabemos cocinar.",
+              "target": "We can cook."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "can",
+          "distractors": ["am", "have", "like"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "swim",
+          "distractors": ["sing", "cook", "dance"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sing",
+          "distractors": ["swim", "cook", "drive"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cook",
+          "distractors": ["swim", "sing", "dance"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "dance",
+          "distractors": ["drive", "swim", "sing"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "drive",
+          "distractors": ["cook", "dance", "sing"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-can-swim",
+          "subject": "can",
+          "distractors": ["am", "have", "are"],
+          "blank_slot": "modal-can",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-can-sing",
+          "subject": "can",
+          "distractors": ["is", "has", "goes"],
+          "blank_slot": "modal-can",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-can-swim",
+          "payload": {
+            "extra_tokens": {
+              "en": ["am", "to"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-can-cook",
+          "payload": {
+            "extra_tokens": {
+              "en": ["are", "to"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-can-sing",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "my-father-can-drive",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-can-dance"
+        }
+      ]
+    },
+    {
+      "slug": "cant",
+      "kind": "learn",
+      "title": {
+        "es": "Lo que no sé hacer: can't",
+        "en": "What I can't do"
+      },
+      "introduces": ["cant"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Para negar, solo can't"
+          },
+          "body_md": {
+            "es": "Para decir que **no** puedes o no sabes, usa *can't* (también *cannot*). **No uses _do_**: *I can't swim* (no *I don't can swim*). Y el verbo sigue sin *to* ni -s."
+          },
+          "examples": [
+            {
+              "source": "No sé nadar.",
+              "target": "I can't swim."
+            },
+            {
+              "source": "Ella no sabe cantar.",
+              "target": "She can't sing."
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Can y can't suenan distinto"
+          },
+          "body_md": {
+            "es": "*Can* suena corto: /kæn/. *Can't* suena más largo y se oye la t: /kɑːnt/. Escucha con atención: ¡cambia el significado!"
+          },
+          "examples": [
+            {
+              "source": "Sé nadar.",
+              "target": "I can swim. /kæn/"
+            },
+            {
+              "source": "No sé nadar.",
+              "target": "I can't swim. /kɑːnt/"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "cant",
+          "distractors": ["can", "am", "have"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cant",
+          "distractors": ["can", "is", "has"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cant",
+          "distractors": ["am", "are", "have"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-cant-swim",
+          "subject": "cant",
+          "distractors": ["am", "have", "are"],
+          "blank_slot": "modal-cant",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-cant-cook",
+          "subject": "cant",
+          "distractors": ["is", "has", "goes"],
+          "blank_slot": "modal-cant",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-cant-swim",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "not"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "they-cant-dance",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "not"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-cant-swim",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-cant-drive",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-cant-cook"
+        }
+      ]
+    },
+    {
+      "slug": "can-questions",
+      "kind": "practice",
+      "title": {
+        "es": "¿Puedes…? Preguntas con can",
+        "en": "Questions with can"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Can va primero"
+          },
+          "body_md": {
+            "es": "Para preguntar, **pon _can_ delante**: *You can swim* → *Can you swim?* No hace falta *do*. Para responder, repite *can*: *Yes, I can.* / *No, I can't.*"
+          },
+          "examples": [
+            {
+              "source": "¿Sabes nadar?",
+              "target": "Can you swim?"
+            },
+            {
+              "source": "Sí, sé.",
+              "target": "Yes, I can."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "word_bank",
+          "sentence": "can-you-swim",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "can-she-cook",
+          "payload": {
+            "extra_tokens": {
+              "en": ["does", "is"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "can-they-drive",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "are"]
+            }
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "can-you-swim",
+          "subject": "can",
+          "distractors": ["are", "have", "is"],
+          "blank_slot": "modal-can",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "can-she-cook",
+          "subject": "can",
+          "distractors": ["is", "has", "are"],
+          "blank_slot": "modal-can",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "can-you-swim",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "can-he-sing",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "yes-i-can",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "no-i-cant",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "can-they-drive"
+        }
+      ]
+    },
+    {
+      "slug": "hobbies",
+      "kind": "learn",
+      "title": {
+        "es": "Mis aficiones",
+        "en": "My hobbies"
+      },
+      "introduces": ["play", "football", "music", "film", "sport"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Jugar al fútbol: sin _al_"
+          },
+          "body_md": {
+            "es": "En español *juegas **al** fútbol*. En inglés no hay preposición: *I play football* (no *I play to football*). En inglés británico, *football* es el fútbol."
+          },
+          "examples": [
+            {
+              "source": "Juego al fútbol.",
+              "target": "I play football."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Me gusta la música: sin _the_"
+          },
+          "body_md": {
+            "es": "Cuando hablas de lo que te gusta **en general**, en inglés no se pone artículo: *I like music*, *I like sport* (no *I like the music*). En español sí: *me gusta **la** música*."
+          },
+          "examples": [
+            {
+              "source": "Me gusta la música.",
+              "target": "I like music."
+            },
+            {
+              "source": "Me gusta el deporte.",
+              "target": "I like sport."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "play",
+          "distractors": ["sing", "cook", "dance"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "football",
+          "distractors": ["music", "film", "sport"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "music",
+          "distractors": ["football", "film", "sport"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "film",
+          "distractors": ["music", "sport", "football"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sport",
+          "distractors": ["film", "music", "football"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-play-football",
+          "subject": "football",
+          "distractors": ["water", "bread", "window"],
+          "blank_slot": "game-ball",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-like-music",
+          "payload": {
+            "extra_tokens": {
+              "en": ["the", "to"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-play-football",
+          "payload": {
+            "extra_tokens": {
+              "en": ["to", "the"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-play-football",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-like-music",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-play-football-in-the-park",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "she-can-play-football"
+        }
+      ]
+    },
+    {
+      "slug": "polite-requests",
+      "kind": "learn",
+      "title": {
+        "es": "Pedir con educación",
+        "en": "Polite requests"
+      },
+      "introduces": [
+        "help",
+        "me",
+        "could-i-have",
+        "can-i-have",
+        "would-you-like",
+        "could-you-help-me"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "Could es más educado que can"
+          },
+          "body_md": {
+            "es": "Para pedir algo con cortesía usa *Could I have…?* (*¿podría tomar…?*) o *Could you…?*. Entre amigos, *Can I have…?* también vale. No olvides **please**."
+          },
+          "examples": [
+            {
+              "source": "¿Podría tomar un café, por favor?",
+              "target": "Could I have a coffee, please?"
+            },
+            {
+              "source": "¿Me pones un zumo, por favor?",
+              "target": "Can I have a juice, please?"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Ofrecer: Would you like…?"
+          },
+          "body_md": {
+            "es": "*Would you like…?* = *¿te gustaría…?*. Responde *Yes, please.* o *No, thank you.* Después de *help* va **me** (no *I*): *Can you help me?*"
+          },
+          "examples": [
+            {
+              "source": "¿Te gustaría un poco de té?",
+              "target": "Would you like some tea?"
+            },
+            {
+              "source": "¿Puedes ayudarme?",
+              "target": "Can you help me?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "could-i-have",
+          "distractors": ["would-you-like", "could-you-help-me", "excuse-me"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "would-you-like",
+          "distractors": ["could-i-have", "can-i-have", "excuse-me"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "could-you-help-me",
+          "distractors": ["could-i-have", "would-you-like", "nice-to-meet-you"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "help",
+          "distractors": ["play", "buy", "pay"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "me",
+          "distractors": ["you", "he", "she"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "help",
+          "distractors": ["play", "buy", "pay"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "could-you-help-me",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "to"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "would-you-like-some-tea",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "a"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "could-i-have-a-coffee",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "can-you-help-me",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-can-help-you",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "could-you-help-me"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "could-i-have-a-coffee"
+        }
+      ]
+    }
+  ]
+}

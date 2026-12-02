@@ -1,0 +1,301 @@
+[
+  {
+    "slug": "yesterday",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["time-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "yesterday"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ayer"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "was",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["be-past-sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "was"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "estaba / estuvo / era"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "were",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["be-past-pl"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "were"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "estaban / estuvieron / eran"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "home",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "home"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "casa",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "worked",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "worked",
+          "ipa": "/wɜːkt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "trabajé / trabajó"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "played",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "played",
+          "ipa": "/pleɪd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "jugué / jugó"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cooked",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cooked",
+          "ipa": "/kʊkt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cociné / cocinó"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "studied",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "studied",
+          "ipa": "/ˈstʌdid/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "estudié / estudió"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "danced",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "danced",
+          "ipa": "/dɑːnst/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bailé / bailó"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "wanted",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "wanted",
+          "ipa": "/ˈwɒntɪd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "quería / quiso"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "day",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["time-unit"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "day",
+          "plural": "days"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "día",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "week",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["time-unit"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "week",
+          "plural": "weeks"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "semana",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ago",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["time-ago"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "ago"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hace"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "last-night",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["time-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "last night"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "anoche"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "last-week",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["time-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "last week"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "la semana pasada"
+        }
+      ]
+    }
+  }
+]

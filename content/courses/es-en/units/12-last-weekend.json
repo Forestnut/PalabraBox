@@ -1,0 +1,736 @@
+{
+  "slug": "last-weekend",
+  "cefr": "A2",
+  "icon": "calendar-days",
+  "title": {
+    "es": "El fin de semana pasado",
+    "en": "Last weekend"
+  },
+  "description": {
+    "es": "Cuenta qué hiciste el fin de semana con verbos irregulares, didn't y did.",
+    "en": "Tell what you did at the weekend with irregular verbs, didn't and did."
+  },
+  "lessons": [
+    {
+      "slug": "weekend-words",
+      "kind": "learn",
+      "title": {
+        "es": "El fin de semana",
+        "en": "The weekend"
+      },
+      "introduces": ["weekend", "last-weekend", "saturday", "sunday", "party", "beach"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Días con mayúscula, y con on"
+          },
+          "body_md": {
+            "es": "Los días de la semana llevan **mayúscula** en inglés: *Saturday*, *Sunday*. Y para decir \"el sábado\" usa **on**: *on Saturday*. ¡Sin artículo! *El fin de semana pasado* es **last weekend** (sin *the*)."
+          },
+          "examples": [
+            {
+              "source": "El sábado estuvimos en la fiesta.",
+              "target": "We were at the party on Saturday."
+            },
+            {
+              "source": "El domingo estuvieron en la playa.",
+              "target": "They were at the beach on Sunday."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "weekend",
+          "distractors": ["week", "day", "year"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "saturday",
+          "distractors": ["sunday", "morning", "night"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sunday",
+          "distractors": ["saturday", "afternoon", "evening"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "party",
+          "distractors": ["shop", "school", "hotel"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "beach",
+          "distractors": ["park", "bank", "station"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "last-weekend",
+          "distractors": ["last-week", "last-night", "good-night"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "weekend",
+          "distractors": ["week", "day", "year"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-were-at-the-party-on-saturday",
+          "subject": "saturday",
+          "distractors": ["week", "morning", "year"],
+          "blank_slot": "weekday",
+          "payload": {
+            "blank_token_index": 6
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-were-at-the-beach-on-sunday",
+          "subject": "sunday",
+          "distractors": ["day", "night", "afternoon"],
+          "blank_slot": "weekday",
+          "payload": {
+            "blank_token_index": 6
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-were-at-the-party-on-saturday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["in", "to"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-was-tired-last-weekend",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-were-at-the-beach-on-sunday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-was-at-home-at-the-weekend",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-was-tired-last-weekend"
+        }
+      ]
+    },
+    {
+      "slug": "irregular-1",
+      "kind": "learn",
+      "title": {
+        "es": "Pasados irregulares (1)",
+        "en": "Irregular past (1)"
+      },
+      "introduces": ["went", "ate", "had", "bought"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Estos no llevan -ed"
+          },
+          "body_md": {
+            "es": "Algunos verbos muy comunes **no** hacen el pasado con *-ed*: hay que aprenderlos. *go → **went***, *eat → **ate***, *have → **had***, *buy → **bought***. Igual para todas las personas: *I went, she went, they went*."
+          },
+          "examples": [
+            {
+              "source": "Fui a casa.",
+              "target": "I went home."
+            },
+            {
+              "source": "Compré una chaqueta.",
+              "target": "I bought a jacket."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Went ya incluye \"to\""
+          },
+          "body_md": {
+            "es": "*Fui a la playa* es **I went to the beach**: usa *to* delante del lugar, pero *went home* no lleva *to*."
+          },
+          "examples": [
+            {
+              "source": "Ella fue al parque.",
+              "target": "She went to the park."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "went",
+          "distractors": ["ate", "had", "bought"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ate",
+          "distractors": ["went", "had", "bought"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "had",
+          "distractors": ["went", "ate", "bought"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "bought",
+          "distractors": ["went", "ate", "had"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "went",
+          "distractors": ["ate", "had", "bought"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-went-to-the-beach-last-weekend",
+          "subject": "went",
+          "distractors": ["go", "goes", "eating"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-ate-rice-on-saturday",
+          "subject": "ate",
+          "distractors": ["eat", "eats", "eating"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-bought-a-jacket-last-weekend",
+          "subject": "bought",
+          "distractors": ["buy", "pay", "eating"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-went-home",
+          "payload": {
+            "extra_tokens": {
+              "en": ["go", "goed"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-ate-rice-on-saturday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["eat", "eated"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-went-home",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-ate-rice-on-saturday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-bought-a-jacket-last-weekend",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "she-went-to-the-park"
+        }
+      ]
+    },
+    {
+      "slug": "irregular-2",
+      "kind": "learn",
+      "title": {
+        "es": "Pasados irregulares (2)",
+        "en": "Irregular past (2)"
+      },
+      "introduces": ["saw", "met", "drank", "slept", "made", "took"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Seis más para tu lista"
+          },
+          "body_md": {
+            "es": "*see → **saw***, *meet → **met***, *drink → **drank***, *sleep → **slept***, *make → **made***, *take → **took***. No añadas *-ed* encima: ✗ *goed, eated, buyed*. En inglés, *to meet a friend* es \"quedar con un amigo / conocer\"."
+          },
+          "examples": [
+            {
+              "source": "Vio una película el domingo.",
+              "target": "He saw a film on Sunday."
+            },
+            {
+              "source": "Cogí mi libro.",
+              "target": "I took my book."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "saw",
+          "distractors": ["met", "took", "made"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "met",
+          "distractors": ["saw", "took", "made"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "drank",
+          "distractors": ["slept", "made", "took"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "slept",
+          "distractors": ["drank", "saw", "met"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "made",
+          "distractors": ["saw", "met", "drank"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "took",
+          "distractors": ["made", "saw", "slept"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-drank-water-last-night",
+          "subject": "drank",
+          "distractors": ["drink", "drive", "eating"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-made-dinner-last-night",
+          "subject": "made",
+          "distractors": ["cook", "cooking", "eats"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-met-a-friend-last-weekend",
+          "subject": "met",
+          "distractors": ["go", "have", "eating"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-drank-water-last-night",
+          "payload": {
+            "extra_tokens": {
+              "en": ["drink", "drinked"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-made-dinner-last-night",
+          "payload": {
+            "extra_tokens": {
+              "en": ["make", "maked"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-saw-a-film-on-sunday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-drank-water-last-night",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-slept-in-the-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-took-my-book"
+        }
+      ]
+    },
+    {
+      "slug": "didnt",
+      "kind": "learn",
+      "title": {
+        "es": "Lo que no hice: didn't",
+        "en": "What I didn't do"
+      },
+      "introduces": ["didnt"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Didn't + verbo normal"
+          },
+          "body_md": {
+            "es": "Para negar en pasado usa **didn't** (o *did not*) y el verbo **en su forma básica**: *I didn't work*, *she didn't eat*. El pasado ya está en *didn't*, así que ✗ *I didn't worked*."
+          },
+          "examples": [
+            {
+              "source": "No trabajé el domingo.",
+              "target": "I didn't work on Sunday."
+            },
+            {
+              "source": "Ella no comió pescado.",
+              "target": "She didn't eat fish."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "didnt",
+          "distractors": ["cant", "am", "was"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "didnt",
+          "distractors": ["cant", "am", "was"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-didnt-eat-fish",
+          "subject": "didnt",
+          "distractors": ["am", "is", "are"],
+          "blank_slot": "aux-past-neg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-didnt-work-on-sunday",
+          "subject": "work",
+          "distractors": ["worked", "working", "works"],
+          "blank_slot": "verb-base",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-didnt-go-to-the-beach",
+          "subject": "go",
+          "distractors": ["went", "goes", "eating"],
+          "blank_slot": "verb-base",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-didnt-work-on-sunday",
+          "payload": {
+            "extra_tokens": {
+              "en": ["worked", "did"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-didnt-eat-fish",
+          "payload": {
+            "extra_tokens": {
+              "en": ["ate", "did"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-didnt-buy-a-dress",
+          "payload": {
+            "extra_tokens": {
+              "en": ["bought", "did"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-didnt-work-on-sunday",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-didnt-eat-fish",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-didnt-go-to-the-beach",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-didnt-buy-a-dress",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "she-didnt-eat-fish"
+        }
+      ]
+    },
+    {
+      "slug": "did-questions",
+      "kind": "practice",
+      "title": {
+        "es": "Preguntas con did",
+        "en": "Questions with did"
+      },
+      "introduces": ["did"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "Did abre la pregunta"
+          },
+          "body_md": {
+            "es": "Para preguntar en pasado: **Did + sujeto + verbo básico**. *Did you go to the beach?* El verbo vuelve a su forma básica, igual que con *didn't*. Respuestas cortas: *Yes, I did. / No, I didn't.*"
+          },
+          "examples": [
+            {
+              "source": "¿Fuiste a la playa?",
+              "target": "Did you go to the beach?"
+            },
+            {
+              "source": "Sí.",
+              "target": "Yes, I did."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "did",
+          "distractors": ["do", "does", "was"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "did",
+          "distractors": ["do", "does", "was"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "did-you-go-to-the-beach",
+          "subject": "did",
+          "distractors": ["do", "does", "was"],
+          "blank_slot": "aux-past",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "did-she-buy-a-dress",
+          "subject": "did",
+          "distractors": ["do", "does", "is"],
+          "blank_slot": "aux-past",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "did-you-go-to-the-beach",
+          "payload": {
+            "extra_tokens": {
+              "en": ["went", "do"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "did-she-buy-a-dress",
+          "payload": {
+            "extra_tokens": {
+              "en": ["bought", "does"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "did-they-have-dinner",
+          "payload": {
+            "extra_tokens": {
+              "en": ["had", "do"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "did-you-go-to-the-beach",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "did-she-buy-a-dress",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "did-they-have-dinner",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "did-he-sleep-at-home",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-had-a-party-last-weekend",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "did-you-go-to-the-beach"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-went-to-the-beach-last-weekend"
+        }
+      ]
+    }
+  ]
+}

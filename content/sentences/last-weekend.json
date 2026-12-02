@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "we-were-at-the-party-on-saturday",
+    "cefr": "A2",
+    "lexemes": ["we", "were", "party", "on", "saturday"],
+    "texts": {
+      "en": [
+        {
+          "text": "We were at the party on Saturday.",
+          "variants": ["On Saturday we were at the party."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El sábado estuvimos en la fiesta."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-were-at-the-beach-on-sunday",
+    "cefr": "A2",
+    "lexemes": ["they", "were", "beach", "on", "sunday"],
+    "texts": {
+      "en": [
+        {
+          "text": "They were at the beach on Sunday.",
+          "variants": ["On Sunday they were at the beach."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El domingo estuvieron en la playa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-was-tired-last-weekend",
+    "cefr": "A2",
+    "lexemes": ["i", "was", "tired", "last-weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "I was tired last weekend.",
+          "variants": ["Last weekend I was tired."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El fin de semana pasado estaba cansado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-was-at-the-party-last-weekend",
+    "cefr": "A2",
+    "lexemes": ["she", "was", "party", "last-weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "She was at the party last weekend.",
+          "variants": ["Last weekend she was at the party."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estuvo en la fiesta el fin de semana pasado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-went-home",
+    "cefr": "A2",
+    "lexemes": ["i", "went", "home"],
+    "texts": {
+      "en": [
+        {
+          "text": "I went home.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Fui a casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-went-to-the-park",
+    "cefr": "A2",
+    "lexemes": ["she", "went", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "She went to the park.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella fue al parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-ate-rice-on-saturday",
+    "cefr": "A2",
+    "lexemes": ["we", "ate", "rice", "on", "saturday"],
+    "texts": {
+      "en": [
+        {
+          "text": "We ate rice on Saturday.",
+          "variants": ["On Saturday we ate rice."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El sábado comimos arroz."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-had-dinner-on-saturday",
+    "cefr": "A2",
+    "lexemes": ["they", "had", "dinner", "on", "saturday"],
+    "texts": {
+      "en": [
+        {
+          "text": "They had dinner on Saturday.",
+          "variants": ["On Saturday they had dinner."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Cenaron el sábado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-bought-a-jacket-last-weekend",
+    "cefr": "A2",
+    "lexemes": ["i", "bought", "a", "jacket", "last-weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "I bought a jacket last weekend.",
+          "variants": ["Last weekend I bought a jacket."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Compré una chaqueta el fin de semana pasado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-went-to-the-beach-last-weekend",
+    "cefr": "A2",
+    "lexemes": ["i", "went", "beach", "last-weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "I went to the beach last weekend.",
+          "variants": ["Last weekend I went to the beach."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Fui a la playa el fin de semana pasado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-saw-a-film-on-sunday",
+    "cefr": "A2",
+    "lexemes": ["he", "saw", "a", "film", "on", "sunday"],
+    "texts": {
+      "en": [
+        {
+          "text": "He saw a film on Sunday.",
+          "variants": ["On Sunday he saw a film."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Vio una película el domingo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-met-a-friend-last-weekend",
+    "cefr": "A2",
+    "lexemes": ["we", "met", "a", "friend", "last-weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "We met a friend last weekend.",
+          "variants": ["Last weekend we met a friend."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Quedamos con un amigo el fin de semana pasado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-was-at-home-at-the-weekend",
+    "cefr": "A2",
+    "lexemes": ["i", "was", "home", "weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "I was at home at the weekend.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El fin de semana estuve en casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-drank-water-last-night",
+    "cefr": "A2",
+    "lexemes": ["i", "drank", "water", "last-night"],
+    "texts": {
+      "en": [
+        {
+          "text": "I drank water last night.",
+          "variants": ["Last night I drank water."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Anoche bebí agua."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-slept-in-the-hotel",
+    "cefr": "A2",
+    "lexemes": ["he", "slept", "in", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "He slept in the hotel.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Durmió en el hotel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-made-dinner-last-night",
+    "cefr": "A2",
+    "lexemes": ["she", "made", "dinner", "last-night"],
+    "texts": {
+      "en": [
+        {
+          "text": "She made dinner last night.",
+          "variants": ["Last night she made dinner."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Anoche hizo la cena."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-took-my-book",
+    "cefr": "A2",
+    "lexemes": ["i", "took", "my", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "I took my book.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Cogí mi libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-had-a-party-last-weekend",
+    "cefr": "A2",
+    "lexemes": ["we", "had", "a", "party", "last-weekend"],
+    "texts": {
+      "en": [
+        {
+          "text": "We had a party last weekend.",
+          "variants": ["Last weekend we had a party."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Tuvimos una fiesta el fin de semana pasado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-didnt-work-on-sunday",
+    "cefr": "A2",
+    "lexemes": ["i", "didnt", "work", "on", "sunday"],
+    "texts": {
+      "en": [
+        {
+          "text": "I didn't work on Sunday.",
+          "variants": ["I did not work on Sunday."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No trabajé el domingo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-didnt-eat-fish",
+    "cefr": "A2",
+    "lexemes": ["she", "didnt", "eat", "fish"],
+    "texts": {
+      "en": [
+        {
+          "text": "She didn't eat fish.",
+          "variants": ["She did not eat fish."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella no comió pescado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-didnt-go-to-the-beach",
+    "cefr": "A2",
+    "lexemes": ["they", "didnt", "go", "beach"],
+    "texts": {
+      "en": [
+        {
+          "text": "They didn't go to the beach.",
+          "variants": ["They did not go to the beach."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No fueron a la playa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-didnt-buy-a-dress",
+    "cefr": "A2",
+    "lexemes": ["we", "didnt", "buy", "a", "dress"],
+    "texts": {
+      "en": [
+        {
+          "text": "We didn't buy a dress.",
+          "variants": ["We did not buy a dress."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No compramos un vestido."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "did-you-go-to-the-beach",
+    "cefr": "A2",
+    "lexemes": ["did", "you", "go", "beach"],
+    "texts": {
+      "en": [
+        {
+          "text": "Did you go to the beach?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Fuiste a la playa?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "did-she-buy-a-dress",
+    "cefr": "A2",
+    "lexemes": ["did", "she", "buy", "a", "dress"],
+    "texts": {
+      "en": [
+        {
+          "text": "Did she buy a dress?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Compró un vestido?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "did-they-have-dinner",
+    "cefr": "A2",
+    "lexemes": ["did", "they", "have", "dinner"],
+    "texts": {
+      "en": [
+        {
+          "text": "Did they have dinner?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Cenaron?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "did-he-sleep-at-home",
+    "cefr": "A2",
+    "lexemes": ["did", "he", "sleep", "home"],
+    "texts": {
+      "en": [
+        {
+          "text": "Did he sleep at home?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Durmió en casa?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yes-i-did",
+    "cefr": "A2",
+    "lexemes": ["yes", "i", "did"],
+    "texts": {
+      "en": [
+        {
+          "text": "Yes, I did.",
+          "variants": ["Yes, I did."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Sí."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "no-i-didnt",
+    "cefr": "A2",
+    "lexemes": ["no", "i", "didnt"],
+    "texts": {
+      "en": [
+        {
+          "text": "No, I didn't.",
+          "variants": ["No, I did not."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No."
+        }
+      ]
+    }
+  }
+]

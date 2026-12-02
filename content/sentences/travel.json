@@ -1,0 +1,524 @@
+[
+  {
+    "slug": "the-train-is-at-the-station",
+    "cefr": "A2",
+    "lexemes": ["train", "is", "station"],
+    "texts": {
+      "en": [
+        {
+          "text": "The train is at the station.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El tren está en la estación."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-bus-is-behind-the-hotel",
+    "cefr": "A2",
+    "lexemes": ["bus", "is", "behind", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "The bus is behind the hotel.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El autobús está detrás del hotel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-plane-is-big",
+    "cefr": "A2",
+    "lexemes": ["plane", "is", "big"],
+    "texts": {
+      "en": [
+        {
+          "text": "The plane is big.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El avión es grande."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-a-ticket",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "a", "ticket"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have a ticket.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo un billete."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-taxi-is-at-the-airport",
+    "cefr": "A2",
+    "lexemes": ["taxi", "is", "airport"],
+    "texts": {
+      "en": [
+        {
+          "text": "The taxi is at the airport.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El taxi está en el aeropuerto."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-are-at-the-airport-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["we", "are", "airport", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "We are at the airport tomorrow.",
+          "variants": ["Tomorrow we are at the airport."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana estamos en el aeropuerto."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-work-next-week",
+    "cefr": "A2",
+    "lexemes": ["i", "work", "next-week"],
+    "texts": {
+      "en": [
+        {
+          "text": "I work next week.",
+          "variants": ["Next week I work."]
+        }
+      ],
+      "es": [
+        {
+          "text": "La semana que viene trabajo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-go-to-the-airport-by-taxi",
+    "cefr": "A2",
+    "lexemes": ["we", "go", "to", "airport", "by", "taxi"],
+    "texts": {
+      "en": [
+        {
+          "text": "We go to the airport by taxi.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Vamos al aeropuerto en taxi."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-go-to-school-by-bus",
+    "cefr": "A2",
+    "lexemes": ["i", "go", "to", "school", "by", "bus"],
+    "texts": {
+      "en": [
+        {
+          "text": "I go to school by bus.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Voy al colegio en autobús."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-goes-to-the-station-by-car",
+    "cefr": "A2",
+    "lexemes": ["she", "goes", "to", "station", "by", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "She goes to the station by car.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella va a la estación en coche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-bus-goes-from-the-hotel-to-the-station",
+    "cefr": "A2",
+    "lexemes": ["bus", "goes", "from", "hotel", "to", "station"],
+    "texts": {
+      "en": [
+        {
+          "text": "The bus goes from the hotel to the station.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El autobús va del hotel a la estación."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-go-from-the-airport-to-the-hotel-by-taxi",
+    "cefr": "A2",
+    "lexemes": ["they", "go", "from", "airport", "to", "hotel", "by", "taxi"],
+    "texts": {
+      "en": [
+        {
+          "text": "They go from the airport to the hotel by taxi.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Van del aeropuerto al hotel en taxi."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-going-to-travel-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "going-to", "travel", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am going to travel tomorrow.",
+          "variants": ["I'm going to travel tomorrow.", "Tomorrow I am going to travel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana voy a viajar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-going-to-eat-at-home",
+    "cefr": "A2",
+    "lexemes": ["she", "is", "going-to", "eat", "home"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is going to eat at home.",
+          "variants": ["She's going to eat at home."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Va a comer en casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-are-going-to-buy-a-ticket",
+    "cefr": "A2",
+    "lexemes": ["we", "are", "going-to", "buy", "a", "ticket"],
+    "texts": {
+      "en": [
+        {
+          "text": "We are going to buy a ticket.",
+          "variants": ["We're going to buy a ticket."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Vamos a comprar un billete."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-going-to-sleep-in-the-hotel",
+    "cefr": "A2",
+    "lexemes": ["they", "are", "going-to", "sleep", "in", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are going to sleep in the hotel.",
+          "variants": ["They're going to sleep in the hotel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Van a dormir en el hotel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-going-to-work-next-week",
+    "cefr": "A2",
+    "lexemes": ["he", "is", "going-to", "work", "next-week"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is going to work next week.",
+          "variants": ["He's going to work next week."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Va a trabajar la semana que viene."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-not-going-to-work-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "going-to", "work", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am not going to work tomorrow.",
+          "variants": ["I'm not going to work tomorrow."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana no voy a trabajar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-not-going-to-travel",
+    "cefr": "A2",
+    "lexemes": ["she", "is", "going-to", "travel"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is not going to travel.",
+          "variants": ["She isn't going to travel.", "She's not going to travel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No va a viajar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "are-you-going-to-buy-a-ticket",
+    "cefr": "A2",
+    "lexemes": ["are", "you", "going-to", "buy", "a", "ticket"],
+    "texts": {
+      "en": [
+        {
+          "text": "Are you going to buy a ticket?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Vas a comprar un billete?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "is-he-going-to-drive",
+    "cefr": "A2",
+    "lexemes": ["is", "he", "going-to", "drive"],
+    "texts": {
+      "en": [
+        {
+          "text": "Is he going to drive?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Va a conducir?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "are-they-going-to-travel-next-week",
+    "cefr": "A2",
+    "lexemes": ["are", "they", "going-to", "travel", "next-week"],
+    "texts": {
+      "en": [
+        {
+          "text": "Are they going to travel next week?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Van a viajar la semana que viene?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-will-pay",
+    "cefr": "A2",
+    "lexemes": ["i", "will", "pay"],
+    "texts": {
+      "en": [
+        {
+          "text": "I will pay.",
+          "variants": ["I'll pay."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Yo pagaré."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-will-help-you",
+    "cefr": "A2",
+    "lexemes": ["she", "will", "help", "you"],
+    "texts": {
+      "en": [
+        {
+          "text": "She will help you.",
+          "variants": ["She'll help you."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella te ayudará."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-will-be-at-the-hotel-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["they", "will", "be", "hotel", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "They will be at the hotel tomorrow.",
+          "variants": ["They'll be at the hotel tomorrow.", "Tomorrow they will be at the hotel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana estarán en el hotel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-wont-work-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["i", "wont", "work", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "I won't work tomorrow.",
+          "variants": ["I will not work tomorrow."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana no trabajaré."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-wont-pay",
+    "cefr": "A2",
+    "lexemes": ["he", "wont", "pay"],
+    "texts": {
+      "en": [
+        {
+          "text": "He won't pay.",
+          "variants": ["He will not pay."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él no pagará."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "will-you-help-me",
+    "cefr": "A2",
+    "lexemes": ["will", "you", "help", "me"],
+    "texts": {
+      "en": [
+        {
+          "text": "Will you help me?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Me ayudarás?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yes-i-will",
+    "cefr": "A2",
+    "lexemes": ["yes", "i", "will"],
+    "texts": {
+      "en": [
+        {
+          "text": "Yes, I will.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Sí."
+        }
+      ]
+    }
+  }
+]

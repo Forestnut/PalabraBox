@@ -1,0 +1,524 @@
+[
+  {
+    "slug": "i-can-swim",
+    "cefr": "A2",
+    "lexemes": ["i", "can", "swim"],
+    "texts": {
+      "en": [
+        {
+          "text": "I can swim.",
+          "variants": ["I know how to swim."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Sé nadar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-can-sing",
+    "cefr": "A2",
+    "lexemes": ["she", "can", "sing"],
+    "texts": {
+      "en": [
+        {
+          "text": "She can sing.",
+          "variants": ["She knows how to sing."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella sabe cantar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-can-cook",
+    "cefr": "A2",
+    "lexemes": ["we", "can", "cook"],
+    "texts": {
+      "en": [
+        {
+          "text": "We can cook.",
+          "variants": ["We know how to cook."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Sabemos cocinar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-father-can-drive",
+    "cefr": "A2",
+    "lexemes": ["my", "father", "can", "drive"],
+    "texts": {
+      "en": [
+        {
+          "text": "My father can drive.",
+          "variants": ["My father knows how to drive."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi padre sabe conducir."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-can-dance",
+    "cefr": "A2",
+    "lexemes": ["he", "can", "dance"],
+    "texts": {
+      "en": [
+        {
+          "text": "He can dance.",
+          "variants": ["He knows how to dance."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él sabe bailar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-cant-swim",
+    "cefr": "A2",
+    "lexemes": ["i", "cant", "swim"],
+    "texts": {
+      "en": [
+        {
+          "text": "I can't swim.",
+          "variants": ["I cannot swim.", "I don't know how to swim."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No sé nadar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-cant-cook",
+    "cefr": "A2",
+    "lexemes": ["she", "cant", "cook"],
+    "texts": {
+      "en": [
+        {
+          "text": "She can't cook.",
+          "variants": ["She cannot cook."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella no sabe cocinar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-cant-dance",
+    "cefr": "A2",
+    "lexemes": ["they", "cant", "dance"],
+    "texts": {
+      "en": [
+        {
+          "text": "They can't dance.",
+          "variants": ["They cannot dance."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No saben bailar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-cant-drive",
+    "cefr": "A2",
+    "lexemes": ["he", "cant", "drive"],
+    "texts": {
+      "en": [
+        {
+          "text": "He can't drive.",
+          "variants": ["He cannot drive."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él no sabe conducir."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-cant-cook",
+    "cefr": "A2",
+    "lexemes": ["we", "cant", "cook"],
+    "texts": {
+      "en": [
+        {
+          "text": "We can't cook.",
+          "variants": ["We cannot cook."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No sabemos cocinar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-you-swim",
+    "cefr": "A2",
+    "lexemes": ["can", "you", "swim"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can you swim?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Sabes nadar?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-she-cook",
+    "cefr": "A2",
+    "lexemes": ["can", "she", "cook"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can she cook?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Ella sabe cocinar?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-they-drive",
+    "cefr": "A2",
+    "lexemes": ["can", "they", "drive"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can they drive?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Saben conducir?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-he-sing",
+    "cefr": "A2",
+    "lexemes": ["can", "he", "sing"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can he sing?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Él sabe cantar?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yes-i-can",
+    "cefr": "A2",
+    "lexemes": ["yes", "i", "can"],
+    "texts": {
+      "en": [
+        {
+          "text": "Yes, I can.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Sí, sé."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "no-i-cant",
+    "cefr": "A2",
+    "lexemes": ["no", "i", "cant"],
+    "texts": {
+      "en": [
+        {
+          "text": "No, I can't.",
+          "variants": ["No, I cannot."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No, no sé."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-play-football",
+    "cefr": "A2",
+    "lexemes": ["i", "play", "football"],
+    "texts": {
+      "en": [
+        {
+          "text": "I play football.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Juego al fútbol."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-play-football",
+    "cefr": "A2",
+    "lexemes": ["we", "play", "football"],
+    "texts": {
+      "en": [
+        {
+          "text": "We play football.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Jugamos al fútbol."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-like-music",
+    "cefr": "A2",
+    "lexemes": ["i", "like", "music"],
+    "texts": {
+      "en": [
+        {
+          "text": "I like music.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Me gusta la música."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-like-films",
+    "cefr": "A2",
+    "lexemes": ["i", "like", "film"],
+    "texts": {
+      "en": [
+        {
+          "text": "I like films.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Me gustan las películas."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-like-sport",
+    "cefr": "A2",
+    "lexemes": ["i", "like", "sport"],
+    "texts": {
+      "en": [
+        {
+          "text": "I like sport.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Me gusta el deporte."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-can-play-football",
+    "cefr": "A2",
+    "lexemes": ["she", "can", "play", "football"],
+    "texts": {
+      "en": [
+        {
+          "text": "She can play football.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella sabe jugar al fútbol."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-play-football-in-the-park",
+    "cefr": "A2",
+    "lexemes": ["they", "play", "football", "in", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "They play football in the park.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Juegan al fútbol en el parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "could-i-have-a-coffee",
+    "cefr": "A2",
+    "lexemes": ["could-i-have", "a", "coffee", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "Could I have a coffee, please?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Podría tomar un café, por favor?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-i-have-a-juice",
+    "cefr": "A2",
+    "lexemes": ["can-i-have", "a", "juice", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can I have a juice, please?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Me pones un zumo, por favor?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "would-you-like-some-tea",
+    "cefr": "A2",
+    "lexemes": ["would-you-like", "some", "tea"],
+    "texts": {
+      "en": [
+        {
+          "text": "Would you like some tea?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Te gustaría un poco de té?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "could-you-help-me",
+    "cefr": "A2",
+    "lexemes": ["could-you-help-me", "please"],
+    "texts": {
+      "en": [
+        {
+          "text": "Could you help me, please?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Podrías ayudarme, por favor?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "can-you-help-me",
+    "cefr": "A2",
+    "lexemes": ["can", "you", "help", "me"],
+    "texts": {
+      "en": [
+        {
+          "text": "Can you help me?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Puedes ayudarme?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-can-help-you",
+    "cefr": "A2",
+    "lexemes": ["i", "can", "help", "you"],
+    "texts": {
+      "en": [
+        {
+          "text": "I can help you.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Puedo ayudarte."
+        }
+      ]
+    }
+  }
+]

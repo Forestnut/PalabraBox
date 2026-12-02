@@ -1,0 +1,379 @@
+[
+  {
+    "slug": "weekend",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["time-unit"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "weekend",
+          "plural": "weekends"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "fin de semana",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "last-weekend",
+    "pos": "phrase",
+    "cefr": "A2",
+    "tags": ["time-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "last weekend"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "el fin de semana pasado"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "saturday",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["weekday"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "Saturday"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "sábado",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "sunday",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["weekday"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "Sunday"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "domingo",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "party",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["event"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "party",
+          "plural": "parties"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "fiesta",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beach",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["place"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "beach",
+          "plural": "beaches"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "playa",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "went",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "went",
+          "note": "Pasado irregular de go.",
+          "ipa": "/went/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "fui / fue / fuimos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ate",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "ate",
+          "note": "Pasado irregular de eat.",
+          "ipa": "/et/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "comí / comió"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "had",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "had",
+          "note": "Pasado irregular de have.",
+          "ipa": "/hæd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tuve / tuvo / cené"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bought",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bought",
+          "note": "Pasado irregular de buy.",
+          "ipa": "/bɔːt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "compré / compró"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "saw",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "saw",
+          "note": "Pasado irregular de see.",
+          "ipa": "/sɔː/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "vi / vio"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "met",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "met",
+          "note": "Pasado irregular de meet.",
+          "ipa": "/met/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "conocí / quedé con"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "drank",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "drank",
+          "note": "Pasado irregular de drink.",
+          "ipa": "/dræŋk/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bebí / bebió"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "slept",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "slept",
+          "note": "Pasado irregular de sleep.",
+          "ipa": "/slept/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dormí / durmió"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "made",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "made",
+          "note": "Pasado irregular de make.",
+          "ipa": "/meɪd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hice / hizo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "took",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "took",
+          "note": "Pasado irregular de take.",
+          "ipa": "/tʊk/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cogí / cogió / tomé"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "did",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["aux-past"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "did",
+          "ipa": "/dɪd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "did (auxiliar del pasado)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "didnt",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["aux-past-neg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "didn't",
+          "ipa": "/ˈdɪdnt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no (auxiliar del pasado)"
+        }
+      ]
+    }
+  }
+]

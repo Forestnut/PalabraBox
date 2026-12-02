@@ -1,0 +1,510 @@
+[
+  {
+    "slug": "than",
+    "pos": "conjunction",
+    "cefr": "A2",
+    "tags": ["compare"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "than"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "que (comparativo)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bigger",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-comp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bigger",
+          "ipa": "/ˈbɪɡə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "más grande"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "smaller",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-comp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "smaller",
+          "ipa": "/ˈsmɔːlə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "más pequeño"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cheaper",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-comp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cheaper",
+          "ipa": "/ˈtʃiːpə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "más barato"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "older",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-comp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "older",
+          "ipa": "/ˈəʊldə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mayor / más viejo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "colder",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-comp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "colder",
+          "ipa": "/ˈkəʊldə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "más frío"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "more",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["compare"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "more"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "más"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beautiful",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-long"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "beautiful",
+          "ipa": "/ˈbjuːtɪfl/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bonito / precioso"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "difficult",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-long"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "difficult",
+          "ipa": "/ˈdɪfɪkəlt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "difícil"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "good",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-irregular"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "good",
+          "ipa": "/ɡʊd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "bueno"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "better",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-better"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "better",
+          "ipa": "/ˈbetə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mejor"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bad",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-irregular"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "bad",
+          "ipa": "/bæd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "malo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "worse",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-worse"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "worse",
+          "ipa": "/wɜːs/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "peor"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "biggest",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-sup"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "biggest",
+          "ipa": "/ˈbɪɡɪst/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "el más grande"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cheapest",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-sup"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "cheapest",
+          "ipa": "/ˈtʃiːpɪst/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "el más barato"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "oldest",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-sup"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "oldest",
+          "ipa": "/ˈəʊldɪst/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "el mayor"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "best",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["adj-best"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "best",
+          "ipa": "/best/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "el mejor"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "most",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["superlative"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "most"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "el más"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "as",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["as-as"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "as",
+          "ipa": "/æz/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tan / como"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "head",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "head",
+          "plural": "heads"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "cabeza",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hand",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hand",
+          "plural": "hands"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "mano",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "leg",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "leg",
+          "plural": "legs"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "pierna",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "doctor",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["health"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "doctor",
+          "plural": "doctors"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "médico / doctor",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ill",
+    "pos": "adjective",
+    "cefr": "A2",
+    "tags": ["health-adj"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "ill",
+          "ipa": "/ɪl/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "enfermo"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "headache",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["health"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "headache",
+          "plural": "headaches",
+          "ipa": "/ˈhedeɪk/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "dolor de cabeza",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  }
+]

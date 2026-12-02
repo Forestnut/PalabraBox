@@ -2,10 +2,18 @@ import type { IconDefinition } from '@fortawesome/fontawesome-svg-core'
 import {
   faBagShopping,
   faBox,
+  faCalendarDays,
   faClock,
+  faClockRotateLeft,
+  faCloudSun,
+  faDumbbell,
   faHand,
+  faLightbulb,
   faMap,
+  faPlane,
+  faScaleBalanced,
   faStar,
+  faSuitcaseRolling,
   faUser,
   faUsers,
   faUtensils,
@@ -21,6 +29,14 @@ const icons: Record<string, IconDefinition> = {
   utensils: faUtensils,
   map: faMap,
   'shopping-bag': faBagShopping,
+  dumbbell: faDumbbell,
+  'cloud-sun': faCloudSun,
+  'clock-rotate-left': faClockRotateLeft,
+  'calendar-days': faCalendarDays,
+  plane: faPlane,
+  'scale-balanced': faScaleBalanced,
+  'suitcase-rolling': faSuitcaseRolling,
+  lightbulb: faLightbulb,
 }
 
 export function unitIcon(key: string | null | undefined): IconDefinition {
