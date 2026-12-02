@@ -10,6 +10,7 @@ import {
   faHand,
   faMap,
   faPlane,
+  faScaleBalanced,
   faStar,
   faUser,
   faUsers,
@@ -31,6 +32,7 @@ const icons: Record<string, IconDefinition> = {
   'clock-rotate-left': faClockRotateLeft,
   'calendar-days': faCalendarDays,
   plane: faPlane,
+  'scale-balanced': faScaleBalanced,
 }
 
 export function unitIcon(key: string | null | undefined): IconDefinition {

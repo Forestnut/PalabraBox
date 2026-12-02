@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "my-car-is-bigger-than-your-car",
+    "cefr": "A2",
+    "lexemes": ["my", "car", "is", "bigger", "than", "your"],
+    "texts": {
+      "en": [
+        {
+          "text": "My car is bigger than your car.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi coche es más grande que tu coche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-bag-is-cheaper-than-that-bag",
+    "cefr": "A2",
+    "lexemes": ["this", "bag", "is", "cheaper", "than", "that"],
+    "texts": {
+      "en": [
+        {
+          "text": "This bag is cheaper than that bag.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este bolso es más barato que ese bolso."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-brother-is-older-than-me",
+    "cefr": "A2",
+    "lexemes": ["my", "brother", "is", "older", "than", "me"],
+    "texts": {
+      "en": [
+        {
+          "text": "My brother is older than me.",
+          "variants": ["My brother is older than I am."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi hermano es mayor que yo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-hotel-is-smaller-than-the-hospital",
+    "cefr": "A2",
+    "lexemes": ["hotel", "is", "smaller", "than", "hospital"],
+    "texts": {
+      "en": [
+        {
+          "text": "The hotel is smaller than the hospital.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El hotel es más pequeño que el hospital."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-water-is-colder-than-the-tea",
+    "cefr": "A2",
+    "lexemes": ["water", "is", "colder", "than", "tea"],
+    "texts": {
+      "en": [
+        {
+          "text": "The water is colder than the tea.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El agua está más fría que el té."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-phone-is-more-expensive-than-the-book",
+    "cefr": "A2",
+    "lexemes": ["phone", "is", "more", "expensive", "than", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "The phone is more expensive than the book.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El teléfono es más caro que el libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-dress-is-more-beautiful-than-that-dress",
+    "cefr": "A2",
+    "lexemes": ["this", "dress", "is", "more", "beautiful", "than", "that"],
+    "texts": {
+      "en": [
+        {
+          "text": "This dress is more beautiful than that dress.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este vestido es más bonito que ese vestido."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-book-is-more-difficult-than-the-film",
+    "cefr": "A2",
+    "lexemes": ["book", "is", "more", "difficult", "than", "film"],
+    "texts": {
+      "en": [
+        {
+          "text": "The book is more difficult than the film.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El libro es más difícil que la película."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-fish-is-good",
+    "cefr": "A2",
+    "lexemes": ["fish", "is", "good"],
+    "texts": {
+      "en": [
+        {
+          "text": "The fish is good.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El pescado está bueno."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-rice-is-better-than-the-fish",
+    "cefr": "A2",
+    "lexemes": ["rice", "is", "better", "than", "fish"],
+    "texts": {
+      "en": [
+        {
+          "text": "The rice is better than the fish.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El arroz está mejor que el pescado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-coffee-is-bad",
+    "cefr": "A2",
+    "lexemes": ["coffee", "is", "bad"],
+    "texts": {
+      "en": [
+        {
+          "text": "The coffee is bad.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El café está malo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-tea-is-worse-than-the-coffee",
+    "cefr": "A2",
+    "lexemes": ["tea", "is", "worse", "than", "coffee"],
+    "texts": {
+      "en": [
+        {
+          "text": "The tea is worse than the coffee.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El té está peor que el café."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-is-the-biggest-hotel",
+    "cefr": "A2",
+    "lexemes": ["this", "is", "biggest", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "This is the biggest hotel.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este es el hotel más grande."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-bag-is-the-cheapest",
+    "cefr": "A2",
+    "lexemes": ["this", "bag", "is", "cheapest"],
+    "texts": {
+      "en": [
+        {
+          "text": "This bag is the cheapest.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este bolso es el más barato."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-father-is-the-oldest",
+    "cefr": "A2",
+    "lexemes": ["my", "father", "is", "oldest"],
+    "texts": {
+      "en": [
+        {
+          "text": "My father is the oldest.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi padre es el mayor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-is-the-best-restaurant",
+    "cefr": "A2",
+    "lexemes": ["this", "is", "best", "restaurant"],
+    "texts": {
+      "en": [
+        {
+          "text": "This is the best restaurant.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este es el mejor restaurante."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-is-the-most-expensive-hotel",
+    "cefr": "A2",
+    "lexemes": ["this", "is", "most", "expensive", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "This is the most expensive hotel.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este es el hotel más caro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-phone-is-as-big-as-your-phone",
+    "cefr": "A2",
+    "lexemes": ["my", "phone", "is", "as", "big", "your"],
+    "texts": {
+      "en": [
+        {
+          "text": "My phone is as big as your phone.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi móvil es tan grande como tu móvil."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "this-bag-is-as-cheap-as-that-bag",
+    "cefr": "A2",
+    "lexemes": ["this", "bag", "is", "as", "cheap", "that"],
+    "texts": {
+      "en": [
+        {
+          "text": "This bag is as cheap as that bag.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Este bolso es tan barato como ese bolso."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-as-tired-as-you",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "as", "tired", "you"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am as tired as you.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Estoy tan cansado como tú."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-tea-is-not-as-hot-as-the-coffee",
+    "cefr": "A2",
+    "lexemes": ["tea", "is", "as", "hot", "coffee"],
+    "texts": {
+      "en": [
+        {
+          "text": "The tea is not as hot as the coffee.",
+          "variants": ["The tea isn't as hot as the coffee."]
+        }
+      ],
+      "es": [
+        {
+          "text": "El té no está tan caliente como el café."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-not-as-old-as-my-mother",
+    "cefr": "A2",
+    "lexemes": ["she", "is", "as", "old", "my", "mother"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is not as old as my mother.",
+          "variants": ["She isn't as old as my mother."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella no es tan mayor como mi madre."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-a-headache",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "a", "headache"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have a headache.",
+          "variants": ["I have got a headache."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Me duele la cabeza."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-hand-is-cold",
+    "cefr": "A2",
+    "lexemes": ["my", "hand", "is", "cold"],
+    "texts": {
+      "en": [
+        {
+          "text": "My hand is cold.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo la mano fría."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "her-hand-is-smaller-than-my-hand",
+    "cefr": "A2",
+    "lexemes": ["her", "hand", "is", "smaller", "than", "my"],
+    "texts": {
+      "en": [
+        {
+          "text": "Her hand is smaller than my hand.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Su mano es más pequeña que mi mano."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-leg-is-not-good-today",
+    "cefr": "A2",
+    "lexemes": ["my", "leg", "is", "good", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "My leg is not good today.",
+          "variants": ["My leg isn't good today."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy no tengo bien la pierna."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-ill-today",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "ill", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am ill today.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy estoy enfermo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-doctor-is-at-the-hospital",
+    "cefr": "A2",
+    "lexemes": ["doctor", "is", "hospital"],
+    "texts": {
+      "en": [
+        {
+          "text": "The doctor is at the hospital.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El médico está en el hospital."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-better-today",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "better", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am better today.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy estoy mejor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "is-your-head-bad",
+    "cefr": "A2",
+    "lexemes": ["is", "your", "head", "bad"],
+    "texts": {
+      "en": [
+        {
+          "text": "Is your head bad?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Te duele mucho la cabeza?"
+        }
+      ]
+    }
+  }
+]
