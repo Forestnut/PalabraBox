@@ -1,0 +1,452 @@
+[
+  {
+    "slug": "i-am-working-now",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "working", "now"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am working now.",
+          "variants": ["I'm working now."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estoy trabajando ahora."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-cooking",
+    "cefr": "A2",
+    "lexemes": ["she", "is", "cooking"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is cooking.",
+          "variants": ["She's cooking."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella está cocinando."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-eating",
+    "cefr": "A2",
+    "lexemes": ["they", "are", "eating"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are eating.",
+          "variants": ["They're eating."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Están comiendo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-are-eating-lunch",
+    "cefr": "A2",
+    "lexemes": ["they", "are", "eating", "lunch"],
+    "texts": {
+      "en": [
+        {
+          "text": "They are eating lunch.",
+          "variants": ["They're eating lunch.", "They are having lunch.", "They're having lunch."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Están almorzando."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-reading-a-book",
+    "cefr": "A2",
+    "lexemes": ["he", "is", "reading", "a", "book"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is reading a book.",
+          "variants": ["He's reading a book."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él está leyendo un libro."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-are-sleeping",
+    "cefr": "A2",
+    "lexemes": ["we", "are", "sleeping"],
+    "texts": {
+      "en": [
+        {
+          "text": "We are sleeping.",
+          "variants": ["We're sleeping."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estamos durmiendo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-swimming",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "swimming"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am swimming.",
+          "variants": ["I'm swimming."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estoy nadando."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-is-dancing",
+    "cefr": "A2",
+    "lexemes": ["she", "is", "dancing"],
+    "texts": {
+      "en": [
+        {
+          "text": "She is dancing.",
+          "variants": ["She's dancing."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella está bailando."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-is-driving-a-car",
+    "cefr": "A2",
+    "lexemes": ["he", "is", "driving", "a", "car"],
+    "texts": {
+      "en": [
+        {
+          "text": "He is driving a car.",
+          "variants": ["He's driving a car."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él está conduciendo un coche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-are-swimming",
+    "cefr": "A2",
+    "lexemes": ["we", "are", "swimming"],
+    "texts": {
+      "en": [
+        {
+          "text": "We are swimming.",
+          "variants": ["We're swimming."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Estamos nadando."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-hot-today",
+    "cefr": "A2",
+    "lexemes": ["hot", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is hot today.",
+          "variants": ["It's hot today."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy hace calor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-cold-in-the-morning",
+    "cefr": "A2",
+    "lexemes": ["cold", "in", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is cold in the morning.",
+          "variants": ["It's cold in the morning."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Por la mañana hace frío."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-sunny-today",
+    "cefr": "A2",
+    "lexemes": ["sunny", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is sunny today.",
+          "variants": ["It's sunny today."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy hace sol."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-raining-now",
+    "cefr": "A2",
+    "lexemes": ["raining", "now"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is raining now.",
+          "variants": ["It's raining now."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ahora está lloviendo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "it-is-rainy-today",
+    "cefr": "A2",
+    "lexemes": ["rainy", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "It is rainy today.",
+          "variants": ["It's rainy today.", "It is raining today."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy es un día lluvioso."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-always-drink-coffee-in-the-morning",
+    "cefr": "A2",
+    "lexemes": ["i", "always", "drink", "coffee", "in", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "I always drink coffee in the morning.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Siempre bebo café por la mañana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-never-eats-fish",
+    "cefr": "A2",
+    "lexemes": ["she", "never", "eats", "fish"],
+    "texts": {
+      "en": [
+        {
+          "text": "She never eats fish.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella nunca come pescado."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-sometimes-go-to-the-park",
+    "cefr": "A2",
+    "lexemes": ["we", "sometimes", "go", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "We sometimes go to the park.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "A veces vamos al parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-usually-works-at-night",
+    "cefr": "A2",
+    "lexemes": ["he", "usually", "works", "night"],
+    "texts": {
+      "en": [
+        {
+          "text": "He usually works at night.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Normalmente trabaja por la noche."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-often-study-in-the-afternoon",
+    "cefr": "A2",
+    "lexemes": ["they", "often", "study", "afternoon"],
+    "texts": {
+      "en": [
+        {
+          "text": "They often study in the afternoon.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "A menudo estudian por la tarde."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-never-tired-in-the-morning",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "never", "tired", "morning"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am never tired in the morning.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Nunca estoy cansado por la mañana."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "are-you-working-now",
+    "cefr": "A2",
+    "lexemes": ["are", "you", "working", "now"],
+    "texts": {
+      "en": [
+        {
+          "text": "Are you working now?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Estás trabajando ahora?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "is-she-sleeping",
+    "cefr": "A2",
+    "lexemes": ["is", "she", "sleeping"],
+    "texts": {
+      "en": [
+        {
+          "text": "Is she sleeping?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Está durmiendo ella?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-am-not-working-today",
+    "cefr": "A2",
+    "lexemes": ["i", "am", "working", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "I am not working today.",
+          "variants": ["I'm not working today."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy no estoy trabajando."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-work-in-the-afternoon",
+    "cefr": "A2",
+    "lexemes": ["i", "work", "afternoon"],
+    "texts": {
+      "en": [
+        {
+          "text": "I work in the afternoon.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Trabajo por la tarde."
+        }
+      ]
+    }
+  }
+]

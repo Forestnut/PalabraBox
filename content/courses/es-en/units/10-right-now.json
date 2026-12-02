@@ -1,0 +1,706 @@
+{
+  "slug": "right-now",
+  "cefr": "A2",
+  "icon": "cloud-sun",
+  "title": {
+    "es": "Ahora mismo",
+    "en": "Right now"
+  },
+  "description": {
+    "es": "Habla de lo que pasa ahora, del tiempo y de con qué frecuencia haces las cosas.",
+    "en": "Talk about what is happening now, the weather and how often you do things."
+  },
+  "lessons": [
+    {
+      "slug": "present-continuous",
+      "kind": "learn",
+      "title": {
+        "es": "Ahora mismo: estoy trabajando",
+        "en": "Right now"
+      },
+      "introduces": ["now", "working", "eating", "reading", "cooking", "sleeping"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "am / is / are + -ing"
+          },
+          "body_md": {
+            "es": "Para lo que pasa **ahora mismo**, usa *am, is* o *are* + el verbo con **-ing**: *I am working now*. En español es *estar* + gerundio: *estoy trabajando*. ¡Casi igual!"
+          },
+          "examples": [
+            {
+              "source": "Estoy trabajando ahora.",
+              "target": "I am working now."
+            },
+            {
+              "source": "Ella está cocinando.",
+              "target": "She is cooking."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "No lo confundas con la rutina"
+          },
+          "body_md": {
+            "es": "*I work* es lo que haces **cada día**. *I am working* es lo que haces **ahora**. En español usamos a veces el presente simple para las dos cosas; en inglés **no**: *Estoy leyendo* no es *I read*, es *I am reading*."
+          },
+          "examples": [
+            {
+              "source": "Trabajo por la tarde.",
+              "target": "I work in the afternoon."
+            },
+            {
+              "source": "Estoy leyendo un libro.",
+              "target": "I am reading a book."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "now",
+          "distractors": ["left", "right", "straight"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "working",
+          "distractors": ["eating", "reading", "cooking"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "eating",
+          "distractors": ["working", "sleeping", "reading"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cooking",
+          "distractors": ["eating", "reading", "sleeping"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "reading",
+          "distractors": ["working", "cooking", "sleeping"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sleeping",
+          "distractors": ["working", "eating", "cooking"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-working-now",
+          "subject": "am",
+          "distractors": ["is", "are", "has"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-is-cooking",
+          "subject": "is",
+          "distractors": ["am", "are", "has"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-are-eating",
+          "subject": "are",
+          "distractors": ["am", "is", "has"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-am-working-now",
+          "payload": {
+            "extra_tokens": {
+              "en": ["work", "is"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "he-is-reading-a-book",
+          "payload": {
+            "extra_tokens": {
+              "en": ["read", "are"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-are-sleeping",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-is-cooking",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "they-are-eating-lunch"
+        }
+      ]
+    },
+    {
+      "slug": "ing-spelling",
+      "kind": "learn",
+      "title": {
+        "es": "Cómo se escribe -ing",
+        "en": "Spelling -ing"
+      },
+      "introduces": ["swimming", "dancing", "driving"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Cuidado con la ortografía"
+          },
+          "body_md": {
+            "es": "Casi siempre solo añades *-ing*: *work → working*. Pero: si el verbo acaba en **-e**, la quitas (*dance → dancing*, *drive → driving*). Y si es corto y acaba en vocal + consonante, **doblas** la consonante (*swim → swimming*)."
+          },
+          "examples": [
+            {
+              "source": "Estoy nadando.",
+              "target": "I am swimming."
+            },
+            {
+              "source": "Ella está bailando.",
+              "target": "She is dancing."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "swimming",
+          "distractors": ["dancing", "driving", "cooking"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "dancing",
+          "distractors": ["swimming", "driving", "eating"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "driving",
+          "distractors": ["dancing", "swimming", "reading"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "swimming",
+          "distractors": ["dancing", "driving", "working"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "driving",
+          "distractors": ["swimming", "dancing", "sleeping"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-swimming",
+          "subject": "swimming",
+          "distractors": ["swim", "works", "goes"],
+          "blank_slot": "verb-ing",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-is-dancing",
+          "payload": {
+            "extra_tokens": {
+              "en": ["dance", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "he-is-driving-a-car",
+          "payload": {
+            "extra_tokens": {
+              "en": ["drive", "are"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-swimming",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-is-driving-a-car",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "she-is-dancing"
+        }
+      ]
+    },
+    {
+      "slug": "weather",
+      "kind": "learn",
+      "title": {
+        "es": "El tiempo hoy",
+        "en": "The weather today"
+      },
+      "introduces": ["today", "hot", "cold", "sunny", "rainy", "raining"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Hace calor = it is hot"
+          },
+          "body_md": {
+            "es": "En español el tiempo es *hace calor, hace frío, hace sol*. En inglés se usa **it is** + adjetivo: *it is hot*, *it is cold*, *it is sunny*. Y para la lluvia: *it is raining*."
+          },
+          "examples": [
+            {
+              "source": "Hoy hace calor.",
+              "target": "It is hot today."
+            },
+            {
+              "source": "Ahora está lloviendo.",
+              "target": "It is raining now."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "It no se puede quitar"
+          },
+          "body_md": {
+            "es": "En español no hace falta sujeto (*hace frío*). En inglés **sí**: *it is cold* (no *is cold*)."
+          },
+          "examples": [
+            {
+              "source": "Por la mañana hace frío.",
+              "target": "It is cold in the morning."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "today",
+          "distractors": ["now", "left", "right"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hot",
+          "distractors": ["cold", "sunny", "rainy"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cold",
+          "distractors": ["hot", "sunny", "rainy"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sunny",
+          "distractors": ["hot", "cold", "rainy"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "rainy",
+          "distractors": ["sunny", "hot", "cold"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "raining",
+          "distractors": ["working", "eating", "sleeping"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "it-is-hot-today",
+          "subject": "hot",
+          "distractors": ["hungry", "tired", "happy"],
+          "blank_slot": "weather",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "it-is-sunny-today",
+          "subject": "sunny",
+          "distractors": ["big", "new", "small"],
+          "blank_slot": "weather",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-hot-today",
+          "payload": {
+            "extra_tokens": {
+              "en": ["are", "now"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "it-is-raining-now",
+          "payload": {
+            "extra_tokens": {
+              "en": ["rain", "are"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-cold-in-the-morning",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "it-is-sunny-today",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "it-is-raining-now"
+        }
+      ]
+    },
+    {
+      "slug": "frequency",
+      "kind": "learn",
+      "title": {
+        "es": "Siempre, a veces, nunca",
+        "en": "How often"
+      },
+      "introduces": ["always", "usually", "often", "sometimes", "never"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "El adverbio va antes del verbo"
+          },
+          "body_md": {
+            "es": "Los adverbios de frecuencia van **antes** del verbo: *I always drink coffee*, *she never eats fish*. Con *to be* van **después**: *I am never late*. "
+          },
+          "examples": [
+            {
+              "source": "Siempre bebo café por la mañana.",
+              "target": "I always drink coffee in the morning."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "es": "Never ya es negativo"
+          },
+          "body_md": {
+            "es": "En español decimos *no como **nunca** pescado* (dos negaciones). En inglés *never* ya niega: *she never eats fish*. **No** añadas *do not*: ✗ *she doesn't never eat*."
+          },
+          "examples": [
+            {
+              "source": "Ella nunca come pescado.",
+              "target": "She never eats fish."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "always",
+          "distractors": ["never", "often", "sometimes"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "never",
+          "distractors": ["always", "usually", "often"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sometimes",
+          "distractors": ["always", "never", "usually"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "often",
+          "distractors": ["always", "never", "sometimes"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "usually",
+          "distractors": ["often", "never", "sometimes"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-never-eats-fish",
+          "subject": "never",
+          "distractors": ["left", "right", "straight"],
+          "blank_slot": "frequency",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-always-drink-coffee-in-the-morning",
+          "payload": {
+            "extra_tokens": {
+              "en": ["never", "drinks"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-sometimes-go-to-the-park",
+          "payload": {
+            "extra_tokens": {
+              "en": ["goes", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "he-usually-works-at-night",
+          "payload": {
+            "extra_tokens": {
+              "en": ["work", "is"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-always-drink-coffee-in-the-morning",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-never-eats-fish",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-often-study-in-the-afternoon",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-sometimes-go-to-the-park"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-usually-works-at-night"
+        }
+      ]
+    },
+    {
+      "slug": "simple-vs-continuous",
+      "kind": "practice",
+      "title": {
+        "es": "¿Rutina o ahora mismo?",
+        "en": "Routine or right now?"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "Dos tiempos, dos ideas"
+          },
+          "body_md": {
+            "es": "**Presente simple** para lo habitual (*I work in the afternoon*) y **presente continuo** para lo que pasa ahora (*I am working now*). Preguntas: *Are you working now?* Negación: *I am not working today*."
+          },
+          "examples": [
+            {
+              "source": "¿Estás trabajando ahora?",
+              "target": "Are you working now?"
+            },
+            {
+              "source": "Hoy no estoy trabajando.",
+              "target": "I am not working today."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "sentence": "are-you-working-now",
+          "subject": "are",
+          "distractors": ["am", "is", "has"],
+          "blank_slot": "be-plural",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "is-she-sleeping",
+          "subject": "is",
+          "distractors": ["am", "are", "has"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "are-you-working-now",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "is"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "is-she-sleeping",
+          "payload": {
+            "extra_tokens": {
+              "en": ["does", "are"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-am-not-working-today",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "is"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "are-you-working-now",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "is-she-sleeping",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-not-working-today",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-work-in-the-afternoon",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "are-you-working-now"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-am-not-working-today"
+        }
+      ]
+    }
+  ]
+}
