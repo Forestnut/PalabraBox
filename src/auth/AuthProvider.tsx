@@ -3,6 +3,7 @@ import type { Session } from '@supabase/supabase-js'
 import { isSupabaseConfigured, supabase } from '../lib/supabase'
 import { currentSession, sendMagicLink, signInWithGoogle, type ActionResult } from './authActions'
 import { useCourseProgressStore } from '../store/courseProgressStore'
+import { useCardsStore } from '../store/cardsStore'
 
 export type AuthStatus = 'loading' | 'guest' | 'account'
 
@@ -57,6 +58,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         await supabase.auth.signOut()
         // Back to guest: the account's cached progress must not stay visible on a shared device.
         useCourseProgressStore.getState().resetLocal()
+        useCardsStore.getState().resetLocal()
         setSession(null)
       },
     }
