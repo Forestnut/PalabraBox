@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "computer",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["work"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "computer",
+          "plural": "computers",
+          "ipa": "/kəmˈpjuːtə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ordenador",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "exam",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["study"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "exam",
+          "plural": "exams",
+          "ipa": "/ɪɡˈzæm/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "examen",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "office",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["work"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "office",
+          "plural": "offices",
+          "ipa": "/ˈɒfɪs/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "oficina",
+          "gender": "f",
+          "article": "la"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "email",
+    "pos": "noun",
+    "cefr": "A2",
+    "tags": ["work"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "email",
+          "plural": "emails",
+          "ipa": "/ˈiːmeɪl/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "correo electrónico",
+          "gender": "m",
+          "article": "el"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "should",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-should"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "should",
+          "ipa": "/ʃʊd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "debería"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "shouldnt",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-shouldnt"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "shouldn't",
+          "ipa": "/ˈʃʊdnt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no debería"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "must",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-must"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "must",
+          "ipa": "/mʌst/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "debe / tiene que"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mustnt",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["modal-mustnt"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "mustn't",
+          "ipa": "/ˈmʌsnt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no debe (prohibido)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "have-to",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["have-to"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "have to",
+          "ipa": "/hæv tə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tener que"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "has-to",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["has-to"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "has to",
+          "ipa": "/hæz tə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "tiene que"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dont-have-to",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["dont-have-to"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "don't have to",
+          "ipa": "/dəʊnt hæv tə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no hace falta / no tener que"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if",
+    "pos": "conjunction",
+    "cefr": "A2",
+    "tags": ["conditional"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "if",
+          "ipa": "/ɪf/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "si"
+        }
+      ]
+    }
+  }
+]

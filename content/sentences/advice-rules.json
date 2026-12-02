@@ -1,0 +1,380 @@
+[
+  {
+    "slug": "the-computer-is-on-the-table",
+    "cefr": "A2",
+    "lexemes": ["computer", "is", "on", "table"],
+    "texts": {
+      "en": [
+        {
+          "text": "The computer is on the table.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "El ordenador está en la mesa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-an-exam-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "an", "exam", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have an exam tomorrow.",
+          "variants": ["Tomorrow I have an exam."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana tengo un examen."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-works-in-an-office",
+    "cefr": "A2",
+    "lexemes": ["she", "works", "in", "an", "office"],
+    "texts": {
+      "en": [
+        {
+          "text": "She works in an office.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella trabaja en una oficina."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-an-email-from-the-teacher",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "an", "email", "from", "teacher"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have an email from the teacher.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tengo un correo del profesor."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-should-study",
+    "cefr": "A2",
+    "lexemes": ["you", "should", "study"],
+    "texts": {
+      "en": [
+        {
+          "text": "You should study.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Deberías estudiar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-should-go-home",
+    "cefr": "A2",
+    "lexemes": ["you", "should", "go", "home"],
+    "texts": {
+      "en": [
+        {
+          "text": "You should go home.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Deberías irte a casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-should-drink-water",
+    "cefr": "A2",
+    "lexemes": ["you", "should", "drink", "water"],
+    "texts": {
+      "en": [
+        {
+          "text": "You should drink water.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Deberías beber agua."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-shouldnt-drive",
+    "cefr": "A2",
+    "lexemes": ["he", "shouldnt", "drive"],
+    "texts": {
+      "en": [
+        {
+          "text": "He shouldn't drive.",
+          "variants": ["He should not drive."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Él no debería conducir."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-shouldnt-work-today",
+    "cefr": "A2",
+    "lexemes": ["you", "shouldnt", "work", "today"],
+    "texts": {
+      "en": [
+        {
+          "text": "You shouldn't work today.",
+          "variants": ["You should not work today."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hoy no deberías trabajar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "should-i-go-to-the-doctor",
+    "cefr": "A2",
+    "lexemes": ["should", "i", "go", "to", "doctor"],
+    "texts": {
+      "en": [
+        {
+          "text": "Should I go to the doctor?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Debería ir al médico?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-must-pay",
+    "cefr": "A2",
+    "lexemes": ["you", "must", "pay"],
+    "texts": {
+      "en": [
+        {
+          "text": "You must pay.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Tienes que pagar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "you-mustnt-drive",
+    "cefr": "A2",
+    "lexemes": ["you", "mustnt", "drive"],
+    "texts": {
+      "en": [
+        {
+          "text": "You mustn't drive.",
+          "variants": ["You must not drive."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No debes conducir."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-to-work-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["i", "have-to", "work", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have to work tomorrow.",
+          "variants": ["Tomorrow I have to work."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana tengo que trabajar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-to-study",
+    "cefr": "A2",
+    "lexemes": ["she", "has-to", "study"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has to study.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella tiene que estudiar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-dont-have-to-work-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["we", "dont-have-to", "work", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "We don't have to work tomorrow.",
+          "variants": ["We do not have to work tomorrow."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Mañana no tenemos que trabajar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "do-you-have-to-work-tomorrow",
+    "cefr": "A2",
+    "lexemes": ["do", "you", "have-to", "work", "tomorrow"],
+    "texts": {
+      "en": [
+        {
+          "text": "Do you have to work tomorrow?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Tienes que trabajar mañana?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if-it-is-cold-i-will-buy-a-jacket",
+    "cefr": "A2",
+    "lexemes": ["if", "cold", "i", "will", "buy", "a", "jacket"],
+    "texts": {
+      "en": [
+        {
+          "text": "If it is cold, I will buy a jacket.",
+          "variants": ["If it's cold, I will buy a jacket."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Si hace frío, compraré una chaqueta."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if-you-are-tired-you-should-sleep",
+    "cefr": "A2",
+    "lexemes": ["if", "you", "are", "tired", "should", "sleep"],
+    "texts": {
+      "en": [
+        {
+          "text": "If you are tired, you should sleep.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Si estás cansado, deberías dormir."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if-i-am-ill-i-will-go-to-the-doctor",
+    "cefr": "A2",
+    "lexemes": ["if", "i", "am", "ill", "will", "go", "doctor"],
+    "texts": {
+      "en": [
+        {
+          "text": "If I am ill, I will go to the doctor.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Si estoy enfermo, iré al médico."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if-you-are-hungry-i-will-cook-dinner",
+    "cefr": "A2",
+    "lexemes": ["if", "you", "are", "hungry", "i", "will", "cook", "dinner"],
+    "texts": {
+      "en": [
+        {
+          "text": "If you are hungry, I will cook dinner.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Si tienes hambre, cocinaré la cena."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if-she-works-she-will-be-tired",
+    "cefr": "A2",
+    "lexemes": ["if", "she", "works", "will", "be", "tired"],
+    "texts": {
+      "en": [
+        {
+          "text": "If she works, she will be tired.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Si trabaja, estará cansada."
+        }
+      ]
+    }
+  }
+]
