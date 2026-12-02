@@ -416,7 +416,8 @@
         {
           "lemma": "mañana",
           "gender": "f",
-          "article": "la"
+          "article": "la",
+          "note": "la parte del día (por la mañana)"
         }
       ]
     }

@@ -1,0 +1,749 @@
+{
+  "slug": "plans-travel",
+  "cefr": "A2",
+  "icon": "plane",
+  "title": {
+    "es": "Planes y viajes",
+    "en": "Plans and travel"
+  },
+  "description": {
+    "es": "Habla de tus planes y de cómo viajas con going to, will, to, from y by.",
+    "en": "Talk about your plans and how you travel with going to, will, to, from and by."
+  },
+  "lessons": [
+    {
+      "slug": "travel-words",
+      "kind": "learn",
+      "title": {
+        "es": "Transporte y billetes",
+        "en": "Transport and tickets"
+      },
+      "introduces": ["tomorrow", "next-week", "train", "bus", "plane", "taxi", "ticket", "airport"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Mañana y la semana que viene"
+          },
+          "body_md": {
+            "es": "**Tomorrow** es \"mañana\" (el día siguiente): *Tomorrow we are at the airport*. Y *la semana que viene* es **next week**, sin *the* ni *in*, igual que *last week*."
+          },
+          "examples": [
+            {
+              "source": "Mañana estamos en el aeropuerto.",
+              "target": "We are at the airport tomorrow."
+            },
+            {
+              "source": "La semana que viene trabajo.",
+              "target": "I work next week."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "tomorrow",
+          "distractors": ["today", "yesterday", "now"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "next-week",
+          "distractors": ["last-week", "last-weekend", "last-night"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "train",
+          "distractors": ["bus", "plane", "taxi"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "bus",
+          "distractors": ["train", "plane", "taxi"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "plane",
+          "distractors": ["train", "bus", "taxi"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "taxi",
+          "distractors": ["train", "bus", "plane"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ticket",
+          "distractors": ["menu", "bill", "price"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "airport",
+          "distractors": ["station", "hospital", "bank"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "airport",
+          "distractors": ["station", "hospital", "bank"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-a-ticket",
+          "subject": "ticket",
+          "distractors": ["menu", "bill", "price"],
+          "blank_slot": "travel",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "the-plane-is-big",
+          "payload": {
+            "extra_tokens": {
+              "en": ["train", "are"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-train-is-at-the-station",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-bus-is-behind-the-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-are-at-the-airport-tomorrow",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "the-taxi-is-at-the-airport"
+        }
+      ]
+    },
+    {
+      "slug": "to-from-by",
+      "kind": "learn",
+      "title": {
+        "es": "To, from y by",
+        "en": "To, from and by"
+      },
+      "introduces": ["to", "from", "by"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Tres palabras para viajar"
+          },
+          "body_md": {
+            "es": "**To** indica destino: *I go to school*. **From** indica origen: *from the airport*. Y el medio de transporte se dice con **by** y **sin artículo**: *by bus, by train, by taxi*. ✗ *in the bus* / *by the bus*."
+          },
+          "examples": [
+            {
+              "source": "Voy al colegio en autobús.",
+              "target": "I go to school by bus."
+            },
+            {
+              "source": "El autobús va del hotel a la estación.",
+              "target": "The bus goes from the hotel to the station."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Cuidado con \"home\""
+          },
+          "body_md": {
+            "es": "*Ir a casa* es **go home**, sin *to*. Con otros lugares, sí: *go to the airport*, *go to school*."
+          },
+          "examples": [
+            {
+              "source": "Fui a casa.",
+              "target": "I went home."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "to",
+          "distractors": ["from", "by", "in"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "from",
+          "distractors": ["to", "by", "in"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "by",
+          "distractors": ["to", "from", "on"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "from",
+          "distractors": ["to", "by", "under"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-go-to-school-by-bus",
+          "subject": "to",
+          "distractors": ["under", "behind", "next-to"],
+          "blank_slot": "direction",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "the-bus-goes-from-the-hotel-to-the-station",
+          "subject": "from",
+          "distractors": ["in", "under", "behind"],
+          "blank_slot": "origin",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-go-to-the-airport-by-taxi",
+          "subject": "by",
+          "distractors": ["in", "under", "behind"],
+          "blank_slot": "transport-by",
+          "payload": {
+            "blank_token_index": 5
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-go-to-school-by-bus",
+          "payload": {
+            "extra_tokens": {
+              "en": ["in", "on"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "she-goes-to-the-station-by-car",
+          "payload": {
+            "extra_tokens": {
+              "en": ["at", "in"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-go-to-school-by-bus",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-go-to-the-airport-by-taxi",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-goes-to-the-station-by-car",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "the-bus-goes-from-the-hotel-to-the-station",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "they-go-from-the-airport-to-the-hotel-by-taxi"
+        }
+      ]
+    },
+    {
+      "slug": "going-to",
+      "kind": "learn",
+      "title": {
+        "es": "Planes: going to",
+        "en": "Plans: going to"
+      },
+      "introduces": ["going-to", "travel"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Voy a = am/is/are going to"
+          },
+          "body_md": {
+            "es": "Para hablar de planes usa **am / is / are + going to + verbo básico**: *I am going to travel tomorrow* (= \"mañana voy a viajar\"). Es casi igual que en español: ir + a + verbo."
+          },
+          "examples": [
+            {
+              "source": "Mañana voy a viajar.",
+              "target": "I am going to travel tomorrow."
+            },
+            {
+              "source": "Vamos a comprar un billete.",
+              "target": "We are going to buy a ticket."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "El verbo no cambia"
+          },
+          "body_md": {
+            "es": "Después de *going to* el verbo va **siempre** en forma básica, para todas las personas: *she is going to eat* (no *eats*)."
+          },
+          "examples": [
+            {
+              "source": "Va a comer en casa.",
+              "target": "She is going to eat at home."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "travel",
+          "distractors": ["drive", "work", "study"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "travel",
+          "distractors": ["drive", "sleep", "swim"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "travel",
+          "distractors": ["drive", "study", "swim"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-am-going-to-travel-tomorrow",
+          "subject": "am",
+          "distractors": ["is", "are", "have"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-is-going-to-eat-at-home",
+          "subject": "eat",
+          "distractors": ["eats", "eating", "went"],
+          "blank_slot": "verb-base",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-are-going-to-sleep-in-the-hotel",
+          "subject": "sleep",
+          "distractors": ["sleeps", "sleeping", "slept"],
+          "blank_slot": "verb-base",
+          "payload": {
+            "blank_token_index": 4
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-am-going-to-travel-tomorrow",
+          "payload": {
+            "extra_tokens": {
+              "en": ["will", "goes"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-are-going-to-buy-a-ticket",
+          "payload": {
+            "extra_tokens": {
+              "en": ["bought", "is"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-going-to-travel-tomorrow",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-is-going-to-eat-at-home",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-are-going-to-buy-a-ticket",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-are-going-to-sleep-in-the-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-is-going-to-work-next-week"
+        }
+      ]
+    },
+    {
+      "slug": "going-to-practice",
+      "kind": "practice",
+      "title": {
+        "es": "Practica going to",
+        "en": "Going to practice"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "Negar y preguntar"
+          },
+          "body_md": {
+            "es": "Negar: **am/is/are + not + going to**: *I am not going to work*. Preguntar: **invierte** am/is/are: *Are you going to buy a ticket?* No necesitas *do*."
+          },
+          "examples": [
+            {
+              "source": "Mañana no voy a trabajar.",
+              "target": "I am not going to work tomorrow."
+            },
+            {
+              "source": "¿Vas a comprar un billete?",
+              "target": "Are you going to buy a ticket?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "sentence": "are-you-going-to-buy-a-ticket",
+          "subject": "are",
+          "distractors": ["am", "is", "has"],
+          "blank_slot": "be-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "is-he-going-to-drive",
+          "subject": "is",
+          "distractors": ["am", "are", "has"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-am-not-going-to-work-tomorrow",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "will"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "are-you-going-to-buy-a-ticket",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "will"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "is-he-going-to-drive",
+          "payload": {
+            "extra_tokens": {
+              "en": ["does", "will"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-am-not-going-to-work-tomorrow",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-is-not-going-to-travel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "are-you-going-to-buy-a-ticket",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "is-he-going-to-drive",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "are-they-going-to-travel-next-week",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "are-you-going-to-buy-a-ticket"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "she-is-not-going-to-travel"
+        }
+      ]
+    },
+    {
+      "slug": "will",
+      "kind": "learn",
+      "title": {
+        "es": "Decisiones rápidas: will",
+        "en": "Quick decisions: will"
+      },
+      "introduces": ["will", "wont"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Will + verbo básico"
+          },
+          "body_md": {
+            "es": "**Will** es el futuro \"puro\": decisiones al momento y promesas. *I will pay* (= \"yo pago/pagaré\"). Va con **todas** las personas, sin *-s*, y el verbo en forma básica. Negativa: **won't** (*I won't work*). Pregunta: *Will you help me?*"
+          },
+          "examples": [
+            {
+              "source": "Yo pagaré.",
+              "target": "I will pay."
+            },
+            {
+              "source": "Mañana no trabajaré.",
+              "target": "I won't work tomorrow."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Going to o will"
+          },
+          "body_md": {
+            "es": "*Going to* para planes que ya tenías (*I am going to travel tomorrow*). *Will* para decidir en el momento o prometer (*I will help you*)."
+          },
+          "examples": [
+            {
+              "source": "Ella te ayudará.",
+              "target": "She will help you."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "will",
+          "distractors": ["wont", "did", "cant"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "wont",
+          "distractors": ["will", "cant", "did"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "wont",
+          "distractors": ["will", "cant", "am"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-will-help-you",
+          "subject": "will",
+          "distractors": ["is", "has", "are"],
+          "blank_slot": "modal-will",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-wont-work-tomorrow",
+          "subject": "wont",
+          "distractors": ["am", "is", "was"],
+          "blank_slot": "modal-wont",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "he-wont-pay",
+          "subject": "pay",
+          "distractors": ["eats", "eating", "went"],
+          "blank_slot": "verb-base",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-will-pay",
+          "payload": {
+            "extra_tokens": {
+              "en": ["am", "is"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "will-you-help-me",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "are"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-will-pay",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-will-help-you",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-will-be-at-the-hotel-tomorrow",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-wont-work-tomorrow",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "will-you-help-me",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "he-wont-pay"
+        }
+      ]
+    }
+  ]
+}
