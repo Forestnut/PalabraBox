@@ -5,6 +5,7 @@ import { registerSW } from 'virtual:pwa-register'
 import '@fontsource-variable/nunito'
 import './index.css'
 import App from './App.tsx'
+import { AuthProvider } from './auth/AuthProvider'
 
 // Register Progressive Web App Service Worker
 registerSW({ immediate: true })
@@ -12,7 +13,9 @@ registerSW({ immediate: true })
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <BrowserRouter>
-      <App />
+      <AuthProvider>
+        <App />
+      </AuthProvider>
     </BrowserRouter>
   </StrictMode>,
 )

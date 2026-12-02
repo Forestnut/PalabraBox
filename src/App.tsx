@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { Suspense, lazy, useEffect, useState } from 'react'
 import { sfxService } from './services/sfxService'
 import { runMigrations } from './services/migrationService'
+import { useProgressSync } from './auth/useProgressSync'
 
 import { ErrorBoundary } from './components/ui/ErrorBoundary'
 import { LoaderOverlay } from './components/ui/LoaderOverlay'
@@ -19,6 +20,7 @@ const ResultsScreen = lazy(() => import('./pages/ResultsScreen'))
 const SettingsScreen = lazy(() => import('./pages/SettingsScreen'))
 const CoursePath = lazy(() => import('./pages/CoursePath'))
 const LessonScreen = lazy(() => import('./pages/LessonScreen'))
+const LegalPage = lazy(() => import('./pages/LegalPage'))
 
 function RouteLoader() {
   return (
@@ -45,6 +47,8 @@ function AppRoutes() {
             <Route path="/game/:scenarioId" element={<GameScreen />} />
             <Route path="/cards" element={<CardsDeck />} />
             <Route path="/results" element={<ResultsScreen />} />
+            <Route path="/privacy" element={<LegalPage kind="privacy" />} />
+            <Route path="/terms" element={<LegalPage kind="terms" />} />
             <Route path="/settings" element={<SettingsScreen />} />
             <Route path="/language" element={<LanguageSelect />} />
             <Route path="/level" element={<LevelSelect />} />
@@ -57,6 +61,7 @@ function AppRoutes() {
 }
 
 export default function App() {
+  useProgressSync()
   const [isInitializing, setIsInitializing] = useState(true)
 
   useEffect(() => {

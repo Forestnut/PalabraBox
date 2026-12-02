@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
@@ -9,14 +10,22 @@ import {
   faStar,
   faTrophy,
   faBolt,
+  faCloud,
 } from '@fortawesome/free-solid-svg-icons'
 import { PageTransition } from '../components/layout/PageTransition'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
 import { useQuickProgress } from '../hooks/useQuickProgress'
+import { useAuth } from '../auth/AuthProvider'
+import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
+import { DEFAULT_UI_LANG } from '../course/api'
+import { stringsFor } from '../course/strings'
 
 export default function MainMenu() {
   const navigate = useNavigate()
+  const auth = useAuth()
+  const [sheetOpen, setSheetOpen] = useState(false)
+  const t = stringsFor(DEFAULT_UI_LANG)
   const { progress, ownedStars, possibleStars, level, levelProgressPercentage } = useQuickProgress()
 
   return (
@@ -28,7 +37,7 @@ export default function MainMenu() {
         {/* Settings button */}
         <motion.button
           onClick={() => navigate('/settings')}
-          className="absolute top-5 right-5 w-11 h-11 flex items-center justify-center rounded-full bg-white/60 backdrop-blur-lg shadow-soft ring-1 ring-black/4 text-pb-text-light z-10 cursor-pointer"
+          className="absolute top-5 right-5 w-11 h-11 flex items-center justify-center rounded-full bg-white/60 backdrop-blur-lg shadow-soft ring-1 ring-black/4 text-pb-text-light z-20 cursor-pointer"
           whileHover={{ scale: 1.08, rotate: 45 }}
           whileTap={{ scale: 0.92 }}
           transition={{ type: 'spring', stiffness: 400, damping: 17 }}
@@ -36,6 +45,27 @@ export default function MainMenu() {
         >
           <FontAwesomeIcon icon={faGear} className="text-base" />
         </motion.button>
+
+        {/* Account chip: guests are nudged to save progress, accounts see their e-mail */}
+        {(auth.status === 'guest' || auth.status === 'account') && (
+          <button
+            type="button"
+            onClick={() => setSheetOpen(true)}
+            className="absolute top-5 left-5 h-11 px-4 inline-flex items-center gap-2 rounded-full bg-white/60 backdrop-blur-lg shadow-soft ring-1 ring-black/4 text-sm font-extrabold text-pb-dark z-20 cursor-pointer max-w-[55%]"
+          >
+            <FontAwesomeIcon icon={faCloud} className="text-pb-amber" />
+            <span className="truncate">
+              {auth.status === 'guest'
+                ? t('saveProgress')
+                : (auth.email ?? t('signedInAs', { email: '' }))}
+            </span>
+          </button>
+        )}
+        <SaveProgressSheet
+          open={sheetOpen}
+          onClose={() => setSheetOpen(false)}
+          uiLang={DEFAULT_UI_LANG}
+        />
 
         {/* Hero: Mascot + Title */}
         <div className="flex flex-col items-center gap-4 mt-6 mb-2">

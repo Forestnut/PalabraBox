@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faBell,
@@ -332,6 +333,16 @@ export default function SettingsScreen() {
             </div>
           </div>
         </Card>
+
+        {/* Legal links */}
+        <div className="flex items-center justify-center gap-4 text-xs font-bold text-pb-text-light">
+          <Link to="/privacy" className="underline underline-offset-4">
+            Privacidad
+          </Link>
+          <Link to="/terms" className="underline underline-offset-4">
+            Condiciones
+          </Link>
+        </div>
 
         {/* Version footer */}
         <div className="mt-auto pt-2 flex items-center justify-center gap-1.5 opacity-40">

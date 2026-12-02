@@ -9,10 +9,19 @@ interface LessonSummaryProps {
   title: string | null
   onBack: () => void
   onNext: (() => void) | null
+  /** Shown to guests: opens the "save your progress" sheet. */
+  onSaveProgress?: (() => void) | null
   t: (key: StringKey) => string
 }
 
-export function LessonSummary({ summary, title, onBack, onNext, t }: LessonSummaryProps) {
+export function LessonSummary({
+  summary,
+  title,
+  onBack,
+  onNext,
+  onSaveProgress,
+  t,
+}: LessonSummaryProps) {
   const percent = Math.round(summary.accuracy * 100)
   return (
     <div className="flex-1 flex flex-col items-center justify-center gap-6 px-5 py-10 text-center">
@@ -60,6 +69,15 @@ export function LessonSummary({ summary, title, onBack, onNext, t }: LessonSumma
           {t('backToPath')}
         </Button>
       </div>
+      {onSaveProgress && (
+        <button
+          type="button"
+          onClick={onSaveProgress}
+          className="text-sm font-extrabold text-pb-amber underline underline-offset-4 cursor-pointer"
+        >
+          {t('saveProgress')}
+        </button>
+      )}
     </div>
   )
 }

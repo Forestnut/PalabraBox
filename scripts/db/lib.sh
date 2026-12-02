@@ -11,6 +11,12 @@ pb_rebuild_db() {
     if not exists (select 1 from pg_roles where rolname='authenticated') then create role authenticated nologin; end if;
     if not exists (select 1 from pg_roles where rolname='service_role') then create role service_role nologin; end if;
   end \$\$" -c "create extension if not exists pgtap" >/dev/null
+  # Minimal stand-in for Supabase Auth (the real schema exists on the platform): users + auth.uid().
+  $PSQL -d "$db" -c "create schema if not exists auth;
+    create table if not exists auth.users (id uuid primary key default gen_random_uuid(), email text, is_anonymous boolean not null default false, created_at timestamptz not null default now());
+    create or replace function auth.uid() returns uuid language sql stable as \$f\$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid \$f\$;
+    grant usage on schema auth to anon, authenticated, service_role;
+    grant execute on function auth.uid() to anon, authenticated, service_role" >/dev/null
   local f
   for f in supabase/migrations/*.sql; do
     $PSQL -d "$db" -f "$f" >/dev/null 2>&1 || { echo "migration failed: $f"; $PSQL -d "$db" -f "$f"; return 1; }
