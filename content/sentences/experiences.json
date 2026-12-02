@@ -1,0 +1,470 @@
+[
+  {
+    "slug": "i-have-been-to-the-beach",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "been", "to", "beach"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have been to the beach.",
+          "variants": ["I've been to the beach."]
+        }
+      ],
+      "es": [
+        {
+          "text": "He estado en la playa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-been-to-the-airport",
+    "cefr": "A2",
+    "lexemes": ["she", "has", "been", "to", "airport"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has been to the airport.",
+          "variants": ["She's been to the airport."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella ha estado en el aeropuerto."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-been-to-the-park",
+    "cefr": "A2",
+    "lexemes": ["we", "have", "been", "to", "park"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have been to the park.",
+          "variants": ["We've been to the park."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hemos estado en el parque."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "have-you-ever-been-to-the-hospital",
+    "cefr": "A2",
+    "lexemes": ["have", "you", "ever", "been", "to", "hospital"],
+    "texts": {
+      "en": [
+        {
+          "text": "Have you ever been to the hospital?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Alguna vez has estado en el hospital?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-never-been-to-a-hotel",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "never", "been", "to", "a", "hotel"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have never been to a hotel.",
+          "variants": ["I've never been to a hotel."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Nunca he estado en un hotel."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-seen-this-film",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "seen", "this", "film"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have seen this film.",
+          "variants": ["I've seen this film."]
+        }
+      ],
+      "es": [
+        {
+          "text": "He visto esta película."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-eaten-rice",
+    "cefr": "A2",
+    "lexemes": ["we", "have", "eaten", "rice"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have eaten rice.",
+          "variants": ["We've eaten rice."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Hemos comido arroz."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-done-her-work",
+    "cefr": "A2",
+    "lexemes": ["she", "has", "done", "her", "work"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has done her work.",
+          "variants": ["She's done her work."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella ha hecho su trabajo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-visited-the-hospital",
+    "cefr": "A2",
+    "lexemes": ["they", "have", "visited", "hospital"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have visited the hospital.",
+          "variants": ["They've visited the hospital."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Han visitado el hospital."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "have-you-ever-eaten-fish",
+    "cefr": "A2",
+    "lexemes": ["have", "you", "ever", "eaten", "fish"],
+    "texts": {
+      "en": [
+        {
+          "text": "Have you ever eaten fish?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Alguna vez has comido pescado?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "has-she-ever-seen-this-film",
+    "cefr": "A2",
+    "lexemes": ["has", "she", "ever", "seen", "this", "film"],
+    "texts": {
+      "en": [
+        {
+          "text": "Has she ever seen this film?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Ha visto ella alguna vez esta película?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-worked-in-a-shop",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "worked", "in", "a", "shop"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have worked in a shop.",
+          "variants": ["I've worked in a shop."]
+        }
+      ],
+      "es": [
+        {
+          "text": "He trabajado en una tienda."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-played-football",
+    "cefr": "A2",
+    "lexemes": ["she", "has", "played", "football"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has played football.",
+          "variants": ["She's played football."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ella ha jugado al fútbol."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-cooked-dinner",
+    "cefr": "A2",
+    "lexemes": ["they", "have", "cooked", "dinner"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have cooked dinner.",
+          "variants": ["They've cooked dinner."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Han cocinado la cena."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "he-has-studied-at-school",
+    "cefr": "A2",
+    "lexemes": ["he", "has", "studied", "school"],
+    "texts": {
+      "en": [
+        {
+          "text": "He has studied at school.",
+          "variants": ["He's studied at school."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ha estudiado en el colegio."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-have-already-eaten",
+    "cefr": "A2",
+    "lexemes": ["i", "have", "already", "eaten"],
+    "texts": {
+      "en": [
+        {
+          "text": "I have already eaten.",
+          "variants": ["I've already eaten."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ya he comido."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-has-just-gone-home",
+    "cefr": "A2",
+    "lexemes": ["she", "has", "just", "gone", "home"],
+    "texts": {
+      "en": [
+        {
+          "text": "She has just gone home.",
+          "variants": ["She's just gone home."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Acaba de irse a casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-have-just-eaten-dinner",
+    "cefr": "A2",
+    "lexemes": ["we", "have", "just", "eaten", "dinner"],
+    "texts": {
+      "en": [
+        {
+          "text": "We have just eaten dinner.",
+          "variants": ["We've just eaten dinner."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Acabamos de cenar."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-have-already-bought-a-ticket",
+    "cefr": "A2",
+    "lexemes": ["they", "have", "already", "bought", "a", "ticket"],
+    "texts": {
+      "en": [
+        {
+          "text": "They have already bought a ticket.",
+          "variants": ["They've already bought a ticket."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Ya han comprado un billete."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "i-havent-eaten-yet",
+    "cefr": "A2",
+    "lexemes": ["i", "havent", "eaten", "yet"],
+    "texts": {
+      "en": [
+        {
+          "text": "I haven't eaten yet.",
+          "variants": ["I have not eaten yet."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Todavía no he comido."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "she-hasnt-gone-home-yet",
+    "cefr": "A2",
+    "lexemes": ["she", "hasnt", "gone", "home", "yet"],
+    "texts": {
+      "en": [
+        {
+          "text": "She hasn't gone home yet.",
+          "variants": ["She has not gone home yet."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Todavía no se ha ido a casa."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "we-havent-seen-the-film-yet",
+    "cefr": "A2",
+    "lexemes": ["we", "havent", "seen", "film", "yet"],
+    "texts": {
+      "en": [
+        {
+          "text": "We haven't seen the film yet.",
+          "variants": ["We have not seen the film yet."]
+        }
+      ],
+      "es": [
+        {
+          "text": "Todavía no hemos visto la película."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "have-you-eaten-yet",
+    "cefr": "A2",
+    "lexemes": ["have", "you", "eaten", "yet"],
+    "texts": {
+      "en": [
+        {
+          "text": "Have you eaten yet?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Ya has comido?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "has-she-gone-home-yet",
+    "cefr": "A2",
+    "lexemes": ["has", "she", "gone", "home", "yet"],
+    "texts": {
+      "en": [
+        {
+          "text": "Has she gone home yet?",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "¿Ya se ha ido a casa?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yes-i-have",
+    "cefr": "A2",
+    "lexemes": ["yes", "i", "have"],
+    "texts": {
+      "en": [
+        {
+          "text": "Yes, I have.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Sí."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "no-i-havent",
+    "cefr": "A2",
+    "lexemes": ["no", "i", "havent"],
+    "texts": {
+      "en": [
+        {
+          "text": "No, I haven't.",
+          "variants": ["No, I have not."]
+        }
+      ],
+      "es": [
+        {
+          "text": "No."
+        }
+      ]
+    }
+  }
+]

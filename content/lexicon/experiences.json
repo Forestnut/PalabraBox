@@ -1,0 +1,247 @@
+[
+  {
+    "slug": "been",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-pp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "been",
+          "note": "Participio de be.",
+          "ipa": "/biːn/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "sido / estado"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ever",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["ever"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "ever",
+          "ipa": "/ˈevə/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "alguna vez"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "seen",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-pp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "seen",
+          "note": "Participio de see.",
+          "ipa": "/siːn/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "visto"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eaten",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-pp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "eaten",
+          "note": "Participio de eat.",
+          "ipa": "/ˈiːtn/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "comido"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "done",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-pp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "done",
+          "note": "Participio de do.",
+          "ipa": "/dʌn/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "hecho"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "gone",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-pp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "gone",
+          "note": "Participio de go.",
+          "ipa": "/ɡɒn/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ido"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "visited",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["verb-pp"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "visited",
+          "ipa": "/ˈvɪzɪtɪd/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "visitado"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "already",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["already"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "already",
+          "ipa": "/ɔːlˈredi/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "ya"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "just",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["just"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "just",
+          "ipa": "/dʒʌst/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "acabar de"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yet",
+    "pos": "adverb",
+    "cefr": "A2",
+    "tags": ["yet"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "yet",
+          "ipa": "/jet/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "todavía / ya (en preguntas)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "havent",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["aux-pp-neg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "haven't",
+          "ipa": "/ˈhævnt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no he / no hemos"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hasnt",
+    "pos": "verb",
+    "cefr": "A2",
+    "tags": ["aux-pp-neg-3sg"],
+    "illustration": "none",
+    "forms": {
+      "en": [
+        {
+          "lemma": "hasn't",
+          "ipa": "/ˈhæznt/"
+        }
+      ],
+      "es": [
+        {
+          "lemma": "no ha"
+        }
+      ]
+    }
+  }
+]

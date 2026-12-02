@@ -12,6 +12,7 @@ import {
   faPlane,
   faScaleBalanced,
   faStar,
+  faSuitcaseRolling,
   faUser,
   faUsers,
   faUtensils,
@@ -33,6 +34,7 @@ const icons: Record<string, IconDefinition> = {
   'calendar-days': faCalendarDays,
   plane: faPlane,
   'scale-balanced': faScaleBalanced,
+  'suitcase-rolling': faSuitcaseRolling,
 }
 
 export function unitIcon(key: string | null | undefined): IconDefinition {

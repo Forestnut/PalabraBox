@@ -1,0 +1,738 @@
+{
+  "slug": "experiences",
+  "cefr": "A2",
+  "icon": "suitcase-rolling",
+  "title": {
+    "es": "Experiencias",
+    "en": "Experiences"
+  },
+  "description": {
+    "es": "Cuenta qué has hecho en tu vida con el present perfect, ever, never, already, just y yet.",
+    "en": "Tell what you have done in your life with the present perfect, ever, never, already, just and yet."
+  },
+  "lessons": [
+    {
+      "slug": "have-been",
+      "kind": "learn",
+      "title": {
+        "es": "He estado en…: have been",
+        "en": "I have been to…"
+      },
+      "introduces": ["been", "ever"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Have/has + participio"
+          },
+          "body_md": {
+            "es": "El **present perfect** se forma con **have / has + participio**. El participio de *be* es **been**: *I have been to the beach* (= \"he estado en la playa\"). Con *he / she / it* se usa **has**. Se usa para experiencias de la vida, **sin decir cuándo**."
+          },
+          "examples": [
+            {
+              "source": "He estado en la playa.",
+              "target": "I have been to the beach."
+            },
+            {
+              "source": "Ella ha estado en el aeropuerto.",
+              "target": "She has been to the airport."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "es": "Ever y never"
+          },
+          "body_md": {
+            "es": "**Ever** significa \"alguna vez\" y va en preguntas: *Have you ever been to…?* Para \"nunca\" usa **never** y no repitas la negación: *I have never been to a hotel*."
+          },
+          "examples": [
+            {
+              "source": "Nunca he estado en un hotel.",
+              "target": "I have never been to a hotel."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "been",
+          "distractors": ["was", "were", "went"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ever",
+          "distractors": ["now", "today", "yesterday"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "been",
+          "distractors": ["was", "were", "went"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-been-to-the-beach",
+          "subject": "been",
+          "distractors": ["was", "were", "went"],
+          "blank_slot": "verb-pp",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "have-you-ever-been-to-the-hospital",
+          "subject": "ever",
+          "distractors": ["now", "today", "tomorrow"],
+          "blank_slot": "ever",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-never-been-to-a-hotel",
+          "subject": "been",
+          "distractors": ["was", "were", "went"],
+          "blank_slot": "verb-pp",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-been-to-the-beach",
+          "payload": {
+            "extra_tokens": {
+              "en": ["was", "am"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-have-been-to-the-park",
+          "payload": {
+            "extra_tokens": {
+              "en": ["were", "is"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-have-been-to-the-beach",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-been-to-the-airport",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "have-you-ever-been-to-the-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-have-never-been-to-a-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-have-been-to-the-park"
+        }
+      ]
+    },
+    {
+      "slug": "participles",
+      "kind": "learn",
+      "title": {
+        "es": "Participios irregulares",
+        "en": "Irregular participles"
+      },
+      "introduces": ["seen", "eaten", "done", "gone", "visited"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Cinco participios"
+          },
+          "body_md": {
+            "es": "Los verbos regulares usan **-ed** (*visited*, *worked*), pero muchos comunes son irregulares: *see → **seen***, *eat → **eaten***, *do → **done***, *go → **gone***. Ojo: *seen* no es *saw* y *eaten* no es *ate* (esos son para el pasado simple)."
+          },
+          "examples": [
+            {
+              "source": "He visto esta película.",
+              "target": "I have seen this film."
+            },
+            {
+              "source": "Hemos comido arroz.",
+              "target": "We have eaten rice."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "seen",
+          "distractors": ["saw", "met", "took"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "eaten",
+          "distractors": ["ate", "drank", "had"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "done",
+          "distractors": ["made", "did", "took"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "gone",
+          "distractors": ["went", "had", "ate"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "visited",
+          "distractors": ["worked", "played", "cooked"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "eaten",
+          "distractors": ["ate", "had", "drank"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-seen-this-film",
+          "subject": "seen",
+          "distractors": ["saw", "went", "ate"],
+          "blank_slot": "verb-pp",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-have-eaten-rice",
+          "subject": "eaten",
+          "distractors": ["ate", "eat", "eating"],
+          "blank_slot": "verb-pp",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-has-done-her-work",
+          "subject": "done",
+          "distractors": ["did", "do", "does"],
+          "blank_slot": "verb-pp",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-seen-this-film",
+          "payload": {
+            "extra_tokens": {
+              "en": ["saw", "did"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "they-have-visited-the-hospital",
+          "payload": {
+            "extra_tokens": {
+              "en": ["visit", "did"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-have-seen-this-film",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-have-eaten-rice",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-done-her-work",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "they-have-visited-the-hospital"
+        }
+      ]
+    },
+    {
+      "slug": "regular-participles",
+      "kind": "practice",
+      "title": {
+        "es": "Participios regulares y preguntas",
+        "en": "Regular participles and questions"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "Preguntar con have/has"
+          },
+          "body_md": {
+            "es": "Para preguntar, pon **have / has** al principio: *Have you ever eaten fish?*, *Has she ever seen this film?* Respuestas cortas: *Yes, I have. / No, I haven't.* Los regulares siguen igual que el pasado: *worked, played, cooked, studied*."
+          },
+          "examples": [
+            {
+              "source": "¿Alguna vez has comido pescado?",
+              "target": "Have you ever eaten fish?"
+            },
+            {
+              "source": "He trabajado en una tienda.",
+              "target": "I have worked in a shop."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-worked-in-a-shop",
+          "subject": "worked",
+          "distractors": ["work", "works", "working"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-has-played-football",
+          "subject": "played",
+          "distractors": ["play", "eating", "working"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "they-have-cooked-dinner",
+          "subject": "cooked",
+          "distractors": ["cook", "cooking", "eats"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "they-have-cooked-dinner",
+          "payload": {
+            "extra_tokens": {
+              "en": ["did", "cook"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "have-you-ever-eaten-fish",
+          "payload": {
+            "extra_tokens": {
+              "en": ["do", "ate"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "has-she-ever-seen-this-film",
+          "payload": {
+            "extra_tokens": {
+              "en": ["have", "saw"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-played-football",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-have-cooked-dinner",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "he-has-studied-at-school",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "have-you-ever-eaten-fish",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "has-she-ever-seen-this-film",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-have-worked-in-a-shop"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "have-you-ever-eaten-fish"
+        }
+      ]
+    },
+    {
+      "slug": "already-just-yet",
+      "kind": "learn",
+      "title": {
+        "es": "Ya, acabo de, todavía no",
+        "en": "Already, just, yet"
+      },
+      "introduces": ["already", "just", "yet", "havent", "hasnt"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "es": "Tres adverbios de ahora"
+          },
+          "body_md": {
+            "es": "**Already** = \"ya\" (*I have already eaten*). **Just** = \"acabar de\" (*She has just gone home*). **Yet** = \"todavía\" y va **al final**, con la negación o en preguntas: *I haven't eaten yet*, *Have you eaten yet?* La negación es **haven't / hasn't**."
+          },
+          "examples": [
+            {
+              "source": "Ya he comido.",
+              "target": "I have already eaten."
+            },
+            {
+              "source": "Todavía no he comido.",
+              "target": "I haven't eaten yet."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "already",
+          "distractors": ["now", "today", "yesterday"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "just",
+          "distractors": ["now", "today", "yesterday"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "yet",
+          "distractors": ["now", "today", "yesterday"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "havent",
+          "distractors": ["cant", "didnt", "wont"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "havent",
+          "distractors": ["cant", "didnt", "wont"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-have-already-eaten",
+          "subject": "already",
+          "distractors": ["now", "today", "tomorrow"],
+          "blank_slot": "already",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "she-has-just-gone-home",
+          "subject": "just",
+          "distractors": ["now", "today", "tomorrow"],
+          "blank_slot": "just",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-havent-eaten-yet",
+          "subject": "yet",
+          "distractors": ["now", "today", "tomorrow"],
+          "blank_slot": "yet",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-havent-eaten-yet",
+          "subject": "havent",
+          "distractors": ["am", "is", "are"],
+          "blank_slot": "aux-pp-neg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "i-have-already-eaten",
+          "payload": {
+            "extra_tokens": {
+              "en": ["yet", "ate"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-has-just-gone-home",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "they-have-already-bought-a-ticket",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-havent-eaten-yet",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "she-hasnt-gone-home-yet",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "we-have-just-eaten-dinner"
+        }
+      ]
+    },
+    {
+      "slug": "perfect-practice",
+      "kind": "practice",
+      "title": {
+        "es": "Present perfect o pasado simple",
+        "en": "Present perfect or past simple"
+      },
+      "introduces": [],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "proud",
+          "title": {
+            "es": "¿Cuándo? Pasado simple"
+          },
+          "body_md": {
+            "es": "Si dices **cuándo** pasó (*yesterday, last weekend, two days ago*), usa el **pasado simple**: *I went to the beach last weekend*. Si hablas de experiencias **sin decir cuándo** (*ever, never, already, yet*), usa **have + participio**: *I have been to the beach*."
+          },
+          "examples": [
+            {
+              "source": "Fui a la playa el fin de semana pasado.",
+              "target": "I went to the beach last weekend."
+            },
+            {
+              "source": "He estado en la playa.",
+              "target": "I have been to the beach."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "been",
+          "distractors": ["was", "were", "went"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "we-have-just-eaten-dinner",
+          "subject": "eaten",
+          "distractors": ["ate", "eat", "eating"],
+          "blank_slot": "verb-pp",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "i-went-to-the-beach-last-weekend",
+          "subject": "went",
+          "distractors": ["go", "goes", "eating"],
+          "blank_slot": "verb-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "have-you-eaten-yet",
+          "payload": {
+            "extra_tokens": {
+              "en": ["did", "ate"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "has-she-gone-home-yet",
+          "payload": {
+            "extra_tokens": {
+              "en": ["did", "went"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "we-havent-seen-the-film-yet",
+          "payload": {
+            "extra_tokens": {
+              "en": ["saw", "did"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "have-you-eaten-yet",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "has-she-gone-home-yet",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "we-havent-seen-the-film-yet",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "i-went-to-the-beach-last-weekend",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "yes-i-have",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "no-i-havent",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "has-she-gone-home-yet"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "i-went-to-the-beach-last-weekend"
+        }
+      ]
+    }
+  ]
+}
