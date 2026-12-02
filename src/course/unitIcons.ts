@@ -2,6 +2,7 @@ import type { IconDefinition } from '@fortawesome/fontawesome-svg-core'
 import {
   faBagShopping,
   faBox,
+  faCalendarDays,
   faClock,
   faClockRotateLeft,
   faCloudSun,
@@ -27,6 +28,7 @@ const icons: Record<string, IconDefinition> = {
   dumbbell: faDumbbell,
   'cloud-sun': faCloudSun,
   'clock-rotate-left': faClockRotateLeft,
+  'calendar-days': faCalendarDays,
 }
 
 export function unitIcon(key: string | null | undefined): IconDefinition {
