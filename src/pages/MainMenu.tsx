@@ -50,7 +50,7 @@ export default function MainMenu() {
         {(auth.status === 'guest' || auth.status === 'account') && (
           <button
             type="button"
-            onClick={() => setSheetOpen(true)}
+            onClick={() => (auth.status === 'account' ? navigate('/profile') : setSheetOpen(true))}
             className="absolute top-5 left-5 h-11 px-4 inline-flex items-center gap-2 rounded-full bg-white/60 backdrop-blur-lg shadow-soft ring-1 ring-black/4 text-sm font-extrabold text-pb-dark z-20 cursor-pointer max-w-[55%]"
           >
             <FontAwesomeIcon icon={faCloud} className="text-pb-amber" />
