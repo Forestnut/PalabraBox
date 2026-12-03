@@ -11,12 +11,14 @@ import {
   faTrophy,
   faBolt,
   faCloud,
+  faShieldHalved,
 } from '@fortawesome/free-solid-svg-icons'
 import { PageTransition } from '../components/layout/PageTransition'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
 import { useQuickProgress } from '../hooks/useQuickProgress'
 import { useAuth } from '../auth/AuthProvider'
+import { useIsAdmin } from '../admin/useIsAdmin'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
 import { DEFAULT_UI_LANG } from '../course/api'
 import { stringsFor } from '../course/strings'
@@ -24,6 +26,7 @@ import { stringsFor } from '../course/strings'
 export default function MainMenu() {
   const navigate = useNavigate()
   const auth = useAuth()
+  const isAdmin = useIsAdmin()
   const [sheetOpen, setSheetOpen] = useState(false)
   const t = stringsFor(DEFAULT_UI_LANG)
   const { progress, ownedStars, possibleStars, level, levelProgressPercentage } = useQuickProgress()
@@ -66,6 +69,17 @@ export default function MainMenu() {
           onClose={() => setSheetOpen(false)}
           uiLang={DEFAULT_UI_LANG}
         />
+
+        {isAdmin && (
+          <button
+            type="button"
+            onClick={() => navigate('/admin')}
+            className="mt-12 -mb-3 inline-flex items-center gap-2 rounded-full bg-pb-dark px-3.5 py-1.5 text-xs font-black uppercase tracking-wide text-white cursor-pointer"
+          >
+            <FontAwesomeIcon icon={faShieldHalved} />
+            {t('adminOpenPanel')}
+          </button>
+        )}
 
         {/* Hero: Mascot + Title */}
         <div className="flex flex-col items-center gap-4 mt-6 mb-2">

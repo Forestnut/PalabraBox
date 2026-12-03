@@ -128,11 +128,11 @@ select is(public.is_admin(), false, 'users are not admins by default');
 select throws_ok($$select public.admin_complete_lesson('30000000-0000-4000-8000-000000000001')$$, '42501', null, 'admin_complete_lesson needs the flag');
 select throws_ok($$select public.admin_complete_unit('20000000-0000-4000-8000-000000000001')$$, '42501', null, 'admin_complete_unit needs the flag');
 select throws_ok($$select public.admin_reset_my_progress()$$, '42501', null, 'admin_reset_my_progress needs the flag');
-select throws_ok($$update public.profiles set is_admin = true$$, '42501', null, 'a user cannot make themselves admin');
+select throws_ok($$update public.profiles set role = 'admin'$$, '42501', null, 'a user cannot make themselves admin');
 
 -- ---------------------------------------------------------------- admin tools: with the flag (set by the owner)
 reset role;
-update public.profiles set is_admin = true where id = 'b0000000-0000-4000-8000-00000000000b';
+update public.profiles set role = 'admin' where id = 'b0000000-0000-4000-8000-00000000000b';
 set local role authenticated;
 select set_config('request.jwt.claim.sub', 'b0000000-0000-4000-8000-00000000000b', true);
 
