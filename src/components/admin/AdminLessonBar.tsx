@@ -16,33 +16,42 @@ interface AdminLessonBarProps {
 export function AdminLessonBar({ t, solution, canPass, onPass, onFinish }: AdminLessonBarProps) {
   const [revealed, setRevealed] = useState(false)
   const btn =
-    'rounded-lg border border-black/15 bg-white px-2.5 py-1 text-xs font-bold text-pb-dark cursor-pointer hover:bg-black/5 disabled:opacity-40 disabled:cursor-default'
+    'min-w-0 rounded-lg border border-black/15 bg-white px-2 py-2.5 text-xs font-bold leading-tight text-pb-dark cursor-pointer hover:bg-black/5 disabled:opacity-40 disabled:cursor-default'
   return (
     <div
       role="group"
       aria-label={t('adminBadge')}
-      className="shrink-0 flex flex-wrap items-center gap-2 border-t-2 border-dashed border-pb-amber/60 bg-pb-amber/10 px-4 py-2"
+      className="shrink-0 border-t-2 border-dashed border-pb-amber/60 bg-pb-amber/10 px-4 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
     >
-      <span className="rounded-md bg-pb-dark px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-white">
-        {t('adminBadge')}
-      </span>
-      <button
-        type="button"
-        className={btn}
-        disabled={!solution}
-        onClick={() => setRevealed((r) => !r)}
-      >
-        {t('adminReveal')}
-      </button>
-      <button type="button" className={btn} disabled={!canPass} onClick={onPass}>
-        {t('adminPass')}
-      </button>
-      <button type="button" className={btn} onClick={onFinish}>
-        {t('adminFinish')}
-      </button>
-      {revealed && solution && (
-        <span className="basis-full text-sm font-bold text-pb-dark">{solution}</span>
-      )}
+      <div className="max-w-3xl lg:max-w-4xl mx-auto flex flex-col gap-2">
+        {revealed && solution && (
+          <p
+            role="status"
+            className="flex items-center gap-2 rounded-lg bg-white px-3 py-2 text-sm font-extrabold text-pb-dark ring-1 ring-black/10"
+          >
+            <span className="rounded-md bg-pb-dark px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-white">
+              {t('adminBadge')}
+            </span>
+            <span className="min-w-0 break-words">{solution}</span>
+          </p>
+        )}
+        <div className="grid grid-cols-3 gap-2">
+          <button
+            type="button"
+            className={btn}
+            disabled={!solution}
+            onClick={() => setRevealed((r) => !r)}
+          >
+            {t('adminReveal')}
+          </button>
+          <button type="button" className={btn} disabled={!canPass} onClick={onPass}>
+            {t('adminPass')}
+          </button>
+          <button type="button" className={btn} onClick={onFinish}>
+            {t('adminFinish')}
+          </button>
+        </div>
+      </div>
     </div>
   )
 }

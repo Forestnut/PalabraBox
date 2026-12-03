@@ -128,6 +128,8 @@ select is(public.is_admin(), false, 'users are not admins by default');
 select throws_ok($$select public.admin_complete_lesson('30000000-0000-4000-8000-000000000001')$$, '42501', null, 'admin_complete_lesson needs the flag');
 select throws_ok($$select public.admin_complete_unit('20000000-0000-4000-8000-000000000001')$$, '42501', null, 'admin_complete_unit needs the flag');
 select throws_ok($$select public.admin_reset_my_progress()$$, '42501', null, 'admin_reset_my_progress needs the flag');
+select throws_ok($$select public.admin_undo_lesson('30000000-0000-4000-8000-000000000001')$$, '42501', null, 'admin_undo_lesson needs the flag');
+select throws_ok($$select public.admin_undo_unit('20000000-0000-4000-8000-000000000001')$$, '42501', null, 'admin_undo_unit needs the flag');
 select throws_ok($$update public.profiles set role = 'admin'$$, '42501', null, 'a user cannot make themselves admin');
 
 -- ---------------------------------------------------------------- admin tools: with the flag (set by the owner)
@@ -141,6 +143,12 @@ select is((public.admin_complete_lesson('30000000-0000-4000-8000-000000000001') 
 select is(public.admin_complete_unit('20000000-0000-4000-8000-000000000001'), 3, 'admin unit shortcut completes every lesson');
 select is((select count(*)::int from public.lesson_progress), 3, 'all three lessons are done');
 select is((select coalesce(sum(delta), 0)::int from public.wallet_ledger), 30, 'coins behave like a real run');
+select public.admin_undo_lesson('30000000-0000-4000-8000-000000000001');
+select is((select count(*)::int from public.lesson_progress), 2, 'undo takes one lesson back');
+select is((select coalesce(sum(delta), 0)::int from public.wallet_ledger), 20, 'and the coins it paid');
+select is(public.admin_undo_unit('20000000-0000-4000-8000-000000000001'), 2, 'undo unit reports the lessons it took back');
+select is((select count(*)::int from public.wallet_ledger), 0, 'a unit undo leaves no coins');
+select public.admin_complete_unit('20000000-0000-4000-8000-000000000001');
 select public.admin_reset_my_progress();
 select is((select count(*)::int from public.lesson_progress), 0, 'reset clears progress');
 select is((select count(*)::int from public.wallet_ledger), 0, 'reset clears coins');

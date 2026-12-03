@@ -21,7 +21,12 @@ import { lessonStatuses, type LessonStatus } from '../course/pathStatus'
 import { stringsFor, type StringKey } from '../course/strings'
 import type { CourseLessonRef, CourseTree, CourseUnit } from '../course/types'
 import { unitIcon } from '../course/unitIcons'
-import { adminCompleteUnit, adminResetMyProgress } from '../admin/adminApi'
+import {
+  adminCompleteUnit,
+  adminResetMyProgress,
+  adminUndoLesson,
+  adminUndoUnit,
+} from '../admin/adminApi'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { supabase } from '../lib/supabase'
 import { Button } from '../components/ui/Button'
@@ -86,6 +91,22 @@ export default function CoursePath() {
     if (n === null) return setAdminNote(t('adminFailed'))
     for (const l of unit.lessons) recordLesson(l.id, 1)
     setAdminNote(t('adminUnitDone', { n }))
+  }
+  const dropLocal = (ids: string[]) => {
+    const rest = { ...useCourseProgressStore.getState().lessons }
+    for (const id of ids) delete rest[id]
+    replaceLessons(rest)
+  }
+  const undoLesson = async (lesson: CourseLessonRef) => {
+    if (!(await adminUndoLesson(db, lesson.id))) return setAdminNote(t('adminFailed'))
+    dropLocal([lesson.id])
+    setAdminNote(null)
+  }
+  const undoUnit = async (unit: CourseUnit) => {
+    const n = await adminUndoUnit(db, unit.id)
+    if (n === null) return setAdminNote(t('adminFailed'))
+    dropLocal(unit.lessons.map((l) => l.id))
+    setAdminNote(t('adminUnitUndone', { n }))
   }
   const resetProgress = async () => {
     if (!window.confirm(t('adminConfirmReset'))) return
@@ -299,6 +320,8 @@ export default function CoursePath() {
                   statuses={statuses}
                   onOpen={open}
                   onCompleteUnit={isAdmin ? () => void completeUnit(unit) : null}
+                  onUndoUnit={isAdmin ? () => void undoUnit(unit) : null}
+                  onUndoLesson={isAdmin ? (l) => void undoLesson(l) : null}
                   unlockAll={isAdmin}
                   t={t}
                 />
@@ -333,6 +356,9 @@ interface UnitSectionProps {
   onOpen: (lesson: CourseLessonRef) => void
   /** Owner test tool: completes every lesson of the unit; null for everyone else. */
   onCompleteUnit: (() => void) | null
+  onUndoUnit: (() => void) | null
+  /** Owner test tool: takes one completed lesson back. */
+  onUndoLesson: ((lesson: CourseLessonRef) => void) | null
   /** Owner test tool: locked lessons can be opened. */
   unlockAll: boolean
   t: (key: StringKey, vars?: Record<string, string | number>) => string
@@ -344,6 +370,8 @@ function UnitSection({
   statuses,
   onOpen,
   onCompleteUnit,
+  onUndoUnit,
+  onUndoLesson,
   unlockAll,
   t,
 }: UnitSectionProps) {
@@ -378,13 +406,24 @@ function UnitSection({
             </p>
           )}
           {onCompleteUnit && (
-            <button
-              type="button"
-              onClick={onCompleteUnit}
-              className="mt-3 rounded-lg bg-white/90 px-3 py-1 text-xs font-black text-pb-dark cursor-pointer hover:bg-white"
-            >
-              {t('adminBadge')} · {t('adminCompleteUnit')}
-            </button>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={onCompleteUnit}
+                className="rounded-lg bg-white/90 px-3 py-1.5 text-xs font-black text-pb-dark cursor-pointer hover:bg-white"
+              >
+                {t('adminBadge')} · {t('adminCompleteUnit')}
+              </button>
+              {onUndoUnit && (
+                <button
+                  type="button"
+                  onClick={onUndoUnit}
+                  className="rounded-lg bg-black/25 px-3 py-1.5 text-xs font-black text-white cursor-pointer hover:bg-black/35"
+                >
+                  {t('adminUndoUnit')}
+                </button>
+              )}
+            </div>
           )}
         </div>
         <div className="shrink-0 w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white/20 flex items-center justify-center text-2xl sm:text-3xl">
@@ -433,6 +472,7 @@ function UnitSection({
                   lesson={lesson}
                   status={status}
                   unlocked={unlockAll}
+                  onUndo={onUndoLesson && status === 'done' ? () => onUndoLesson(lesson) : null}
                   nodeClass={theme.node}
                   ringClass={theme.ring}
                   bubbleLeft={offset > 0}
@@ -452,6 +492,7 @@ interface LessonNodeProps {
   lesson: CourseLessonRef
   status: LessonStatus
   unlocked: boolean
+  onUndo: (() => void) | null
   nodeClass: string
   ringClass: string
   bubbleLeft: boolean
@@ -463,6 +504,7 @@ function LessonNode({
   lesson,
   status,
   unlocked,
+  onUndo,
   nodeClass,
   ringClass,
   bubbleLeft,
@@ -519,6 +561,15 @@ function LessonNode({
       >
         {lesson.title}
       </span>
+      {onUndo && (
+        <button
+          type="button"
+          onClick={onUndo}
+          className="mt-1 rounded-md bg-pb-dark/80 px-2 py-0.5 text-[11px] font-black text-white cursor-pointer hover:bg-pb-dark"
+        >
+          {t('adminUndoLesson')}
+        </button>
+      )}
     </>
   )
 }

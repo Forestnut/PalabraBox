@@ -258,7 +258,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
 
       {isAdmin && !finished && (
         <AdminLessonBar
-          key={state.position}
+          key={`admin-${state.position}`}
           t={t}
           solution={state.phase === 'exercise' && view ? view.solution : null}
           canPass={state.phase === 'exercise'}
