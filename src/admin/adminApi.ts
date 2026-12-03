@@ -3,6 +3,7 @@
 // convenience: switch the tools off by setting is_admin = false.
 
 import type { SupabaseClient } from '@supabase/supabase-js'
+import { z } from 'zod'
 
 /** True only for a signed-in user whose profile carries the admin flag. */
 export async function fetchIsAdmin(db: SupabaseClient): Promise<boolean> {
@@ -41,6 +42,69 @@ export function adminCompleteUnit(db: SupabaseClient, unitId: string): Promise<n
 export async function adminResetMyProgress(db: SupabaseClient): Promise<boolean> {
   try {
     const { error } = await db.rpc('admin_reset_my_progress')
+    return !error
+  } catch {
+    return false
+  }
+}
+
+export type AppRole = 'user' | 'admin'
+
+const userRowSchema = z.object({
+  user_id: z.string(),
+  email: z.string().nullable(),
+  display_name: z.string().nullable(),
+  role: z.enum(['user', 'admin']),
+  providers: z.string(),
+  created_at: z.string(),
+  last_sign_in_at: z.string().nullable(),
+  lessons_done: z.number().int(),
+  boxcoins: z.number().int(),
+})
+
+export interface AdminUser {
+  id: string
+  email: string | null
+  displayName: string | null
+  role: AppRole
+  providers: string
+  createdAt: string
+  lastSignInAt: string | null
+  lessonsDone: number
+  boxcoins: number
+}
+
+/** Every user with their role and a little activity; null when the server refused or failed. */
+export async function fetchAdminUsers(db: SupabaseClient): Promise<AdminUser[] | null> {
+  try {
+    const { data, error } = await db.rpc('admin_list_users')
+    if (error) return null
+    const rows = z.array(userRowSchema).safeParse(data)
+    if (!rows.success) return null
+    return rows.data.map((r) => ({
+      id: r.user_id,
+      email: r.email,
+      displayName: r.display_name,
+      role: r.role,
+      providers: r.providers,
+      createdAt: r.created_at,
+      lastSignInAt: r.last_sign_in_at,
+      lessonsDone: r.lessons_done,
+      boxcoins: r.boxcoins,
+    }))
+  } catch {
+    return null
+  }
+}
+
+/** Promote or demote someone else (the server refuses changing your own role). */
+export async function setUserRole(
+  db: SupabaseClient,
+  userId: string,
+  role: AppRole,
+): Promise<boolean> {
+  try {
+    const { error } = await db.rpc('admin_set_role', { p_user_id: userId, p_role: role })
     return !error
   } catch {
     return false

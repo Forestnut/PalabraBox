@@ -4,9 +4,11 @@ import { useAuth } from '../auth/AuthProvider'
 import { supabase } from '../lib/supabase'
 import { fetchIsAdmin } from './adminApi'
 
-/** Whether the signed-in user may use the owner's test tools (asks the server once per user). */
-export function useIsAdmin(): boolean {
-  const { userId } = useAuth()
+export type AdminStatus = 'loading' | 'admin' | 'no'
+
+/** Whether the signed-in user may use the owner's tools (asks the server once per user). */
+export function useAdminStatus(): AdminStatus {
+  const { userId, status } = useAuth()
   const [answer, setAnswer] = useState<{ userId: string; admin: boolean } | null>(null)
 
   useEffect(() => {
@@ -20,5 +22,11 @@ export function useIsAdmin(): boolean {
     }
   }, [userId])
 
-  return !!userId && answer?.userId === userId && answer.admin
+  if (!userId) return status === 'loading' ? 'loading' : 'no'
+  if (answer?.userId !== userId) return 'loading'
+  return answer.admin ? 'admin' : 'no'
+}
+
+export function useIsAdmin(): boolean {
+  return useAdminStatus() === 'admin'
 }

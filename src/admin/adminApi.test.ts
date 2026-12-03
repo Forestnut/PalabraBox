@@ -4,7 +4,9 @@ import {
   adminCompleteLesson,
   adminCompleteUnit,
   adminResetMyProgress,
+  fetchAdminUsers,
   fetchIsAdmin,
+  setUserRole,
 } from './adminApi'
 
 const dbWith = (rpc: ReturnType<typeof vi.fn>) => ({ rpc }) as unknown as SupabaseClient
@@ -44,5 +46,50 @@ describe('admin shortcuts', () => {
     expect(await adminResetMyProgress(dbWith(rpc))).toBe(true)
     expect(rpc).toHaveBeenCalledWith('admin_reset_my_progress')
     expect(await adminResetMyProgress(dbWith(refused()))).toBe(false)
+  })
+})
+
+describe('user management', () => {
+  const row = {
+    user_id: 'u1',
+    email: 'a@b.c',
+    display_name: null,
+    role: 'admin',
+    providers: 'google',
+    created_at: '2026-12-02T10:00:00Z',
+    last_sign_in_at: null,
+    lessons_done: 4,
+    boxcoins: 40,
+  }
+
+  it('lists users with their role', async () => {
+    const rpc = ok([row])
+    expect(await fetchAdminUsers(dbWith(rpc))).toEqual([
+      {
+        id: 'u1',
+        email: 'a@b.c',
+        displayName: null,
+        role: 'admin',
+        providers: 'google',
+        createdAt: '2026-12-02T10:00:00Z',
+        lastSignInAt: null,
+        lessonsDone: 4,
+        boxcoins: 40,
+      },
+    ])
+    expect(rpc).toHaveBeenCalledWith('admin_list_users')
+  })
+
+  it('returns null when refused or when the reply has an unknown role', async () => {
+    expect(await fetchAdminUsers(dbWith(refused()))).toBeNull()
+    expect(await fetchAdminUsers(dbWith(ok([{ ...row, role: 'root' }])))).toBeNull()
+    expect(await fetchAdminUsers(dbWith(offline()))).toBeNull()
+  })
+
+  it('changes a role through the server', async () => {
+    const rpc = ok(null)
+    expect(await setUserRole(dbWith(rpc), 'u2', 'user')).toBe(true)
+    expect(rpc).toHaveBeenCalledWith('admin_set_role', { p_user_id: 'u2', p_role: 'user' })
+    expect(await setUserRole(dbWith(refused()), 'u2', 'user')).toBe(false)
   })
 })
