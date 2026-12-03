@@ -137,6 +137,13 @@ describe('finish (owner test tool)', () => {
       expect(again.queue).toEqual(['a', 'b'])
     })
 
+    it('consumes the queued retry when a missed exercise is answered correctly after going back', () => {
+      let s = run(createLessonState(['a', 'b'], 0), wrong, next) // a missed, queue a b a
+      expect(s.queue).toEqual(['a', 'b', 'a'])
+      s = run(s, { type: 'back' }, right, next, right, next) // fix a, then b
+      expect(s.phase).toBe('summary')
+    })
+
     it('cannot go back from the first exercise without explanations, or from the summary', () => {
       const s = createLessonState(['a'], 0)
       expect(canGoBack(s)).toBe(false)

@@ -59,8 +59,11 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
       const firstTry =
         id in state.firstTry ? state.firstTry : { ...state.firstTry, [id]: action.correct }
       if (action.correct) {
+        // Answering a missed exercise correctly after going back consumes its queued retry.
+        const queue = state.queue.filter((q, i) => i <= state.position || q !== id)
         return {
           ...state,
+          queue,
           feedback: { correct: true },
           firstTry,
           solved: state.solved.includes(id) ? state.solved : [...state.solved, id],

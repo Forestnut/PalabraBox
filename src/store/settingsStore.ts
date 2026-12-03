@@ -68,8 +68,11 @@ export const useSettingsStore = create<SettingsState>()(
         if (state && state.learningLanguage === 'english') {
           state.learningLanguage = 'en'
         }
-        // v1→v2: uiLang used to be an unchosen default ('es'); detect it from the browser instead
-        if (state && version < 2) state.uiLang = detectUiLang()
+        // v1→v2: uiLang used to default to 'es' without being chosen. Keep an explicit 'en'/'pl' choice;
+        // only the old default (indistinguishable from a deliberate 'es') is re-detected from the browser.
+        if (state && version < 2 && state.uiLang !== 'en' && state.uiLang !== 'pl') {
+          state.uiLang = detectUiLang()
+        }
         return persistedState as SettingsState
       },
     },
