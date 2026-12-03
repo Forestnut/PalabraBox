@@ -10,8 +10,7 @@ import { Mascot } from '../components/ui/Mascot'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
 import { useAuth } from '../auth/AuthProvider'
 import { supabase } from '../lib/supabase'
-import { DEFAULT_UI_LANG } from '../course/api'
-import { stringsFor } from '../course/strings'
+import { useUiLang } from '../course/useUiLang'
 import {
   MAX_DAILY_GOAL,
   MAX_NAME_LENGTH,
@@ -27,7 +26,7 @@ const db = supabase as unknown as SupabaseClient
 type Notice = { kind: 'ok' | 'error'; text: string } | null
 
 export default function ProfilePage() {
-  const t = stringsFor(DEFAULT_UI_LANG)
+  const { uiLang, t } = useUiLang()
   const auth = useAuth()
   const navigate = useNavigate()
   const [name, setName] = useState('')
@@ -159,7 +158,7 @@ export default function ProfilePage() {
                     maxLength={MAX_NAME_LENGTH}
                     placeholder={t('profileNamePlaceholder')}
                     disabled={!loaded}
-                    className="h-12 rounded-xl bg-white px-4 text-base font-semibold ring-1 ring-black/10 focus:outline-none focus:ring-2 focus:ring-pb-amber"
+                    className="h-12 rounded-xl bg-white px-4 text-base font-semibold border-2 border-pb-line focus:outline-none focus:ring-2 focus:ring-pb-amber"
                   />
                 </label>
                 <label className="flex flex-col gap-1.5">
@@ -232,11 +231,7 @@ export default function ProfilePage() {
             </Button>
           </>
         )}
-        <SaveProgressSheet
-          open={sheetOpen}
-          onClose={() => setSheetOpen(false)}
-          uiLang={DEFAULT_UI_LANG}
-        />
+        <SaveProgressSheet open={sheetOpen} onClose={() => setSheetOpen(false)} uiLang={uiLang} />
       </ScreenWrapper>
     </PageTransition>
   )

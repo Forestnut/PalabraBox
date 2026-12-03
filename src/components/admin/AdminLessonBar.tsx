@@ -27,7 +27,7 @@ export function AdminLessonBar({ t, solution, canPass, onPass, onFinish }: Admin
         {revealed && solution && (
           <p
             role="status"
-            className="flex items-center gap-2 rounded-lg bg-white px-3 py-2 text-sm font-extrabold text-pb-dark ring-1 ring-black/10"
+            className="flex items-center gap-2 rounded-lg bg-white px-3 py-2 text-sm font-extrabold text-pb-dark border-2 border-pb-line"
           >
             <span className="rounded-md bg-pb-dark px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-white">
               {t('adminBadge')}

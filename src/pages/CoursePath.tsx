@@ -11,14 +11,10 @@ import {
   faLock,
   faPlay,
 } from '@fortawesome/free-solid-svg-icons'
-import {
-  DEFAULT_COURSE_SLUG,
-  DEFAULT_UI_LANG,
-  fetchCourseTree,
-  prefetchLesson,
-} from '../course/api'
+import { DEFAULT_COURSE_SLUG, fetchCourseTree, prefetchLesson } from '../course/api'
 import { lessonStatuses, type LessonStatus } from '../course/pathStatus'
-import { stringsFor, type StringKey } from '../course/strings'
+import { type StringKey } from '../course/strings'
+import { useUiLang } from '../course/useUiLang'
 import type { CourseLessonRef, CourseTree, CourseUnit } from '../course/types'
 import { unitIcon } from '../course/unitIcons'
 import {
@@ -43,28 +39,28 @@ type Load =
 /** Unit colour themes, cycled. */
 const THEMES = [
   {
-    band: 'from-pb-amber to-[#ffc36b]',
-    node: 'bg-pb-amber shadow-[0_6px_0_0_#c97a1a]',
+    band: 'bg-pb-amber',
+    node: 'bg-pb-amber shadow-[0_6px_0_0_#7a3408]',
     ring: 'ring-amber-200',
     stroke: 'stroke-pb-amber',
   },
   {
-    band: 'from-pb-emerald to-[#2fa37a]',
-    node: 'bg-pb-emerald shadow-[0_6px_0_0_#035c3a]',
+    band: 'bg-pb-emerald',
+    node: 'bg-pb-emerald shadow-[0_6px_0_0_#0a3f31]',
     ring: 'ring-emerald-200',
     stroke: 'stroke-pb-emerald',
   },
   {
-    band: 'from-[#1c7ed6] to-[#4dabf7]',
-    node: 'bg-[#1c7ed6] shadow-[0_6px_0_0_#1864ab]',
+    band: 'bg-[#2b5f8a]',
+    node: 'bg-[#2b5f8a] shadow-[0_6px_0_0_#173a57]',
     ring: 'ring-sky-200',
-    stroke: 'stroke-[#1c7ed6]',
+    stroke: 'stroke-[#2b5f8a]',
   },
   {
-    band: 'from-[#c2255c] to-[#f06595]',
-    node: 'bg-[#d6336c] shadow-[0_6px_0_0_#a61e4d]',
+    band: 'bg-[#8a3b5c]',
+    node: 'bg-[#8a3b5c] shadow-[0_6px_0_0_#51223a]',
     ring: 'ring-pink-200',
-    stroke: 'stroke-[#d6336c]',
+    stroke: 'stroke-[#8a3b5c]',
   },
 ]
 
@@ -75,7 +71,7 @@ const NODE_CENTER = 36 // px from the top of a row to the centre of its node
 
 export default function CoursePath() {
   const navigate = useNavigate()
-  const t = useMemo(() => stringsFor(DEFAULT_UI_LANG), [])
+  const { uiLang, t } = useUiLang()
   const [load, setLoad] = useState<Load>({ status: 'loading' })
   const [attempt, setAttempt] = useState(0)
   const progress = useCourseProgressStore((s) => s.lessons)
@@ -118,7 +114,7 @@ export default function CoursePath() {
 
   useEffect(() => {
     let alive = true
-    fetchCourseTree(DEFAULT_COURSE_SLUG, DEFAULT_UI_LANG)
+    fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang)
       .then((tree) => {
         if (alive) setLoad({ status: 'ready', tree })
       })
@@ -128,7 +124,7 @@ export default function CoursePath() {
     return () => {
       alive = false
     }
-  }, [attempt])
+  }, [attempt, uiLang])
 
   const tree = load.status === 'ready' ? load.tree : null
   const statuses = useMemo(() => {
@@ -143,8 +139,8 @@ export default function CoursePath() {
   const currentUnit = tree?.units.find((u) => u.lessons.some((l) => l.id === current?.id)) ?? null
 
   useEffect(() => {
-    if (current) prefetchLesson(current.id, DEFAULT_UI_LANG)
-  }, [current])
+    if (current) prefetchLesson(current.id, uiLang)
+  }, [current, uiLang])
 
   const open = (lesson: CourseLessonRef) => navigate(`/lesson/${lesson.id}`)
 
@@ -166,7 +162,7 @@ export default function CoursePath() {
             </h1>
           )}
           {tree && (
-            <span className="ml-auto lg:hidden inline-flex items-center gap-1.5 rounded-full bg-amber-50 ring-1 ring-amber-200 px-3 py-1 text-sm font-black text-pb-dark">
+            <span className="ml-auto lg:hidden inline-flex items-center gap-1.5 rounded-full bg-orange-50 border-2 border-orange-100 px-3 py-1 text-sm font-black text-pb-dark">
               <FontAwesomeIcon icon={faFire} className="text-pb-amber" />
               {streakDays}
             </span>
@@ -205,7 +201,7 @@ export default function CoursePath() {
           <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[240px_minmax(0,1fr)_340px] lg:gap-8 xl:gap-12 lg:items-start">
             <nav
               aria-label={t('unitsNav')}
-              className="hidden xl:block sticky top-6 order-1 rounded-3xl bg-white p-3 shadow-glass ring-1 ring-black/5"
+              className="hidden xl:block sticky top-6 order-1 rounded-2xl bg-white p-3 shadow-glass border-2 border-pb-line"
             >
               <p className="px-3 pt-2 pb-1 text-xs font-black uppercase tracking-widest text-pb-text-light">
                 {t('unitsNav')}
@@ -225,7 +221,7 @@ export default function CoursePath() {
                       >
                         <span
                           className={cn(
-                            'w-9 h-9 shrink-0 rounded-xl flex items-center justify-center text-white text-sm bg-linear-to-br',
+                            'w-9 h-9 shrink-0 rounded-xl flex items-center justify-center text-white text-sm',
                             THEMES[i % THEMES.length].band,
                           )}
                         >
@@ -250,7 +246,7 @@ export default function CoursePath() {
             </nav>
 
             <aside className="lg:order-3 lg:sticky lg:top-6 mb-6 lg:mb-0 flex flex-col gap-4">
-              <div className="hidden lg:flex rounded-3xl bg-white p-5 shadow-glass ring-1 ring-black/5 flex-col items-center gap-4 text-center">
+              <div className="hidden lg:flex rounded-2xl bg-white p-5 shadow-glass border-2 border-pb-line flex-col items-center gap-4 text-center">
                 <Mascot
                   mood={doneCount === 0 ? 'happy' : 'celebrate'}
                   size="md"
@@ -262,7 +258,7 @@ export default function CoursePath() {
                   )}
                   <div className="mt-3 h-3 rounded-full bg-black/6 overflow-hidden">
                     <motion.div
-                      className="h-full rounded-full bg-linear-to-r from-pb-emerald to-pb-success"
+                      className="h-full rounded-full bg-pb-emerald"
                       initial={{ width: 0 }}
                       animate={{
                         width: `${allLessons.length ? (doneCount / allLessons.length) * 100 : 0}%`,
@@ -276,14 +272,14 @@ export default function CoursePath() {
               </div>
 
               <div className="hidden lg:grid grid-cols-2 gap-3">
-                <div className="rounded-2xl bg-amber-50 ring-1 ring-amber-200 p-3 text-center">
+                <div className="rounded-2xl bg-orange-50 border-2 border-orange-100 p-3 text-center">
                   <FontAwesomeIcon icon={faFire} className="text-pb-amber text-xl" />
                   <p className="text-2xl font-black text-pb-dark leading-none mt-1">{streakDays}</p>
                   <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mt-1">
                     {t('streak')}
                   </p>
                 </div>
-                <div className="rounded-2xl bg-emerald-50 ring-1 ring-emerald-200 p-3 text-center">
+                <div className="rounded-2xl bg-emerald-50 border-2 border-emerald-100 p-3 text-center">
                   <FontAwesomeIcon icon={faBookOpen} className="text-pb-emerald text-xl" />
                   <p className="text-2xl font-black text-pb-dark leading-none mt-1">{doneCount}</p>
                   <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mt-1">
@@ -293,7 +289,7 @@ export default function CoursePath() {
               </div>
 
               {current && (
-                <div className="rounded-3xl bg-white p-5 shadow-glass ring-1 ring-black/5">
+                <div className="rounded-2xl bg-white p-5 shadow-glass border-2 border-pb-line">
                   <p className="text-xs font-black uppercase tracking-widest text-pb-text-light">
                     {t('upNext')}
                   </p>
@@ -388,7 +384,7 @@ function UnitSection({
     >
       <div
         className={cn(
-          'rounded-3xl bg-linear-to-br text-white p-5 sm:p-6 flex items-center gap-4 shadow-glass',
+          'rounded-2xl text-white p-5 sm:p-6 flex items-center gap-4 shadow-[0_4px_0_0_rgba(29,22,17,0.25)]',
           theme.band,
         )}
       >
@@ -523,7 +519,7 @@ function LessonNode({
             )}
           >
             <Mascot mood="happy" size="sm" />
-            <span className="whitespace-nowrap rounded-2xl bg-white px-3 py-2 text-sm font-black text-pb-dark shadow-glass ring-1 ring-black/5">
+            <span className="whitespace-nowrap rounded-2xl bg-white px-3 py-2 text-sm font-black text-pb-dark shadow-glass border-2 border-pb-line">
               {t('letsGo')}
             </span>
           </div>

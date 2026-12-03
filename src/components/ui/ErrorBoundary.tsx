@@ -40,7 +40,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
         </p>
 
         {import.meta.env.DEV && this.state.error && (
-          <pre className="text-xs text-left text-red-600 bg-white/70 rounded-xl p-3 max-w-md overflow-auto max-h-40 ring-1 ring-black/4">
+          <pre className="text-xs text-left text-red-600 bg-white/70 rounded-xl p-3 max-w-md overflow-auto max-h-40 border-2 border-pb-line">
             {this.state.error.message}
           </pre>
         )}
@@ -48,13 +48,13 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
         <div className="flex gap-3 mt-2">
           <button
             onClick={this.resetHandler}
-            className="px-6 py-3 rounded-2xl bg-linear-to-b from-[#FFB347] to-pb-amber text-white font-bold shadow-[0_4px_0_0_#c97a1a] active:translate-y-[3px] active:shadow-[0_1px_0_0_#c97a1a] transition-all cursor-pointer"
+            className="px-6 py-3 rounded-2xl bg-pb-amber text-white font-bold shadow-[0_4px_0_0_#7a3408] active:translate-y-[3px] active:shadow-[0_1px_0_0_#7a3408] transition-all cursor-pointer"
           >
             Reintentar
           </button>
           <button
             onClick={() => window.location.assign('/menu')}
-            className="px-6 py-3 rounded-2xl bg-white/70 text-pb-dark font-bold shadow-soft ring-1 ring-black/4 active:translate-y-[1px] transition-all cursor-pointer"
+            className="px-6 py-3 rounded-2xl bg-white/70 text-pb-dark font-bold shadow-soft border-2 border-pb-line active:translate-y-[1px] transition-all cursor-pointer"
           >
             Volver al menú
           </button>

@@ -34,7 +34,7 @@ export default function ScenarioSelect() {
             <p className="font-bold text-pb-text-light text-xs uppercase tracking-widest">
               Elige una aventura
             </p>
-            <div className="bg-white/70 backdrop-blur-sm px-3 py-1 rounded-full shadow-soft ring-1 ring-black/4 font-bold text-pb-amber text-sm flex items-center gap-1">
+            <div className="bg-white/70 backdrop-blur-sm px-3 py-1 rounded-full shadow-soft border-2 border-pb-line font-bold text-pb-amber text-sm flex items-center gap-1">
               <span>{unlockedCount}</span> / <span>{totalCount}</span>
             </div>
           </div>

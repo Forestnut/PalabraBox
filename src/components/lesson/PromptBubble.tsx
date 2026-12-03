@@ -20,8 +20,8 @@ export function PromptBubble({ mood, children, className }: PromptBubbleProps) {
           <Mascot mood={mood} size="lg" />
         </div>
       </div>
-      <div className="relative flex-1 min-w-0 rounded-3xl bg-white px-5 py-4 sm:px-7 sm:py-6 shadow-glass ring-1 ring-black/5">
-        <span className="absolute top-1/2 -left-2 w-4 h-4 -translate-y-1/2 rotate-45 bg-white ring-1 ring-black/5 [clip-path:polygon(0_0,0_100%,100%_100%)]" />
+      <div className="relative flex-1 min-w-0 rounded-2xl bg-white px-5 py-4 sm:px-7 sm:py-6 shadow-glass border-2 border-pb-line">
+        <span className="absolute top-1/2 -left-2 w-4 h-4 -translate-y-1/2 rotate-45 bg-white border-2 border-pb-line [clip-path:polygon(0_0,0_100%,100%_100%)]" />
         {children}
       </div>
     </div>

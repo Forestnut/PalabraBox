@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
-import { DEFAULT_UI_LANG } from '../course/api'
+import { useUiLang } from '../course/useUiLang'
 import { legalDoc, type LegalKind } from '../legal/content'
 import { LEGAL_UPDATED } from '../legal/contact'
 
@@ -19,7 +19,7 @@ const OTHER: Record<LegalKind, { to: string; label: Record<string, string> }> = 
 const UPDATED: Record<string, string> = { es: 'Actualizado', en: 'Updated', pl: 'Zaktualizowano' }
 
 export default function LegalPage({ kind }: { kind: LegalKind }) {
-  const lang = DEFAULT_UI_LANG
+  const { uiLang: lang } = useUiLang()
   const doc = legalDoc(kind, lang)
   const other = OTHER[kind]
   return (

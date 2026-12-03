@@ -46,7 +46,7 @@ export function FlashCard({ word }: FlashCardProps) {
       tabIndex={0}
       aria-pressed={flipped}
       aria-label={`Tarjeta: ${frontText}. Activar para girar`}
-      className="w-full max-w-sm mx-auto perspective-midrange cursor-pointer select-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pb-amber rounded-3xl"
+      className="w-full max-w-sm mx-auto perspective-midrange cursor-pointer select-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pb-amber rounded-2xl"
       onClick={() => setFlipped(!flipped)}
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -64,9 +64,9 @@ export function FlashCard({ word }: FlashCardProps) {
         {/* Front */}
         <div
           className={cn(
-            'absolute inset-0 backface-hidden rounded-3xl',
+            'absolute inset-0 backface-hidden rounded-2xl',
             'bg-white p-6 sm:p-8',
-            'shadow-elevated ring-1 ring-black/4',
+            'shadow-elevated border-2 border-pb-line',
             'flex flex-col items-center justify-center gap-4',
           )}
           style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
@@ -80,7 +80,7 @@ export function FlashCard({ word }: FlashCardProps) {
           <motion.button
             onClick={(e) => handlePlayAudio(e, 'front')}
             aria-label={`Escuchar "${frontText}"`}
-            className="mt-2 w-14 h-14 rounded-full bg-linear-to-b from-[#0a8a5e] to-pb-emerald text-white flex items-center justify-center shadow-[0_4px_0_0_#035c3a] active:shadow-[0_1px_0_0_#035c3a] active:translate-y-0.75 transition-all cursor-pointer"
+            className="mt-2 w-14 h-14 rounded-full bg-pb-emerald text-white flex items-center justify-center shadow-[0_4px_0_0_#0a3f31] active:shadow-[0_1px_0_0_#0a3f31] active:translate-y-0.75 transition-all cursor-pointer"
             whileHover={{ scale: 1.08 }}
             whileTap={{ scale: 0.92 }}
           >
@@ -96,7 +96,7 @@ export function FlashCard({ word }: FlashCardProps) {
         {/* Back */}
         <div
           className={cn(
-            'absolute inset-0 backface-hidden rounded-3xl',
+            'absolute inset-0 backface-hidden rounded-2xl',
             'bg-linear-to-br from-[#FFA500] to-[#FF8C00] p-6 sm:p-8',
             'shadow-elevated',
             'flex flex-col items-center justify-center gap-4',

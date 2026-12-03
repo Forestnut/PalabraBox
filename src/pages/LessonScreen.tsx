@@ -4,13 +4,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faXmark } from '@fortawesome/free-solid-svg-icons'
-import {
-  DEFAULT_COURSE_SLUG,
-  DEFAULT_UI_LANG,
-  fetchCourseTree,
-  fetchLesson,
-  prefetchLesson,
-} from '../course/api'
+import { DEFAULT_COURSE_SLUG, fetchCourseTree, fetchLesson, prefetchLesson } from '../course/api'
 import { buildExercise, type ExerciseView } from '../course/exercises'
 import {
   createLessonState,
@@ -19,7 +13,8 @@ import {
   lessonReducer,
   lessonSummary,
 } from '../course/lessonMachine'
-import { languageName, stringsFor } from '../course/strings'
+import { languageName, type stringsFor } from '../course/strings'
+import { useUiLang } from '../course/useUiLang'
 import { gradeText, isPass } from '../course/text'
 import type { CourseTree, Lesson } from '../course/types'
 import { useSpeaker } from '../course/useSpeaker'
@@ -62,13 +57,13 @@ export default function LessonScreen() {
   const { lessonId = '' } = useParams()
   const [load, setLoad] = useState<Load>({ status: 'loading' })
   const [attempt, setAttempt] = useState(0)
-  const t = useMemo(() => stringsFor(DEFAULT_UI_LANG), [])
+  const { uiLang, t } = useUiLang()
 
   useEffect(() => {
     let alive = true
     Promise.all([
-      fetchLesson(lessonId, DEFAULT_UI_LANG),
-      fetchCourseTree(DEFAULT_COURSE_SLUG, DEFAULT_UI_LANG).catch(() => null),
+      fetchLesson(lessonId, uiLang),
+      fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang).catch(() => null),
     ])
       .then(([lesson, tree]) => {
         if (alive) setLoad({ status: 'ready', lesson, tree })
@@ -79,7 +74,7 @@ export default function LessonScreen() {
     return () => {
       alive = false
     }
-  }, [lessonId, attempt])
+  }, [lessonId, attempt, uiLang])
 
   if (load.status === 'loading') {
     return (
@@ -111,8 +106,7 @@ export default function LessonScreen() {
 
 function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | null }) {
   const navigate = useNavigate()
-  const uiLang = DEFAULT_UI_LANG
-  const t = useMemo(() => stringsFor(uiLang), [uiLang])
+  const { uiLang, t } = useUiLang()
   const { playSound } = useAudio()
   const recordLesson = useCourseProgressStore((s) => s.recordLesson)
   const updateStreak = useProgressStore((s) => s.updateStreak)
@@ -197,7 +191,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
             aria-valuenow={Math.round(progress * 100)}
           >
             <motion.div
-              className="h-full rounded-full bg-linear-to-r from-pb-amber to-[#FFD166] relative"
+              className="h-full rounded-full bg-pb-amber relative"
               initial={false}
               animate={{ width: `${Math.max(progress * 100, 3)}%` }}
               transition={{ type: 'spring', stiffness: 120, damping: 20 }}
@@ -211,7 +205,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
       {state.phase === 'intro' && (
         <>
           <main className="flex-1 overflow-y-auto">
-            <div className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-6 sm:py-10">
+            <div className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-6 sm:py-10 min-h-full flex flex-col justify-center">
               <ExplanationCard
                 explanation={lesson.explanations[state.introIndex]}
                 sourceLang={lesson.course.source_lang}
@@ -220,7 +214,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
               />
             </div>
           </main>
-          <div className="shrink-0 border-t-2 border-black/5 bg-white/70">
+          <div className="shrink-0 border-t-2 border-pb-line bg-white">
             <div className="max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] flex items-center gap-3">
               <Button variant="ghost" onClick={() => dispatch({ type: 'skip_intro' })}>
                 {t('skipIntro')}

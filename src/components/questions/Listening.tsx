@@ -111,7 +111,7 @@ export function Listening({
             onClick={play}
             disabled={isPlaying || disabled}
             aria-label="Reproducir audio"
-            className="w-24 h-24 rounded-full bg-linear-to-b from-[#0a8a5e] to-pb-emerald text-white flex items-center justify-center shadow-[0_6px_0_0_#035c3a,0_8px_24px_-4px_rgba(4,114,77,0.35)] hover:shadow-[0_7px_0_0_#035c3a,0_10px_28px_-4px_rgba(4,114,77,0.4)] active:shadow-[0_2px_0_0_#035c3a] active:translate-y-1 transition-all duration-200 cursor-pointer relative disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-24 h-24 rounded-full bg-pb-emerald text-white flex items-center justify-center shadow-[0_6px_0_0_#0a3f31,0_8px_24px_-4px_rgba(4,114,77,0.35)] hover:shadow-[0_7px_0_0_#0a3f31,0_10px_28px_-4px_rgba(4,114,77,0.4)] active:shadow-[0_2px_0_0_#0a3f31] active:translate-y-1 transition-all duration-200 cursor-pointer relative disabled:opacity-60 disabled:cursor-not-allowed"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >

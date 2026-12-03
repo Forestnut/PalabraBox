@@ -29,8 +29,8 @@ export function ExplanationCard({ explanation, targetLang, t }: ExplanationCardP
       <div className="shrink-0 hidden md:block">
         <Mascot mood={mascotMood(explanation.boxik_mood)} size="lg" />
       </div>
-      <div className="relative w-full bg-white rounded-3xl p-5 sm:p-6 shadow-glass ring-1 ring-black/5">
-        <span className="hidden md:block absolute -left-2 top-10 w-4 h-4 rotate-45 bg-white ring-1 ring-black/5 [clip-path:polygon(0_0,0_100%,100%_100%)]" />
+      <div className="relative w-full bg-white rounded-2xl p-5 sm:p-6 shadow-glass border-2 border-pb-line">
+        <span className="hidden md:block absolute -left-2 top-10 w-4 h-4 rotate-45 bg-white border-pb-line [clip-path:polygon(0_0,0_100%,100%_100%)]" />
         <p className="text-xs font-black uppercase tracking-widest text-pb-amber">
           {t('boxikSays')}
         </p>
@@ -49,7 +49,7 @@ export function ExplanationCard({ explanation, targetLang, t }: ExplanationCardP
             {explanation.examples.map((ex, i) => (
               <li
                 key={i}
-                className="flex items-center gap-3 rounded-2xl bg-pb-bg/70 px-3 py-2.5 ring-1 ring-pb-green/10"
+                className="flex items-center gap-3 rounded-2xl bg-pb-bg px-3 py-2.5 border-2 border-pb-line"
               >
                 <SpeakButton
                   speakable={{ text: ex.target, lang: targetLang }}

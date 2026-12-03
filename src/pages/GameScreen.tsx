@@ -183,7 +183,7 @@ export default function GameScreen() {
 
           <button
             onClick={() => setShowIntermission(false)}
-            className="mt-8 px-8 py-3 bg-linear-to-b from-[#FFB347] to-pb-amber text-white font-bold rounded-2xl shadow-[0_4px_0_#c97a1a] active:translate-y-1 active:shadow-none transition-all cursor-pointer"
+            className="mt-8 px-8 py-3 bg-pb-amber text-white font-bold rounded-2xl shadow-[0_4px_0_#7a3408] active:translate-y-1 active:shadow-none transition-all cursor-pointer"
           >
             Continuar
           </button>
@@ -238,7 +238,7 @@ export default function GameScreen() {
         {/* Progress Bar */}
         <div className="w-full bg-black/4 h-2.5 rounded-full mb-5 overflow-hidden">
           <motion.div
-            className="bg-linear-to-r from-pb-amber to-[#FFD166] h-full rounded-full relative"
+            className="bg-pb-amber h-full rounded-full relative"
             initial={false}
             animate={{ width: `${progressPercent}%` }}
             transition={{ duration: 0.5, ease: 'easeOut' }}
