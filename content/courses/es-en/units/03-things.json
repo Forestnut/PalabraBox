@@ -163,7 +163,7 @@
           "kind": "tip",
           "boxik_mood": "cheering",
           "title": {
-            "es": "Cuidado: no hay «el/la» en el nombre"
+            "es": "Los nombres no tienen género"
           },
           "body_md": {
             "es": "Los nombres no tienen género: *a table*, *a car*. Solo cambian entre uno y varios."
