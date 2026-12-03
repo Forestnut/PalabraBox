@@ -13,8 +13,19 @@ insert into public.lessons (id, unit_id, slug, sort) values
   ('30000000-0000-4000-8000-000000000001', '20000000-0000-4000-8000-000000000001', 'hello', 1),
   ('30000000-0000-4000-8000-000000000003', '20000000-0000-4000-8000-000000000003', 'hola', 1);
 
-insert into public.exercises (lesson_id, sort, type, payload)
-  select '30000000-0000-4000-8000-000000000001', g, 'picture_choice', '{}' from generate_series(1, 10) g;
+insert into public.sentences (id, slug) values ('50000000-0000-4000-8000-000000000001', 'hello-there');
+insert into public.sentence_texts (sentence_id, lang, text) values
+  ('50000000-0000-4000-8000-000000000001', 'es', 'Hola'),
+  ('50000000-0000-4000-8000-000000000001', 'en', 'Hello there');
+insert into public.exercises (lesson_id, sort, type, sentence_id, payload)
+  select '30000000-0000-4000-8000-000000000001', g, 'type_translation', '50000000-0000-4000-8000-000000000001',
+         '{"direction": "source_to_target"}' from generate_series(1, 10) g;
+
+-- the first-attempt answers of a run in which the first n exercises are answered correctly, the rest wrongly
+create function pg_temp.run(n integer) returns jsonb language sql as $f$
+  select jsonb_agg(jsonb_build_object('exercise_id', id, 'answer', case when sort <= n then 'hello there' else 'nope' end))
+    from public.exercises where lesson_id = '30000000-0000-4000-8000-000000000001'
+$f$;
 
 insert into auth.users (id, is_anonymous) values
   ('a0000000-0000-4000-8000-00000000000a', true),
@@ -30,7 +41,7 @@ set local role authenticated;
 select set_config('request.jwt.claim.sub', 'a0000000-0000-4000-8000-00000000000a', true);
 
 select is(
-  (public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 8, "total": 10}'::jsonb) ->> 'stamp'),
+  (public.complete_lesson('30000000-0000-4000-8000-000000000001', pg_temp.run(8)) ->> 'stamp'),
   'silver', '80% earns a silver stamp');
 select is((select coins from (select coalesce(sum(delta), 0)::int as coins from public.wallet_ledger) w), 10, 'first completion pays 10 Boxcoins');
 select is((select completions from public.lesson_progress), 1, 'completion counted');
@@ -38,26 +49,29 @@ select is((select lessons_done from public.daily_activity), 1, 'daily activity c
 
 -- a repeat with the same stamp pays nothing; a better stamp pays the upgrade bonus
 select is(
-  (public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 8, "total": 10}'::jsonb) ->> 'coins_awarded')::int,
+  (public.complete_lesson('30000000-0000-4000-8000-000000000001', pg_temp.run(8)) ->> 'coins_awarded')::int,
   0, 'repeat with same stamp pays nothing');
 select is(
-  (public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 10, "total": 10}'::jsonb) ->> 'stamp'),
+  (public.complete_lesson('30000000-0000-4000-8000-000000000001', pg_temp.run(10)) ->> 'stamp'),
   'gold', 'perfect run upgrades to gold');
 select is((select coalesce(sum(delta), 0)::int from public.wallet_ledger), 15, 'stamp upgrade pays 5 more');
 select is((select stamp::text from public.lesson_progress), 'gold', 'stamp never goes down');
-select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 1, "total": 10}'::jsonb);
+select public.complete_lesson('30000000-0000-4000-8000-000000000001', pg_temp.run(1));
 select is((select stamp::text from public.lesson_progress), 'gold', 'a worse run keeps the best stamp');
 select is((select best_accuracy::numeric from public.lesson_progress), 1.0, 'best accuracy kept');
 select is((select lessons_done from public.daily_activity), 4, 'every run counts for the day');
 
--- inconsistent / invalid results are rejected
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 11, "total": 10}')$$, '22023', null, 'correct > total rejected');
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 11, "total": 11}')$$, '22023', null, 'total above the lesson exercise count rejected');
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 0, "total": 0}')$$, '22023', null, 'empty run rejected');
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": -1, "total": 5}')$$, '22023', null, 'negative rejected');
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"total": 5}')$$, '22023', null, 'missing field rejected');
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000003', '{"correct": 5, "total": 5}')$$, 'P0002', null, 'lesson of a draft course is not completable');
-select throws_ok($$select public.complete_lesson('00000000-0000-4000-8000-0000000000ff', '{"correct": 5, "total": 5}')$$, 'P0002', null, 'unknown lesson rejected');
+-- malformed or forged results are rejected
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 10, "total": 10}')$$, '22023', null, 'the old claimed-results payload is rejected');
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '[{"exercise_id": "00000000-0000-4000-8000-0000000000ee", "answer": "x"}]')$$, '22023', null, 'answer for an exercise outside the lesson rejected');
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '[{"exercise_id": "nope", "answer": "x"}]')$$, '22023', null, 'bad exercise id rejected');
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '[{"exercise_id": "a"}]')$$, '22023', null, 'answer without text rejected');
+select throws_ok(
+  $$select public.complete_lesson('30000000-0000-4000-8000-000000000001',
+      (select jsonb_build_array(a, a) from (select jsonb_build_object('exercise_id', id, 'answer', 'hello there') a from public.exercises limit 1) q))$$,
+  '22023', null, 'the same exercise cannot be answered twice');
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000003', '[]')$$, 'P0002', null, 'lesson of a draft course is not completable');
+select throws_ok($$select public.complete_lesson('00000000-0000-4000-8000-0000000000ff', '[]')$$, 'P0002', null, 'unknown lesson rejected');
 
 -- clients cannot write the protected tables directly
 select throws_ok($$insert into public.wallet_ledger (user_id, delta, reason) values ('a0000000-0000-4000-8000-00000000000a', 1000, 'cheat')$$, '42501', null, 'no direct ledger insert');
@@ -85,7 +99,7 @@ select throws_ok($$insert into public.enrollments (user_id, course_id) values ('
 reset role;
 set local role anon;
 select throws_ok($$select * from public.profiles$$, '42501', null, 'anon role has no access to profiles');
-select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 5, "total": 5}')$$, '42501', null, 'anon role cannot call complete_lesson');
+select throws_ok($$select public.complete_lesson('30000000-0000-4000-8000-000000000001', '[]')$$, '42501', null, 'anon role cannot call complete_lesson');
 
 select * from finish();
 rollback;

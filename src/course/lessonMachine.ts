@@ -23,6 +23,8 @@ export type LessonAction =
   | { type: 'skip_intro' }
   | { type: 'answer'; correct: boolean }
   | { type: 'continue' }
+  /** Owner test tool: counts every exercise as answered correctly and ends the lesson. */
+  | { type: 'finish' }
 
 export function createLessonState(exerciseIds: string[], introCount: number): LessonState {
   return {
@@ -68,6 +70,17 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
         feedback: { correct: false },
         firstTry,
         queue: queuedLater ? state.queue : [...state.queue, id],
+      }
+    }
+    case 'finish': {
+      if (state.phase === 'summary') return state
+      const ids = [...new Set(state.queue)]
+      return {
+        ...state,
+        phase: 'summary',
+        feedback: null,
+        firstTry: Object.fromEntries(ids.map((id) => [id, state.firstTry[id] ?? true])),
+        solved: ids,
       }
     }
     case 'continue': {

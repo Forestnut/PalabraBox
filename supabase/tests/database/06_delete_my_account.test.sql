@@ -16,7 +16,7 @@ insert into auth.users (id, is_anonymous) values
 
 set local role authenticated;
 select set_config('request.jwt.claim.sub', 'a0000000-0000-4000-8000-00000000000a', true);
-select public.complete_lesson('30000000-0000-4000-8000-000000000001', '{"correct": 10, "total": 10}'::jsonb);
+select public.complete_lesson('30000000-0000-4000-8000-000000000001', '[]'::jsonb);
 select public.delete_my_account();
 reset role;
 

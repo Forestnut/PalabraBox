@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import type { SupabaseClient } from '@supabase/supabase-js'
 import { useNavigate } from 'react-router-dom'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
@@ -20,6 +21,9 @@ import { lessonStatuses, type LessonStatus } from '../course/pathStatus'
 import { stringsFor, type StringKey } from '../course/strings'
 import type { CourseLessonRef, CourseTree, CourseUnit } from '../course/types'
 import { unitIcon } from '../course/unitIcons'
+import { adminCompleteUnit, adminResetMyProgress } from '../admin/adminApi'
+import { useIsAdmin } from '../admin/useIsAdmin'
+import { supabase } from '../lib/supabase'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
 import { useCourseProgressStore } from '../store/courseProgressStore'
@@ -71,6 +75,25 @@ export default function CoursePath() {
   const [attempt, setAttempt] = useState(0)
   const progress = useCourseProgressStore((s) => s.lessons)
   const streakDays = useProgressStore((s) => s.streakDays)
+  const isAdmin = useIsAdmin()
+  const recordLesson = useCourseProgressStore((s) => s.recordLesson)
+  const replaceLessons = useCourseProgressStore((s) => s.replaceLessons)
+  const [adminNote, setAdminNote] = useState<string | null>(null)
+
+  const db = supabase as unknown as SupabaseClient
+  const completeUnit = async (unit: CourseUnit) => {
+    const n = await adminCompleteUnit(db, unit.id)
+    if (n === null) return setAdminNote(t('adminFailed'))
+    for (const l of unit.lessons) recordLesson(l.id, 1)
+    setAdminNote(t('adminUnitDone', { n }))
+  }
+  const resetProgress = async () => {
+    if (!window.confirm(t('adminConfirmReset'))) return
+    if (await adminResetMyProgress(db)) {
+      replaceLessons({})
+      setAdminNote(null)
+    } else setAdminNote(t('adminFailed'))
+  }
 
   useEffect(() => {
     let alive = true
@@ -275,9 +298,26 @@ export default function CoursePath() {
                   index={i}
                   statuses={statuses}
                   onOpen={open}
+                  onCompleteUnit={isAdmin ? () => void completeUnit(unit) : null}
+                  unlockAll={isAdmin}
                   t={t}
                 />
               ))}
+              {isAdmin && (
+                <div className="flex flex-wrap items-center gap-3 rounded-2xl border-2 border-dashed border-pb-amber/60 bg-pb-amber/10 p-4">
+                  <span className="rounded-md bg-pb-dark px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-white">
+                    {t('adminBadge')}
+                  </span>
+                  <Button variant="ghost" onClick={() => void resetProgress()}>
+                    {t('adminResetProgress')}
+                  </Button>
+                  {adminNote && (
+                    <span role="status" className="text-sm font-bold text-pb-dark">
+                      {adminNote}
+                    </span>
+                  )}
+                </div>
+              )}
             </div>
           </div>
         )}
@@ -291,10 +331,22 @@ interface UnitSectionProps {
   index: number
   statuses: Record<string, LessonStatus>
   onOpen: (lesson: CourseLessonRef) => void
+  /** Owner test tool: completes every lesson of the unit; null for everyone else. */
+  onCompleteUnit: (() => void) | null
+  /** Owner test tool: locked lessons can be opened. */
+  unlockAll: boolean
   t: (key: StringKey, vars?: Record<string, string | number>) => string
 }
 
-function UnitSection({ unit, index, statuses, onOpen, t }: UnitSectionProps) {
+function UnitSection({
+  unit,
+  index,
+  statuses,
+  onOpen,
+  onCompleteUnit,
+  unlockAll,
+  t,
+}: UnitSectionProps) {
   const theme = THEMES[index % THEMES.length]
   const points = unit.lessons.map((_, j) => ({
     x: 200 + OFFSETS[j % OFFSETS.length] * 16,
@@ -324,6 +376,15 @@ function UnitSection({ unit, index, statuses, onOpen, t }: UnitSectionProps) {
             <p className="mt-1 text-sm sm:text-base font-semibold text-white/90">
               {unit.description}
             </p>
+          )}
+          {onCompleteUnit && (
+            <button
+              type="button"
+              onClick={onCompleteUnit}
+              className="mt-3 rounded-lg bg-white/90 px-3 py-1 text-xs font-black text-pb-dark cursor-pointer hover:bg-white"
+            >
+              {t('adminBadge')} · {t('adminCompleteUnit')}
+            </button>
           )}
         </div>
         <div className="shrink-0 w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white/20 flex items-center justify-center text-2xl sm:text-3xl">
@@ -371,6 +432,7 @@ function UnitSection({ unit, index, statuses, onOpen, t }: UnitSectionProps) {
                 <LessonNode
                   lesson={lesson}
                   status={status}
+                  unlocked={unlockAll}
                   nodeClass={theme.node}
                   ringClass={theme.ring}
                   bubbleLeft={offset > 0}
@@ -389,6 +451,7 @@ function UnitSection({ unit, index, statuses, onOpen, t }: UnitSectionProps) {
 interface LessonNodeProps {
   lesson: CourseLessonRef
   status: LessonStatus
+  unlocked: boolean
   nodeClass: string
   ringClass: string
   bubbleLeft: boolean
@@ -399,13 +462,14 @@ interface LessonNodeProps {
 function LessonNode({
   lesson,
   status,
+  unlocked,
   nodeClass,
   ringClass,
   bubbleLeft,
   onOpen,
   t,
 }: LessonNodeProps) {
-  const locked = status === 'locked'
+  const locked = status === 'locked' && !unlocked
   return (
     <>
       <div className="relative">
