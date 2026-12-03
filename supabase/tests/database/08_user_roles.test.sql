@@ -39,6 +39,13 @@ select is((select role::text from public.admin_list_users() where email = 'cy@ex
 select throws_ok($$select public.admin_set_role('a0000000-0000-4000-8000-00000000000a', 'user')$$, '42501', null, 'nobody changes their own role');
 select throws_ok($$select public.admin_set_role('d0000000-0000-4000-8000-00000000000d', 'admin')$$, '22023', null, 'unknown users are refused');
 
+-- the lock is released at commit; the invariant itself: an admin who was demoted meanwhile is refused
+reset role;
+update public.profiles set role = 'user' where id = 'a0000000-0000-4000-8000-00000000000a';
+set local role authenticated;
+select set_config('request.jwt.claim.sub', 'a0000000-0000-4000-8000-00000000000a', true);
+select throws_ok($$select public.admin_set_role('b0000000-0000-4000-8000-00000000000b', 'admin')$$, '42501', null, 'a demoted admin loses the right at once');
+
 -- anon
 reset role;
 set local role anon;

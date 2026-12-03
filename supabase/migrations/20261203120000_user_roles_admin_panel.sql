@@ -67,7 +67,7 @@ begin
 end
 $$;
 
--- Promote or demote someone else. An admin cannot change their own role, so the last admin cannot be locked out.
+-- Promote or demote someone else. An admin cannot change their own role and at least one admin always remains.
 create function public.admin_set_role(p_user_id uuid, p_role public.app_role)
 returns void
 language plpgsql
@@ -75,14 +75,21 @@ security definer
 set search_path = public, pg_temp
 as $$
 declare
-  v_admin uuid := public.pb_require_admin();
+  v_admin uuid;
 begin
+  -- Role changes run one at a time and the admin check happens after the lock, so two admins demoting each
+  -- other at once cannot both pass it and leave the project without an admin.
+  perform pg_advisory_xact_lock(hashtext('palabrabox.admin_set_role'));
+  v_admin := public.pb_require_admin();
   if p_user_id = v_admin then
     raise exception 'you cannot change your own role' using errcode = '42501';
   end if;
   update public.profiles set role = p_role where id = p_user_id;
   if not found then
     raise exception 'unknown user' using errcode = '22023';
+  end if;
+  if not exists (select 1 from public.profiles where role = 'admin') then
+    raise exception 'there must be at least one admin' using errcode = '23514';
   end if;
 end
 $$;
