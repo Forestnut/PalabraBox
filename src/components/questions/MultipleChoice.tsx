@@ -41,7 +41,7 @@ export function MultipleChoice({ question, onAnswer, onPlaySound, disabled }: Pr
   const getOptionStyle = (option: string) => {
     if (!answered) {
       if (option === selectedAnswer) {
-        return 'bg-pb-amber/10 border-2 border-b-4 border-pb-amber text-pb-amber'
+        return 'bg-pb-amber/10 border-2 border-b-4 border-pb-amber text-pb-amber-ink'
       }
       return 'bg-white border-2 border-b-4 border-slate-200 text-pb-dark hover:bg-slate-50 active:border-b-2 active:translate-y-[2px] cursor-pointer'
     }

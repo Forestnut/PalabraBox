@@ -45,7 +45,7 @@ export default function LegalPage({ kind }: { kind: LegalKind }) {
         ))}
         <Link
           to={other.to}
-          className="text-sm font-extrabold text-pb-amber underline underline-offset-4"
+          className="text-sm font-extrabold text-pb-amber-ink underline underline-offset-4"
         >
           {other.label[lang] ?? other.label.en}
         </Link>

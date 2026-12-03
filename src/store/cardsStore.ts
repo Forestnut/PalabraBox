@@ -9,6 +9,8 @@ import { grade, newState, type CardState, type Grade } from '../cards/srs'
 interface CardsState {
   states: Record<string, CardState>
   review: (id: string, result: Grade, now?: Date) => void
+  /** Undo: put a card back to how it was before it was graded (undefined = never studied). */
+  restore: (id: string, state: CardState | undefined) => void
   /** Sign-out: the next person on a shared device starts clean. */
   resetLocal: () => void
 }
@@ -21,6 +23,13 @@ export const useCardsStore = create<CardsState>()(
         set((s) => ({
           states: { ...s.states, [id]: grade(s.states[id] ?? newState(now), result, now) },
         })),
+      restore: (id, state) =>
+        set((s) => {
+          const states = { ...s.states }
+          if (state) states[id] = state
+          else delete states[id]
+          return { states }
+        }),
       resetLocal: () => set({ states: {} }),
     }),
     { name: 'palabrabox-cards-srs', version: 1 },

@@ -135,7 +135,7 @@ export default function ResultsScreen() {
                 >
                   <FontAwesomeIcon
                     icon={faStar}
-                    className={`text-3xl sm:text-4xl ${starIdx <= stars ? 'text-pb-amber' : 'text-black/6'}`}
+                    className={`text-3xl sm:text-4xl ${starIdx <= stars ? 'text-pb-amber-ink' : 'text-black/6'}`}
                   />
                 </motion.div>
               ))}
@@ -157,7 +157,7 @@ export default function ResultsScreen() {
               Puntuación
             </span>
             <motion.span
-              className="text-4xl sm:text-5xl font-black text-pb-amber leading-none"
+              className="text-4xl sm:text-5xl font-black text-pb-amber-ink leading-none"
               initial={{ scale: 0.5, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ delay: 0.7, type: 'spring', stiffness: 200 }}

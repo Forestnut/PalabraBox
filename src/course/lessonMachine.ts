@@ -23,6 +23,8 @@ export type LessonAction =
   | { type: 'skip_intro' }
   | { type: 'answer'; correct: boolean }
   | { type: 'continue' }
+  /** One step back: the previous explanation, or the previous exercise (answered again, stats unchanged). */
+  | { type: 'back' }
   /** Owner test tool: counts every exercise as answered correctly and ends the lesson. */
   | { type: 'finish' }
 
@@ -64,7 +66,9 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
           solved: state.solved.includes(id) ? state.solved : [...state.solved, id],
         }
       }
-      const queuedLater = state.queue.indexOf(id, state.position + 1) !== -1
+      // A repeat visit (after going back) must not stretch the lesson: only the first miss re-queues.
+      const queuedLater =
+        state.solved.includes(id) || state.queue.indexOf(id, state.position + 1) !== -1
       return {
         ...state,
         feedback: { correct: false },
@@ -82,6 +86,16 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
         firstTry: Object.fromEntries(ids.map((id) => [id, state.firstTry[id] ?? true])),
         solved: ids,
       }
+    }
+    case 'back': {
+      if (state.phase === 'intro') {
+        return state.introIndex > 0 ? { ...state, introIndex: state.introIndex - 1 } : state
+      }
+      if (state.phase !== 'exercise') return state
+      if (state.position > 0) return { ...state, position: state.position - 1, feedback: null }
+      return state.introCount > 0
+        ? { ...state, phase: 'intro', introIndex: state.introCount - 1, feedback: null }
+        : state
     }
     case 'continue': {
       if (state.phase !== 'exercise' || !state.feedback) return state
@@ -125,4 +139,11 @@ export function lessonSummary(state: LessonState): LessonSummary {
  */
 export function isLessonComplete(state: LessonState): boolean {
   return state.phase === 'summary'
+}
+
+/** Whether there is anything to go back to from this state. */
+export function canGoBack(state: LessonState): boolean {
+  if (state.phase === 'intro') return state.introIndex > 0
+  if (state.phase === 'exercise') return state.position > 0 || state.introCount > 0
+  return false
 }

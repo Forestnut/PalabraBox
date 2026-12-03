@@ -37,7 +37,7 @@ export function LessonSummary({
           transition={{ delay: 0.15 }}
           className="rounded-2xl bg-amber-50 ring-2 ring-amber-200 p-4"
         >
-          <p className="text-xs font-black uppercase tracking-widest text-pb-amber">
+          <p className="text-xs font-black uppercase tracking-widest text-pb-amber-ink">
             {t('accuracy')}
           </p>
           <p className="text-3xl font-black text-pb-dark">{percent}%</p>
@@ -73,7 +73,7 @@ export function LessonSummary({
         <button
           type="button"
           onClick={onSaveProgress}
-          className="text-sm font-extrabold text-pb-amber underline underline-offset-4 cursor-pointer"
+          className="text-sm font-extrabold text-pb-amber-ink underline underline-offset-4 cursor-pointer"
         >
           {t('saveProgress')}
         </button>

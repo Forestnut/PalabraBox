@@ -1,5 +1,15 @@
 import { describe, expect, it } from 'vitest'
-import { INTERVAL_DAYS, MAX_BOX, dueIds, grade, isDue, newState, summarize } from './srs'
+import {
+  INTERVAL_DAYS,
+  MASTERED_BOX,
+  MAX_BOX,
+  dueIds,
+  grade,
+  isDue,
+  newState,
+  nextIntervalDays,
+  summarize,
+} from './srs'
 
 const NOW = new Date('2026-12-02T10:00:00Z')
 const days = (n: number) => new Date(NOW.getTime() + n * 86_400_000).toISOString()
@@ -12,8 +22,14 @@ describe('grade', () => {
     expect(s.reps).toBe(1)
     expect(s.lapses).toBe(0)
   })
-  it('"easy" skips a box', () => {
-    expect(grade(newState(), 'easy', NOW).box).toBe(2)
+  it('"easy" skips ahead: a new card is mastered at once, a learning one jumps two boxes', () => {
+    expect(grade(newState(), 'easy', NOW).box).toBe(MASTERED_BOX)
+    expect(grade({ ...newState(), box: 3 }, 'easy', NOW).box).toBe(5)
+  })
+  it('previews the next interval for each answer', () => {
+    expect(nextIntervalDays(undefined, 'again', NOW)).toBe(0)
+    expect(nextIntervalDays(undefined, 'good', NOW)).toBe(1)
+    expect(nextIntervalDays(undefined, 'easy', NOW)).toBe(7)
   })
   it('never goes above the top box', () => {
     const top = { ...newState(), box: MAX_BOX }
@@ -54,7 +70,10 @@ describe('summarize', () => {
     const states = {
       a: { ...newState(), box: 1, reps: 1 },
       b: { ...newState(), box: MAX_BOX, reps: 6 },
+      d: { ...newState(), box: MASTERED_BOX, reps: 3 },
     }
-    expect(summarize(['a', 'b', 'c'], states)).toEqual({ new: 1, learning: 1, mastered: 1 })
+    const out = summarize(['a', 'b', 'c', 'd'], states)
+    expect(out).toEqual({ new: 1, learning: 1, mastered: 2 })
+    expect(out.new + out.learning + out.mastered).toBe(4)
   })
 })

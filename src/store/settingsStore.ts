@@ -8,6 +8,21 @@ export type LearningLevel = 'beginner' | 'intermediate'
 export type UiLang = 'es' | 'en' | 'pl'
 export const UI_LANGS: readonly UiLang[] = ['es', 'en', 'pl']
 
+/**
+ * First guess at the interface language from the browser: Polish and Spanish speakers (any
+ * region, e.g. es-MX) get their own language, everyone else English.
+ */
+export function detectUiLang(languages?: readonly string[]): UiLang {
+  const list =
+    languages ??
+    (typeof navigator === 'undefined' ? [] : (navigator.languages ?? [navigator.language]))
+  for (const tag of list) {
+    const base = tag.toLowerCase().split('-')[0]
+    if (base === 'pl' || base === 'es' || base === 'en') return base
+  }
+  return 'en'
+}
+
 interface SettingsState {
   volume: {
     sound: number
@@ -33,7 +48,7 @@ export const useSettingsStore = create<SettingsState>()(
         tts: 1,
       },
       speechSpeed: 1,
-      uiLang: 'es',
+      uiLang: detectUiLang(),
       learningLanguage: null,
       learningLevel: null,
 
@@ -46,13 +61,15 @@ export const useSettingsStore = create<SettingsState>()(
     }),
     {
       name: 'palabrabox-settings-storage',
-      version: 1,
-      migrate: (persistedState: unknown) => {
+      version: 2,
+      migrate: (persistedState: unknown, version: number) => {
+        const state = persistedState as { learningLanguage?: unknown; uiLang?: unknown } | undefined
         // v0→v1: language codes moved from full names ('english') to ISO codes ('en')
-        const state = persistedState as { learningLanguage?: unknown } | undefined
         if (state && state.learningLanguage === 'english') {
           state.learningLanguage = 'en'
         }
+        // v1→v2: uiLang used to be an unchosen default ('es'); detect it from the browser instead
+        if (state && version < 2) state.uiLang = detectUiLang()
         return persistedState as SettingsState
       },
     },

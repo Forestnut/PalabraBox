@@ -82,7 +82,7 @@ export function ChoiceExercise({
         <PromptBubble mood={mood}>
           <p className="text-2xl sm:text-3xl font-black text-pb-dark leading-snug">
             {view.blank.before}
-            <span className="inline-block min-w-20 mx-1 border-b-4 border-pb-amber text-center text-pb-amber">
+            <span className="inline-block min-w-20 mx-1 border-b-4 border-pb-amber text-center text-pb-amber-ink">
               {answered
                 ? view.options.find((o) => o.id === view.answerId)?.text
                 : (view.options.find((o) => o.id === selectedId)?.text ?? '\u00a0')}

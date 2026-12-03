@@ -229,7 +229,7 @@ export function BankExercise({ view, picked, answered, mood, onChange, t }: Bank
             <p className="m-auto text-sm font-bold text-pb-text-light/70">{t('bankHint')}</p>
           )}
           {typed && (
-            <span className="px-3 py-2 rounded-xl border-2 border-dashed border-pb-amber text-pb-amber font-extrabold text-lg">
+            <span className="px-3 py-2 rounded-xl border-2 border-dashed border-pb-amber text-pb-amber-ink font-extrabold text-lg">
               {typed}
               <span className="animate-pulse">|</span>
             </span>

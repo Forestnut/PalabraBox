@@ -77,7 +77,7 @@ export default function AdminPanel() {
             <FontAwesomeIcon icon={faArrowLeft} />
           </button>
           <h1 className="text-xl sm:text-3xl font-black leading-tight flex items-center gap-2">
-            <FontAwesomeIcon icon={faShieldHalved} className="text-pb-amber" />
+            <FontAwesomeIcon icon={faShieldHalved} className="text-pb-amber-ink" />
             {t('adminPanel')}
           </h1>
         </header>
@@ -95,7 +95,7 @@ export default function AdminPanel() {
               onClick={() => navigate('/learn')}
               className="flex items-center gap-3 rounded-2xl bg-white p-4 text-left shadow-glass border-2 border-pb-line hover:-translate-y-0.5 transition-transform cursor-pointer"
             >
-              <span className="w-10 h-10 rounded-xl bg-pb-amber/15 text-pb-amber flex items-center justify-center">
+              <span className="w-10 h-10 rounded-xl bg-pb-amber/15 text-pb-amber-ink flex items-center justify-center">
                 <FontAwesomeIcon icon={faRoute} />
               </span>
               <span className="font-extrabold">{t('adminOpenPath')}</span>

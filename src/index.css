@@ -9,8 +9,9 @@
      The token names are kept (pb-amber = primary action, pb-emerald = secondary). */
   --color-pb-dark: #1d1611;
   --color-pb-green: #4f7f66;
-  --color-pb-emerald: #136f55;
-  --color-pb-amber: #b8520f;
+  --color-pb-emerald: #1a8764;
+  --color-pb-amber: #e8751a;
+  --color-pb-amber-ink: #b8520f;
   --color-pb-bg: #faf8f4;
   --color-pb-line: #e6dfd2;
   --color-pb-sand: #f3eee4;
