@@ -4,6 +4,8 @@ import {
   adminCompleteLesson,
   adminCompleteUnit,
   adminResetMyProgress,
+  adminUndoLesson,
+  adminUndoUnit,
   fetchAdminUsers,
   fetchIsAdmin,
   setUserRole,
@@ -39,6 +41,17 @@ describe('admin shortcuts', () => {
     expect(await adminCompleteUnit(dbWith(rpc), 'u1')).toBe(5)
     expect(rpc).toHaveBeenCalledWith('admin_complete_unit', { p_unit_id: 'u1' })
     expect(await adminCompleteUnit(dbWith(offline()), 'u1')).toBeNull()
+  })
+
+  it('take a lesson or a unit back', async () => {
+    const rpc = ok(null)
+    expect(await adminUndoLesson(dbWith(rpc), 'l1')).toBe(true)
+    expect(rpc).toHaveBeenCalledWith('admin_undo_lesson', { p_lesson_id: 'l1' })
+    expect(await adminUndoLesson(dbWith(refused()), 'l1')).toBe(false)
+    const unit = ok(4)
+    expect(await adminUndoUnit(dbWith(unit), 'u1')).toBe(4)
+    expect(unit).toHaveBeenCalledWith('admin_undo_unit', { p_unit_id: 'u1' })
+    expect(await adminUndoUnit(dbWith(offline()), 'u1')).toBeNull()
   })
 
   it('reset the own progress', async () => {

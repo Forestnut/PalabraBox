@@ -49,6 +49,19 @@ export default function MainMenu() {
           <FontAwesomeIcon icon={faGear} className="text-base" />
         </motion.button>
 
+        {isAdmin && (
+          <motion.button
+            onClick={() => navigate('/admin')}
+            className="absolute top-5 right-[4.5rem] w-11 h-11 flex items-center justify-center rounded-full bg-pb-dark text-white shadow-soft z-20 cursor-pointer"
+            whileHover={{ scale: 1.08 }}
+            whileTap={{ scale: 0.92 }}
+            aria-label={t('adminOpenPanel')}
+            title={t('adminOpenPanel')}
+          >
+            <FontAwesomeIcon icon={faShieldHalved} className="text-base" />
+          </motion.button>
+        )}
+
         {/* Account chip: guests are nudged to save progress, accounts see their e-mail */}
         {(auth.status === 'guest' || auth.status === 'account') && (
           <button
@@ -69,17 +82,6 @@ export default function MainMenu() {
           onClose={() => setSheetOpen(false)}
           uiLang={DEFAULT_UI_LANG}
         />
-
-        {isAdmin && (
-          <button
-            type="button"
-            onClick={() => navigate('/admin')}
-            className="mt-12 -mb-3 inline-flex items-center gap-2 rounded-full bg-pb-dark px-3.5 py-1.5 text-xs font-black uppercase tracking-wide text-white cursor-pointer"
-          >
-            <FontAwesomeIcon icon={faShieldHalved} />
-            {t('adminOpenPanel')}
-          </button>
-        )}
 
         {/* Hero: Mascot + Title */}
         <div className="flex flex-col items-center gap-4 mt-6 mb-2">

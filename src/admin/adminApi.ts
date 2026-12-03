@@ -38,6 +38,21 @@ export function adminCompleteUnit(db: SupabaseClient, unitId: string): Promise<n
   return call<number>(db, 'admin_complete_unit', { p_unit_id: unitId })
 }
 
+/** Takes a completion of one lesson back (its stamp and coins); resolves to false when refused or failed. */
+export async function adminUndoLesson(db: SupabaseClient, lessonId: string): Promise<boolean> {
+  try {
+    const { error } = await db.rpc('admin_undo_lesson', { p_lesson_id: lessonId })
+    return !error
+  } catch {
+    return false
+  }
+}
+
+/** Takes back every lesson of a unit; resolves to how many were undone (null on failure). */
+export function adminUndoUnit(db: SupabaseClient, unitId: string): Promise<number | null> {
+  return call<number>(db, 'admin_undo_unit', { p_unit_id: unitId })
+}
+
 /** Forgets the admin's own progress, tape and coins. */
 export async function adminResetMyProgress(db: SupabaseClient): Promise<boolean> {
   try {
