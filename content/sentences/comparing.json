@@ -174,7 +174,7 @@
       ],
       "es": [
         {
-          "text": "El arroz está mejor que el pescado."
+          "text": "El arroz es mejor que el pescado."
         }
       ]
     }
@@ -462,7 +462,7 @@
       ],
       "es": [
         {
-          "text": "Hoy no tengo bien la pierna."
+          "text": "Hoy tengo mal la pierna."
         }
       ]
     }
@@ -522,19 +522,37 @@
     }
   },
   {
-    "slug": "is-your-head-bad",
+    "slug": "is-your-headache-bad",
     "cefr": "A2",
-    "lexemes": ["is", "your", "head", "bad"],
+    "lexemes": ["is", "your", "headache", "bad"],
     "texts": {
       "en": [
         {
-          "text": "Is your head bad?",
+          "text": "Is your headache bad?",
           "variants": []
         }
       ],
       "es": [
         {
-          "text": "¿Te duele mucho la cabeza?"
+          "text": "¿Es fuerte tu dolor de cabeza?"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "my-head-is-bigger-than-your-head",
+    "cefr": "A2",
+    "lexemes": ["my", "head", "is", "bigger", "than", "your"],
+    "texts": {
+      "en": [
+        {
+          "text": "My head is bigger than your head.",
+          "variants": []
+        }
+      ],
+      "es": [
+        {
+          "text": "Mi cabeza es más grande que tu cabeza."
         }
       ]
     }

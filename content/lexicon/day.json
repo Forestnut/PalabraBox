@@ -458,10 +458,10 @@
       ],
       "es": [
         {
-          "lemma": "anochecer",
-          "gender": "f",
-          "article": "la",
-          "note": "desde las 6 hasta ir a dormir"
+          "lemma": "atardecer",
+          "gender": "m",
+          "article": "el",
+          "note": "el final del día, antes de la noche"
         }
       ]
     }
