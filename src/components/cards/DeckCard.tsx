@@ -13,7 +13,7 @@ interface DeckCardProps {
 }
 
 const face =
-  'absolute inset-0 rounded-3xl bg-white p-6 sm:p-8 shadow-elevated ring-1 ring-black/4 flex flex-col items-center justify-center gap-3 text-center'
+  'absolute inset-0 rounded-2xl bg-white p-6 sm:p-8 shadow-elevated border-2 border-pb-line flex flex-col items-center justify-center gap-3 text-center'
 const hidden = { backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' } as const
 
 /** Two-sided card: the English (target) word in front, the Spanish (source) word and an example behind. */
@@ -31,7 +31,7 @@ export function DeckCard({ card, flipped, onFlip, onSpeak, flipLabel }: DeckCard
           onFlip()
         }
       }}
-      className="w-full max-w-md mx-auto perspective-midrange cursor-pointer select-none rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pb-amber"
+      className="w-full max-w-md mx-auto perspective-midrange cursor-pointer select-none rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pb-amber"
     >
       <motion.div
         className="relative w-full aspect-4/3 sm:aspect-3/2"

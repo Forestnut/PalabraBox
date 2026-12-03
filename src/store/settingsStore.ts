@@ -4,6 +4,9 @@ import { persist } from 'zustand/middleware'
 /** Language codes follow the DB convention (en/es/pl). The product currently teaches English. */
 export type LearningLanguage = 'en'
 export type LearningLevel = 'beginner' | 'intermediate'
+/** Language of the interface (ui_lang), independent of the course's source/target languages. */
+export type UiLang = 'es' | 'en' | 'pl'
+export const UI_LANGS: readonly UiLang[] = ['es', 'en', 'pl']
 
 interface SettingsState {
   volume: {
@@ -11,11 +14,13 @@ interface SettingsState {
     tts: number
   }
   speechSpeed: number
+  uiLang: UiLang
   learningLanguage: LearningLanguage | null
   learningLevel: LearningLevel | null
   setSoundVolume: (val: number) => void
   setTtsVolume: (val: number) => void
   setSpeechSpeed: (val: number) => void
+  setUiLang: (lang: UiLang) => void
   setLearningLanguage: (lang: LearningLanguage) => void
   setLearningLevel: (level: LearningLevel) => void
 }
@@ -28,12 +33,14 @@ export const useSettingsStore = create<SettingsState>()(
         tts: 1,
       },
       speechSpeed: 1,
+      uiLang: 'es',
       learningLanguage: null,
       learningLevel: null,
 
       setSoundVolume: (val) => set((state) => ({ volume: { ...state.volume, sound: val } })),
       setTtsVolume: (val) => set((state) => ({ volume: { ...state.volume, tts: val } })),
       setSpeechSpeed: (val) => set({ speechSpeed: val }),
+      setUiLang: (lang) => set({ uiLang: lang }),
       setLearningLanguage: (lang) => set({ learningLanguage: lang }),
       setLearningLevel: (level) => set({ learningLevel: level }),
     }),

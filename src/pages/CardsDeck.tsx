@@ -6,8 +6,7 @@ import { BackButton } from '../components/layout/BackButton'
 import { DeckCard } from '../components/cards/DeckCard'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
-import { DEFAULT_UI_LANG } from '../course/api'
-import { stringsFor } from '../course/strings'
+import { useUiLang } from '../course/useUiLang'
 import { dueIds, summarize, type Grade } from '../cards/srs'
 import { useDeck } from '../cards/useDeck'
 import { useCardsStore } from '../store/cardsStore'
@@ -53,7 +52,7 @@ function Shell({ children }: { children: React.ReactNode }) {
 }
 
 export default function CardsDeck() {
-  const t = stringsFor(DEFAULT_UI_LANG)
+  const { t } = useUiLang()
   const navigate = useNavigate()
   const deck = useDeck()
   const states = useCardsStore((s) => s.states)
@@ -132,7 +131,7 @@ export default function CardsDeck() {
   if (deck.status === 'loading') {
     return (
       <Shell>
-        <div className="animate-pulse w-full max-w-md aspect-3/2 rounded-3xl bg-white/60 shadow-soft" />
+        <div className="animate-pulse w-full max-w-md aspect-3/2 rounded-2xl bg-white/60 shadow-soft" />
       </Shell>
     )
   }
@@ -239,7 +238,7 @@ export default function CardsDeck() {
         ).map(([key, n]) => (
           <span
             key={key}
-            className="px-3 py-1 rounded-full bg-white/70 ring-1 ring-black/5 text-xs font-extrabold text-pb-dark"
+            className="px-3 py-1 rounded-full bg-white/70 border-2 border-pb-line text-xs font-extrabold text-pb-dark"
           >
             {t(key)}: {n}
           </span>

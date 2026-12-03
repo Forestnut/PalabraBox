@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
@@ -13,21 +13,20 @@ import { type AdminUser, type AppRole, fetchAdminUsers, setUserRole } from '../a
 import { useAdminStatus } from '../admin/useIsAdmin'
 import { useAuth } from '../auth/AuthProvider'
 import { Mascot } from '../components/ui/Mascot'
-import { DEFAULT_UI_LANG } from '../course/api'
-import { stringsFor } from '../course/strings'
+import { useUiLang } from '../course/useUiLang'
 import { supabase } from '../lib/supabase'
 import { cn } from '../utils/cn'
 
 const db = supabase as unknown as SupabaseClient
 
-function formatDate(iso: string | null, never: string): string {
+function formatDate(iso: string | null, never: string, uiLang: string): string {
   if (!iso) return never
-  return new Date(iso).toLocaleString(DEFAULT_UI_LANG, { dateStyle: 'medium', timeStyle: 'short' })
+  return new Date(iso).toLocaleString(uiLang, { dateStyle: 'medium', timeStyle: 'short' })
 }
 
 /** Route /admin — the owner's control room. Grows with the app; everything here is also guarded by the database. */
 export default function AdminPanel() {
-  const t = useMemo(() => stringsFor(DEFAULT_UI_LANG), [])
+  const { uiLang, t } = useUiLang()
   const navigate = useNavigate()
   const { userId } = useAuth()
   const status = useAdminStatus()
@@ -94,7 +93,7 @@ export default function AdminPanel() {
             <button
               type="button"
               onClick={() => navigate('/learn')}
-              className="flex items-center gap-3 rounded-2xl bg-white p-4 text-left shadow-glass ring-1 ring-black/5 hover:-translate-y-0.5 transition-transform cursor-pointer"
+              className="flex items-center gap-3 rounded-2xl bg-white p-4 text-left shadow-glass border-2 border-pb-line hover:-translate-y-0.5 transition-transform cursor-pointer"
             >
               <span className="w-10 h-10 rounded-xl bg-pb-amber/15 text-pb-amber flex items-center justify-center">
                 <FontAwesomeIcon icon={faRoute} />
@@ -155,7 +154,7 @@ export default function AdminPanel() {
                   return (
                     <li
                       key={u.id}
-                      className="rounded-2xl bg-white p-4 shadow-glass ring-1 ring-black/5 grid gap-3 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto] md:items-center"
+                      className="rounded-2xl bg-white p-4 shadow-glass border-2 border-pb-line grid gap-3 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto] md:items-center"
                     >
                       <div className="min-w-0">
                         <p className="font-extrabold truncate">
@@ -184,7 +183,7 @@ export default function AdminPanel() {
                           {t('adminColLastSeen')}
                         </p>
                         <p className="font-semibold">
-                          {formatDate(u.lastSignInAt, t('adminNever'))}
+                          {formatDate(u.lastSignInAt, t('adminNever'), uiLang)}
                         </p>
                       </div>
                       <div className="flex items-center gap-2 md:justify-end">

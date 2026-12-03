@@ -62,7 +62,7 @@ export function SaveProgressSheet({ open, onClose, uiLang }: SaveProgressSheetPr
             role="dialog"
             aria-modal="true"
             aria-label={t('saveProgress')}
-            className="relative w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl bg-white p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] shadow-glass"
+            className="relative w-full sm:max-w-md rounded-t-3xl sm:rounded-2xl bg-white p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] shadow-glass"
             initial={{ y: 60, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 60, opacity: 0 }}

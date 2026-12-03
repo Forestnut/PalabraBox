@@ -12,28 +12,24 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary: [
-    'bg-linear-to-b from-[#FFB347] to-pb-amber text-white',
-    'shadow-[0_4px_0_0_#c97a1a,0_6px_16px_-2px_rgba(255,164,44,0.35)]',
-    'hover:shadow-[0_5px_0_0_#c97a1a,0_8px_20px_-2px_rgba(255,164,44,0.4)]',
-    'active:shadow-[0_1px_0_0_#c97a1a,0_2px_4px_rgba(255,164,44,0.2)] active:translate-y-[3px]',
+    'bg-pb-amber text-white shadow-[0_4px_0_0_#7a3408]',
+    'hover:brightness-110',
+    'active:shadow-[0_0_0_0_#7a3408] active:translate-y-1',
   ].join(' '),
   secondary: [
-    'bg-linear-to-b from-[#0a8a5e] to-pb-emerald text-white',
-    'shadow-[0_4px_0_0_#035c3a,0_6px_16px_-2px_rgba(4,114,77,0.3)]',
-    'hover:shadow-[0_5px_0_0_#035c3a,0_8px_20px_-2px_rgba(4,114,77,0.35)]',
-    'active:shadow-[0_1px_0_0_#035c3a,0_2px_4px_rgba(4,114,77,0.2)] active:translate-y-[3px]',
+    'bg-pb-emerald text-white shadow-[0_4px_0_0_#0a3f31]',
+    'hover:brightness-110',
+    'active:shadow-[0_0_0_0_#0a3f31] active:translate-y-1',
   ].join(' '),
   ghost: [
-    'bg-white/50 text-pb-dark',
-    'shadow-soft',
-    'hover:bg-white/80 hover:shadow-glass',
-    'active:bg-white/60 active:translate-y-[1px]',
+    'bg-white text-pb-dark border-2 border-pb-line shadow-[0_3px_0_0_#e6dfd2]',
+    'hover:border-pb-amber/40',
+    'active:shadow-[0_0_0_0_#e6dfd2] active:translate-y-[3px]',
   ].join(' '),
   danger: [
-    'bg-linear-to-b from-[#f87171] to-pb-error text-white',
-    'shadow-[0_4px_0_0_#b91c1c,0_6px_16px_-2px_rgba(239,68,68,0.3)]',
-    'hover:shadow-[0_5px_0_0_#b91c1c,0_8px_20px_-2px_rgba(239,68,68,0.35)]',
-    'active:shadow-[0_1px_0_0_#b91c1c,0_2px_4px_rgba(239,68,68,0.2)] active:translate-y-[3px]',
+    'bg-pb-error text-white shadow-[0_4px_0_0_#b91c1c]',
+    'hover:brightness-110',
+    'active:shadow-[0_0_0_0_#b91c1c] active:translate-y-1',
   ].join(' '),
 }
 

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { DEFAULT_COURSE_SLUG, DEFAULT_UI_LANG, fetchCourseTree, fetchLesson } from '../course/api'
+import { DEFAULT_COURSE_SLUG, fetchCourseTree, fetchLesson } from '../course/api'
+import { useSettingsStore } from '../store/settingsStore'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { buildDeck, type Card } from './deck'
 
@@ -9,6 +10,7 @@ export type DeckState =
 /** The cards for every lesson the learner has finished, in course order. */
 export function useDeck(): DeckState & { retry: () => void } {
   const done = useCourseProgressStore((s) => s.lessons)
+  const uiLang = useSettingsStore((s) => s.uiLang)
   const [state, setState] = useState<DeckState>({ status: 'loading' })
   const [attempt, setAttempt] = useState(0)
   // A stable key so finishing nothing new does not refetch.
@@ -18,12 +20,12 @@ export function useDeck(): DeckState & { retry: () => void } {
     let alive = true
     ;(async () => {
       try {
-        const tree = await fetchCourseTree(DEFAULT_COURSE_SLUG, DEFAULT_UI_LANG)
+        const tree = await fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang)
         const ids = tree.units
           .flatMap((u) => u.lessons)
           .map((l) => l.id)
           .filter((id) => doneKey.split(',').includes(id))
-        const lessons = await Promise.all(ids.map((id) => fetchLesson(id, DEFAULT_UI_LANG)))
+        const lessons = await Promise.all(ids.map((id) => fetchLesson(id, uiLang)))
         if (alive) setState({ status: 'ready', cards: buildDeck(lessons) })
       } catch {
         if (alive) setState({ status: 'error' })
@@ -32,7 +34,7 @@ export function useDeck(): DeckState & { retry: () => void } {
     return () => {
       alive = false
     }
-  }, [doneKey, attempt])
+  }, [doneKey, attempt, uiLang])
 
   return {
     ...state,

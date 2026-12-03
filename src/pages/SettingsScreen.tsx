@@ -14,11 +14,15 @@ import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
 import { Card } from '../components/ui/Card'
-import { useSettingsStore } from '../store/settingsStore'
+import { useSettingsStore, UI_LANGS, type UiLang } from '../store/settingsStore'
+import { useUiLang } from '../course/useUiLang'
 import { Mascot } from '../components/ui/Mascot'
 import { cn } from '../utils/cn'
 import { speak, getCapabilities, cancelSpeech, useSpeechStatus } from '../speak'
 import type { SpeechCapabilities } from '../speak'
+
+/** Each language written in itself, so it stays readable whatever the current UI language is. */
+const UI_LANG_NAMES: Record<UiLang, string> = { es: 'Español', en: 'English', pl: 'Polski' }
 
 interface RangeSliderProps {
   label: string
@@ -80,7 +84,9 @@ function RangeSlider({ label, value, onChange, icon, disabled }: RangeSliderProp
 }
 
 export default function SettingsScreen() {
-  const { volume, speechSpeed, setSoundVolume, setTtsVolume, setSpeechSpeed } = useSettingsStore()
+  const { volume, speechSpeed, setSoundVolume, setTtsVolume, setSpeechSpeed, setUiLang } =
+    useSettingsStore()
+  const { uiLang, t } = useUiLang()
 
   const speeds = [0.5, 0.75, 1, 1.25, 1.5]
 
@@ -129,7 +135,7 @@ export default function SettingsScreen() {
       <ScreenWrapper className="flex flex-col gap-5 py-6 pb-12">
         <div className="flex items-center gap-4 mb-1">
           <BackButton fallbackUrl="/menu" />
-          <h1 className="text-2xl font-black text-pb-dark tracking-tight">Opciones</h1>
+          <h1 className="text-2xl font-black text-pb-dark tracking-tight">{t('settingsTitle')}</h1>
         </div>
 
         {showTtsBanner && (
@@ -139,11 +145,7 @@ export default function SettingsScreen() {
               className="text-orange-500 text-lg mt-0.5 shrink-0"
             />
             <div className="text-sm text-orange-900 font-semibold leading-relaxed">
-              {!ttsSupported
-                ? 'Tu navegador no admite lectura en voz alta (TTS). Los ejercicios funcionan en modo texto — prueba con Chrome o Edge para oír el audio.'
-                : !enVoice
-                  ? 'No hay voz en inglés disponible en este navegador. Los ejercicios de escucha se desactivaron; prueba en Chrome, Edge o instala un paquete de voz inglés en tu sistema.'
-                  : ''}
+              {!ttsSupported ? t('ttsNoSupport') : !enVoice ? t('ttsNoVoice') : ''}
             </div>
           </div>
         )}
@@ -152,7 +154,7 @@ export default function SettingsScreen() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-pb-text-light font-bold text-xs uppercase tracking-wider">
               <FontAwesomeIcon icon={faCommentDots} className="text-sm text-pb-dark/40" />
-              Prueba de audio
+              {t('settingsAudioTest')}
             </div>
             <div className="flex items-center gap-2 text-xs font-bold">
               <StatusBadge label="EN" ok={enVoice} />
@@ -160,7 +162,7 @@ export default function SettingsScreen() {
             </div>
           </div>
           <p className="text-xs text-pb-text-light leading-relaxed -mt-1">
-            Reproduce una frase en inglés y español con la velocidad y el volumen actuales.
+            {t('settingsAudioTestNote')}
           </p>
           <button
             onClick={handleTestAudio}
@@ -168,22 +170,22 @@ export default function SettingsScreen() {
             className={cn(
               'py-3 rounded-xl font-black text-sm transition-all flex items-center justify-center gap-2 cursor-pointer',
               ttsSupported && !testing
-                ? 'bg-linear-to-b from-[#0a8a5e] to-pb-emerald text-white shadow-[0_3px_0_0_#035c3a] active:shadow-[0_1px_0_0_#035c3a] active:translate-y-0.5'
+                ? 'bg-pb-emerald text-white shadow-[0_3px_0_0_#0a3f31] active:shadow-[0_1px_0_0_#0a3f31] active:translate-y-0.5'
                 : 'bg-slate-200 text-slate-400 cursor-not-allowed',
             )}
           >
             <FontAwesomeIcon icon={faPlay} />
-            {testing || isSpeaking ? 'Reproduciendo...' : 'Probar audio'}
+            {testing || isSpeaking ? t('settingsPlaying') : t('settingsTestAudio')}
           </button>
         </Card>
 
         <Card className="flex flex-col gap-5">
           <h2 className="text-sm font-bold text-pb-text-light uppercase tracking-wider">
-            Sonido y Audio
+            {t('settingsSound')}
           </h2>
 
           <RangeSlider
-            label="Efectos de Sonido"
+            label={t('settingsEffects')}
             value={volume.sound}
             onChange={setSoundVolume}
             icon={faBell}
@@ -192,7 +194,7 @@ export default function SettingsScreen() {
           <div className="h-px bg-black/4" />
 
           <RangeSlider
-            label="Voz del Lector (TTS)"
+            label={t('settingsVoice')}
             value={volume.tts}
             onChange={setTtsVolume}
             icon={faCommentDots}
@@ -203,7 +205,7 @@ export default function SettingsScreen() {
         <Card className="flex flex-col gap-4">
           <div className="flex items-center gap-2 text-pb-text-light font-bold text-xs uppercase tracking-wider">
             <FontAwesomeIcon icon={faBolt} className="text-sm text-pb-dark/40" />
-            Velocidad del Lector
+            {t('settingsSpeed')}
           </div>
 
           <div
@@ -220,8 +222,8 @@ export default function SettingsScreen() {
                 className={cn(
                   'py-3 rounded-xl font-black text-xs sm:text-sm transition-all duration-200 focus:outline-none cursor-pointer',
                   speechSpeed === s
-                    ? 'bg-linear-to-b from-[#FFB347] to-pb-amber text-white shadow-[0_3px_0_0_#c97a1a] scale-105'
-                    : 'bg-white/60 text-pb-text-light ring-1 ring-black/4 hover:bg-white active:scale-95',
+                    ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#7a3408] scale-105'
+                    : 'bg-white/60 text-pb-text-light border-2 border-pb-line hover:bg-white active:scale-95',
                 )}
               >
                 {s}x
@@ -233,38 +235,39 @@ export default function SettingsScreen() {
         <Card className="flex flex-col gap-4">
           <div className="flex items-center gap-2 text-pb-text-light font-bold text-xs uppercase tracking-wider">
             <FontAwesomeIcon icon={faGlobe} className="text-sm text-pb-dark/40" />
-            Idioma de la Aplicación
+            {t('settingsLanguage')}
           </div>
 
-          <div className="grid grid-cols-2 gap-2 mt-1">
-            <button className="py-3 px-2 flex items-center justify-center gap-2 rounded-xl font-black text-xs sm:text-sm transition-all focus:outline-none bg-linear-to-b from-[#FFB347] to-pb-amber text-white shadow-[0_3px_0_0_#c97a1a] scale-105">
-              <img
-                src="https://flagcdn.com/es.svg"
-                alt="Español"
-                className="w-5 h-5 rounded-sm object-cover"
-                loading="lazy"
-              />
-              Español
-            </button>
-            <button
-              disabled
-              className="py-3 px-2 flex items-center justify-center gap-2 rounded-xl font-black text-xs sm:text-sm transition-all focus:outline-none bg-white/40 text-pb-text-light opacity-50 cursor-not-allowed"
-            >
-              <img
-                src="https://flagcdn.com/pl.svg"
-                alt="Polaco"
-                className="w-5 h-5 rounded-sm object-cover"
-                loading="lazy"
-              />
-              Polaco
-            </button>
+          <div
+            className="grid grid-cols-3 gap-2 mt-1"
+            role="radiogroup"
+            aria-label={t('settingsLanguage')}
+          >
+            {UI_LANGS.map((code) => (
+              <button
+                key={code}
+                type="button"
+                role="radio"
+                aria-checked={uiLang === code}
+                onClick={() => setUiLang(code)}
+                className={cn(
+                  'py-3 px-2 rounded-xl font-black text-sm transition-all focus:outline-none cursor-pointer',
+                  uiLang === code
+                    ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#7a3408]'
+                    : 'bg-white text-pb-dark border-2 border-pb-line hover:border-pb-amber/50 active:scale-95',
+                )}
+              >
+                {UI_LANG_NAMES[code]}
+              </button>
+            ))}
           </div>
+          <p className="text-xs text-pb-text-light leading-relaxed">{t('settingsLanguageNote')}</p>
         </Card>
 
         {/* Acerca de */}
         <Card className="flex flex-col gap-4">
           <h2 className="text-sm font-bold text-pb-text-light uppercase tracking-wider">
-            Acerca de
+            {t('settingsAbout')}
           </h2>
 
           <div className="flex flex-col items-center gap-3 py-1">
@@ -291,7 +294,7 @@ export default function SettingsScreen() {
 
           <div className="flex flex-col gap-1.5">
             <p className="text-[11px] text-pb-text-light font-bold uppercase tracking-wider mb-1">
-              Autores
+              {t('settingsAuthors')}
             </p>
             <div className="flex flex-col gap-2">
               <a

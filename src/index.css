@@ -5,33 +5,32 @@
   /* Typography */
   --font-sans: 'Nunito Variable', 'Nunito', system-ui, sans-serif;
 
-  /* Colors — keeping the core palette, adding surface variants */
-  --color-pb-dark: #080c08;
-  --color-pb-green: #56876d;
-  --color-pb-emerald: #04724d;
-  --color-pb-amber: #ffa42c;
-  --color-pb-bg: #f0f5f1;
+  /* Colours: warm cardboard paper, terracotta, deep green and a brown-black ink.
+     The token names are kept (pb-amber = primary action, pb-emerald = secondary). */
+  --color-pb-dark: #1d1611;
+  --color-pb-green: #4f7f66;
+  --color-pb-emerald: #136f55;
+  --color-pb-amber: #b8520f;
+  --color-pb-bg: #faf8f4;
+  --color-pb-line: #e6dfd2;
+  --color-pb-sand: #f3eee4;
   --color-pb-success: #10b981;
   --color-pb-error: #ef4444;
-  --color-pb-text-light: #6b7b71;
-  --color-pb-surface: rgba(255, 255, 255, 0.72);
+  --color-pb-text-light: #6f655a;
+  --color-pb-surface: #ffffff;
   --color-pb-surface-solid: #ffffff;
 
   /* Border Radius */
   --radius-box: 16px;
   --radius-box-lg: 22px;
 
-  /* Box Shadows — layered depth */
-  --shadow-box:
-    0 1px 2px rgba(8, 12, 8, 0.06), 0 4px 0 0 rgba(8, 12, 8, 0.08),
-    0 8px 16px -4px rgba(8, 12, 8, 0.12);
-  --shadow-box-hover:
-    0 1px 3px rgba(8, 12, 8, 0.08), 0 5px 0 0 rgba(8, 12, 8, 0.1),
-    0 12px 24px -6px rgba(8, 12, 8, 0.18);
+  /* Flat "sticker" shadows: a hard bottom edge instead of blur */
+  --shadow-box: 0 3px 0 0 #e6dfd2;
+  --shadow-box-hover: 0 4px 0 0 #d9d0bf;
   --shadow-box-pressed: 0 0 0 0 transparent;
-  --shadow-soft: 0 2px 8px rgba(8, 12, 8, 0.05), 0 1px 2px rgba(8, 12, 8, 0.04);
-  --shadow-glass: 0 4px 24px rgba(8, 12, 8, 0.06), 0 1px 2px rgba(8, 12, 8, 0.03);
-  --shadow-elevated: 0 8px 32px rgba(8, 12, 8, 0.1), 0 2px 4px rgba(8, 12, 8, 0.04);
+  --shadow-soft: 0 2px 0 0 #e6dfd2;
+  --shadow-glass: 0 3px 0 0 #e6dfd2;
+  --shadow-elevated: 0 4px 0 0 #d9d0bf, 0 10px 24px -12px rgba(29, 22, 17, 0.25);
 }
 
 /* ─── Global Styles ─── */
@@ -44,11 +43,9 @@ body {
 
 body {
   font-family: 'Nunito Variable', 'Nunito', sans-serif;
-  background:
-    radial-gradient(ellipse 900px 600px at 10% -5%, rgba(86, 135, 109, 0.12), transparent 60%),
-    radial-gradient(ellipse 700px 500px at 90% 0%, rgba(255, 164, 44, 0.09), transparent 50%),
-    radial-gradient(ellipse 500px 400px at 50% 100%, rgba(86, 135, 109, 0.06), transparent 60%),
-    linear-gradient(175deg, #f6faf7 0%, #eff5f0 40%, #f3f7f4 100%);
+  background-color: var(--color-pb-bg);
+  background-image: radial-gradient(#e3dccd 1.2px, transparent 1.4px);
+  background-size: 24px 24px;
   color: var(--color-pb-dark);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -288,4 +285,10 @@ input[type='range']::-moz-range-thumb {
   box-shadow:
     0 2px 8px rgba(255, 164, 44, 0.35),
     0 0 0 3px rgba(255, 255, 255, 0.9);
+}
+
+/* Every full-screen page paints the same dotted cardboard paper, so no screen is a flat void. */
+.bg-pb-bg {
+  background-image: radial-gradient(#e3dccd 1.2px, transparent 1.4px);
+  background-size: 24px 24px;
 }
