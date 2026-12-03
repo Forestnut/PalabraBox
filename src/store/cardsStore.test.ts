@@ -28,4 +28,15 @@ describe('cardsStore', () => {
     useCardsStore.getState().resetLocal()
     expect(useCardsStore.getState().states).toEqual({})
   })
+
+  it('restore puts a graded card back, or makes a never-studied card new again', () => {
+    const { review, restore } = useCardsStore.getState()
+    review('lx-1', 'good', NOW)
+    const before = useCardsStore.getState().states['lx-1']
+    review('lx-1', 'easy', NOW)
+    restore('lx-1', before)
+    expect(useCardsStore.getState().states['lx-1']).toEqual(before)
+    restore('lx-1', undefined)
+    expect('lx-1' in useCardsStore.getState().states).toBe(false)
+  })
 })

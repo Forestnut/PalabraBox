@@ -62,7 +62,7 @@ export function ImageMatch({ question, onAnswer, onPlaySound, disabled }: Props)
     const base = 'py-5 px-3 rounded-2xl text-sm sm:text-base font-bold transition-all duration-200'
     if (!answered) {
       if (option === selectedAnswer) {
-        return cn(base, 'bg-pb-amber/10 border-2 border-b-4 border-pb-amber text-pb-amber')
+        return cn(base, 'bg-pb-amber/10 border-2 border-b-4 border-pb-amber text-pb-amber-ink')
       }
       return cn(
         base,
@@ -127,7 +127,7 @@ export function ImageMatch({ question, onAnswer, onPlaySound, disabled }: Props)
 
       {question.hint && (
         <div className="w-full text-center mb-6">
-          <p className="text-sm font-bold text-pb-amber uppercase tracking-widest">
+          <p className="text-sm font-bold text-pb-amber-ink uppercase tracking-widest">
             {question.hint}
           </p>
         </div>

@@ -10,6 +10,7 @@ interface DeckCardProps {
   onFlip: () => void
   onSpeak: (text: string, lang: string) => void
   flipLabel: string
+  listenLabel: string
 }
 
 const face =
@@ -17,7 +18,14 @@ const face =
 const hidden = { backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' } as const
 
 /** Two-sided card: the English (target) word in front, the Spanish (source) word and an example behind. */
-export function DeckCard({ card, flipped, onFlip, onSpeak, flipLabel }: DeckCardProps) {
+export function DeckCard({
+  card,
+  flipped,
+  onFlip,
+  onSpeak,
+  flipLabel,
+  listenLabel,
+}: DeckCardProps) {
   return (
     <div
       role="button"
@@ -46,19 +54,19 @@ export function DeckCard({ card, flipped, onFlip, onSpeak, flipLabel }: DeckCard
           {card.ipa && <p className="text-base font-semibold text-pb-text-light">{card.ipa}</p>}
           <button
             type="button"
-            aria-label="Listen"
+            aria-label={listenLabel}
             onClick={(e) => {
               e.stopPropagation()
               onSpeak(card.front.text, card.front.lang)
             }}
-            className="mt-1 w-12 h-12 rounded-full bg-pb-amber/15 text-pb-amber flex items-center justify-center cursor-pointer hover:bg-pb-amber/25 active:scale-95 transition"
+            className="mt-1 w-12 h-12 rounded-full bg-pb-amber/15 text-pb-amber-ink flex items-center justify-center cursor-pointer hover:bg-pb-amber/25 active:scale-95 transition"
           >
             <FontAwesomeIcon icon={faVolumeHigh} />
           </button>
         </div>
 
         <div
-          className={cn(face, 'bg-linear-to-b from-white to-amber-50')}
+          className={cn(face, 'bg-orange-50')}
           style={{ ...hidden, transform: 'rotateY(180deg)' }}
         >
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-pb-emerald">

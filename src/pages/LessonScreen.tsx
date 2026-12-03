@@ -3,10 +3,11 @@ import { useNavigate, useParams } from 'react-router-dom'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faXmark } from '@fortawesome/free-solid-svg-icons'
+import { faChevronLeft, faXmark } from '@fortawesome/free-solid-svg-icons'
 import { DEFAULT_COURSE_SLUG, fetchCourseTree, fetchLesson, prefetchLesson } from '../course/api'
 import { buildExercise, type ExerciseView } from '../course/exercises'
 import {
+  canGoBack,
   createLessonState,
   isLessonComplete,
   lessonProgress,
@@ -174,7 +175,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   return (
     <div className="h-dvh w-full flex flex-col bg-pb-bg overflow-hidden">
       {!finished && (
-        <header className="shrink-0 w-full max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-2 flex items-center gap-4">
+        <header className="relative shrink-0 w-full max-w-3xl lg:max-w-4xl mx-auto px-5 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-2 flex items-center gap-3 sm:gap-4">
           <button
             type="button"
             onClick={() => navigate('/learn')}
@@ -182,6 +183,15 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
             className="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-pb-text-light hover:bg-black/5 cursor-pointer"
           >
             <FontAwesomeIcon icon={faXmark} className="text-xl" />
+          </button>
+          <button
+            type="button"
+            onClick={() => dispatch({ type: 'back' })}
+            disabled={!canGoBack(state)}
+            aria-label={t('previous')}
+            className="w-10 h-10 -mx-2 rounded-full flex items-center justify-center text-pb-text-light hover:bg-black/5 cursor-pointer disabled:opacity-30 disabled:pointer-events-none"
+          >
+            <FontAwesomeIcon icon={faChevronLeft} className="text-lg" />
           </button>
           <div
             className="flex-1 h-4 rounded-full bg-black/6 overflow-hidden"
@@ -199,6 +209,23 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
               <div className="absolute inset-x-2 top-1 h-1 rounded-full bg-white/40" />
             </motion.div>
           </div>
+          {isAdmin && (
+            <AdminLessonBar
+              key={`admin-${state.position}`}
+              t={t}
+              solution={state.phase === 'exercise' && view ? view.solution : null}
+              canPass={state.phase === 'exercise'}
+              onPass={() => {
+                adminAssisted.current = true
+                if (!state.feedback) dispatch({ type: 'answer', correct: true })
+                dispatch({ type: 'continue' })
+              }}
+              onFinish={() => {
+                adminAssisted.current = true
+                dispatch({ type: 'finish' })
+              }}
+            />
+          )}
         </header>
       )}
 
@@ -250,23 +277,6 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
         />
       )}
 
-      {isAdmin && !finished && (
-        <AdminLessonBar
-          key={`admin-${state.position}`}
-          t={t}
-          solution={state.phase === 'exercise' && view ? view.solution : null}
-          canPass={state.phase === 'exercise'}
-          onPass={() => {
-            adminAssisted.current = true
-            if (!state.feedback) dispatch({ type: 'answer', correct: true })
-            dispatch({ type: 'continue' })
-          }}
-          onFinish={() => {
-            adminAssisted.current = true
-            dispatch({ type: 'finish' })
-          }}
-        />
-      )}
       <SaveProgressSheet open={sheetOpen} onClose={() => setSheetOpen(false)} uiLang={uiLang} />
       {finished && (
         <main className="flex-1 overflow-y-auto flex flex-col">

@@ -5,7 +5,7 @@ import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faArrowLeft,
-  faBookOpen,
+  faRotateLeft,
   faCheck,
   faFire,
   faLock,
@@ -40,13 +40,13 @@ type Load =
 const THEMES = [
   {
     band: 'bg-pb-amber',
-    node: 'bg-pb-amber shadow-[0_6px_0_0_#7a3408]',
+    node: 'bg-pb-amber shadow-[0_6px_0_0_#ad570f]',
     ring: 'ring-amber-200',
     stroke: 'stroke-pb-amber',
   },
   {
     band: 'bg-pb-emerald',
-    node: 'bg-pb-emerald shadow-[0_6px_0_0_#0a3f31]',
+    node: 'bg-pb-emerald shadow-[0_6px_0_0_#0f5440]',
     ring: 'ring-emerald-200',
     stroke: 'stroke-pb-emerald',
   },
@@ -68,6 +68,7 @@ const THEMES = [
 const OFFSETS = [0, 3.5, 5, 3.5, 0, -3.5, -5, -3.5]
 const ROW = 132 // px per lesson row
 const NODE_CENTER = 36 // px from the top of a row to the centre of its node
+const HEADER_H = 190 // px, rough height of a chapter's banner plus spacing (scroll estimate only)
 
 export default function CoursePath() {
   const navigate = useNavigate()
@@ -82,11 +83,20 @@ export default function CoursePath() {
   const [adminNote, setAdminNote] = useState<string | null>(null)
 
   const db = supabase as unknown as SupabaseClient
+  /** Completes this chapter and every earlier one that is not done yet, so the path never has gaps. */
   const completeUnit = async (unit: CourseUnit) => {
-    const n = await adminCompleteUnit(db, unit.id)
-    if (n === null) return setAdminNote(t('adminFailed'))
-    for (const l of unit.lessons) recordLesson(l.id, 1)
-    setAdminNote(t('adminUnitDone', { n }))
+    const units = load.status === 'ready' ? load.tree.units : [unit]
+    const upTo = units.slice(0, units.findIndex((u) => u.id === unit.id) + 1)
+    const done = useCourseProgressStore.getState().lessons
+    let total = 0
+    for (const u of upTo) {
+      if (u.lessons.every((l) => done[l.id])) continue
+      const n = await adminCompleteUnit(db, u.id)
+      if (n === null) return setAdminNote(t('adminFailed'))
+      for (const l of u.lessons) recordLesson(l.id, 1)
+      total += n
+    }
+    setAdminNote(t('adminUnitDone', { n: total }))
   }
   const dropLocal = (ids: string[]) => {
     const rest = { ...useCourseProgressStore.getState().lessons }
@@ -142,28 +152,38 @@ export default function CoursePath() {
     if (current) prefetchLesson(current.id, uiLang)
   }, [current, uiLang])
 
+  // Bring Boxik's lesson into view: on arrival, and again after finishing a lesson.
+  const currentId = current?.id
+  useEffect(() => {
+    if (!currentId) return
+    const id = window.requestAnimationFrame(() =>
+      document.getElementById('current-lesson')?.scrollIntoView({ block: 'center' }),
+    )
+    return () => window.cancelAnimationFrame(id)
+  }, [currentId, tree])
+
   const open = (lesson: CourseLessonRef) => navigate(`/lesson/${lesson.id}`)
 
   return (
-    <div className="h-dvh w-full overflow-y-auto bg-pb-bg scroll-smooth">
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-20">
-        <header className="flex items-center gap-3 py-3">
+    <div className="h-dvh w-full overflow-y-auto overscroll-contain bg-pb-bg">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 pb-20">
+        <header className="sticky top-0 z-30 -mx-4 sm:-mx-8 px-4 sm:px-8 pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 mb-2 flex items-center gap-3 bg-pb-bg border-b-2 border-pb-line">
           <button
             type="button"
             onClick={() => navigate('/menu')}
             aria-label={t('back')}
-            className="w-10 h-10 rounded-full flex items-center justify-center text-pb-text-light hover:bg-black/5 cursor-pointer"
+            className="w-11 h-11 shrink-0 rounded-full flex items-center justify-center bg-white border-2 border-pb-line shadow-soft text-pb-dark cursor-pointer active:translate-y-0.5"
           >
             <FontAwesomeIcon icon={faArrowLeft} />
           </button>
           {tree && (
-            <h1 className="text-lg sm:text-2xl font-black text-pb-dark leading-tight">
+            <h1 className="min-w-0 truncate text-base sm:text-2xl font-black text-pb-dark leading-tight">
               {tree.title}
             </h1>
           )}
           {tree && (
             <span className="ml-auto lg:hidden inline-flex items-center gap-1.5 rounded-full bg-orange-50 border-2 border-orange-100 px-3 py-1 text-sm font-black text-pb-dark">
-              <FontAwesomeIcon icon={faFire} className="text-pb-amber" />
+              <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink" />
               {streakDays}
             </span>
           )}
@@ -201,7 +221,7 @@ export default function CoursePath() {
           <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[240px_minmax(0,1fr)_340px] lg:gap-8 xl:gap-12 lg:items-start">
             <nav
               aria-label={t('unitsNav')}
-              className="hidden xl:block sticky top-6 order-1 rounded-2xl bg-white p-3 shadow-glass border-2 border-pb-line"
+              className="hidden xl:block sticky top-24 order-1 rounded-2xl bg-white p-3 shadow-glass border-2 border-pb-line"
             >
               <p className="px-3 pt-2 pb-1 text-xs font-black uppercase tracking-widest text-pb-text-light">
                 {t('unitsNav')}
@@ -245,46 +265,26 @@ export default function CoursePath() {
               </ul>
             </nav>
 
-            <aside className="lg:order-3 lg:sticky lg:top-6 mb-6 lg:mb-0 flex flex-col gap-4">
-              <div className="hidden lg:flex rounded-2xl bg-white p-5 shadow-glass border-2 border-pb-line flex-col items-center gap-4 text-center">
-                <Mascot
-                  mood={doneCount === 0 ? 'happy' : 'celebrate'}
-                  size="md"
-                  className="shrink-0"
-                />
-                <div className="flex-1 w-full min-w-0">
-                  {tree.description && (
-                    <p className="text-sm text-pb-text-light font-semibold">{tree.description}</p>
-                  )}
-                  <div className="mt-3 h-3 rounded-full bg-black/6 overflow-hidden">
-                    <motion.div
-                      className="h-full rounded-full bg-pb-emerald"
-                      initial={{ width: 0 }}
-                      animate={{
-                        width: `${allLessons.length ? (doneCount / allLessons.length) * 100 : 0}%`,
-                      }}
-                    />
-                  </div>
-                  <p className="mt-1.5 text-xs font-black text-pb-text-light uppercase tracking-widest">
+            <aside className="lg:order-3 lg:sticky lg:top-24 mb-6 lg:mb-0 flex flex-col gap-4">
+              <div className="hidden lg:flex rounded-2xl bg-white p-5 shadow-glass border-2 border-pb-line flex-col gap-3">
+                <div className="flex items-baseline justify-between gap-2">
+                  <h2 className="text-base font-black text-pb-dark">{t('yourProgress')}</h2>
+                  <span className="text-xs font-bold text-pb-text-light">
                     {t('lessonsDone', { done: doneCount, total: allLessons.length })}
-                  </p>
+                  </span>
                 </div>
-              </div>
-
-              <div className="hidden lg:grid grid-cols-2 gap-3">
-                <div className="rounded-2xl bg-orange-50 border-2 border-orange-100 p-3 text-center">
-                  <FontAwesomeIcon icon={faFire} className="text-pb-amber text-xl" />
-                  <p className="text-2xl font-black text-pb-dark leading-none mt-1">{streakDays}</p>
-                  <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mt-1">
-                    {t('streak')}
-                  </p>
+                <div className="h-3 rounded-full bg-pb-sand overflow-hidden">
+                  <motion.div
+                    className="h-full rounded-full bg-pb-emerald"
+                    initial={{ width: 0 }}
+                    animate={{
+                      width: `${allLessons.length ? (doneCount / allLessons.length) * 100 : 0}%`,
+                    }}
+                  />
                 </div>
-                <div className="rounded-2xl bg-emerald-50 border-2 border-emerald-100 p-3 text-center">
-                  <FontAwesomeIcon icon={faBookOpen} className="text-pb-emerald text-xl" />
-                  <p className="text-2xl font-black text-pb-dark leading-none mt-1">{doneCount}</p>
-                  <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mt-1">
-                    {t('lessonsLabel')}
-                  </p>
+                <div className="flex items-center gap-2 text-sm font-extrabold text-pb-dark">
+                  <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink" />
+                  {t(streakDays === 1 ? 'streakDaysOne' : 'streakDaysMany', { n: streakDays })}
                 </div>
               </div>
 
@@ -380,7 +380,12 @@ function UnitSection({
     <section
       id={`unit-${unit.id}`}
       aria-labelledby={`unit-title-${unit.id}`}
-      className="scroll-mt-4"
+      className="scroll-mt-20"
+      // Off-screen chapters are skipped by layout and paint: keeps fast scrolling smooth.
+      style={{
+        contentVisibility: 'auto',
+        containIntrinsicSize: `auto ${HEADER_H + unit.lessons.length * ROW}px`,
+      }}
     >
       <div
         className={cn(
@@ -406,16 +411,18 @@ function UnitSection({
               <button
                 type="button"
                 onClick={onCompleteUnit}
-                className="rounded-lg bg-white/90 px-3 py-1.5 text-xs font-black text-pb-dark cursor-pointer hover:bg-white"
+                className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 min-h-9 py-1.5 text-xs font-black text-pb-dark cursor-pointer shadow-[0_2px_0_0_rgba(29,22,17,0.25)] active:translate-y-0.5 active:shadow-none"
               >
-                {t('adminBadge')} · {t('adminCompleteUnit')}
+                <FontAwesomeIcon icon={faCheck} />
+                {t('adminCompleteUnit')}
               </button>
               {onUndoUnit && (
                 <button
                   type="button"
                   onClick={onUndoUnit}
-                  className="rounded-lg bg-black/25 px-3 py-1.5 text-xs font-black text-white cursor-pointer hover:bg-black/35"
+                  className="inline-flex items-center gap-1.5 rounded-full border-2 border-white/70 px-3.5 min-h-9 py-1 text-xs font-black text-white cursor-pointer hover:bg-white/15 active:translate-y-0.5"
                 >
+                  <FontAwesomeIcon icon={faRotateLeft} />
                   {t('adminUndoUnit')}
                 </button>
               )}
@@ -461,6 +468,7 @@ function UnitSection({
             return (
               <li
                 key={lesson.id}
+                id={status === 'current' ? 'current-lesson' : undefined}
                 className="absolute left-1/2 w-40 -ml-20 flex flex-col items-center"
                 style={{ top: j * ROW, transform: `translateX(${offset}rem)` }}
               >
@@ -548,6 +556,17 @@ function LessonNode({
           )}
           <FontAwesomeIcon icon={locked ? faLock : status === 'done' ? faCheck : faPlay} />
         </motion.button>
+        {onUndo && (
+          <button
+            type="button"
+            onClick={onUndo}
+            aria-label={t('adminUndoLesson')}
+            title={t('adminUndoLesson')}
+            className="absolute -bottom-1 -right-3 w-8 h-8 min-h-0 rounded-full bg-white border-2 border-pb-line shadow-[0_2px_0_0_#e6dfd2] flex items-center justify-center text-pb-text-light text-xs cursor-pointer hover:text-pb-dark active:translate-y-0.5 active:shadow-none"
+          >
+            <FontAwesomeIcon icon={faRotateLeft} />
+          </button>
+        )}
       </div>
       <span
         className={cn(
@@ -557,15 +576,6 @@ function LessonNode({
       >
         {lesson.title}
       </span>
-      {onUndo && (
-        <button
-          type="button"
-          onClick={onUndo}
-          className="mt-1 rounded-md bg-pb-dark/80 px-2 py-0.5 text-[11px] font-black text-white cursor-pointer hover:bg-pb-dark"
-        >
-          {t('adminUndoLesson')}
-        </button>
-      )}
     </>
   )
 }

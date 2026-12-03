@@ -12,14 +12,14 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary: [
-    'bg-pb-amber text-white shadow-[0_4px_0_0_#7a3408]',
+    'bg-pb-amber text-white shadow-[0_4px_0_0_#ad570f]',
     'hover:brightness-110',
-    'active:shadow-[0_0_0_0_#7a3408] active:translate-y-1',
+    'active:shadow-[0_0_0_0_#ad570f] active:translate-y-1',
   ].join(' '),
   secondary: [
-    'bg-pb-emerald text-white shadow-[0_4px_0_0_#0a3f31]',
+    'bg-pb-emerald text-white shadow-[0_4px_0_0_#0f5440]',
     'hover:brightness-110',
-    'active:shadow-[0_0_0_0_#0a3f31] active:translate-y-1',
+    'active:shadow-[0_0_0_0_#0f5440] active:translate-y-1',
   ].join(' '),
   ghost: [
     'bg-white text-pb-dark border-2 border-pb-line shadow-[0_3px_0_0_#e6dfd2]',

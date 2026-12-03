@@ -10,8 +10,8 @@ import {
   faBookOpen,
   faCloud,
   faShieldHalved,
-  faLanguage,
 } from '@fortawesome/free-solid-svg-icons'
+import { CourseSwitcher } from '../components/course/CourseSwitcher'
 import { PageTransition } from '../components/layout/PageTransition'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
@@ -65,16 +65,7 @@ export default function MainMenu() {
         {/* Top bar: course / account on the left, tools on the right */}
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 min-w-0">
-            {tree?.title && (
-              <button
-                type="button"
-                onClick={() => navigate('/learn')}
-                className={`${chipClass} min-w-0`}
-              >
-                <FontAwesomeIcon icon={faLanguage} className="text-pb-amber" />
-                <span className="truncate">{tree.title}</span>
-              </button>
-            )}
+            <CourseSwitcher />
           </div>
           <div className="flex items-center gap-2 shrink-0">
             {isAdmin && (
@@ -105,7 +96,7 @@ export default function MainMenu() {
             <Mascot mood="happy" size="xl" />
             <div className="text-center">
               <h1 className="text-4xl sm:text-5xl font-black tracking-tight">
-                Palabra<span className="text-pb-amber">Box</span>
+                Palabra<span className="text-pb-amber-ink">Box</span>
               </h1>
               <p className="text-sm text-pb-text-light font-semibold mt-1">{t('menuTagline')}</p>
             </div>
@@ -134,7 +125,7 @@ export default function MainMenu() {
             </div>
             <div className="grid grid-cols-2 gap-3">
               <div className="rounded-xl bg-orange-50 border-2 border-orange-100 px-3 py-2.5 flex items-center gap-3">
-                <FontAwesomeIcon icon={faFire} className="text-pb-amber text-xl" />
+                <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink text-xl" />
                 <div className="leading-tight">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-pb-text-light">
                     {t('streakTitle')}
@@ -181,7 +172,7 @@ export default function MainMenu() {
               }
               className={`${chipClass} max-w-full`}
             >
-              <FontAwesomeIcon icon={faCloud} className="text-pb-amber" />
+              <FontAwesomeIcon icon={faCloud} className="text-pb-amber-ink" />
               <span className="truncate">
                 {auth.status === 'guest'
                   ? t('saveProgress')

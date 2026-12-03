@@ -31,7 +31,7 @@ export function ExplanationCard({ explanation, targetLang, t }: ExplanationCardP
       </div>
       <div className="relative w-full bg-white rounded-2xl p-5 sm:p-6 shadow-glass border-2 border-pb-line">
         <span className="hidden md:block absolute -left-2 top-10 w-4 h-4 rotate-45 bg-white border-pb-line [clip-path:polygon(0_0,0_100%,100%_100%)]" />
-        <p className="text-xs font-black uppercase tracking-widest text-pb-amber">
+        <p className="text-xs font-black uppercase tracking-widest text-pb-amber-ink">
           {t('boxikSays')}
         </p>
         {explanation.title && (

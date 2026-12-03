@@ -10,7 +10,7 @@ import { useSettingsStore } from '../store/settingsStore'
 export const SOUND_EFFECTS = {
   click: '/sounds/click.wav',
   correct: '/sounds/correct.mp3',
-  wrong: '/sounds/wrong.mp3',
+  wrong: '/sounds/wrong.wav',
   celebration: '/sounds/celebration.wav',
 } as const
 

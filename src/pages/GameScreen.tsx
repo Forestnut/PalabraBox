@@ -183,7 +183,7 @@ export default function GameScreen() {
 
           <button
             onClick={() => setShowIntermission(false)}
-            className="mt-8 px-8 py-3 bg-pb-amber text-white font-bold rounded-2xl shadow-[0_4px_0_#7a3408] active:translate-y-1 active:shadow-none transition-all cursor-pointer"
+            className="mt-8 px-8 py-3 bg-pb-amber text-white font-bold rounded-2xl shadow-[0_4px_0_#ad570f] active:translate-y-1 active:shadow-none transition-all cursor-pointer"
           >
             Continuar
           </button>
@@ -211,7 +211,7 @@ export default function GameScreen() {
 
           {/* Stats */}
           <div className="flex items-center gap-3 font-bold text-base relative z-10">
-            <span className="text-pb-amber flex items-center gap-1">
+            <span className="text-pb-amber-ink flex items-center gap-1">
               <FontAwesomeIcon icon={faBolt} className="text-sm" />
               {score}
             </span>

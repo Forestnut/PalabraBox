@@ -4,6 +4,7 @@ import {
   isLessonComplete,
   lessonReducer,
   lessonProgress,
+  canGoBack,
   lessonSummary,
   type LessonAction,
   type LessonState,
@@ -114,5 +115,40 @@ describe('finish (owner test tool)', () => {
   it('does nothing once the lesson is over', () => {
     const done = run(createLessonState(['a'], 0), right, next)
     expect(lessonReducer(done, { type: 'finish' })).toBe(done)
+  })
+
+  describe('going back', () => {
+    it('steps back through explanations and into them from the first exercise', () => {
+      const s = run(createLessonState(['a', 'b'], 2), { type: 'next_intro' })
+      expect(run(s, { type: 'back' })).toMatchObject({ phase: 'intro', introIndex: 0 })
+      const ex = run(s, { type: 'next_intro' })
+      expect(ex.phase).toBe('exercise')
+      expect(canGoBack(ex)).toBe(true)
+      expect(run(ex, { type: 'back' })).toMatchObject({ phase: 'intro', introIndex: 1 })
+      expect(canGoBack(run(createLessonState(['a'], 2), { type: 'back' }))).toBe(false)
+    })
+
+    it('returns to the previous exercise without changing the first-try result', () => {
+      const s = run(createLessonState(['a', 'b'], 0), right, next)
+      const back = run(s, { type: 'back' })
+      expect(back).toMatchObject({ position: 0, feedback: null, phase: 'exercise' })
+      const again = run(back, wrong)
+      expect(again.firstTry.a).toBe(true)
+      expect(again.queue).toEqual(['a', 'b'])
+    })
+
+    it('consumes the queued retry when a missed exercise is answered correctly after going back', () => {
+      let s = run(createLessonState(['a', 'b'], 0), wrong, next) // a missed, queue a b a
+      expect(s.queue).toEqual(['a', 'b', 'a'])
+      s = run(s, { type: 'back' }, right, next, right, next) // fix a, then b
+      expect(s.phase).toBe('summary')
+    })
+
+    it('cannot go back from the first exercise without explanations, or from the summary', () => {
+      const s = createLessonState(['a'], 0)
+      expect(canGoBack(s)).toBe(false)
+      expect(run(s, { type: 'back' })).toBe(s)
+      expect(canGoBack(run(s, right, next))).toBe(false)
+    })
   })
 })

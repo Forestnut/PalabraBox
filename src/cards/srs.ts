@@ -5,7 +5,7 @@
 export type Grade = 'again' | 'good' | 'easy'
 
 export interface CardState {
-  /** 0 = learning (due again this session) … MAX_BOX = mastered. */
+  /** 0 = learning (due again this session) … MAX_BOX = longest interval. */
   box: number
   /** ISO time the card is next due. */
   dueAt: string
@@ -16,6 +16,8 @@ export interface CardState {
 /** Days until the next review per box. */
 export const INTERVAL_DAYS = [0, 1, 3, 7, 16, 35] as const
 export const MAX_BOX = INTERVAL_DAYS.length - 1
+/** From this box on the next review is a week or more away: the card counts as mastered. */
+export const MASTERED_BOX = 3
 const DAY_MS = 86_400_000
 
 export function newState(now: Date = new Date()): CardState {
@@ -23,13 +25,26 @@ export function newState(now: Date = new Date()): CardState {
 }
 
 export function grade(state: CardState, result: Grade, now: Date = new Date()): CardState {
-  const box = result === 'again' ? 0 : Math.min(MAX_BOX, state.box + (result === 'easy' ? 2 : 1))
+  // Good: one box up. Easy: "I already know this" — two boxes up, and a new card lands straight on mastered.
+  const box =
+    result === 'again'
+      ? 0
+      : Math.min(MAX_BOX, result === 'easy' ? Math.max(state.box + 2, MASTERED_BOX) : state.box + 1)
   return {
     box,
     dueAt: new Date(now.getTime() + INTERVAL_DAYS[box] * DAY_MS).toISOString(),
     reps: state.reps + 1,
     lapses: state.lapses + (result === 'again' ? 1 : 0),
   }
+}
+
+/** Days until the next review if `state` were answered with `result` (0 = again this session). */
+export function nextIntervalDays(
+  state: CardState | undefined,
+  result: Grade,
+  now: Date = new Date(),
+): number {
+  return INTERVAL_DAYS[grade(state ?? newState(now), result, now).box]
 }
 
 /** A card nobody has studied yet counts as due. */
@@ -62,7 +77,7 @@ export function summarize(
   for (const id of deck) {
     const s = states[id]
     if (!s) out.new++
-    else if (s.box >= MAX_BOX) out.mastered++
+    else if (s.box >= MASTERED_BOX) out.mastered++
     else out.learning++
   }
   return out

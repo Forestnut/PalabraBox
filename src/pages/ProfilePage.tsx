@@ -164,7 +164,7 @@ export default function ProfilePage() {
                 <label className="flex flex-col gap-1.5">
                   <span className="flex justify-between text-xs font-bold uppercase tracking-wider text-pb-text-light">
                     {t('profileGoal')}
-                    <span className="text-pb-amber tabular-nums">{goal}</span>
+                    <span className="text-pb-amber-ink tabular-nums">{goal}</span>
                   </span>
                   <input
                     type="range"

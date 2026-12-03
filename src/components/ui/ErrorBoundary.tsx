@@ -48,7 +48,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
         <div className="flex gap-3 mt-2">
           <button
             onClick={this.resetHandler}
-            className="px-6 py-3 rounded-2xl bg-pb-amber text-white font-bold shadow-[0_4px_0_0_#7a3408] active:translate-y-[3px] active:shadow-[0_1px_0_0_#7a3408] transition-all cursor-pointer"
+            className="px-6 py-3 rounded-2xl bg-pb-amber text-white font-bold shadow-[0_4px_0_0_#ad570f] active:translate-y-[3px] active:shadow-[0_1px_0_0_#ad570f] transition-all cursor-pointer"
           >
             Reintentar
           </button>

@@ -41,7 +41,7 @@ export function ScenarioCard({ scenario, onClick }: Props) {
               icon={faStar}
               className={cn(
                 'text-sm sm:text-base transition-colors duration-300',
-                !isLocked && star <= stars ? 'text-pb-amber' : 'text-black/6',
+                !isLocked && star <= stars ? 'text-pb-amber-ink' : 'text-black/6',
               )}
             />
           ))}

@@ -29,7 +29,7 @@ export function LoaderOverlay({ isLoading }: LoaderOverlayProps) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.4 }}
           >
-            Palabra<span className="text-pb-amber">Box</span>
+            Palabra<span className="text-pb-amber-ink">Box</span>
           </motion.h1>
           <motion.div
             className="mt-6 flex gap-1.5"

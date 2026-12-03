@@ -63,7 +63,7 @@ function RangeSlider({ label, value, onChange, icon, disabled }: RangeSliderProp
           <FontAwesomeIcon icon={icon} className="text-sm text-pb-dark/40" aria-hidden="true" />
           {label}
         </label>
-        <span className="text-pb-amber font-bold text-sm tabular-nums" aria-hidden="true">
+        <span className="text-pb-amber-ink font-bold text-sm tabular-nums" aria-hidden="true">
           {Math.round(value * 100)}%
         </span>
       </div>
@@ -170,7 +170,7 @@ export default function SettingsScreen() {
             className={cn(
               'py-3 rounded-xl font-black text-sm transition-all flex items-center justify-center gap-2 cursor-pointer',
               ttsSupported && !testing
-                ? 'bg-pb-emerald text-white shadow-[0_3px_0_0_#0a3f31] active:shadow-[0_1px_0_0_#0a3f31] active:translate-y-0.5'
+                ? 'bg-pb-emerald text-white shadow-[0_3px_0_0_#0f5440] active:shadow-[0_1px_0_0_#0f5440] active:translate-y-0.5'
                 : 'bg-slate-200 text-slate-400 cursor-not-allowed',
             )}
           >
@@ -222,7 +222,7 @@ export default function SettingsScreen() {
                 className={cn(
                   'py-3 rounded-xl font-black text-xs sm:text-sm transition-all duration-200 focus:outline-none cursor-pointer',
                   speechSpeed === s
-                    ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#7a3408] scale-105'
+                    ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#ad570f] scale-105'
                     : 'bg-white/60 text-pb-text-light border-2 border-pb-line hover:bg-white active:scale-95',
                 )}
               >
@@ -253,7 +253,7 @@ export default function SettingsScreen() {
                 className={cn(
                   'py-3 px-2 rounded-xl font-black text-sm transition-all focus:outline-none cursor-pointer',
                   uiLang === code
-                    ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#7a3408]'
+                    ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#ad570f]'
                     : 'bg-white text-pb-dark border-2 border-pb-line hover:border-pb-amber/50 active:scale-95',
                 )}
               >
@@ -301,7 +301,7 @@ export default function SettingsScreen() {
                 href="https://www.linkedin.com/in/blazejgoliszek/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 text-sm font-bold text-pb-dark hover:text-pb-amber transition-colors duration-200"
+                className="flex items-center gap-2 text-sm font-bold text-pb-dark hover:text-pb-amber-ink transition-colors duration-200"
               >
                 <div className="w-6 h-6 flex items-center justify-center shrink-0 text-[#0A66C2]">
                   <svg
@@ -319,7 +319,7 @@ export default function SettingsScreen() {
                 href="https://www.linkedin.com/in/jakub-laskowski-dev/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 text-sm font-bold text-pb-dark hover:text-pb-amber transition-colors duration-200"
+                className="flex items-center gap-2 text-sm font-bold text-pb-dark hover:text-pb-amber-ink transition-colors duration-200"
               >
                 <div className="w-6 h-6 flex items-center justify-center shrink-0 text-[#0A66C2]">
                   <svg
