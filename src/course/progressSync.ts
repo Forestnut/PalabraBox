@@ -74,6 +74,14 @@ export interface SubmitOutcome {
  * Sends the first attempt of every exercise to `complete_lesson`, which grades them on the server.
  * A refusal by the server (bad input, not signed in) is final; a missing connection or a 5xx is retryable.
  */
+/**
+ * The RPC (or its newer signature) does not exist yet: the app can be served a little before the
+ * migration that adds `p_run_id` reaches the database. That heals itself, so it must not drop the report.
+ */
+function isMissingFunction(error: { code?: string }): boolean {
+  return error.code === 'PGRST202' || error.code === '42883'
+}
+
 export async function submitLesson(
   db: SupabaseClient,
   lessonId: string,
@@ -87,7 +95,7 @@ export async function submitLesson(
       p_answers: answers,
       ...(runId ? { p_run_id: runId } : {}),
     })
-    if (error) return { result: null, retry: !status || status >= 500 }
+    if (error) return { result: null, retry: !status || status >= 500 || isMissingFunction(error) }
     const parsed = resultSchema.safeParse(data)
     return { result: parsed.success ? parsed.data : null, retry: false }
   } catch {

@@ -54,9 +54,13 @@ describe('reportLessonQueued', () => {
     const e500 = { data: null, error: { message: 'boom' }, status: 503 }
     await reportLessonQueued(db(vi.fn().mockResolvedValue(e500)), 'u1', 'l1', answers)
     expect(pendingCount('u1')).toBe(1)
+    // the migration adding p_run_id may land a few minutes after the app that uses it
+    const missing = { data: null, error: { message: 'no function', code: 'PGRST202' }, status: 404 }
+    await reportLessonQueued(db(vi.fn().mockResolvedValue(missing)), 'u1', 'l9', answers)
+    expect(pendingCount('u1')).toBe(2)
     const e400 = { data: null, error: { message: 'bad answers' }, status: 400 }
     await reportLessonQueued(db(vi.fn().mockResolvedValue(e400)), 'u1', 'l2', answers)
-    expect(pendingCount('u1')).toBe(1)
+    expect(pendingCount('u1')).toBe(2)
   })
 
   it('keeps only the newest run of the same lesson', () => {
