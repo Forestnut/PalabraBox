@@ -135,3 +135,39 @@ export async function fetchNewGifts(db: SupabaseClient): Promise<NewGift[]> {
     return []
   }
 }
+
+const rankSchema = z.object({
+  user_id: z.string(),
+  display_name: z.string().nullable(),
+  is_me: z.boolean(),
+  lessons: z.number().int(),
+  outfits: z.array(z.string()),
+})
+
+export interface RankingRow {
+  id: string
+  name: string | null
+  isMe: boolean
+  /** Lessons finished this week (Monday to Sunday). */
+  lessons: number
+  outfits: string[]
+}
+
+/** This week's ranking of you and your friends, best first; null when signed out, a guest, offline or refused. */
+export async function fetchWeeklyRanking(db: SupabaseClient): Promise<RankingRow[] | null> {
+  try {
+    const { data, error } = await db.rpc('get_weekly_ranking')
+    if (error) return null
+    const rows = z.array(rankSchema).safeParse(data)
+    if (!rows.success) return null
+    return rows.data.map((r) => ({
+      id: r.user_id,
+      name: r.display_name,
+      isMe: r.is_me,
+      lessons: r.lessons,
+      outfits: r.outfits,
+    }))
+  } catch {
+    return null
+  }
+}
