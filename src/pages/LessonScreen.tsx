@@ -55,6 +55,13 @@ function nextLessonId(tree: CourseTree | null, lessonId: string): string | null 
 }
 
 /** Route /lesson/:lessonId — loads the lesson, then hands it to the player. */
+/** The one thing to pick or type, not the whole sentence around it (the owner's "show answer"). */
+function exactAnswer(view: ExerciseView): string {
+  return view.kind === 'choice'
+    ? (view.options.find((o) => o.id === view.answerId)?.text ?? view.solution)
+    : view.solution
+}
+
 export default function LessonScreen() {
   const { lessonId = '' } = useParams()
   const [load, setLoad] = useState<Load>({ status: 'loading' })
@@ -214,7 +221,8 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
             <AdminLessonBar
               key={`admin-${state.position}`}
               t={t}
-              solution={state.phase === 'exercise' && view ? view.solution : null}
+              answer={state.phase === 'exercise' && view ? exactAnswer(view) : null}
+              context={state.phase === 'exercise' && view ? view.solution : null}
               canPass={state.phase === 'exercise'}
               onPass={() => {
                 adminAssisted.current = true
@@ -275,6 +283,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
             dispatch({ type: 'answer', correct })
           }}
           onContinue={() => dispatch({ type: 'continue' })}
+          streak={state.streak}
         />
       )}
 
@@ -303,11 +312,12 @@ interface ExerciseStageProps {
   uiLang: string
   t: Strings
   onAnswer: (correct: boolean, answer: string) => void
+  streak: number
   onContinue: () => void
 }
 
 /** One exercise attempt: holds the learner's answer until it is checked. */
-function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageProps) {
+function ExerciseStage({ view, uiLang, t, onAnswer, onContinue, streak }: ExerciseStageProps) {
   const say = useSpeaker()
   const { playSound } = useAudio()
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -437,6 +447,7 @@ function ExerciseStage({ view, uiLang, t, onAnswer, onContinue }: ExerciseStageP
         canCheck={canCheck}
         onCheck={check}
         onContinue={onContinue}
+        streak={streak}
         t={t}
       />
     </>

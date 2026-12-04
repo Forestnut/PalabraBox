@@ -152,3 +152,17 @@ describe('finish (owner test tool)', () => {
     })
   })
 })
+
+describe('answer streak', () => {
+  it('counts answers right in a row and resets on a miss', () => {
+    let s = createLessonState(['a', 'b', 'c', 'd'], 0)
+    s = run(s, right)
+    expect(s.streak).toBe(1)
+    s = run(s, next, right)
+    expect(s.streak).toBe(2)
+    s = run(s, next, wrong)
+    expect(s.streak).toBe(0)
+    s = run(s, next, right)
+    expect(s.streak).toBe(1)
+  })
+})
