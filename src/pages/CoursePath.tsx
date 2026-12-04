@@ -210,7 +210,7 @@ export default function CoursePath() {
           )}
           {tree && (
             <span className="ml-auto lg:hidden inline-flex items-center gap-1.5 rounded-full bg-orange-50 border-2 border-orange-100 px-3 py-1 text-sm font-black text-pb-dark">
-              <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink" />
+              <FontAwesomeIcon icon={faFire} className="pb-flame text-pb-amber-ink" />
               {streakDays}
             </span>
           )}

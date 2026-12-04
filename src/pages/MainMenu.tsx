@@ -121,7 +121,7 @@ export default function MainMenu() {
             </div>
           </div>
 
-          <div className="w-full flex flex-col gap-3">
+          <div className="pb-rise w-full flex flex-col gap-3" style={{ animationDelay: '80ms' }}>
             <Button size="lg" onClick={() => navigate('/learn')}>
               <FontAwesomeIcon icon={faPlay} className="mr-2 text-base" />
               {t('menuPlay').toUpperCase()}
@@ -168,7 +168,10 @@ export default function MainMenu() {
           </div>
 
           {/* Progress: three facts, nothing else */}
-          <section className="w-full rounded-2xl bg-white border-2 border-pb-line shadow-glass p-4 flex flex-col gap-3">
+          <section
+            className="pb-rise w-full rounded-2xl bg-white border-2 border-pb-line shadow-glass p-4 flex flex-col gap-3"
+            style={{ animationDelay: '180ms' }}
+          >
             <div className="flex items-baseline justify-between px-1">
               <h2 className="text-base font-black">{t('yourProgress')}</h2>
               {lessons.length > 0 && (
@@ -179,7 +182,7 @@ export default function MainMenu() {
             </div>
             <div className="grid grid-cols-2 gap-3 [@media(max-height:700px)]:hidden">
               <div className="rounded-xl bg-orange-50 border-2 border-orange-100 px-3 py-2.5 flex items-center gap-3">
-                <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink text-xl" />
+                <FontAwesomeIcon icon={faFire} className="pb-flame text-pb-amber-ink text-xl" />
                 <div className="leading-tight">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-pb-text-light">
                     {t('streakTitle')}

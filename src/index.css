@@ -304,3 +304,44 @@ input[type='range']::-moz-range-thumb {
   background-image: radial-gradient(#e3dccd 1.2px, transparent 1.4px);
   background-size: 24px 24px;
 }
+
+/* Small life: a flickering flame and cards that rise in one after another. Both stand still when motion is reduced. */
+@keyframes pbFlame {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.08, 1.14) rotate(-4deg);
+  }
+  50% {
+    transform: scale(0.96, 1.04) rotate(2deg);
+  }
+  75% {
+    transform: scale(1.06, 1.1) rotate(4deg);
+  }
+}
+@keyframes pbRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.pb-flame {
+  display: inline-block;
+  transform-origin: 50% 90%;
+  animation: pbFlame 1.6s ease-in-out infinite;
+}
+.pb-rise {
+  animation: pbRise 0.45s cubic-bezier(0.22, 1.2, 0.36, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pb-flame,
+  .pb-rise {
+    animation: none;
+  }
+}
