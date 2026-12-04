@@ -43,6 +43,7 @@ export default function AdminPanel() {
   const [notice, setNotice] = useState<string | null>(null)
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const detailRef = useRef<HTMLDivElement>(null)
+  const queryRef = useRef(query)
 
   // Typing waits a moment before it searches, so every keystroke is not a request.
   useEffect(() => {
@@ -51,6 +52,7 @@ export default function AdminPanel() {
   }, [input])
 
   useEffect(() => {
+    queryRef.current = query
     if (status !== 'admin') return
     let alive = true
     void fetchAdminUsers(db, query, 0).then((page) => {
@@ -78,8 +80,10 @@ export default function AdminPanel() {
   const loadMore = async () => {
     if (!users) return
     setMoreBusy(true)
-    const page = await fetchAdminUsers(db, query, users.length)
+    const asked = query
+    const page = await fetchAdminUsers(db, asked, users.length)
     setMoreBusy(false)
+    if (queryRef.current !== asked) return // the search changed meanwhile: this page is stale
     if (!page) return setFailed(true)
     setUsers((list) => [...(list ?? []), ...page.users])
     setTotal(page.total)

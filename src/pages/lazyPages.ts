@@ -41,6 +41,8 @@ export function preloadPages(): void {
     loaders.LessonScreen,
     loaders.FriendsPage,
     loaders.SettingsScreen,
+    loaders.GameScreen,
+    loaders.ResultsScreen,
   ]
   let i = 0
   const next = () => {
