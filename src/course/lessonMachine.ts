@@ -2,7 +2,10 @@
 // A missed exercise comes back at the end of the lesson until it is answered correctly, like
 // Duolingo. Accuracy counts first attempts only.
 
-export type LessonPhase = 'intro' | 'exercise' | 'summary'
+export type LessonPhase = 'intro' | 'exercise' | 'summary' | 'broke'
+
+/** Mistakes allowed in one lesson. */
+export const MAX_HEARTS = 3
 
 export interface LessonState {
   phase: LessonPhase
@@ -18,6 +21,8 @@ export interface LessonState {
   total: number
   /** Answers right in a row (any attempt); a miss resets it. Boxik cheers on the longer runs. */
   streak: number
+  /** Hearts left; each wrong answer costs one and at zero the lesson stops until hearts are bought. */
+  hearts: number
 }
 
 export type LessonAction =
@@ -29,6 +34,8 @@ export type LessonAction =
   | { type: 'back' }
   /** Owner test tool: counts every exercise as answered correctly and ends the lesson. */
   | { type: 'finish' }
+  /** Hearts were bought after running out: carry on with the next question. */
+  | { type: 'revive'; hearts: number }
 
 export function createLessonState(exerciseIds: string[], introCount: number): LessonState {
   return {
@@ -42,6 +49,7 @@ export function createLessonState(exerciseIds: string[], introCount: number): Le
     solved: [],
     total: exerciseIds.length,
     streak: 0,
+    hearts: MAX_HEARTS,
   }
 }
 
@@ -76,10 +84,13 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
       // A repeat visit (after going back) must not stretch the lesson: only the first miss re-queues.
       const queuedLater =
         state.solved.includes(id) || state.queue.indexOf(id, state.position + 1) !== -1
+      // Answering again an exercise that is already solved (after going back) costs no heart.
+      const hearts = state.solved.includes(id) ? state.hearts : Math.max(0, state.hearts - 1)
       return {
         ...state,
         feedback: { correct: false },
         streak: 0,
+        hearts,
         firstTry,
         queue: queuedLater ? state.queue : [...state.queue, id],
       }
@@ -105,8 +116,22 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
         ? { ...state, phase: 'intro', introIndex: state.introCount - 1, feedback: null }
         : state
     }
+    case 'revive': {
+      if (state.phase !== 'broke' || action.hearts < 1) return state
+      const position = state.position + 1
+      return {
+        ...state,
+        hearts: Math.min(MAX_HEARTS, action.hearts),
+        position,
+        phase: position >= state.queue.length ? 'summary' : 'exercise',
+      }
+    }
     case 'continue': {
       if (state.phase !== 'exercise' || !state.feedback) return state
+      // Out of hearts: the miss was shown, now the lesson stops until hearts are bought (or it is left).
+      if (state.hearts === 0 && !state.feedback.correct) {
+        return { ...state, feedback: null, phase: 'broke' }
+      }
       const position = state.position + 1
       return {
         ...state,

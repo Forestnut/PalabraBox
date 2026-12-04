@@ -28,7 +28,7 @@ Goal: Transform it from an MVP prototype into a polished, responsive, pedagogica
 - **Aesthetic:** Clean cartoon-minimalism. Keep the warmth and clarity of Boxik, add life without visual clutter.
 - **Icons & Graphics:** Replace all raw emojis (locks, flags, icons) with a consistent icon library (`lucide-react`) and custom SVGs for Boxik's emotional states (happy, thinking, cheering, sad, sleeping).
 - **Motion:** Use `framer-motion` (or CSS micro-interactions) for card flips, button presses, progress fills, streak celebrations, and Boxik reactions.
-- **Thematic Gamification:** Replace generic "XP/lightning" with Boxik-themed mechanics (**Tape / Taśma** for streaks/combo, **Boxcoins** as currency spent in a Boxik outfit shop, **Stamps / Pieczątki** for lesson mastery; lives stay).
+- **Thematic Gamification:** Replace generic "XP" with Boxik-themed mechanics: **hearts** (3 mistakes per lesson; when they run out, buy 1 or 3 with Boxcoins), the day streak is plainly **Seria** (flame icon; never call it "Taśma"), **Boxcoins** as currency spent in a Boxik outfit shop, **Stamps / Pieczątki** for lesson mastery.
 - **Responsiveness:** Must feel native on **mobile, tablet, laptop, and wide desktop** (no giant empty whitespace on desktop; proper max-width containers and adaptive grids).
 
 ## Agent Workflow Rules
