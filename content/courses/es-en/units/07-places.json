@@ -33,10 +33,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Un lugar, un «a»"
+            "es": "Un lugar, un «a»",
+            "en": "One place, one “a”",
+            "pl": "Jedno miejsce, jedno „a”"
           },
           "body_md": {
-            "es": "Con los lugares usamos *a* (*a bank, a park*). Recuerda: *an* solo ante sonido de vocal. *Shop* es tienda pequeña; *supermarket*, el supermercado."
+            "es": "Con los lugares usamos *a* (*a bank, a park*). Recuerda: *an* solo ante sonido de vocal. *Shop* es tienda pequeña; *supermarket*, el supermercado.",
+            "en": "With places we use *a* (*a bank, a park*). Remember: *an* only before a vowel sound. A *shop* is a small store; *supermarket* is el supermercado.",
+            "pl": "Z miejscami używamy *a* (*a bank, a park*). Pamiętaj: *an* tylko przed dźwiękiem samogłoski. *Shop* to mały sklep; *supermarket* to el supermercado."
           },
           "examples": [
             {
@@ -144,10 +148,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Hay se dice de dos formas"
+            "es": "Hay se dice de dos formas",
+            "en": "“Hay” is said in two ways",
+            "pl": "„Hay” mówi się na dwa sposoby"
           },
           "body_md": {
-            "es": "En español *hay* vale para uno y para varios. En inglés: **there is** + uno (*There is a bank*) y **there are** + varios (*There are two hotels*). En preguntas se invierte: *Is there a hospital?* / *Are there any shops?*"
+            "es": "En español *hay* vale para uno y para varios. En inglés: **there is** + uno (*There is a bank*) y **there are** + varios (*There are two hotels*). En preguntas se invierte: *Is there a hospital?* / *Are there any shops?*",
+            "en": "In Spanish *hay* works for one and for several. In English: **there is** + one (*There is a bank*) and **there are** + several (*There are two hotels*). In questions the order flips: *Is there a hospital?* / *Are there any shops?*",
+            "pl": "W hiszpańskim *hay* pasuje do jednego i do kilku. W angielskim: **there is** + jeden (*There is a bank*) i **there are** + kilka (*There are two hotels*). W pytaniach szyk się odwraca: *Is there a hospital?* / *Are there any shops?*"
           },
           "examples": [
             {
@@ -164,10 +172,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "No confundas there is con it is"
+            "es": "No confundas there is con it is",
+            "en": "Do not mix up there is and it is",
+            "pl": "Nie myl there is z it is"
           },
           "body_md": {
-            "es": "*It is a bank* dice qué es algo; *there is a bank* dice que **existe** uno (¡hay!)."
+            "es": "*It is a bank* dice qué es algo; *there is a bank* dice que **existe** uno (¡hay!).",
+            "en": "*It is a bank* tells what something is; *there is a bank* says that one **exists** (¡hay!).",
+            "pl": "*It is a bank* mówi, czym coś jest; *there is a bank* mówi, że taki **istnieje** (¡hay!)."
           },
           "examples": []
         }
@@ -265,10 +277,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "A veces el español dice solo «en»"
+            "es": "A veces el español dice solo «en»",
+            "en": "Sometimes Spanish says just “en”",
+            "pl": "Czasem hiszpański mówi tylko „en”"
           },
           "body_md": {
-            "es": "Donde el español usa *en*, el inglés elige: **in** (dentro), **on** (sobre una superficie), **under** (debajo), **behind** (detrás), **next to** (al lado)."
+            "es": "Donde el español usa *en*, el inglés elige: **in** (dentro), **on** (sobre una superficie), **under** (debajo), **behind** (detrás), **next to** (al lado).",
+            "en": "Where Spanish uses *en*, English chooses: **in** (inside), **on** (on a surface), **under** (below), **behind** (at the back), **next to** (beside).",
+            "pl": "Tam, gdzie hiszpański używa *en*, angielski wybiera: **in** (w środku), **on** (na powierzchni), **under** (pod), **behind** (za), **next to** (obok)."
           },
           "examples": [
             {
@@ -391,10 +407,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Pedir y dar direcciones"
+            "es": "Pedir y dar direcciones",
+            "en": "Asking for and giving directions",
+            "pl": "Pytanie o drogę i wskazywanie jej"
           },
           "body_md": {
-            "es": "Pregunta con **Where is…?** y responde con órdenes sin sujeto: *Turn left*, *Turn right*, *Go straight*. Para decir dónde está algo: *It is on the left*."
+            "es": "Pregunta con **Where is…?** y responde con órdenes sin sujeto: *Turn left*, *Turn right*, *Go straight*. Para decir dónde está algo: *It is on the left*.",
+            "en": "Ask with **Where is…?** and answer with commands that have no subject: *Turn left*, *Turn right*, *Go straight*. To say where something is: *It is on the left*.",
+            "pl": "Pytaj przez **Where is…?**, a odpowiadaj poleceniami bez podmiotu: *Turn left*, *Turn right*, *Go straight*. Żeby powiedzieć, gdzie coś jest: *It is on the left*."
           },
           "examples": [
             {

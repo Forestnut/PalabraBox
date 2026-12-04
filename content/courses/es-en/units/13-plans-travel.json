@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Mañana y la semana que viene"
+            "es": "Mañana y la semana que viene",
+            "en": "Tomorrow and next week",
+            "pl": "Jutro i przyszły tydzień"
           },
           "body_md": {
-            "es": "**Tomorrow** es \"mañana\" (el día siguiente): *Tomorrow we are at the airport*. Y *la semana que viene* es **next week**, sin *the* ni *in*, igual que *last week*."
+            "es": "**Tomorrow** es \"mañana\" (el día siguiente): *Tomorrow we are at the airport*. Y *la semana que viene* es **next week**, sin *the* ni *in*, igual que *last week*.",
+            "en": "**Tomorrow** is “mañana” (the next day): *Tomorrow we are at the airport*. And *la semana que viene* is **next week**, with no *the* and no *in*, just like *last week*.",
+            "pl": "**Tomorrow** to „mañana” (następny dzień): *Tomorrow we are at the airport*. A *la semana que viene* to **next week**, bez *the* i bez *in*, tak samo jak *last week*."
           },
           "examples": [
             {
@@ -170,10 +174,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Tres palabras para viajar"
+            "es": "Tres palabras para viajar",
+            "en": "Three words for travelling",
+            "pl": "Trzy słowa do podróżowania"
           },
           "body_md": {
-            "es": "**To** indica destino: *I go to school*. **From** indica origen: *from the airport*. Y el medio de transporte se dice con **by** y **sin artículo**: *by bus, by train, by taxi*. ✗ *in the bus* / *by the bus*."
+            "es": "**To** indica destino: *I go to school*. **From** indica origen: *from the airport*. Y el medio de transporte se dice con **by** y **sin artículo**: *by bus, by train, by taxi*. ✗ *in the bus* / *by the bus*.",
+            "en": "**To** shows the destination: *I go to school*. **From** shows the origin: *from the airport*. And the means of transport is said with **by** and **no article**: *by bus, by train, by taxi*. ✗ *in the bus* / *by the bus*.",
+            "pl": "**To** wskazuje cel: *I go to school*. **From** wskazuje miejsce początkowe: *from the airport*. A środek transportu mówi się z **by** i **bez rodzajnika**: *by bus, by train, by taxi*. ✗ *in the bus* / *by the bus*."
           },
           "examples": [
             {
@@ -190,10 +198,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Cuidado con \"home\""
+            "es": "Cuidado con \"home\"",
+            "en": "Careful with “home”",
+            "pl": "Uwaga na „home”"
           },
           "body_md": {
-            "es": "*Ir a casa* es **go home**, sin *to*. Con otros lugares, sí: *go to the airport*, *go to school*."
+            "es": "*Ir a casa* es **go home**, sin *to*. Con otros lugares, sí: *go to the airport*, *go to school*.",
+            "en": "*Ir a casa* is **go home**, with no *to*. With other places, yes: *go to the airport*, *go to school*.",
+            "pl": "*Ir a casa* to **go home**, bez *to*. Z innymi miejscami tak: *go to the airport*, *go to school*."
           },
           "examples": [
             {
@@ -328,10 +340,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Voy a = am/is/are going to"
+            "es": "Voy a = am/is/are going to",
+            "en": "Voy a = am/is/are going to",
+            "pl": "Voy a = am/is/are going to"
           },
           "body_md": {
-            "es": "Para hablar de planes usa **am / is / are + going to + verbo básico**: *I am going to travel tomorrow* (= \"mañana voy a viajar\"). Es casi igual que en español: ir + a + verbo."
+            "es": "Para hablar de planes usa **am / is / are + going to + verbo básico**: *I am going to travel tomorrow* (= \"mañana voy a viajar\"). Es casi igual que en español: ir + a + verbo.",
+            "en": "To talk about plans use **am / is / are + going to + base verb**: *I am going to travel tomorrow* (= “mañana voy a viajar”). It is almost the same as in Spanish: ir + a + verb.",
+            "pl": "Żeby mówić o planach, użyj **am / is / are + going to + czasownik w formie podstawowej**: *I am going to travel tomorrow* (= „mañana voy a viajar”). To prawie to samo co w hiszpańskim: ir + a + czasownik."
           },
           "examples": [
             {
@@ -348,10 +364,14 @@
           "kind": "tip",
           "boxik_mood": "proud",
           "title": {
-            "es": "El verbo no cambia"
+            "es": "El verbo no cambia",
+            "en": "The verb does not change",
+            "pl": "Czasownik się nie zmienia"
           },
           "body_md": {
-            "es": "Después de *going to* el verbo va **siempre** en forma básica, para todas las personas: *she is going to eat* (no *eats*)."
+            "es": "Después de *going to* el verbo va **siempre** en forma básica, para todas las personas: *she is going to eat* (no *eats*).",
+            "en": "After *going to* the verb **always** stays in its base form, for every person: *she is going to eat* (not *eats*).",
+            "pl": "Po *going to* czasownik **zawsze** zostaje w formie podstawowej, dla każdej osoby: *she is going to eat* (nie *eats*)."
           },
           "examples": [
             {
@@ -478,10 +498,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "Negar y preguntar"
+            "es": "Negar y preguntar",
+            "en": "Negating and asking",
+            "pl": "Przeczenie i pytanie"
           },
           "body_md": {
-            "es": "Negar: **am/is/are + not + going to**: *I am not going to work*. Preguntar: **invierte** am/is/are: *Are you going to buy a ticket?* No necesitas *do*."
+            "es": "Negar: **am/is/are + not + going to**: *I am not going to work*. Preguntar: **invierte** am/is/are: *Are you going to buy a ticket?* No necesitas *do*.",
+            "en": "To negate: **am/is/are + not + going to**: *I am not going to work*. To ask: **invert** am/is/are: *Are you going to buy a ticket?* You do not need *do*.",
+            "pl": "Przeczenie: **am/is/are + not + going to**: *I am not going to work*. Pytanie: **odwróć** am/is/are: *Are you going to buy a ticket?* *Do* nie jest potrzebne."
           },
           "examples": [
             {
@@ -601,10 +625,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Will + verbo básico"
+            "es": "Will + verbo básico",
+            "en": "Will + base verb",
+            "pl": "Will + czasownik w formie podstawowej"
           },
           "body_md": {
-            "es": "**Will** es el futuro \"puro\": decisiones al momento y promesas. *I will pay* (= \"yo pago/pagaré\"). Va con **todas** las personas, sin *-s*, y el verbo en forma básica. Negativa: **won't** (*I won't work*). Pregunta: *Will you help me?*"
+            "es": "**Will** es el futuro \"puro\": decisiones al momento y promesas. *I will pay* (= \"yo pago/pagaré\"). Va con **todas** las personas, sin *-s*, y el verbo en forma básica. Negativa: **won't** (*I won't work*). Pregunta: *Will you help me?*",
+            "en": "**Will** is the “pure” future: decisions made on the spot and promises. *I will pay* (= “yo pago/pagaré”). It goes with **every** person, without *-s*, and the verb in its base form. Negative: **won't** (*I won't work*). Question: *Will you help me?*",
+            "pl": "**Will** to „czysta” przyszłość: decyzje podejmowane w chwili mówienia i obietnice. *I will pay* (= „yo pago/pagaré”). Pasuje do **każdej** osoby, bez *-s*, a czasownik jest w formie podstawowej. Przeczenie: **won't** (*I won't work*). Pytanie: *Will you help me?*"
           },
           "examples": [
             {
@@ -621,10 +649,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Going to o will"
+            "es": "Going to o will",
+            "en": "Going to or will",
+            "pl": "Going to czy will"
           },
           "body_md": {
-            "es": "*Going to* para planes que ya tenías (*I am going to travel tomorrow*). *Will* para decidir en el momento o prometer (*I will help you*)."
+            "es": "*Going to* para planes que ya tenías (*I am going to travel tomorrow*). *Will* para decidir en el momento o prometer (*I will help you*).",
+            "en": "*Going to* for plans you already had (*I am going to travel tomorrow*). *Will* to decide on the spot or to promise (*I will help you*).",
+            "pl": "*Going to* do planów, które już miałeś (*I am going to travel tomorrow*). *Will* do decyzji w chwili mówienia albo do obietnic (*I will help you*)."
           },
           "examples": [
             {

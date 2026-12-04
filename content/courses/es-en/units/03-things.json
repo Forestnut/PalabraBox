@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "A o an: depende del sonido"
+            "es": "A o an: depende del sonido",
+            "en": "A or an: it depends on the sound",
+            "pl": "A czy an: zależy od dźwięku"
           },
           "body_md": {
-            "es": "Usamos *a* antes de un sonido de consonante (*a book*) y *an* antes de un sonido de vocal (*an apple*). En español *un/una* cambia con el género; en inglés no existe el género: siempre *a/an*."
+            "es": "Usamos *a* antes de un sonido de consonante (*a book*) y *an* antes de un sonido de vocal (*an apple*). En español *un/una* cambia con el género; en inglés no existe el género: siempre *a/an*.",
+            "en": "We use *a* before a consonant sound (*a book*) and *an* before a vowel sound (*an apple*). In Spanish *un/una* changes with gender; English has no grammatical gender: it is always *a/an*.",
+            "pl": "Używamy *a* przed dźwiękiem spółgłoski (*a book*) i *an* przed dźwiękiem samogłoski (*an apple*). W hiszpańskim *un/una* zmienia się z rodzajem; angielski nie ma rodzaju gramatycznego: zawsze jest *a/an*."
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "En inglés, siempre «it»"
+            "es": "En inglés, siempre «it»",
+            "en": "In English, always “it”",
+            "pl": "W angielskim zawsze „it”"
           },
           "body_md": {
-            "es": "En español dices *Es un libro* sin sujeto. En inglés hace falta *it*: *It is a book*. (Para un objeto o animal usa *it*, no *he/she*.)"
+            "es": "En español dices *Es un libro* sin sujeto. En inglés hace falta *it*: *It is a book*. (Para un objeto o animal usa *it*, no *he/she*.)",
+            "en": "In Spanish you say *Es un libro* with no subject. English needs *it*: *It is a book*. (For an object or an animal use *it*, not *he/she*.)",
+            "pl": "Po hiszpańsku mówisz *Es un libro* bez podmiotu. Angielski wymaga *it*: *It is a book*. (O przedmiocie lub zwierzęciu mów *it*, nie *he/she*.)"
           },
           "examples": [
             {
@@ -143,10 +151,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "El plural lleva -s"
+            "es": "El plural lleva -s",
+            "en": "The plural takes -s",
+            "pl": "Liczba mnoga ma -s"
           },
           "body_md": {
-            "es": "Para hablar de varias cosas se añade *-s*: *book → books*, *chair → chairs*. Si acaba en *s, x, ch, sh* se añade *-es*: *box → boxes*. Y con varios objetos, el verbo es *are*: *They are books*."
+            "es": "Para hablar de varias cosas se añade *-s*: *book → books*, *chair → chairs*. Si acaba en *s, x, ch, sh* se añade *-es*: *box → boxes*. Y con varios objetos, el verbo es *are*: *They are books*.",
+            "en": "To talk about several things, add *-s*: *book → books*, *chair → chairs*. If the word ends in *s, x, ch, sh*, add *-es*: *box → boxes*. And with several objects, the verb is *are*: *They are books*.",
+            "pl": "Mówiąc o kilku rzeczach, dodaj *-s*: *book → books*, *chair → chairs*. Jeśli słowo kończy się na *s, x, ch, sh*, dodaj *-es*: *box → boxes*. A przy kilku przedmiotach czasownik to *are*: *They are books*."
           },
           "examples": [
             {
@@ -163,10 +175,14 @@
           "kind": "tip",
           "boxik_mood": "cheering",
           "title": {
-            "es": "Los nombres no tienen género"
+            "es": "Los nombres no tienen género",
+            "en": "Nouns have no gender",
+            "pl": "Rzeczowniki nie mają rodzaju"
           },
           "body_md": {
-            "es": "Los nombres no tienen género: *a table*, *a car*. Solo cambian entre uno y varios."
+            "es": "Los nombres no tienen género: *a table*, *a car*. Solo cambian entre uno y varios.",
+            "en": "Nouns have no gender: *a table*, *a car*. They only change between one and several.",
+            "pl": "Rzeczowniki nie mają rodzaju: *a table*, *a car*. Zmieniają się tylko między liczbą pojedynczą a mnogą."
           },
           "examples": []
         }
@@ -257,10 +273,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Cerca o lejos, uno o varios"
+            "es": "Cerca o lejos, uno o varios",
+            "en": "Near or far, one or many",
+            "pl": "Blisko czy daleko, jeden czy wiele"
           },
           "body_md": {
-            "es": "*This* (esto) y *these* (estos) señalan algo **cerca**; *that* (eso) y *those* (esos) algo **lejos**. *This/that* son para uno y *these/those* para varios."
+            "es": "*This* (esto) y *these* (estos) señalan algo **cerca**; *that* (eso) y *those* (esos) algo **lejos**. *This/that* son para uno y *these/those* para varios.",
+            "en": "*This* (esto) and *these* (estos) point to something **near**; *that* (eso) and *those* (esos) to something **far**. *This/that* are for one thing and *these/those* for several.",
+            "pl": "*This* (esto) i *these* (estos) wskazują coś **blisko**; *that* (eso) i *those* (esos) coś **daleko**. *This/that* są dla jednej rzeczy, a *these/those* dla kilku."
           },
           "examples": [
             {
@@ -277,10 +297,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Solo dos distancias"
+            "es": "Solo dos distancias",
+            "en": "Only two distances",
+            "pl": "Tylko dwie odległości"
           },
           "body_md": {
-            "es": "El español tiene tres (*este, ese, aquel*); el inglés solo dos: *that* sirve para *ese* y para *aquel*."
+            "es": "El español tiene tres (*este, ese, aquel*); el inglés solo dos: *that* sirve para *ese* y para *aquel*.",
+            "en": "Spanish has three (*este, ese, aquel*); English has only two: *that* covers both *ese* and *aquel*.",
+            "pl": "Hiszpański ma trzy (*este, ese, aquel*); angielski tylko dwie: *that* obejmuje i *ese*, i *aquel*."
           },
           "examples": []
         }
@@ -381,10 +405,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "El adjetivo va antes del nombre"
+            "es": "El adjetivo va antes del nombre",
+            "en": "The adjective goes before the noun",
+            "pl": "Przymiotnik stoi przed rzeczownikiem"
           },
           "body_md": {
-            "es": "En inglés el adjetivo se coloca **antes** del nombre y nunca cambia: *a red book* (no *a book red*), *red books* (no *reds*)."
+            "es": "En inglés el adjetivo se coloca **antes** del nombre y nunca cambia: *a red book* (no *a book red*), *red books* (no *reds*).",
+            "en": "In English the adjective goes **before** the noun and never changes: *a red book* (not *a book red*), *red books* (not *reds*).",
+            "pl": "W angielskim przymiotnik stoi **przed** rzeczownikiem i nigdy się nie zmienia: *a red book* (nie *a book red*), *red books* (nie *reds*)."
           },
           "examples": [
             {

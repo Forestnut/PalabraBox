@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Adjetivo corto + -er + than"
+            "es": "Adjetivo corto + -er + than",
+            "en": "Short adjective + -er + than",
+            "pl": "Krótki przymiotnik + -er + than"
           },
           "body_md": {
-            "es": "Con adjetivos **cortos** (una sílaba) se añade **-er** y se usa **than** (\"que\"): *cheap → cheaper than*, *old → older than*. Si acaba en consonante tras vocal corta, se duplica: *big → **bigg**er*. ✗ *more bigger*."
+            "es": "Con adjetivos **cortos** (una sílaba) se añade **-er** y se usa **than** (\"que\"): *cheap → cheaper than*, *old → older than*. Si acaba en consonante tras vocal corta, se duplica: *big → **bigg**er*. ✗ *more bigger*.",
+            "en": "With **short** adjectives (one syllable) add **-er** and use **than**: *cheap → cheaper than*, *old → older than*. If it ends in a consonant after a short vowel, double it: *big → **bigg**er*. ✗ *more bigger*.",
+            "pl": "Z **krótkimi** przymiotnikami (jedna sylaba) dodaj **-er** i użyj **than**: *cheap → cheaper than*, *old → older than*. Jeśli kończy się na spółgłoskę po krótkiej samogłosce, podwój ją: *big → **bigg**er*. ✗ *more bigger*."
           },
           "examples": [
             {
@@ -167,10 +171,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "More + adjetivo largo"
+            "es": "More + adjetivo largo",
+            "en": "More + long adjective",
+            "pl": "More + długi przymiotnik"
           },
           "body_md": {
-            "es": "Con adjetivos **largos** (dos o más sílabas) no se añade *-er*: se pone **more** delante: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*."
+            "es": "Con adjetivos **largos** (dos o más sílabas) no se añade *-er*: se pone **more** delante: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*.",
+            "en": "With **long** adjectives (two or more syllables) you do not add *-er*: put **more** in front: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*.",
+            "pl": "Z **długimi** przymiotnikami (dwie lub więcej sylab) nie dodajesz *-er*: stawiasz przed nimi **more**: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*."
           },
           "examples": [
             {
@@ -302,10 +310,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Good → better, bad → worse"
+            "es": "Good → better, bad → worse",
+            "en": "Good → better, bad → worse",
+            "pl": "Good → better, bad → worse"
           },
           "body_md": {
-            "es": "Dos comparativos son **irregulares** y hay que aprenderlos: *good → **better***, *bad → **worse***. Se usan con *than* como los demás: *The rice is better than the fish*. ✗ *gooder*, *more good*."
+            "es": "Dos comparativos son **irregulares** y hay que aprenderlos: *good → **better***, *bad → **worse***. Se usan con *than* como los demás: *The rice is better than the fish*. ✗ *gooder*, *more good*.",
+            "en": "Two comparatives are **irregular** and must be learned: *good → **better***, *bad → **worse***. They are used with *than* like the rest: *The rice is better than the fish*. ✗ *gooder*, *more good*.",
+            "pl": "Dwa stopnie wyższe są **nieregularne** i trzeba się ich nauczyć: *good → **better***, *bad → **worse***. Używa się ich z *than* jak pozostałych: *The rice is better than the fish*. ✗ *gooder*, *more good*."
           },
           "examples": [
             {
@@ -442,10 +454,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "The + -est / the most"
+            "es": "The + -est / the most",
+            "en": "The + -est / the most",
+            "pl": "The + -est / the most"
           },
           "body_md": {
-            "es": "Para \"el más…\" usa **the + adjetivo corto + -est** (*the cheapest*, *the oldest*) o **the most + adjetivo largo** (*the most expensive*). Irregular: *good → the **best***. Siempre con **the**."
+            "es": "Para \"el más…\" usa **the + adjetivo corto + -est** (*the cheapest*, *the oldest*) o **the most + adjetivo largo** (*the most expensive*). Irregular: *good → the **best***. Siempre con **the**.",
+            "en": "For “the most…” use **the + short adjective + -est** (*the cheapest*, *the oldest*) or **the most + long adjective** (*the most expensive*). Irregular: *good → the **best***. Always with **the**.",
+            "pl": "Na „najbardziej…” użyj **the + krótki przymiotnik + -est** (*the cheapest*, *the oldest*) albo **the most + długi przymiotnik** (*the most expensive*). Nieregularne: *good → the **best***. Zawsze z **the**."
           },
           "examples": [
             {
@@ -594,10 +610,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "As + adjetivo + as"
+            "es": "As + adjetivo + as",
+            "en": "As + adjective + as",
+            "pl": "As + przymiotnik + as"
           },
           "body_md": {
-            "es": "Para decir que dos cosas son **iguales**, usa **as + adjetivo + as**: *My phone is as big as your phone* = \"tan grande como\". Para negar: **not as … as** = \"no tan… como\": *The tea is not as hot as the coffee*. El adjetivo no cambia (✗ *as bigger as*)."
+            "es": "Para decir que dos cosas son **iguales**, usa **as + adjetivo + as**: *My phone is as big as your phone* = \"tan grande como\". Para negar: **not as … as** = \"no tan… como\": *The tea is not as hot as the coffee*. El adjetivo no cambia (✗ *as bigger as*).",
+            "en": "To say two things are **equal**, use **as + adjective + as**: *My phone is as big as your phone* = “tan grande como”. To negate: **not as … as** = “no tan… como”: *The tea is not as hot as the coffee*. The adjective does not change (✗ *as bigger as*).",
+            "pl": "Żeby powiedzieć, że dwie rzeczy są **równe**, użyj **as + przymiotnik + as**: *My phone is as big as your phone* = „tan grande como”. Przeczenie: **not as … as** = „no tan… como”: *The tea is not as hot as the coffee*. Przymiotnik się nie zmienia (✗ *as bigger as*)."
           },
           "examples": [
             {
@@ -720,10 +740,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Estoy enfermo y me duele…"
+            "es": "Estoy enfermo y me duele…",
+            "en": "I am ill and my … hurts",
+            "pl": "Jestem chory i boli mnie…"
           },
           "body_md": {
-            "es": "Para estar enfermo usa **be ill**: *I am ill today*. El dolor de cabeza es **a headache** y se dice con *have*: *I have a headache* (no *I have pain of head*). Con las partes del cuerpo usa **my / your / her…**: *my hand*, *her hand*."
+            "es": "Para estar enfermo usa **be ill**: *I am ill today*. El dolor de cabeza es **a headache** y se dice con *have*: *I have a headache* (no *I have pain of head*). Con las partes del cuerpo usa **my / your / her…**: *my hand*, *her hand*.",
+            "en": "To be sick use **be ill**: *I am ill today*. A headache is **a headache** and is said with *have*: *I have a headache* (not *I have pain of head*). With body parts use **my / your / her…**: *my hand*, *her hand*.",
+            "pl": "Żeby być chorym, użyj **be ill**: *I am ill today*. Ból głowy to **a headache** i mówi się go z *have*: *I have a headache* (nie *I have pain of head*). Z częściami ciała używaj **my / your / her…**: *my hand*, *her hand*."
           },
           "examples": [
             {

@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "El pasado de to be"
+            "es": "El pasado de to be",
+            "en": "The past of to be",
+            "pl": "Czas przeszły od to be"
           },
           "body_md": {
-            "es": "*Am* e *is* pasan a **was**; *are* pasa a **were**. *I was tired*, *she was at home*, *they were happy*. Solo hay dos formas, ¡mucho más fácil que *estaba, estuve, era, fui…*!"
+            "es": "*Am* e *is* pasan a **was**; *are* pasa a **were**. *I was tired*, *she was at home*, *they were happy*. Solo hay dos formas, ¡mucho más fácil que *estaba, estuve, era, fui…*!",
+            "en": "*Am* and *is* become **was**; *are* becomes **were**. *I was tired*, *she was at home*, *they were happy*. There are only two forms, much easier than *estaba, estuve, era, fui…*!",
+            "pl": "*Am* i *is* zamieniają się w **was**; *are* w **were**. *I was tired*, *she was at home*, *they were happy*. Są tylko dwie formy, dużo łatwiej niż *estaba, estuve, era, fui…*!"
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Ayer = yesterday"
+            "es": "Ayer = yesterday",
+            "en": "Yesterday = ayer",
+            "pl": "Yesterday = ayer"
           },
           "body_md": {
-            "es": "*Yesterday* se puede poner al final o al principio: *I was tired yesterday* = *Yesterday I was tired*. Para decir \"en casa\" usa *at home* (sin artículo)."
+            "es": "*Yesterday* se puede poner al final o al principio: *I was tired yesterday* = *Yesterday I was tired*. Para decir \"en casa\" usa *at home* (sin artículo).",
+            "en": "*Yesterday* can go at the end or at the start: *I was tired yesterday* = *Yesterday I was tired*. To say “at home” use *at home* (no article).",
+            "pl": "*Yesterday* może stać na końcu albo na początku: *I was tired yesterday* = *Yesterday I was tired*. Żeby powiedzieć „w domu”, użyj *at home* (bez rodzajnika)."
           },
           "examples": [
             {
@@ -173,10 +181,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Verbo + -ed para todos"
+            "es": "Verbo + -ed para todos",
+            "en": "Verb + -ed for everyone",
+            "pl": "Czasownik + -ed dla wszystkich"
           },
           "body_md": {
-            "es": "El pasado de los verbos regulares es el verbo + **-ed**, igual para todas las personas: *I worked, she worked, they worked*. Si acaba en **-e**, solo añades *-d* (*dance → danced*). Si acaba en consonante + **y**, cambia a *-ied* (*study → studied*)."
+            "es": "El pasado de los verbos regulares es el verbo + **-ed**, igual para todas las personas: *I worked, she worked, they worked*. Si acaba en **-e**, solo añades *-d* (*dance → danced*). Si acaba en consonante + **y**, cambia a *-ied* (*study → studied*).",
+            "en": "The past of regular verbs is the verb + **-ed**, the same for all persons: *I worked, she worked, they worked*. If it ends in **-e**, you only add *-d* (*dance → danced*). If it ends in consonant + **y**, it changes to *-ied* (*study → studied*).",
+            "pl": "Czas przeszły czasowników regularnych to czasownik + **-ed**, taki sam dla wszystkich osób: *I worked, she worked, they worked*. Jeśli kończy się na **-e**, dodajesz tylko *-d* (*dance → danced*). Jeśli kończy się na spółgłoskę + **y**, zmienia się w *-ied* (*study → studied*)."
           },
           "examples": [
             {
@@ -306,10 +318,14 @@
           "kind": "pronunciation",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Tres sonidos para -ed"
+            "es": "Tres sonidos para -ed",
+            "en": "Three sounds for -ed",
+            "pl": "Trzy brzmienia -ed"
           },
           "body_md": {
-            "es": "La **-e** de *-ed* casi nunca se pronuncia. Suena **/t/** (*worked* /wɜːkt/, *danced*), **/d/** (*played* /pleɪd/, *studied*) o, solo tras *t* o *d*, **/ɪd/** (*wanted* /ˈwɒntɪd/). No digas *work-ed*."
+            "es": "La **-e** de *-ed* casi nunca se pronuncia. Suena **/t/** (*worked* /wɜːkt/, *danced*), **/d/** (*played* /pleɪd/, *studied*) o, solo tras *t* o *d*, **/ɪd/** (*wanted* /ˈwɒntɪd/). No digas *work-ed*.",
+            "en": "The **-e** in *-ed* is almost never pronounced. It sounds **/t/** (*worked* /wɜːkt/, *danced*), **/d/** (*played* /pleɪd/, *studied*) or, only after *t* or *d*, **/ɪd/** (*wanted* /ˈwɒntɪd/). Do not say *work-ed*.",
+            "pl": "Litery **-e** w *-ed* prawie nigdy się nie wymawia. Brzmi **/t/** (*worked* /wɜːkt/, *danced*), **/d/** (*played* /pleɪd/, *studied*) albo, tylko po *t* lub *d*, **/ɪd/** (*wanted* /ˈwɒntɪd/). Nie mów *work-ed*."
           },
           "examples": [
             {
@@ -416,10 +432,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Ago va detrás"
+            "es": "Ago va detrás",
+            "en": "Ago goes at the back",
+            "pl": "Ago idzie na końcu"
           },
           "body_md": {
-            "es": "*Hace dos días* se dice **two days ago**: *ago* va **después** de la cantidad. Y *anoche* es *last night*, *la semana pasada* es *last week* (sin *the* ni *in*)."
+            "es": "*Hace dos días* se dice **two days ago**: *ago* va **después** de la cantidad. Y *anoche* es *last night*, *la semana pasada* es *last week* (sin *the* ni *in*).",
+            "en": "*Hace dos días* is said **two days ago**: *ago* goes **after** the amount. And *anoche* is *last night*, *la semana pasada* is *last week* (no *the* and no *in*).",
+            "pl": "*Hace dos días* mówi się **two days ago**: *ago* stoi **po** liczbie. A *anoche* to *last night*, *la semana pasada* to *last week* (bez *the* i bez *in*)."
           },
           "examples": [
             {
@@ -436,10 +456,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Cuidado: el orden"
+            "es": "Cuidado: el orden",
+            "en": "Careful: the order",
+            "pl": "Uwaga: szyk"
           },
           "body_md": {
-            "es": "En inglés: **cantidad + sustantivo + ago**. ✗ *ago two days*. Puedes poner la expresión de tiempo al principio o al final de la frase."
+            "es": "En inglés: **cantidad + sustantivo + ago**. ✗ *ago two days*. Puedes poner la expresión de tiempo al principio o al final de la frase.",
+            "en": "In English: **amount + noun + ago**. ✗ *ago two days*. You can put the time expression at the start or at the end of the sentence.",
+            "pl": "W angielskim: **liczba + rzeczownik + ago**. ✗ *ago two days*. Wyrażenie czasu możesz postawić na początku lub na końcu zdania."
           },
           "examples": [
             {
@@ -560,10 +584,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "Preguntas y negaciones con was/were"
+            "es": "Preguntas y negaciones con was/were",
+            "en": "Questions and negatives with was/were",
+            "pl": "Pytania i przeczenia z was/were"
           },
           "body_md": {
-            "es": "Con *was/were* no hace falta ningún auxiliar: **inviertes** para preguntar (*Were you at home?*) y añades **not** para negar (*He was not in the park*, o *wasn't*)."
+            "es": "Con *was/were* no hace falta ningún auxiliar: **inviertes** para preguntar (*Were you at home?*) y añades **not** para negar (*He was not in the park*, o *wasn't*).",
+            "en": "With *was/were* no auxiliary is needed: you **invert** to ask (*Were you at home?*) and add **not** to negate (*He was not in the park*, or *wasn't*).",
+            "pl": "Z *was/were* nie potrzeba operatora: **odwracasz** szyk, żeby zapytać (*Were you at home?*), i dodajesz **not**, żeby zaprzeczyć (*He was not in the park*, albo *wasn't*)."
           },
           "examples": [
             {

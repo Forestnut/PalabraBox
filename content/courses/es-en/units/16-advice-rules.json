@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "A, an y el trabajo"
+            "es": "A, an y el trabajo",
+            "en": "A, an and work",
+            "pl": "A, an i praca"
           },
           "body_md": {
-            "es": "Antes de vocal usa **an**: *an exam*, *an office*, *an email*. En inglés se dice **at work** / **in an office** y **have an exam** (tener un examen)."
+            "es": "Antes de vocal usa **an**: *an exam*, *an office*, *an email*. En inglés se dice **at work** / **in an office** y **have an exam** (tener un examen).",
+            "en": "Before a vowel use **an**: *an exam*, *an office*, *an email*. In English you say **at work** / **in an office** and **have an exam** (tener un examen).",
+            "pl": "Przed samogłoską używaj **an**: *an exam*, *an office*, *an email*. W angielskim mówi się **at work** / **in an office** i **have an exam** (tener un examen)."
           },
           "examples": [
             {
@@ -164,10 +168,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Should + verbo básico"
+            "es": "Should + verbo básico",
+            "en": "Should + base verb",
+            "pl": "Should + czasownik w formie podstawowej"
           },
           "body_md": {
-            "es": "**Should** sirve para dar consejos: *You should study* (= \"deberías estudiar\"). Igual para todas las personas y con el verbo en forma básica: *she should sleep* (sin -s). Negativa: **shouldn't**. Pregunta: *Should I go to the doctor?*"
+            "es": "**Should** sirve para dar consejos: *You should study* (= \"deberías estudiar\"). Igual para todas las personas y con el verbo en forma básica: *she should sleep* (sin -s). Negativa: **shouldn't**. Pregunta: *Should I go to the doctor?*",
+            "en": "**Should** is used to give advice: *You should study* (= “deberías estudiar”). It is the same for every person and the verb stays in its base form: *she should sleep* (no -s). Negative: **shouldn't**. Question: *Should I go to the doctor?*",
+            "pl": "**Should** służy do udzielania rad: *You should study* (= „deberías estudiar”). Jest taki sam dla każdej osoby, a czasownik zostaje w formie podstawowej: *she should sleep* (bez -s). Przeczenie: **shouldn't**. Pytanie: *Should I go to the doctor?*"
           },
           "examples": [
             {
@@ -295,10 +303,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Must y have to"
+            "es": "Must y have to",
+            "en": "Must and have to",
+            "pl": "Must i have to"
           },
           "body_md": {
-            "es": "**Must** y **have to** significan \"tener que\": *You must pay* / *I have to work*. Con *he / she / it* se usa **has to**. Cuidado con la negación: **mustn't** = \"está **prohibido**\" (*You mustn't drive*), pero **don't have to** = \"no hace falta\" (*We don't have to work tomorrow*). ¡No significan lo mismo!"
+            "es": "**Must** y **have to** significan \"tener que\": *You must pay* / *I have to work*. Con *he / she / it* se usa **has to**. Cuidado con la negación: **mustn't** = \"está **prohibido**\" (*You mustn't drive*), pero **don't have to** = \"no hace falta\" (*We don't have to work tomorrow*). ¡No significan lo mismo!",
+            "en": "**Must** and **have to** mean “tener que”: *You must pay* / *I have to work*. With *he / she / it* use **has to**. Careful with the negative: **mustn't** = “it is **forbidden**” (*You mustn't drive*), but **don't have to** = “no hace falta” (*We don't have to work tomorrow*). They do not mean the same!",
+            "pl": "**Must** i **have to** znaczą „tener que”: *You must pay* / *I have to work*. Z *he / she / it* używa się **has to**. Uważaj na przeczenie: **mustn't** = „jest **zabronione**” (*You mustn't drive*), ale **don't have to** = „no hace falta” (*We don't have to work tomorrow*). To nie znaczy tego samego!"
           },
           "examples": [
             {
@@ -315,10 +327,14 @@
           "kind": "tip",
           "boxik_mood": "proud",
           "title": {
-            "es": "Preguntas con have to"
+            "es": "Preguntas con have to",
+            "en": "Questions with have to",
+            "pl": "Pytania z have to"
           },
           "body_md": {
-            "es": "Para preguntar con *have to* se usa **do**: *Do you have to work tomorrow?* Con *must* se invierte: *Must I pay?* (poco frecuente)."
+            "es": "Para preguntar con *have to* se usa **do**: *Do you have to work tomorrow?* Con *must* se invierte: *Must I pay?* (poco frecuente).",
+            "en": "To ask with *have to* use **do**: *Do you have to work tomorrow?* With *must* you invert: *Must I pay?* (not very common).",
+            "pl": "Żeby zapytać z *have to*, użyj **do**: *Do you have to work tomorrow?* Z *must* odwracasz szyk: *Must I pay?* (rzadkie)."
           },
           "examples": [
             {
@@ -463,10 +479,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "If + presente, will + verbo"
+            "es": "If + presente, will + verbo",
+            "en": "If + present, will + verb",
+            "pl": "If + present, will + czasownik"
           },
           "body_md": {
-            "es": "Para decir qué pasará **si** algo ocurre: **If + presente simple, will + verbo básico**. *If it is cold, I will buy a jacket.* En la parte con *if* **no** va *will* (✗ *If it will be cold*). Con *should* también: *If you are tired, you should sleep.*"
+            "es": "Para decir qué pasará **si** algo ocurre: **If + presente simple, will + verbo básico**. *If it is cold, I will buy a jacket.* En la parte con *if* **no** va *will* (✗ *If it will be cold*). Con *should* también: *If you are tired, you should sleep.*",
+            "en": "To say what will happen **if** something occurs: **If + present simple, will + base verb**. *If it is cold, I will buy a jacket.* In the *if* part there is **no** *will* (✗ *If it will be cold*). *Should* works too: *If you are tired, you should sleep.*",
+            "pl": "Żeby powiedzieć, co się stanie, **jeśli** coś nastąpi: **If + present simple, will + czasownik w formie podstawowej**. *If it is cold, I will buy a jacket.* W części z *if* **nie** ma *will* (✗ *If it will be cold*). *Should* też pasuje: *If you are tired, you should sleep.*"
           },
           "examples": [
             {
@@ -586,10 +606,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "¡Último esfuerzo del A2!"
+            "es": "¡Último esfuerzo del A2!",
+            "en": "Last push of A2!",
+            "pl": "Ostatni wysiłek w A2!"
           },
           "body_md": {
-            "es": "Repasa todo lo del nivel: *can*, el presente continuo, el pasado, *going to*, los comparativos, *have + participio* y los consejos con *should*. Si fallas algo, no pasa nada: Cajita te lo recordará."
+            "es": "Repasa todo lo del nivel: *can*, el presente continuo, el pasado, *going to*, los comparativos, *have + participio* y los consejos con *should*. Si fallas algo, no pasa nada: Cajita te lo recordará.",
+            "en": "Review everything from the level: *can*, the present continuous, the past, *going to*, comparatives, *have + participle* and advice with *should*. If you get something wrong, do not worry: Boxy will remind you.",
+            "pl": "Powtórz wszystko z tego poziomu: *can*, present continuous, czas przeszły, *going to*, stopień wyższy, *have + imiesłów* i rady z *should*. Jeśli się pomylisz, nic się nie stało: Boxik ci to przypomni."
           },
           "examples": [
             {

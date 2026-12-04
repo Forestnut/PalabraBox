@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Have/has + participio"
+            "es": "Have/has + participio",
+            "en": "Have/has + participle",
+            "pl": "Have/has + imiesłów"
           },
           "body_md": {
-            "es": "El **present perfect** se forma con **have / has + participio**. El participio de *be* es **been**: *I have been to the beach* (= \"he estado en la playa\"). Con *he / she / it* se usa **has**. Se usa para experiencias de la vida, **sin decir cuándo**."
+            "es": "El **present perfect** se forma con **have / has + participio**. El participio de *be* es **been**: *I have been to the beach* (= \"he estado en la playa\"). Con *he / she / it* se usa **has**. Se usa para experiencias de la vida, **sin decir cuándo**.",
+            "en": "The **present perfect** is formed with **have / has + participle**. The participle of *be* is **been**: *I have been to the beach* (= “he estado en la playa”). With *he / she / it* use **has**. It is used for life experiences, **without saying when**.",
+            "pl": "**Present perfect** tworzy się z **have / has + imiesłów**. Imiesłów od *be* to **been**: *I have been to the beach* (= „he estado en la playa”). Z *he / she / it* używa się **has**. Służy do doświadczeń życiowych, **bez mówienia kiedy**."
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Ever y never"
+            "es": "Ever y never",
+            "en": "Ever and never",
+            "pl": "Ever i never"
           },
           "body_md": {
-            "es": "**Ever** significa \"alguna vez\" y va en preguntas: *Have you ever been to…?* Para \"nunca\" usa **never** y no repitas la negación: *I have never been to a hotel*."
+            "es": "**Ever** significa \"alguna vez\" y va en preguntas: *Have you ever been to…?* Para \"nunca\" usa **never** y no repitas la negación: *I have never been to a hotel*.",
+            "en": "**Ever** means “alguna vez” and goes in questions: *Have you ever been to…?* For “nunca” use **never** and do not repeat the negative: *I have never been to a hotel*.",
+            "pl": "**Ever** znaczy „alguna vez” i stoi w pytaniach: *Have you ever been to…?* Na „nunca” użyj **never** i nie powtarzaj przeczenia: *I have never been to a hotel*."
           },
           "examples": [
             {
@@ -174,10 +182,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Cinco participios"
+            "es": "Cinco participios",
+            "en": "Five participles",
+            "pl": "Pięć imiesłowów"
           },
           "body_md": {
-            "es": "Los verbos regulares usan **-ed** (*visited*, *worked*), pero muchos comunes son irregulares: *see → **seen***, *eat → **eaten***, *do → **done***, *go → **gone***. Ojo: *seen* no es *saw* y *eaten* no es *ate* (esos son para el pasado simple)."
+            "es": "Los verbos regulares usan **-ed** (*visited*, *worked*), pero muchos comunes son irregulares: *see → **seen***, *eat → **eaten***, *do → **done***, *go → **gone***. Ojo: *seen* no es *saw* y *eaten* no es *ate* (esos son para el pasado simple).",
+            "en": "Regular verbs use **-ed** (*visited*, *worked*), but many common ones are irregular: *see → **seen***, *eat → **eaten***, *do → **done***, *go → **gone***. Careful: *seen* is not *saw* and *eaten* is not *ate* (those are for the simple past).",
+            "pl": "Czasowniki regularne używają **-ed** (*visited*, *worked*), ale wiele częstych jest nieregularnych: *see → **seen***, *eat → **eaten***, *do → **done***, *go → **gone***. Uwaga: *seen* to nie *saw*, a *eaten* to nie *ate* (tamte są do past simple)."
           },
           "examples": [
             {
@@ -325,10 +337,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "Preguntar con have/has"
+            "es": "Preguntar con have/has",
+            "en": "Asking with have/has",
+            "pl": "Pytanie z have/has"
           },
           "body_md": {
-            "es": "Para preguntar, pon **have / has** al principio: *Have you ever eaten fish?*, *Has she ever seen this film?* Respuestas cortas: *Yes, I have. / No, I haven't.* Los regulares siguen igual que el pasado: *worked, played, cooked, studied*."
+            "es": "Para preguntar, pon **have / has** al principio: *Have you ever eaten fish?*, *Has she ever seen this film?* Respuestas cortas: *Yes, I have. / No, I haven't.* Los regulares siguen igual que el pasado: *worked, played, cooked, studied*.",
+            "en": "To ask, put **have / has** first: *Have you ever eaten fish?*, *Has she ever seen this film?* Short answers: *Yes, I have. / No, I haven't.* Regular ones stay like the past: *worked, played, cooked, studied*.",
+            "pl": "Żeby zapytać, postaw **have / has** na początku: *Have you ever eaten fish?*, *Has she ever seen this film?* Krótkie odpowiedzi: *Yes, I have. / No, I haven't.* Regularne zostają takie jak w czasie przeszłym: *worked, played, cooked, studied*."
           },
           "examples": [
             {
@@ -458,10 +474,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Tres adverbios de ahora"
+            "es": "Tres adverbios de ahora",
+            "en": "Three adverbs of now",
+            "pl": "Trzy przysłówki „teraz”"
           },
           "body_md": {
-            "es": "**Already** = \"ya\" (*I have already eaten*). **Just** = \"acabar de\" (*She has just gone home*). **Yet** = \"todavía\" y va **al final**, con la negación o en preguntas: *I haven't eaten yet*, *Have you eaten yet?* La negación es **haven't / hasn't**."
+            "es": "**Already** = \"ya\" (*I have already eaten*). **Just** = \"acabar de\" (*She has just gone home*). **Yet** = \"todavía\" y va **al final**, con la negación o en preguntas: *I haven't eaten yet*, *Have you eaten yet?* La negación es **haven't / hasn't**.",
+            "en": "**Already** = “ya” (*I have already eaten*). **Just** = “acabar de” (*She has just gone home*). **Yet** = “todavía” and goes **at the end**, with negatives or in questions: *I haven't eaten yet*, *Have you eaten yet?* The negative is **haven't / hasn't**.",
+            "pl": "**Already** = „ya” (*I have already eaten*). **Just** = „acabar de” (*She has just gone home*). **Yet** = „todavía” i stoi **na końcu**, z przeczeniami albo w pytaniach: *I haven't eaten yet*, *Have you eaten yet?* Przeczenie to **haven't / hasn't**."
           },
           "examples": [
             {
@@ -609,10 +629,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "¿Cuándo? Pasado simple"
+            "es": "¿Cuándo? Pasado simple",
+            "en": "When? Simple past",
+            "pl": "Kiedy? Past simple"
           },
           "body_md": {
-            "es": "Si dices **cuándo** pasó (*yesterday, last weekend, two days ago*), usa el **pasado simple**: *I went to the beach last weekend*. Si hablas de experiencias **sin decir cuándo** (*ever, never, already, yet*), usa **have + participio**: *I have been to the beach*."
+            "es": "Si dices **cuándo** pasó (*yesterday, last weekend, two days ago*), usa el **pasado simple**: *I went to the beach last weekend*. Si hablas de experiencias **sin decir cuándo** (*ever, never, already, yet*), usa **have + participio**: *I have been to the beach*.",
+            "en": "If you say **when** it happened (*yesterday, last weekend, two days ago*), use the **simple past**: *I went to the beach last weekend*. If you talk about experiences **without saying when** (*ever, never, already, yet*), use **have + participle**: *I have been to the beach*.",
+            "pl": "Jeśli mówisz, **kiedy** to się stało (*yesterday, last weekend, two days ago*), użyj **past simple**: *I went to the beach last weekend*. Jeśli mówisz o doświadczeniach **bez podawania kiedy** (*ever, never, already, yet*), użyj **have + imiesłów**: *I have been to the beach*."
           },
           "examples": [
             {

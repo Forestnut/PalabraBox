@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Días con mayúscula, y con on"
+            "es": "Días con mayúscula, y con on",
+            "en": "Days with a capital letter, and with on",
+            "pl": "Dni z wielką literą i z on"
           },
           "body_md": {
-            "es": "Los días de la semana llevan **mayúscula** en inglés: *Saturday*, *Sunday*. Y para decir \"el sábado\" usa **on**: *on Saturday*. ¡Sin artículo! *El fin de semana pasado* es **last weekend** (sin *the*)."
+            "es": "Los días de la semana llevan **mayúscula** en inglés: *Saturday*, *Sunday*. Y para decir \"el sábado\" usa **on**: *on Saturday*. ¡Sin artículo! *El fin de semana pasado* es **last weekend** (sin *the*).",
+            "en": "Days of the week take a **capital letter** in English: *Saturday*, *Sunday*. And to say “on Saturday” use **on**: *on Saturday*. No article! *El fin de semana pasado* is **last weekend** (no *the*).",
+            "pl": "Dni tygodnia pisze się po angielsku **wielką literą**: *Saturday*, *Sunday*. A żeby powiedzieć „w sobotę”, użyj **on**: *on Saturday*. Bez rodzajnika! *El fin de semana pasado* to **last weekend** (bez *the*)."
           },
           "examples": [
             {
@@ -164,10 +168,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Estos no llevan -ed"
+            "es": "Estos no llevan -ed",
+            "en": "These do not take -ed",
+            "pl": "Te nie biorą -ed"
           },
           "body_md": {
-            "es": "Algunos verbos muy comunes **no** hacen el pasado con *-ed*: hay que aprenderlos. *go → **went***, *eat → **ate***, *have → **had***, *buy → **bought***. Igual para todas las personas: *I went, she went, they went*."
+            "es": "Algunos verbos muy comunes **no** hacen el pasado con *-ed*: hay que aprenderlos. *go → **went***, *eat → **ate***, *have → **had***, *buy → **bought***. Igual para todas las personas: *I went, she went, they went*.",
+            "en": "Some very common verbs do **not** form the past with *-ed*: you have to learn them. *go → **went***, *eat → **ate***, *have → **had***, *buy → **bought***. The same for all persons: *I went, she went, they went*.",
+            "pl": "Niektóre bardzo częste czasowniki **nie** tworzą czasu przeszłego z *-ed*: trzeba się ich nauczyć. *go → **went***, *eat → **ate***, *have → **had***, *buy → **bought***. Tak samo dla wszystkich osób: *I went, she went, they went*."
           },
           "examples": [
             {
@@ -184,10 +192,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Went ya incluye \"to\""
+            "es": "Went ya incluye \"to\"",
+            "en": "Went already includes “to”",
+            "pl": "Went już zawiera „to”"
           },
           "body_md": {
-            "es": "*Fui a la playa* es **I went to the beach**: usa *to* delante del lugar, pero *went home* no lleva *to*."
+            "es": "*Fui a la playa* es **I went to the beach**: usa *to* delante del lugar, pero *went home* no lleva *to*.",
+            "en": "*Fui a la playa* is **I went to the beach**: use *to* before the place, but *went home* takes no *to*.",
+            "pl": "*Fui a la playa* to **I went to the beach**: używasz *to* przed miejscem, ale *went home* nie ma *to*."
           },
           "examples": [
             {
@@ -323,10 +335,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Seis más para tu lista"
+            "es": "Seis más para tu lista",
+            "en": "Six more for your list",
+            "pl": "Sześć kolejnych na Twoją listę"
           },
           "body_md": {
-            "es": "*see → **saw***, *meet → **met***, *drink → **drank***, *sleep → **slept***, *make → **made***, *take → **took***. No añadas *-ed* encima: ✗ *goed, eated, buyed*. En inglés, *to meet a friend* es \"quedar con un amigo / conocer\"."
+            "es": "*see → **saw***, *meet → **met***, *drink → **drank***, *sleep → **slept***, *make → **made***, *take → **took***. No añadas *-ed* encima: ✗ *goed, eated, buyed*. En inglés, *to meet a friend* es \"quedar con un amigo / conocer\".",
+            "en": "*see → **saw***, *meet → **met***, *drink → **drank***, *sleep → **slept***, *make → **made***, *take → **took***. Do not add *-ed* on top: ✗ *goed, eated, buyed*. In English, *to meet a friend* means “quedar con un amigo / conocer”.",
+            "pl": "*see → **saw***, *meet → **met***, *drink → **drank***, *sleep → **slept***, *make → **made***, *take → **took***. Nie dodawaj *-ed* na wierzch: ✗ *goed, eated, buyed*. W angielskim *to meet a friend* znaczy „quedar con un amigo / conocer”."
           },
           "examples": [
             {
@@ -474,10 +490,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Didn't + verbo normal"
+            "es": "Didn't + verbo normal",
+            "en": "Didn't + a normal verb",
+            "pl": "Didn't + zwykły czasownik"
           },
           "body_md": {
-            "es": "Para negar en pasado usa **didn't** (o *did not*) y el verbo **en su forma básica**: *I didn't work*, *she didn't eat*. El pasado ya está en *didn't*, así que ✗ *I didn't worked*."
+            "es": "Para negar en pasado usa **didn't** (o *did not*) y el verbo **en su forma básica**: *I didn't work*, *she didn't eat*. El pasado ya está en *didn't*, así que ✗ *I didn't worked*.",
+            "en": "To negate in the past use **didn't** (or *did not*) and the verb **in its base form**: *I didn't work*, *she didn't eat*. The past is already in *didn't*, so ✗ *I didn't worked*.",
+            "pl": "Żeby zaprzeczyć w czasie przeszłym, użyj **didn't** (albo *did not*) i czasownika **w formie podstawowej**: *I didn't work*, *she didn't eat*. Czas przeszły jest już w *didn't*, więc ✗ *I didn't worked*."
           },
           "examples": [
             {
@@ -609,10 +629,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "Did abre la pregunta"
+            "es": "Did abre la pregunta",
+            "en": "Did opens the question",
+            "pl": "Did otwiera pytanie"
           },
           "body_md": {
-            "es": "Para preguntar en pasado: **Did + sujeto + verbo básico**. *Did you go to the beach?* El verbo vuelve a su forma básica, igual que con *didn't*. Respuestas cortas: *Yes, I did. / No, I didn't.*"
+            "es": "Para preguntar en pasado: **Did + sujeto + verbo básico**. *Did you go to the beach?* El verbo vuelve a su forma básica, igual que con *didn't*. Respuestas cortas: *Yes, I did. / No, I didn't.*",
+            "en": "To ask in the past: **Did + subject + base verb**. *Did you go to the beach?* The verb goes back to its base form, just like with *didn't*. Short answers: *Yes, I did. / No, I didn't.*",
+            "pl": "Żeby zapytać w czasie przeszłym: **Did + podmiot + czasownik w formie podstawowej**. *Did you go to the beach?* Czasownik wraca do formy podstawowej, tak jak przy *didn't*. Krótkie odpowiedzi: *Yes, I did. / No, I didn't.*"
           },
           "examples": [
             {

@@ -24,10 +24,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Familia en inglés"
+            "es": "Familia en inglés",
+            "en": "Family in English",
+            "pl": "Rodzina po angielsku"
           },
           "body_md": {
-            "es": "*Mother* y *father* son madre y padre; en la vida diaria se dice *mum/mom* y *dad*. *Brother* es hermano y *sister* hermana. Ojo: en español *hermanos* puede ser chicos y chicas, pero en inglés *brothers* son solo chicos. Para un grupo mixto se dice *brothers and sisters* o *siblings*."
+            "es": "*Mother* y *father* son madre y padre; en la vida diaria se dice *mum/mom* y *dad*. *Brother* es hermano y *sister* hermana. Ojo: en español *hermanos* puede ser chicos y chicas, pero en inglés *brothers* son solo chicos. Para un grupo mixto se dice *brothers and sisters* o *siblings*.",
+            "en": "*Mother* and *father* are mother and father; in everyday life people say *mum/mom* and *dad*. *Brother* is brother and *sister* is sister. Careful: in Spanish *hermanos* can be boys and girls, but in English *brothers* are boys only. For a mixed group say *brothers and sisters* or *siblings*.",
+            "pl": "*Mother* i *father* to matka i ojciec; na co dzień mówi się *mum/mom* i *dad*. *Brother* to brat, a *sister* to siostra. Uwaga: po hiszpańsku *hermanos* mogą być chłopcami i dziewczynkami, ale po angielsku *brothers* to tylko chłopcy. Dla grupy mieszanej mów *brothers and sisters* albo *siblings*."
           },
           "examples": [
             {
@@ -127,10 +131,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Have con casi todos, has con he/she"
+            "es": "Have con casi todos, has con he/she",
+            "en": "Have with almost everyone, has with he/she",
+            "pl": "Have prawie ze wszystkimi, has z he/she"
           },
           "body_md": {
-            "es": "Para *tener* usamos *have* (*I have, you have, we have, they have*) y **has** con *he*, *she* e *it*: *She has a sister*, *It has a door*. Nunca *she have* ni *it have*."
+            "es": "Para *tener* usamos *have* (*I have, you have, we have, they have*) y **has** con *he*, *she* e *it*: *She has a sister*, *It has a door*. Nunca *she have* ni *it have*.",
+            "en": "For *tener* we use *have* (*I have, you have, we have, they have*) and **has** with *he*, *she* and *it*: *She has a sister*, *It has a door*. Never *she have* or *it have*.",
+            "pl": "Na *tener* używamy *have* (*I have, you have, we have, they have*) oraz **has** z *he*, *she* i *it*: *She has a sister*, *It has a door*. Nigdy *she have* ani *it have*."
           },
           "examples": [
             {
@@ -147,10 +155,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Have = tener, pero no para la edad"
+            "es": "Have = tener, pero no para la edad",
+            "en": "Have = tener, but not for age",
+            "pl": "Have = tener, ale nie przy wieku"
           },
           "body_md": {
-            "es": "Ojo: en inglés *tener* una edad no es *have* sino *to be* (*I am twenty*). Lo veremos con los números."
+            "es": "Ojo: en inglés *tener* una edad no es *have* sino *to be* (*I am twenty*). Lo veremos con los números.",
+            "en": "Careful: in English, *tener* an age is not *have* but *to be* (*I am twenty*). We will see it with numbers.",
+            "pl": "Uwaga: w angielskim *tener* lat to nie *have*, tylko *to be* (*I am twenty*). Zobaczymy to przy liczbach."
           },
           "examples": []
         }
@@ -256,10 +268,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Un posesivo por cada persona"
+            "es": "Un posesivo por cada persona",
+            "en": "One possessive for each person",
+            "pl": "Jeden zaimek dzierżawczy na osobę"
           },
           "body_md": {
-            "es": "*My* (mi), *your* (tu), *his* (su, de él), *her* (su, de ella). No cambian con el número: *my brother*, *my brothers*. Y distinguen *de él* y *de ella*, que en español es el mismo *su*."
+            "es": "*My* (mi), *your* (tu), *his* (su, de él), *her* (su, de ella). No cambian con el número: *my brother*, *my brothers*. Y distinguen *de él* y *de ella*, que en español es el mismo *su*.",
+            "en": "*My* (mi), *your* (tu), *his* (su, his), *her* (su, hers). They do not change with the number: *my brother*, *my brothers*. And they tell *his* from *hers*, which in Spanish is the same *su*.",
+            "pl": "*My* (mi), *your* (tu), *his* (jego), *her* (jej). Nie zmieniają się z liczbą: *my brother*, *my brothers*. I odróżniają *jego* od *jej*, które po hiszpańsku to to samo *su*."
           },
           "examples": [
             {
@@ -379,10 +395,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "De Ana = Ana's"
+            "es": "De Ana = Ana's",
+            "en": "De Ana = Ana's",
+            "pl": "De Ana = Ana's"
           },
           "body_md": {
-            "es": "En inglés no se dice *the book of Ana*. Se pone el poseedor primero y se añade *'s*: **Ana's book**."
+            "es": "En inglés no se dice *the book of Ana*. Se pone el poseedor primero y se añade *'s*: **Ana's book**.",
+            "en": "In English you do not say *the book of Ana*. The owner comes first and you add *'s*: **Ana's book**.",
+            "pl": "W angielskim nie mówi się *the book of Ana*. Właściciel idzie pierwszy i dodajesz *'s*: **Ana's book**."
           },
           "examples": [
             {
@@ -399,10 +419,14 @@
           "kind": "tip",
           "boxik_mood": "cheering",
           "title": {
-            "es": "Misma forma para todos"
+            "es": "Misma forma para todos",
+            "en": "Same form for everyone",
+            "pl": "Ta sama forma dla wszystkich"
           },
           "body_md": {
-            "es": "*'s* se usa igual con nombres y personas: *Tom's sister*, *my mother's car*."
+            "es": "*'s* se usa igual con nombres y personas: *Tom's sister*, *my mother's car*.",
+            "en": "*'s* works the same with names and people: *Tom's sister*, *my mother's car*.",
+            "pl": "*'s* działa tak samo z imionami i osobami: *Tom's sister*, *my mother's car*."
           },
           "examples": []
         }

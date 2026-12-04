@@ -24,10 +24,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Saluda como un nativo"
+            "es": "Saluda como un nativo",
+            "en": "Greet like a native",
+            "pl": "Witaj jak native"
           },
           "body_md": {
-            "es": "*Hello* sirve para saludar a cualquiera, a cualquier hora del día: ni muy formal ni demasiado informal. Para despedirte, usa *goodbye*."
+            "es": "*Hello* sirve para saludar a cualquiera, a cualquier hora del día: ni muy formal ni demasiado informal. Para despedirte, usa *goodbye*.",
+            "en": "*Hello* works for anyone at any time of day: not too formal, not too casual. To say goodbye, use *goodbye*.",
+            "pl": "*Hello* pasuje do każdego i o każdej porze dnia: nie jest ani zbyt formalne, ani zbyt potoczne. Na pożegnanie użyj *goodbye*."
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "pronunciation",
           "boxik_mood": "thinking",
           "title": {
-            "es": "La h inglesa sí suena"
+            "es": "La h inglesa sí suena",
+            "en": "The English h is pronounced",
+            "pl": "Angielskie h słychać"
           },
           "body_md": {
-            "es": "En español la *h* es muda, pero en inglés se pronuncia: *hello* empieza con un soplido suave, parecido a una *j* muy suave. ¡Dilo en voz alta!"
+            "es": "En español la *h* es muda, pero en inglés se pronuncia: *hello* empieza con un soplido suave, parecido a una *j* muy suave. ¡Dilo en voz alta!",
+            "en": "In Spanish the *h* is silent, but in English it is pronounced: *hello* starts with a soft puff of air, a bit like a very gentle *j*. Say it out loud!",
+            "pl": "W hiszpańskim *h* jest nieme, ale w angielskim się je wymawia: *hello* zaczyna się delikatnym dmuchnięciem, trochę jak bardzo łagodne hiszpańskie *j*. Powiedz to na głos!"
           },
           "examples": [
             {
@@ -60,10 +68,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Gracias y por favor"
+            "es": "Gracias y por favor",
+            "en": "Thank you and please",
+            "pl": "Dziękuję i proszę"
           },
           "body_md": {
-            "es": "Para dar las gracias se dice *thank you* (o *thanks*, más informal). *Please* suele ir al final de la petición."
+            "es": "Para dar las gracias se dice *thank you* (o *thanks*, más informal). *Please* suele ir al final de la petición.",
+            "en": "To say thanks, use *thank you* (or *thanks*, which is more casual). *Please* usually goes at the end of the request.",
+            "pl": "Żeby podziękować, mówisz *thank you* (albo *thanks*, bardziej potocznie). *Please* zwykle stoi na końcu prośby."
           },
           "examples": [
             {
@@ -165,10 +177,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Buenos días, buenas noches"
+            "es": "Buenos días, buenas noches",
+            "en": "Good morning, good night",
+            "pl": "Dzień dobry, dobranoc"
           },
           "body_md": {
-            "es": "*Good morning* se usa hasta el mediodía. *Good night* es solo para despedirte antes de dormir; para saludar por la noche se dice *good evening*."
+            "es": "*Good morning* se usa hasta el mediodía. *Good night* es solo para despedirte antes de dormir; para saludar por la noche se dice *good evening*.",
+            "en": "*Good morning* is used until midday. *Good night* is only for saying goodbye before sleep; to greet someone in the evening, say *good evening*.",
+            "pl": "*Good morning* mówimy do południa. *Good night* służy tylko do pożegnania przed snem; na powitanie wieczorem mówi się *good evening*."
           },
           "examples": [
             {
@@ -185,10 +201,14 @@
           "kind": "culture",
           "boxik_mood": "cheering",
           "title": {
-            "es": "Hasta luego y mucho gusto"
+            "es": "Hasta luego y mucho gusto",
+            "en": "See you later and nice to meet you",
+            "pl": "Do zobaczenia i miło mi"
           },
           "body_md": {
-            "es": "*See you later* es una despedida muy habitual, incluso si no vas a ver a la persona después. *Nice to meet you* solo se dice la primera vez que conoces a alguien."
+            "es": "*See you later* es una despedida muy habitual, incluso si no vas a ver a la persona después. *Nice to meet you* solo se dice la primera vez que conoces a alguien.",
+            "en": "*See you later* is a very common way to say goodbye, even if you are not going to see the person later. *Nice to meet you* is only said the first time you meet someone.",
+            "pl": "*See you later* to bardzo częste pożegnanie, nawet jeśli wcale nie zobaczysz tej osoby później. *Nice to meet you* mówisz tylko przy pierwszym spotkaniu."
           },
           "examples": [
             {
