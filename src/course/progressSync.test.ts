@@ -76,6 +76,15 @@ describe('syncProgress', () => {
     })
   })
 
+  it('holds back lessons whose verified report is still queued, but keeps them locally', async () => {
+    const rpc = vi.fn().mockResolvedValue({ data: 1, error: null })
+    const merged = await syncProgress(fakeDb(rpc), local, new Set(['a']))
+    expect(Object.keys(merged ?? {}).sort()).toEqual(['a', 'b'])
+    expect(rpc).toHaveBeenCalledWith('import_guest_progress', {
+      p_items: [{ lesson_id: 'b', accuracy: 0.5 }],
+    })
+  })
+
   it('imports nothing when the server already has every lesson', async () => {
     const rpc = vi.fn()
     const rows = ['a', 'b'].map((id) => ({

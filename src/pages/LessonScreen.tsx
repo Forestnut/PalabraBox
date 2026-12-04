@@ -32,7 +32,8 @@ import { useAudio } from '../hooks/useAudio'
 import { supabase } from '../lib/supabase'
 import { useAuth } from '../auth/AuthProvider'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
-import { reportLesson, type LessonAnswer } from '../course/progressSync'
+import { type LessonAnswer } from '../course/progressSync'
+import { reportLessonQueued } from '../course/reportQueue'
 import { adminCompleteLesson } from '../admin/adminApi'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { AdminLessonBar } from '../components/admin/AdminLessonBar'
@@ -152,7 +153,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
           exercise_id,
           answer,
         }))
-        void reportLesson(db, lesson.id, answers)
+        void reportLessonQueued(db, auth.userId, lesson.id, answers)
       }
     }
     updateStreak()

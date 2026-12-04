@@ -2,7 +2,7 @@
 //
 // The database (complete_lesson / lesson_progress) is the source of truth for signed-in users; guests
 // have no account and the local store stays as the instant, offline-capable cache. Writes are best
-// effort here — a proper retry queue is the "offline sync" part of stage 2.
+// effort here; failed lesson reports are retried from reportQueue.ts.
 
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { z } from 'zod'
@@ -64,26 +64,41 @@ export function mergeProgress(
   return { merged, toPush: Object.keys(local).filter((id) => !onServer.has(id)) }
 }
 
+export interface SubmitOutcome {
+  result: LessonResult | null
+  /** The call failed for a reason a later attempt can fix (no connection, server error). */
+  retry: boolean
+}
+
 /**
  * Sends the first attempt of every exercise to `complete_lesson`, which grades them on the server.
- * Returns the server's verdict, or null when the call failed (progress stays in the local cache).
+ * A refusal by the server (bad input, not signed in) is final; a missing connection or a 5xx is retryable.
  */
+export async function submitLesson(
+  db: SupabaseClient,
+  lessonId: string,
+  answers: LessonAnswer[],
+): Promise<SubmitOutcome> {
+  try {
+    const { data, error, status } = await db.rpc('complete_lesson', {
+      p_lesson_id: lessonId,
+      p_answers: answers,
+    })
+    if (error) return { result: null, retry: !status || status >= 500 }
+    const parsed = resultSchema.safeParse(data)
+    return { result: parsed.success ? parsed.data : null, retry: false }
+  } catch {
+    return { result: null, retry: true }
+  }
+}
+
+/** The server's verdict on a run, or null when the call failed (progress stays in the local cache). */
 export async function reportLesson(
   db: SupabaseClient,
   lessonId: string,
   answers: LessonAnswer[],
 ): Promise<LessonResult | null> {
-  try {
-    const { data, error } = await db.rpc('complete_lesson', {
-      p_lesson_id: lessonId,
-      p_answers: answers,
-    })
-    if (error) return null
-    const parsed = resultSchema.safeParse(data)
-    return parsed.success ? parsed.data : null
-  } catch {
-    return null
-  }
+  return (await submitLesson(db, lessonId, answers)).result
 }
 
 /** Lessons played as a guest cannot be verified: the server records the stamp but pays no coins. */
@@ -94,10 +109,15 @@ export function importItems(
   return lessonIds.map((id) => ({ lesson_id: id, accuracy: local[id].bestAccuracy }))
 }
 
-/** Pulls the server's progress, imports lessons it does not know, and returns the merged result. */
+/**
+ * Pulls the server's progress, imports lessons it does not know, and returns the merged result.
+ * `holdBack` lists lessons whose verified report is still waiting to be sent: importing them as guest
+ * progress would make the server skip the first-completion coins when the report finally arrives.
+ */
 export async function syncProgress(
   db: SupabaseClient,
   local: Record<string, LessonProgress>,
+  holdBack: ReadonlySet<string> = new Set(),
 ): Promise<Record<string, LessonProgress> | null> {
   try {
     const { data, error } = await db
@@ -105,7 +125,8 @@ export async function syncProgress(
       .select('lesson_id, best_accuracy, completions, last_completed_at')
     if (error) return null
     const rows = z.array(progressRowSchema).parse(data)
-    const { merged, toPush } = mergeProgress(local, rows)
+    const { merged, toPush: unknown } = mergeProgress(local, rows)
+    const toPush = unknown.filter((id) => !holdBack.has(id))
     for (let i = 0; i < toPush.length; i += 300) {
       // 300 = the server's cap per call
       await db.rpc('import_guest_progress', {
