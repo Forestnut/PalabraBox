@@ -109,6 +109,8 @@ export function StudyCard({
       onDragEnd={onDragEnd}
       onTap={onFlip}
       onKeyDown={(e) => {
+        // Keys pressed on a nested control (the speaker buttons) belong to that control.
+        if (e.target !== e.currentTarget) return
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault()
           onFlip()
