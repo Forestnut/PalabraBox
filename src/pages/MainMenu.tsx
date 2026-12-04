@@ -13,6 +13,7 @@ import {
   faShieldHalved,
 } from '@fortawesome/free-solid-svg-icons'
 import { CourseSwitcher } from '../components/course/CourseSwitcher'
+import { DailyQuests } from '../components/course/DailyQuests'
 import { PageTransition } from '../components/layout/PageTransition'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
@@ -182,6 +183,8 @@ export default function MainMenu() {
               />
             </div>
           </section>
+
+          {auth.status === 'account' && <DailyQuests />}
         </div>
 
         {/* Footer: account nudge + sponsor, quiet */}
