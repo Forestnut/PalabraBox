@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "En inglés el sujeto es obligatorio"
+            "es": "En inglés el sujeto es obligatorio",
+            "en": "In English the subject is required",
+            "pl": "W angielskim podmiot jest obowiązkowy"
           },
           "body_md": {
-            "es": "En español puedes decir *Estoy cansado* sin *yo*. En inglés **siempre** hace falta el sujeto: *I am tired*, nunca *Am tired*."
+            "es": "En español puedes decir *Estoy cansado* sin *yo*. En inglés **siempre** hace falta el sujeto: *I am tired*, nunca *Am tired*.",
+            "en": "In Spanish you can say *Estoy cansado* without *yo*. In English you **always** need the subject: *I am tired*, never *Am tired*.",
+            "pl": "Po hiszpańsku możesz powiedzieć *Estoy cansado* bez *yo*. W angielskim podmiot jest **zawsze** potrzebny: *I am tired*, nigdy *Am tired*."
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "To be = ser y estar"
+            "es": "To be = ser y estar",
+            "en": "To be = ser and estar",
+            "pl": "To be = ser i estar"
           },
           "body_md": {
-            "es": "El verbo *to be* significa a la vez *ser* y *estar*. Sus formas más usadas: *I **am***, *you **are***, *he/she **is***."
+            "es": "El verbo *to be* significa a la vez *ser* y *estar*. Sus formas más usadas: *I **am***, *you **are***, *he/she **is***.",
+            "en": "The verb *to be* means both *ser* and *estar*. Its most common forms: *I **am***, *you **are***, *he/she **is***.",
+            "pl": "Czasownik *to be* znaczy jednocześnie *ser* i *estar*. Najczęstsze formy: *I **am***, *you **are***, *he/she **is***."
           },
           "examples": [
             {
@@ -167,10 +175,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Plurales con -s y el verbo are"
+            "es": "Plurales con -s y el verbo are",
+            "en": "Plurals with -s and the verb are",
+            "pl": "Liczba mnoga z -s i czasownik are"
           },
           "body_md": {
-            "es": "Para el plural se añade *-s*: *friend → friends*. Con *we* y *they* usamos siempre **are**."
+            "es": "Para el plural se añade *-s*: *friend → friends*. Con *we* y *they* usamos siempre **are**.",
+            "en": "For the plural, add *-s*: *friend → friends*. With *we* and *they* we always use **are**.",
+            "pl": "Liczbę mnogą tworzysz przez dodanie *-s*: *friend → friends*. Z *we* i *they* zawsze używamy **are**."
           },
           "examples": [
             {
@@ -187,10 +199,14 @@
           "kind": "tip",
           "boxik_mood": "cheering",
           "title": {
-            "es": "You: tú, usted, vosotros y ustedes"
+            "es": "You: tú, usted, vosotros y ustedes",
+            "en": "You: tú, usted, vosotros and ustedes",
+            "pl": "You: tú, usted, vosotros i ustedes"
           },
           "body_md": {
-            "es": "En inglés *you* sirve para *tú*, *usted*, *vosotros* y *ustedes*. ¡Una sola palabra para todos!"
+            "es": "En inglés *you* sirve para *tú*, *usted*, *vosotros* y *ustedes*. ¡Una sola palabra para todos!",
+            "en": "In English *you* covers *tú*, *usted*, *vosotros* and *ustedes*. One single word for everyone!",
+            "pl": "W angielskim *you* oznacza *tú*, *usted*, *vosotros* i *ustedes*. Jedno słowo dla wszystkich!"
           },
           "examples": []
         }

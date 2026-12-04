@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Presente simple: la forma base"
+            "es": "Presente simple: la forma base",
+            "en": "Present simple: the base form",
+            "pl": "Present simple: forma podstawowa"
           },
           "body_md": {
-            "es": "Para hablar de lo que haces cada día usa el verbo tal cual (*I work*, *I eat*) con *I, you, we, they*. En español cada persona cambia la terminación; en inglés casi nunca."
+            "es": "Para hablar de lo que haces cada día usa el verbo tal cual (*I work*, *I eat*) con *I, you, we, they*. En español cada persona cambia la terminación; en inglés casi nunca.",
+            "en": "To talk about what you do every day, use the verb as it is (*I work*, *I eat*) with *I, you, we, they*. In Spanish every person changes the ending; in English almost never.",
+            "pl": "Żeby mówić o tym, co robisz codziennie, użyj czasownika bez zmian (*I work*, *I eat*) z *I, you, we, they*. W hiszpańskim każda osoba zmienia końcówkę; w angielskim prawie nigdy."
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Ir a un sitio: go to"
+            "es": "Ir a un sitio: go to",
+            "en": "Going somewhere: go to",
+            "pl": "Iść gdzieś: go to"
           },
           "body_md": {
-            "es": "Con *go* y un lugar usamos **to**: *I go to school* (voy a la escuela)."
+            "es": "Con *go* y un lugar usamos **to**: *I go to school* (voy a la escuela).",
+            "en": "With *go* and a place we use **to**: *I go to school* (voy a la escuela).",
+            "pl": "Z *go* i miejscem używamy **to**: *I go to school* (voy a la escuela)."
           },
           "examples": [
             {
@@ -156,10 +164,14 @@
           "kind": "tip",
           "boxik_mood": "cheering",
           "title": {
-            "es": "Cuenta hasta doce"
+            "es": "Cuenta hasta doce",
+            "en": "Count to twelve",
+            "pl": "Policz do dwunastu"
           },
           "body_md": {
-            "es": "Aprende *one, two, three… twelve*. Los necesitas para decir la hora y cuántas cosas tienes. ¡Con *have* y *has* ya sabes decirlo!"
+            "es": "Aprende *one, two, three… twelve*. Los necesitas para decir la hora y cuántas cosas tienes. ¡Con *have* y *has* ya sabes decirlo!",
+            "en": "Learn *one, two, three… twelve*. You need them to tell the time and say how many things you have. With *have* and *has* you already know how to say it!",
+            "pl": "Naucz się *one, two, three… twelve*. Przydadzą się do podawania godziny i do mówienia, ile masz rzeczy. Z *have* i *has* już wiesz, jak to powiedzieć!"
           },
           "examples": [
             {
@@ -287,10 +299,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "In the morning, pero at night"
+            "es": "In the morning, pero at night",
+            "en": "In the morning, but at night",
+            "pl": "In the morning, ale at night"
           },
           "body_md": {
-            "es": "Con las partes del día se usa *in the* (*in the morning, in the afternoon, in the evening*), pero con la noche se usa **at night**. Y para la hora, *at*: *at seven*."
+            "es": "Con las partes del día se usa *in the* (*in the morning, in the afternoon, in the evening*), pero con la noche se usa **at night**. Y para la hora, *at*: *at seven*.",
+            "en": "With parts of the day we use *in the* (*in the morning, in the afternoon, in the evening*), but with the night we use **at night**. And for clock times, *at*: *at seven*.",
+            "pl": "Z porami dnia używamy *in the* (*in the morning, in the afternoon, in the evening*), ale z nocą używamy **at night**. A przy godzinie *at*: *at seven*."
           },
           "examples": [
             {
@@ -307,10 +323,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Una «tarde», dos palabras"
+            "es": "Una «tarde», dos palabras",
+            "en": "One “tarde”, two words",
+            "pl": "Jedna „tarde”, dwa słowa"
           },
           "body_md": {
-            "es": "El español tiene *tarde* para dos momentos; el inglés distingue *afternoon* (hasta las seis más o menos) y *evening* (hasta ir a dormir)."
+            "es": "El español tiene *tarde* para dos momentos; el inglés distingue *afternoon* (hasta las seis más o menos) y *evening* (hasta ir a dormir).",
+            "en": "Spanish has *tarde* for two moments; English tells *afternoon* (until about six) from *evening* (until you go to sleep).",
+            "pl": "Hiszpański ma *tarde* na dwie pory; angielski rozróżnia *afternoon* (mniej więcej do szóstej) i *evening* (do pójścia spać)."
           },
           "examples": []
         },
@@ -318,10 +338,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "The = el, la, los, las"
+            "es": "The = el, la, los, las",
+            "en": "The = el, la, los, las",
+            "pl": "The = el, la, los, las"
           },
           "body_md": {
-            "es": "En *in the morning* aparece *the*, el artículo definido. Equivale a *el, la, los, las* y nunca cambia."
+            "es": "En *in the morning* aparece *the*, el artículo definido. Equivale a *el, la, los, las* y nunca cambia.",
+            "en": "*In the morning* contains *the*, the definite article. It stands for *el, la, los, las* and never changes.",
+            "pl": "W *in the morning* pojawia się *the*, rodzajnik określony. Odpowiada *el, la, los, las* i nigdy się nie zmienia."
           },
           "examples": [
             {
@@ -416,10 +440,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Con he, she y it, el verbo añade -s"
+            "es": "Con he, she y it, el verbo añade -s",
+            "en": "With he, she and it, the verb adds -s",
+            "pl": "Z he, she i it czasownik dostaje -s"
           },
           "body_md": {
-            "es": "*I work* pero *she **works***. Si acaba en *-o* o en *s, sh, ch, x* se añade *-es*: *go → goes*. Con *I, you, we, they* el verbo no cambia: *they work*."
+            "es": "*I work* pero *she **works***. Si acaba en *-o* o en *s, sh, ch, x* se añade *-es*: *go → goes*. Con *I, you, we, they* el verbo no cambia: *they work*.",
+            "en": "*I work* but *she **works***. If it ends in *-o* or in *s, sh, ch, x* add *-es*: *go → goes*. With *I, you, we, they* the verb does not change: *they work*.",
+            "pl": "*I work*, ale *she **works***. Jeśli kończy się na *-o* albo na *s, sh, ch, x*, dodaj *-es*: *go → goes*. Z *I, you, we, they* czasownik się nie zmienia: *they work*."
           },
           "examples": [
             {
@@ -531,10 +559,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "En inglés hace falta un auxiliar"
+            "es": "En inglés hace falta un auxiliar",
+            "en": "English needs an auxiliary",
+            "pl": "Angielski potrzebuje operatora"
           },
           "body_md": {
-            "es": "En español basta con *¿Trabajas?* o *No trabajo*. En inglés se usa **do**: *Do you work?*, *I do not work*. Con he/she, **does**: *Does she work?* Y el verbo vuelve a la forma base: *does she work* (no *works*)."
+            "es": "En español basta con *¿Trabajas?* o *No trabajo*. En inglés se usa **do**: *Do you work?*, *I do not work*. Con he/she, **does**: *Does she work?* Y el verbo vuelve a la forma base: *does she work* (no *works*).",
+            "en": "In Spanish *¿Trabajas?* or *No trabajo* is enough. English uses **do**: *Do you work?*, *I do not work*. With he/she, **does**: *Does she work?* And the verb goes back to the base form: *does she work* (not *works*).",
+            "pl": "W hiszpańskim wystarczy *¿Trabajas?* albo *No trabajo*. W angielskim używa się **do**: *Do you work?*, *I do not work*. Z he/she, **does**: *Does she work?* A czasownik wraca do formy podstawowej: *does she work* (nie *works*)."
           },
           "examples": [
             {
@@ -551,10 +583,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Forma corta"
+            "es": "Forma corta",
+            "en": "Short form",
+            "pl": "Forma skrócona"
           },
           "body_md": {
-            "es": "*do not* se puede abreviar *don't* y *does not*, *doesn't*: *I don't work*, *she doesn't work*."
+            "es": "*do not* se puede abreviar *don't* y *does not*, *doesn't*: *I don't work*, *she doesn't work*.",
+            "en": "*do not* can be shortened to *don't* and *does not* to *doesn't*: *I don't work*, *she doesn't work*.",
+            "pl": "*do not* można skrócić do *don't*, a *does not* do *doesn't*: *I don't work*, *she doesn't work*."
           },
           "examples": []
         }

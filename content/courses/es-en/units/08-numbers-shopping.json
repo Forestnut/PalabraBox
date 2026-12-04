@@ -36,10 +36,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "-teen o -ty: cuidado con el acento"
+            "es": "-teen o -ty: cuidado con el acento",
+            "en": "-teen or -ty: mind the stress",
+            "pl": "-teen czy -ty: uważaj na akcent"
           },
           "body_md": {
-            "es": "*Thirteen…nineteen* acaban en **-teen** y se acentúan al final (*thir-TEEN*). Las decenas acaban en **-ty** y se acentúan al principio (*THIR-ty*). Por eso *thirteen* y *thirty* suenan distintos."
+            "es": "*Thirteen…nineteen* acaban en **-teen** y se acentúan al final (*thir-TEEN*). Las decenas acaban en **-ty** y se acentúan al principio (*THIR-ty*). Por eso *thirteen* y *thirty* suenan distintos.",
+            "en": "*Thirteen…nineteen* end in **-teen** and are stressed at the end (*thir-TEEN*). The tens end in **-ty** and are stressed at the start (*THIR-ty*). That is why *thirteen* and *thirty* sound different.",
+            "pl": "*Thirteen…nineteen* kończą się na **-teen** i mają akcent na końcu (*thir-TEEN*). Dziesiątki kończą się na **-ty** i mają akcent na początku (*THIR-ty*). Dlatego *thirteen* i *thirty* brzmią inaczej."
           },
           "examples": [
             {
@@ -165,10 +169,14 @@
           "kind": "rule",
           "boxik_mood": "surprised",
           "title": {
-            "es": "En inglés no se «tiene» edad, se «es»"
+            "es": "En inglés no se «tiene» edad, se «es»",
+            "en": "In English you do not “have” an age, you “are” it",
+            "pl": "W angielskim wieku się nie „ma”, tylko się „jest”"
           },
           "body_md": {
-            "es": "En español *tienes* veinte años. En inglés *eres* veinte años: **I am twenty years old**. Nunca *I have twenty years*. Para preguntar: *How old are you?*"
+            "es": "En español *tienes* veinte años. En inglés *eres* veinte años: **I am twenty years old**. Nunca *I have twenty years*. Para preguntar: *How old are you?*",
+            "en": "In Spanish you *tienes* twenty years. In English you *are* twenty years: **I am twenty years old**. Never *I have twenty years*. To ask: *How old are you?*",
+            "pl": "W hiszpańskim *tienes* dwadzieścia lat. W angielskim *jesteś* dwudziestoletni: **I am twenty years old**. Nigdy *I have twenty years*. Żeby zapytać: *How old are you?*"
           },
           "examples": [
             {
@@ -290,10 +298,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Preguntar el precio"
+            "es": "Preguntar el precio",
+            "en": "Asking the price",
+            "pl": "Pytanie o cenę"
           },
           "body_md": {
-            "es": "Pregunta *How much is it?* y responde con la cantidad y la moneda: *It is ten euros*. Con una sola unidad: *one euro*; con varias: *euros*."
+            "es": "Pregunta *How much is it?* y responde con la cantidad y la moneda: *It is ten euros*. Con una sola unidad: *one euro*; con varias: *euros*.",
+            "en": "Ask *How much is it?* and answer with the amount and the currency: *It is ten euros*. With a single unit: *one euro*; with several: *euros*.",
+            "pl": "Zapytaj *How much is it?* i odpowiedz kwotą z walutą: *It is ten euros*. Przy jednej jednostce: *one euro*; przy kilku: *euros*."
           },
           "examples": [
             {
@@ -400,10 +412,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Adjetivo antes del nombre, sin cambiar"
+            "es": "Adjetivo antes del nombre, sin cambiar",
+            "en": "Adjective before the noun, unchanged",
+            "pl": "Przymiotnik przed rzeczownikiem, bez zmian"
           },
           "body_md": {
-            "es": "Recuerda: *a red shirt*, *a new dress*, *a big hat*. El adjetivo va delante y no concuerda: *small shoes* (no *shoes smalls*)."
+            "es": "Recuerda: *a red shirt*, *a new dress*, *a big hat*. El adjetivo va delante y no concuerda: *small shoes* (no *shoes smalls*).",
+            "en": "Remember: *a red shirt*, *a new dress*, *a big hat*. The adjective goes first and does not agree: *small shoes* (not *shoes smalls*).",
+            "pl": "Pamiętaj: *a red shirt*, *a new dress*, *a big hat*. Przymiotnik stoi na początku i się nie zgadza: *small shoes* (nie *shoes smalls*)."
           },
           "examples": [
             {

@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "am / is / are + -ing"
+            "es": "am / is / are + -ing",
+            "en": "am / is / are + -ing",
+            "pl": "am / is / are + -ing"
           },
           "body_md": {
-            "es": "Para lo que pasa **ahora mismo**, usa *am, is* o *are* + el verbo con **-ing**: *I am working now*. En español es *estar* + gerundio: *estoy trabajando*. ¡Casi igual!"
+            "es": "Para lo que pasa **ahora mismo**, usa *am, is* o *are* + el verbo con **-ing**: *I am working now*. En español es *estar* + gerundio: *estoy trabajando*. ¡Casi igual!",
+            "en": "For what is happening **right now**, use *am, is* or *are* + the verb with **-ing**: *I am working now*. In Spanish it is *estar* + gerundio: *estoy trabajando*. Almost the same!",
+            "pl": "Na to, co dzieje się **teraz**, użyj *am, is* lub *are* + czasownika z **-ing**: *I am working now*. W hiszpańskim to *estar* + gerundio: *estoy trabajando*. Prawie to samo!"
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "No lo confundas con la rutina"
+            "es": "No lo confundas con la rutina",
+            "en": "Do not confuse it with routine",
+            "pl": "Nie myl tego z rutyną"
           },
           "body_md": {
-            "es": "*I work* es lo que haces **cada día**. *I am working* es lo que haces **ahora**. En español usamos a veces el presente simple para las dos cosas; en inglés **no**: *Estoy leyendo* no es *I read*, es *I am reading*."
+            "es": "*I work* es lo que haces **cada día**. *I am working* es lo que haces **ahora**. En español usamos a veces el presente simple para las dos cosas; en inglés **no**: *Estoy leyendo* no es *I read*, es *I am reading*.",
+            "en": "*I work* is what you do **every day**. *I am working* is what you do **now**. In Spanish we sometimes use the present simple for both; in English we **do not**: *Estoy leyendo* is not *I read*, it is *I am reading*.",
+            "pl": "*I work* to to, co robisz **codziennie**. *I am working* to to, co robisz **teraz**. W hiszpańskim czasem używamy prostego teraźniejszego do jednego i drugiego; w angielskim **nie**: *Estoy leyendo* to nie *I read*, tylko *I am reading*."
           },
           "examples": [
             {
@@ -188,10 +196,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Cuidado con la ortografía"
+            "es": "Cuidado con la ortografía",
+            "en": "Watch the spelling",
+            "pl": "Uważaj na pisownię"
           },
           "body_md": {
-            "es": "Casi siempre solo añades *-ing*: *work → working*. Pero: si el verbo acaba en **-e**, la quitas (*dance → dancing*, *drive → driving*). Y si es corto y acaba en vocal + consonante, **doblas** la consonante (*swim → swimming*)."
+            "es": "Casi siempre solo añades *-ing*: *work → working*. Pero: si el verbo acaba en **-e**, la quitas (*dance → dancing*, *drive → driving*). Y si es corto y acaba en vocal + consonante, **doblas** la consonante (*swim → swimming*).",
+            "en": "Almost always you just add *-ing*: *work → working*. But: if the verb ends in **-e**, drop it (*dance → dancing*, *drive → driving*). And if it is short and ends in vowel + consonant, **double** the consonant (*swim → swimming*).",
+            "pl": "Prawie zawsze po prostu dodajesz *-ing*: *work → working*. Ale: jeśli czasownik kończy się na **-e**, odrzucasz je (*dance → dancing*, *drive → driving*). A jeśli jest krótki i kończy się samogłoską + spółgłoską, **podwajasz** spółgłoskę (*swim → swimming*)."
           },
           "examples": [
             {
@@ -301,10 +313,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Hace calor = it is hot"
+            "es": "Hace calor = it is hot",
+            "en": "Hace calor = it is hot",
+            "pl": "Hace calor = it is hot"
           },
           "body_md": {
-            "es": "En español el tiempo es *hace calor, hace frío, hace sol*. En inglés se usa **it is** + adjetivo: *it is hot*, *it is cold*, *it is sunny*. Y para la lluvia: *it is raining*."
+            "es": "En español el tiempo es *hace calor, hace frío, hace sol*. En inglés se usa **it is** + adjetivo: *it is hot*, *it is cold*, *it is sunny*. Y para la lluvia: *it is raining*.",
+            "en": "In Spanish the weather is *hace calor, hace frío, hace sol*. English uses **it is** + adjective: *it is hot*, *it is cold*, *it is sunny*. And for rain: *it is raining*.",
+            "pl": "W hiszpańskim pogodę opisuje się *hace calor, hace frío, hace sol*. Angielski używa **it is** + przymiotnik: *it is hot*, *it is cold*, *it is sunny*. A deszcz: *it is raining*."
           },
           "examples": [
             {
@@ -321,10 +337,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "It no se puede quitar"
+            "es": "It no se puede quitar",
+            "en": "You cannot drop it",
+            "pl": "It nie można pominąć"
           },
           "body_md": {
-            "es": "En español no hace falta sujeto (*hace frío*). En inglés **sí**: *it is cold* (no *is cold*)."
+            "es": "En español no hace falta sujeto (*hace frío*). En inglés **sí**: *it is cold* (no *is cold*).",
+            "en": "In Spanish no subject is needed (*hace frío*). In English it **is**: *it is cold* (not *is cold*).",
+            "pl": "W hiszpańskim podmiot nie jest potrzebny (*hace frío*). W angielskim **jest**: *it is cold* (nie *is cold*)."
           },
           "examples": [
             {
@@ -451,10 +471,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "El adverbio va antes del verbo"
+            "es": "El adverbio va antes del verbo",
+            "en": "The adverb goes before the verb",
+            "pl": "Przysłówek stoi przed czasownikiem"
           },
           "body_md": {
-            "es": "Los adverbios de frecuencia van **antes** del verbo: *I always drink coffee*, *she never eats fish*. Con *to be* van **después**: *I am never late*. "
+            "es": "Los adverbios de frecuencia van **antes** del verbo: *I always drink coffee*, *she never eats fish*. Con *to be* van **después**: *I am never late*. ",
+            "en": "Frequency adverbs go **before** the verb: *I always drink coffee*, *she never eats fish*. With *to be* they go **after**: *I am never late*.",
+            "pl": "Przysłówki częstotliwości stoją **przed** czasownikiem: *I always drink coffee*, *she never eats fish*. Z *to be* stoją **po**: *I am never late*."
           },
           "examples": [
             {
@@ -467,10 +491,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Never ya es negativo"
+            "es": "Never ya es negativo",
+            "en": "Never is already negative",
+            "pl": "Never jest już przeczeniem"
           },
           "body_md": {
-            "es": "En español decimos *no como **nunca** pescado* (dos negaciones). En inglés *never* ya niega: *she never eats fish*. **No** añadas *do not*: ✗ *she doesn't never eat*."
+            "es": "En español decimos *no como **nunca** pescado* (dos negaciones). En inglés *never* ya niega: *she never eats fish*. **No** añadas *do not*: ✗ *she doesn't never eat*.",
+            "en": "In Spanish we say *no como **nunca** pescado* (two negatives). In English *never* already negates: *she never eats fish*. **Do not** add *do not*: ✗ *she doesn't never eat*.",
+            "pl": "W hiszpańskim mówimy *no como **nunca** pescado* (dwa przeczenia). W angielskim *never* już przeczy: *she never eats fish*. **Nie** dodawaj *do not*: ✗ *she doesn't never eat*."
           },
           "examples": [
             {
@@ -599,10 +627,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "Dos tiempos, dos ideas"
+            "es": "Dos tiempos, dos ideas",
+            "en": "Two tenses, two ideas",
+            "pl": "Dwa czasy, dwie idee"
           },
           "body_md": {
-            "es": "**Presente simple** para lo habitual (*I work in the afternoon*) y **presente continuo** para lo que pasa ahora (*I am working now*). Preguntas: *Are you working now?* Negación: *I am not working today*."
+            "es": "**Presente simple** para lo habitual (*I work in the afternoon*) y **presente continuo** para lo que pasa ahora (*I am working now*). Preguntas: *Are you working now?* Negación: *I am not working today*.",
+            "en": "**Present simple** for habits (*I work in the afternoon*) and **present continuous** for what is happening now (*I am working now*). Questions: *Are you working now?* Negative: *I am not working today*.",
+            "pl": "**Present simple** do przyzwyczajeń (*I work in the afternoon*) i **present continuous** do tego, co dzieje się teraz (*I am working now*). Pytania: *Are you working now?* Przeczenie: *I am not working today*."
           },
           "examples": [
             {

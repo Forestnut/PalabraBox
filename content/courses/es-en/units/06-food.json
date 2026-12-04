@@ -34,10 +34,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Sin artículo con lo que comes y bebes"
+            "es": "Sin artículo con lo que comes y bebes",
+            "en": "No article for what you eat and drink",
+            "pl": "Bez rodzajnika przy jedzeniu i piciu"
           },
           "body_md": {
-            "es": "En español dices *el café* o *el pan*; en inglés, hablando en general, no se usa artículo: *I drink coffee*, *I eat bread*."
+            "es": "En español dices *el café* o *el pan*; en inglés, hablando en general, no se usa artículo: *I drink coffee*, *I eat bread*.",
+            "en": "In Spanish you say *el café* or *el pan*; in English, when talking in general, no article is used: *I drink coffee*, *I eat bread*.",
+            "pl": "Po hiszpańsku mówisz *el café* albo *el pan*; w angielskim, gdy mówisz ogólnie, rodzajnika się nie używa: *I drink coffee*, *I eat bread*."
           },
           "examples": [
             {
@@ -137,10 +141,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Some en afirmativas, any en preguntas y negaciones"
+            "es": "Some en afirmativas, any en preguntas y negaciones",
+            "en": "Some in positive sentences, any in questions and negatives",
+            "pl": "Some w twierdzeniach, any w pytaniach i przeczeniach"
           },
           "body_md": {
-            "es": "Con cosas que no se cuentan (*milk, rice, bread*) usamos **some** en frases afirmativas: *I have some milk*. En preguntas y negaciones usamos **any**: *Do you have any milk?*, *I do not have any cheese*."
+            "es": "Con cosas que no se cuentan (*milk, rice, bread*) usamos **some** en frases afirmativas: *I have some milk*. En preguntas y negaciones usamos **any**: *Do you have any milk?*, *I do not have any cheese*.",
+            "en": "With things you cannot count (*milk, rice, bread*) we use **some** in positive sentences: *I have some milk*. In questions and negatives we use **any**: *Do you have any milk?*, *I do not have any cheese*.",
+            "pl": "Z rzeczami niepoliczalnymi (*milk, rice, bread*) używamy **some** w zdaniach twierdzących: *I have some milk*. W pytaniach i przeczeniach używamy **any**: *Do you have any milk?*, *I do not have any cheese*."
           },
           "examples": [
             {
@@ -157,10 +165,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Sin «a» con lo que no se cuenta"
+            "es": "Sin «a» con lo que no se cuenta",
+            "en": "No “a” with what you cannot count",
+            "pl": "Bez „a” przy niepoliczalnych"
           },
           "body_md": {
-            "es": "Hablando en general, *milk*, *rice* o *bread* no llevan *a/an*: no se cuentan de uno en uno. (Al pedir en un bar sí se dice *a coffee*: una taza de café.)"
+            "es": "Hablando en general, *milk*, *rice* o *bread* no llevan *a/an*: no se cuentan de uno en uno. (Al pedir en un bar sí se dice *a coffee*: una taza de café.)",
+            "en": "In general, *milk*, *rice* or *bread* take no *a/an*: they are not counted one by one. (When ordering in a café you do say *a coffee*: one cup of coffee.)",
+            "pl": "Ogólnie *milk*, *rice* czy *bread* nie mają *a/an*: nie liczy się ich pojedynczo. (Przy zamawianiu w kawiarni mówi się *a coffee*: jedna filiżanka kawy.)"
           },
           "examples": []
         }
@@ -270,10 +282,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "«Tengo hambre» es «I am hungry»"
+            "es": "«Tengo hambre» es «I am hungry»",
+            "en": "“Tengo hambre” is “I am hungry”",
+            "pl": "„Tengo hambre” to „I am hungry”"
           },
           "body_md": {
-            "es": "En español *tienes* hambre o sed; en inglés *eres* hambriento o sediento: **I am hungry**, **I am thirsty**. Nunca *I have hunger*."
+            "es": "En español *tienes* hambre o sed; en inglés *eres* hambriento o sediento: **I am hungry**, **I am thirsty**. Nunca *I have hunger*.",
+            "en": "In Spanish you *tienes* hunger or thirst; in English you *are* hungry or thirsty: **I am hungry**, **I am thirsty**. Never *I have hunger*.",
+            "pl": "W hiszpańskim *masz* głód lub pragnienie; w angielskim *jesteś* głodny lub spragniony: **I am hungry**, **I am thirsty**. Nigdy *I have hunger*."
           },
           "examples": [
             {
@@ -290,10 +306,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "I like: el sujeto es quien disfruta"
+            "es": "I like: el sujeto es quien disfruta",
+            "en": "I like: the subject is the one who enjoys",
+            "pl": "I like: podmiotem jest ten, komu się podoba"
           },
           "body_md": {
-            "es": "*Me gusta el té* se dice *I like tea*, con *I* como sujeto. *I want* es *quiero*."
+            "es": "*Me gusta el té* se dice *I like tea*, con *I* como sujeto. *I want* es *quiero*.",
+            "en": "*Me gusta el té* is said *I like tea*, with *I* as the subject. *I want* is *quiero*.",
+            "pl": "*Me gusta el té* mówi się *I like tea*, z *I* jako podmiotem. *I want* to *quiero*."
           },
           "examples": [
             {
@@ -399,10 +419,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Pide con educación"
+            "es": "Pide con educación",
+            "en": "Order politely",
+            "pl": "Zamawiaj grzecznie"
           },
           "body_md": {
-            "es": "Para pedir, *Can I have…?* y *I would like…* son corteses. *Give me…* suena brusco. Añade *please*: *Can I have a coffee, please?*"
+            "es": "Para pedir, *Can I have…?* y *I would like…* son corteses. *Give me…* suena brusco. Añade *please*: *Can I have a coffee, please?*",
+            "en": "To order, *Can I have…?* and *I would like…* are polite. *Give me…* sounds abrupt. Add *please*: *Can I have a coffee, please?*",
+            "pl": "Do zamawiania *Can I have…?* i *I would like…* są uprzejme. *Give me…* brzmi obcesowo. Dodaj *please*: *Can I have a coffee, please?*"
           },
           "examples": [
             {
@@ -419,10 +443,14 @@
           "kind": "tip",
           "boxik_mood": "cheering",
           "title": {
-            "es": "Tres comidas"
+            "es": "Tres comidas",
+            "en": "Three meals",
+            "pl": "Trzy posiłki"
           },
           "body_md": {
-            "es": "*Breakfast* (desayuno), *lunch* (comida del mediodía) y *dinner* (cena). Con las comidas no se usa artículo: *I eat lunch at one*."
+            "es": "*Breakfast* (desayuno), *lunch* (comida del mediodía) y *dinner* (cena). Con las comidas no se usa artículo: *I eat lunch at one*.",
+            "en": "*Breakfast* (desayuno), *lunch* (midday meal) and *dinner* (supper). No article is used with meals: *I eat lunch at one*.",
+            "pl": "*Breakfast* (desayuno), *lunch* (posiłek w południe) i *dinner* (kolacja). Z posiłkami nie używa się rodzajnika: *I eat lunch at one*."
           },
           "examples": []
         },
@@ -430,10 +458,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "The = el, la, los, las"
+            "es": "The = el, la, los, las",
+            "en": "The = el, la, los, las",
+            "pl": "The = el, la, los, las"
           },
           "body_md": {
-            "es": "*The* es el artículo definido: sirve para *el, la, los* y *las* y **nunca cambia**: *the bill*, *the menu*, *the shoes*."
+            "es": "*The* es el artículo definido: sirve para *el, la, los* y *las* y **nunca cambia**: *the bill*, *the menu*, *the shoes*.",
+            "en": "*The* is the definite article: it stands for *el, la, los* and *las* and **never changes**: *the bill*, *the menu*, *the shoes*.",
+            "pl": "*The* to rodzajnik określony: odpowiada *el, la, los* i *las* i **nigdy się nie zmienia**: *the bill*, *the menu*, *the shoes*."
           },
           "examples": [
             {
@@ -446,10 +478,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Pedir una consumición lleva «a»"
+            "es": "Pedir una consumición lleva «a»",
+            "en": "Ordering one item takes “a”",
+            "pl": "Zamówienie jednej porcji bierze „a”"
           },
           "body_md": {
-            "es": "En general no usamos *a* con bebidas (*I drink coffee*), pero al pedir una unidad sí: *a coffee* = un café, *a tea* = un té."
+            "es": "En general no usamos *a* con bebidas (*I drink coffee*), pero al pedir una unidad sí: *a coffee* = un café, *a tea* = un té.",
+            "en": "In general we do not use *a* with drinks (*I drink coffee*), but when ordering one portion we do: *a coffee* = un café, *a tea* = un té.",
+            "pl": "Zwykle nie używamy *a* z napojami (*I drink coffee*), ale przy zamawianiu jednej porcji tak: *a coffee* = un café, *a tea* = un té."
           },
           "examples": []
         }

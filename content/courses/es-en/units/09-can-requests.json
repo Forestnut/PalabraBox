@@ -24,10 +24,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Can = saber o poder"
+            "es": "Can = saber o poder",
+            "en": "Can = saber or poder",
+            "pl": "Can = saber albo poder"
           },
           "body_md": {
-            "es": "*Can* dice lo que sabes hacer: *I can swim* = *Sé nadar*. También sirve para *poder*. Después de *can* el verbo va **sin _to_ y sin -s**: *she can sing* (no *she cans* ni *she can to sing*)."
+            "es": "*Can* dice lo que sabes hacer: *I can swim* = *Sé nadar*. También sirve para *poder*. Después de *can* el verbo va **sin _to_ y sin -s**: *she can sing* (no *she cans* ni *she can to sing*).",
+            "en": "*Can* says what you know how to do: *I can swim* = *Sé nadar*. It also works for *poder*. After *can* the verb goes **without _to_ and without -s**: *she can sing* (not *she cans* or *she can to sing*).",
+            "pl": "*Can* mówi, co potrafisz: *I can swim* = *Sé nadar*. Służy też jako *poder*. Po *can* czasownik stoi **bez _to_ i bez -s**: *she can sing* (nie *she cans* ani *she can to sing*)."
           },
           "examples": [
             {
@@ -44,10 +48,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Un solo can para todos"
+            "es": "Un solo can para todos",
+            "en": "One single can for everyone",
+            "pl": "Jedno can dla wszystkich"
           },
           "body_md": {
-            "es": "*I can, you can, he can, we can, they can*: **nunca cambia**. ¡Más fácil que *sé, sabes, sabe, sabemos…*!"
+            "es": "*I can, you can, he can, we can, they can*: **nunca cambia**. ¡Más fácil que *sé, sabes, sabe, sabemos…*!",
+            "en": "*I can, you can, he can, we can, they can*: it **never changes**. Easier than *sé, sabes, sabe, sabemos…*!",
+            "pl": "*I can, you can, he can, we can, they can*: **nigdy się nie zmienia**. Łatwiej niż *sé, sabes, sabe, sabemos…*!"
           },
           "examples": [
             {
@@ -174,10 +182,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Para negar, solo can't"
+            "es": "Para negar, solo can't",
+            "en": "To negate, just can't",
+            "pl": "Do przeczenia wystarczy can't"
           },
           "body_md": {
-            "es": "Para decir que **no** puedes o no sabes, usa *can't* (también *cannot*). **No uses _do_**: *I can't swim* (no *I don't can swim*). Y el verbo sigue sin *to* ni -s."
+            "es": "Para decir que **no** puedes o no sabes, usa *can't* (también *cannot*). **No uses _do_**: *I can't swim* (no *I don't can swim*). Y el verbo sigue sin *to* ni -s.",
+            "en": "To say you **cannot** or do not know how, use *can't* (also *cannot*). **Do not use _do_**: *I can't swim* (not *I don't can swim*). And the verb still takes no *to* and no -s.",
+            "pl": "Żeby powiedzieć, że **nie** możesz albo nie umiesz, użyj *can't* (także *cannot*). **Nie używaj _do_**: *I can't swim* (nie *I don't can swim*). A czasownik nadal nie ma *to* ani -s."
           },
           "examples": [
             {
@@ -194,10 +206,14 @@
           "kind": "pronunciation",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Can y can't suenan distinto"
+            "es": "Can y can't suenan distinto",
+            "en": "Can and can't sound different",
+            "pl": "Can i can't brzmią inaczej"
           },
           "body_md": {
-            "es": "*Can* suena corto: /kæn/. *Can't* suena más largo y se oye la t: /kɑːnt/. Escucha con atención: ¡cambia el significado! Ojo: al hablar deprisa, *can* sin acentuar suena aún más débil, /kən/, y por eso *can't* es el que se oye fuerte."
+            "es": "*Can* suena corto: /kæn/. *Can't* suena más largo y se oye la t: /kɑːnt/. Escucha con atención: ¡cambia el significado! Ojo: al hablar deprisa, *can* sin acentuar suena aún más débil, /kən/, y por eso *can't* es el que se oye fuerte.",
+            "en": "*Can* sounds short: /kæn/. *Can't* sounds longer and the t is heard: /kɑːnt/. Listen closely: the meaning changes! Note: when speaking fast, unstressed *can* sounds even weaker, /kən/, which is why *can't* is the one you hear strongly.",
+            "pl": "*Can* brzmi krótko: /kæn/. *Can't* brzmi dłużej i słychać t: /kɑːnt/. Słuchaj uważnie: zmienia się znaczenie! Uwaga: w szybkiej mowie nieakcentowane *can* brzmi jeszcze słabiej, /kən/, dlatego to *can't* słychać mocno."
           },
           "examples": [
             {
@@ -304,10 +320,14 @@
           "kind": "rule",
           "boxik_mood": "happy",
           "title": {
-            "es": "Can va primero"
+            "es": "Can va primero",
+            "en": "Can goes first",
+            "pl": "Can idzie pierwsze"
           },
           "body_md": {
-            "es": "Para preguntar, **pon _can_ delante**: *You can swim* → *Can you swim?* No hace falta *do*. Para responder, repite *can*: *Yes, I can.* / *No, I can't.*"
+            "es": "Para preguntar, **pon _can_ delante**: *You can swim* → *Can you swim?* No hace falta *do*. Para responder, repite *can*: *Yes, I can.* / *No, I can't.*",
+            "en": "To ask a question, **put _can_ first**: *You can swim* → *Can you swim?* No *do* is needed. To answer, repeat *can*: *Yes, I can.* / *No, I can't.*",
+            "pl": "Żeby zadać pytanie, **postaw _can_ na początku**: *You can swim* → *Can you swim?* *Do* nie jest potrzebne. Odpowiadając, powtórz *can*: *Yes, I can.* / *No, I can't.*"
           },
           "examples": [
             {
@@ -416,10 +436,14 @@
           "kind": "rule",
           "boxik_mood": "thinking",
           "title": {
-            "es": "Jugar al fútbol: sin _al_"
+            "es": "Jugar al fútbol: sin _al_",
+            "en": "Playing football: no _al_",
+            "pl": "Grać w piłkę: bez przyimka"
           },
           "body_md": {
-            "es": "En español *juegas **al** fútbol*. En inglés no hay preposición: *I play football* (no *I play to football*). En inglés británico, *football* es el fútbol."
+            "es": "En español *juegas **al** fútbol*. En inglés no hay preposición: *I play football* (no *I play to football*). En inglés británico, *football* es el fútbol.",
+            "en": "In Spanish you *juegas **al** fútbol*. English has no preposition: *I play football* (not *I play to football*). In British English, *football* is el fútbol.",
+            "pl": "W hiszpańskim *juegas **al** fútbol*. W angielskim nie ma przyimka: *I play football* (nie *I play to football*). W brytyjskim angielskim *football* to el fútbol."
           },
           "examples": [
             {
@@ -432,10 +456,14 @@
           "kind": "tip",
           "boxik_mood": "surprised",
           "title": {
-            "es": "Me gusta la música: sin _the_"
+            "es": "Me gusta la música: sin _the_",
+            "en": "I like music: no _the_",
+            "pl": "I like music: bez _the_"
           },
           "body_md": {
-            "es": "Cuando hablas de lo que te gusta **en general**, en inglés no se pone artículo: *I like music*, *I like sport* (no *I like the music*). En español sí: *me gusta **la** música*."
+            "es": "Cuando hablas de lo que te gusta **en general**, en inglés no se pone artículo: *I like music*, *I like sport* (no *I like the music*). En español sí: *me gusta **la** música*.",
+            "en": "When you talk about what you like **in general**, English uses no article: *I like music*, *I like sport* (not *I like the music*). Spanish does: *me gusta **la** música*.",
+            "pl": "Gdy mówisz o tym, co lubisz **ogólnie**, angielski nie używa rodzajnika: *I like music*, *I like sport* (nie *I like the music*). Hiszpański tak: *me gusta **la** música*."
           },
           "examples": [
             {
@@ -562,10 +590,14 @@
           "kind": "rule",
           "boxik_mood": "proud",
           "title": {
-            "es": "Could es más educado que can"
+            "es": "Could es más educado que can",
+            "en": "Could is more polite than can",
+            "pl": "Could jest grzeczniejsze niż can"
           },
           "body_md": {
-            "es": "Para pedir algo con cortesía usa *Could I have…?* (*¿podría tomar…?*) o *Could you…?*. Entre amigos, *Can I have…?* también vale. No olvides **please**."
+            "es": "Para pedir algo con cortesía usa *Could I have…?* (*¿podría tomar…?*) o *Could you…?*. Entre amigos, *Can I have…?* también vale. No olvides **please**.",
+            "en": "To ask for something politely use *Could I have…?* (*¿podría tomar…?*) or *Could you…?*. Between friends, *Can I have…?* also works. Do not forget **please**.",
+            "pl": "Żeby poprosić o coś uprzejmie, użyj *Could I have…?* (*¿podría tomar…?*) albo *Could you…?*. Między przyjaciółmi *Can I have…?* też jest w porządku. Nie zapomnij o **please**."
           },
           "examples": [
             {
@@ -582,10 +614,14 @@
           "kind": "tip",
           "boxik_mood": "happy",
           "title": {
-            "es": "Ofrecer: Would you like…?"
+            "es": "Ofrecer: Would you like…?",
+            "en": "Offering: Would you like…?",
+            "pl": "Proponowanie: Would you like…?"
           },
           "body_md": {
-            "es": "*Would you like…?* = *¿te gustaría…?*. Responde *Yes, please.* o *No, thank you.* Después de *help* va **me** (no *I*): *Can you help me?*"
+            "es": "*Would you like…?* = *¿te gustaría…?*. Responde *Yes, please.* o *No, thank you.* Después de *help* va **me** (no *I*): *Can you help me?*",
+            "en": "*Would you like…?* = *¿te gustaría…?*. Answer *Yes, please.* or *No, thank you.* After *help* comes **me** (not *I*): *Can you help me?*",
+            "pl": "*Would you like…?* = *¿te gustaría…?*. Odpowiedz *Yes, please.* albo *No, thank you.* Po *help* idzie **me** (nie *I*): *Can you help me?*"
           },
           "examples": [
             {
