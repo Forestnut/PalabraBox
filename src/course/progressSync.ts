@@ -78,11 +78,14 @@ export async function submitLesson(
   db: SupabaseClient,
   lessonId: string,
   answers: LessonAnswer[],
+  runId?: string,
 ): Promise<SubmitOutcome> {
   try {
+    // p_run_id makes a replay safe: the server answers a known run from its stored verdict.
     const { data, error, status } = await db.rpc('complete_lesson', {
       p_lesson_id: lessonId,
       p_answers: answers,
+      ...(runId ? { p_run_id: runId } : {}),
     })
     if (error) return { result: null, retry: !status || status >= 500 }
     const parsed = resultSchema.safeParse(data)

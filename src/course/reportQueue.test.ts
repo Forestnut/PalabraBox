@@ -40,6 +40,16 @@ describe('reportLessonQueued', () => {
     expect(loadQueue()).toMatchObject([{ userId: 'u1', lessonId: 'l1', answers }])
   })
 
+  it('sends a run id and keeps it on the queued report, so the replay is the same run', async () => {
+    const rpc = vi.fn().mockRejectedValueOnce(new Error('offline')).mockResolvedValue(ok)
+    await reportLessonQueued(db(rpc), 'u1', 'l1', answers)
+    const first = rpc.mock.calls[0][1].p_run_id
+    expect(first).toMatch(/^[0-9a-f-]{36}$/)
+    expect(loadQueue()[0].runId).toBe(first)
+    await flushQueue(db(rpc), 'u1')
+    expect(rpc.mock.calls[1][1].p_run_id).toBe(first)
+  })
+
   it('queues on a server error but not on a refusal', async () => {
     const e500 = { data: null, error: { message: 'boom' }, status: 503 }
     await reportLessonQueued(db(vi.fn().mockResolvedValue(e500)), 'u1', 'l1', answers)
