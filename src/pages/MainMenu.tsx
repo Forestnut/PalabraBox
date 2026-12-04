@@ -62,7 +62,7 @@ export default function MainMenu() {
 
   return (
     <PageTransition className="bg-pb-bg text-pb-dark relative overflow-y-auto">
-      <div className="mx-auto w-full max-w-xl px-5 sm:px-6 min-h-full flex flex-col pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+      <div className="mx-auto w-full max-w-xl px-5 sm:px-6 min-h-full flex flex-col pt-[max(0.75rem,env(safe-area-inset-top))] pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         {/* Top bar: course / account on the left, tools on the right */}
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 min-w-0">
@@ -92,17 +92,19 @@ export default function MainMenu() {
         </div>
 
         {/* Hero + actions, centred in the free space */}
-        <div className="flex-1 flex flex-col items-center justify-center gap-5 py-4">
+        <div className="flex-1 flex flex-col items-center justify-center gap-4 [@media(min-height:760px)]:gap-5 py-3">
           <div className="flex flex-col items-center gap-3">
             <SpeechBubble className="[@media(max-height:660px)]:hidden">
               {streakDays > 0 ? t('boxikStreak', { n: streakDays }) : t('boxikHello')}
             </SpeechBubble>
-            <Mascot mood="happy" size="xl" />
+            <Mascot mood="happy" size="hero" />
             <div className="text-center">
               <h1 className="text-4xl sm:text-5xl font-black tracking-tight">
                 Palabra<span className="text-pb-amber-ink">Box</span>
               </h1>
-              <p className="text-sm text-pb-text-light font-semibold mt-1">{t('menuTagline')}</p>
+              <p className="text-sm text-pb-text-light font-semibold mt-1 [@media(max-height:700px)]:hidden">
+                {t('menuTagline')}
+              </p>
             </div>
           </div>
 
@@ -111,7 +113,13 @@ export default function MainMenu() {
               <FontAwesomeIcon icon={faPlay} className="mr-2 text-base" />
               {t('menuPlay').toUpperCase()}
             </Button>
-            <Button variant="secondary" size="lg" onClick={() => navigate('/cards')}>
+            {/* On phones and tablets the tab bar already leads to the flashcards. */}
+            <Button
+              variant="secondary"
+              size="lg"
+              className="hidden lg:flex"
+              onClick={() => navigate('/cards')}
+            >
               <FontAwesomeIcon icon={faLayerGroup} className="mr-2 text-base" />
               {t('menuCards').toUpperCase()}
             </Button>
@@ -127,7 +135,7 @@ export default function MainMenu() {
                 </span>
               )}
             </div>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-2 gap-3 [@media(max-height:700px)]:hidden">
               <div className="rounded-xl bg-orange-50 border-2 border-orange-100 px-3 py-2.5 flex items-center gap-3">
                 <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink text-xl" />
                 <div className="leading-tight">
@@ -167,7 +175,7 @@ export default function MainMenu() {
         </div>
 
         {/* Footer: account nudge + sponsor, quiet */}
-        <footer className="flex flex-col items-center gap-3 pt-2">
+        <footer className="flex flex-col items-center gap-2 pt-1 pb-1">
           {(auth.status === 'guest' || auth.status === 'account') && (
             <button
               type="button"

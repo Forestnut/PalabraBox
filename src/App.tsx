@@ -6,6 +6,8 @@ import { runMigrations } from './services/migrationService'
 import { useProgressSync } from './auth/useProgressSync'
 
 import { ErrorBoundary } from './components/ui/ErrorBoundary'
+import { TabBar } from './components/layout/TabBar'
+import { TAB_PATHS } from './components/layout/tabPaths'
 import { LoaderOverlay } from './components/ui/LoaderOverlay'
 import { Mascot } from './components/ui/Mascot'
 import MainMenu from './pages/MainMenu'
@@ -36,6 +38,12 @@ function RouteLoader() {
 
 function AppRoutes() {
   const location = useLocation()
+  const showTabs = TAB_PATHS.includes(location.pathname)
+  // Pages read --pb-tabbar (index.css) to leave room for the bar.
+  useEffect(() => {
+    document.documentElement.toggleAttribute('data-tabs', showTabs)
+    return () => document.documentElement.removeAttribute('data-tabs')
+  }, [showTabs])
 
   return (
     <ErrorBoundary>
@@ -63,6 +71,7 @@ function AppRoutes() {
           </Routes>
         </AnimatePresence>
       </Suspense>
+      {showTabs && <TabBar pathname={location.pathname} />}
     </ErrorBoundary>
   )
 }

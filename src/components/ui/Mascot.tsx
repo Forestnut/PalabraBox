@@ -3,7 +3,7 @@ import { useEffect, useState, useId } from 'react'
 import { cn } from '../../utils/cn'
 
 export type MascotMood = 'idle' | 'happy' | 'wrong' | 'sad' | 'celebrate' | 'sleeping'
-export type MascotSize = 'sm' | 'md' | 'lg' | 'xl' | '2xl'
+export type MascotSize = 'sm' | 'md' | 'lg' | 'xl' | '2xl' | 'hero'
 
 interface MascotProps {
   mood?: MascotMood
@@ -18,6 +18,8 @@ const sizeMap: Record<MascotSize, string> = {
   lg: 'w-36 h-36',
   xl: 'w-48 h-48',
   '2xl': 'w-64 h-64',
+  // Main menu: shrinks on short screens so the page does not need scrolling on a small phone.
+  hero: 'w-48 h-48 [@media(max-height:780px)]:w-36 [@media(max-height:780px)]:h-36 [@media(max-height:660px)]:w-24 [@media(max-height:660px)]:h-24',
 }
 
 export function Mascot({ mood = 'idle', size = 'md', className, message }: MascotProps) {
