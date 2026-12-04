@@ -113,9 +113,19 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
   }
 }
 
-/** 0..1 — share of exercises answered correctly at least once. */
+/**
+ * 0..1 — share of exercises the learner has got past. It follows the position: going back one question
+ * takes the bar back one step, and a missed exercise only counts once its retry has been answered.
+ */
 export function lessonProgress(state: LessonState): number {
-  return state.total === 0 ? 1 : state.solved.length / state.total
+  if (state.total === 0) return 1
+  // Everything before the current question counts, plus the current one once it has been answered right.
+  const boundary =
+    state.phase === 'summary'
+      ? state.queue.length
+      : state.position + (state.feedback?.correct ? 1 : 0)
+  const passed = state.solved.filter((id) => state.queue.lastIndexOf(id) < boundary).length
+  return Math.min(1, passed / state.total)
 }
 
 export interface LessonSummary {
