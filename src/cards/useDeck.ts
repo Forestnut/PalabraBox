@@ -4,45 +4,83 @@ import { useSettingsStore } from '../store/settingsStore'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { buildDeck, buildSets, type Card, type DeckSet } from './deck'
 
-export type DeckState =
-  { status: 'loading' } | { status: 'error' } | { status: 'ready'; cards: Card[]; sets: DeckSet[] }
+type Ready = { status: 'ready'; cards: Card[]; sets: DeckSet[] }
+export type DeckState = { status: 'loading' } | { status: 'error' } | Ready
+
+// The deck is rebuilt from the course tree plus one lesson per finished lesson. Without a cache every
+// visit to the hub and to a deck repeated all of those requests, which made the first card slow.
+// Lessons are fetched once per UI language and kept for the session; a failed request is forgotten so
+// a retry really retries.
+type Tree = Awaited<ReturnType<typeof fetchCourseTree>>
+type LessonData = Awaited<ReturnType<typeof fetchLesson>>
+const trees = new Map<string, Promise<Tree>>()
+const lessons = new Map<string, Promise<LessonData>>()
+const decks = new Map<string, Ready>()
+
+function remember<T>(cache: Map<string, Promise<T>>, key: string, load: () => Promise<T>) {
+  let hit = cache.get(key)
+  if (!hit) {
+    hit = load()
+    cache.set(key, hit)
+    hit.catch(() => cache.delete(key))
+  }
+  return hit
+}
+
+/** For tests: forget everything cached. */
+export function clearDeckCache(): void {
+  trees.clear()
+  lessons.clear()
+  decks.clear()
+}
 
 /** The cards for every lesson the learner has finished, in course order. */
 export function useDeck(): DeckState & { retry: () => void } {
   const done = useCourseProgressStore((s) => s.lessons)
   const uiLang = useSettingsStore((s) => s.uiLang)
-  const [state, setState] = useState<DeckState>({ status: 'loading' })
-  const [attempt, setAttempt] = useState(0)
   // A stable key so finishing nothing new does not refetch.
   const doneKey = Object.keys(done).sort().join(',')
+  const cacheKey = `${uiLang}|${doneKey}`
+  const [loaded, setLoaded] = useState<{ key: string; state: DeckState } | null>(null)
+  const [attempt, setAttempt] = useState(0)
 
   useEffect(() => {
+    if (decks.has(cacheKey)) return
     let alive = true
     ;(async () => {
       try {
-        const tree = await fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang)
+        const tree = await remember(trees, uiLang, () =>
+          fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang),
+        )
+        const doneIds = new Set(doneKey.split(','))
         const ids = tree.units
           .flatMap((u) => u.lessons)
           .map((l) => l.id)
-          .filter((id) => doneKey.split(',').includes(id))
-        const lessons = await Promise.all(ids.map((id) => fetchLesson(id, uiLang)))
-        if (alive) {
-          const cards = buildDeck(lessons)
-          setState({ status: 'ready', cards, sets: buildSets(tree.units, cards) })
-        }
+          .filter((id) => doneIds.has(id))
+        const fetched = await Promise.all(
+          ids.map((id) => remember(lessons, `${uiLang}|${id}`, () => fetchLesson(id, uiLang))),
+        )
+        const cards = buildDeck(fetched)
+        const ready: Ready = { status: 'ready', cards, sets: buildSets(tree.units, cards) }
+        decks.set(cacheKey, ready)
+        if (alive) setLoaded({ key: cacheKey, state: ready })
       } catch {
-        if (alive) setState({ status: 'error' })
+        trees.delete(uiLang)
+        if (alive) setLoaded({ key: cacheKey, state: { status: 'error' } })
       }
     })()
     return () => {
       alive = false
     }
-  }, [doneKey, attempt, uiLang])
+  }, [cacheKey, doneKey, attempt, uiLang])
+
+  const state: DeckState =
+    decks.get(cacheKey) ?? (loaded?.key === cacheKey ? loaded.state : { status: 'loading' })
 
   return {
     ...state,
     retry: () => {
-      setState({ status: 'loading' })
+      setLoaded(null)
       setAttempt((n) => n + 1)
     },
   }

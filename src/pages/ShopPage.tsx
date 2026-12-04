@@ -113,17 +113,19 @@ export default function ShopPage() {
               <li
                 key={o.id}
                 className={cn(
-                  'rounded-2xl bg-white border-2 p-3 flex flex-col items-center gap-2 shadow-glass',
+                  'h-full rounded-2xl bg-white border-2 p-3 flex flex-col items-center gap-2 shadow-glass',
                   on ? 'border-pb-amber' : 'border-pb-line',
                 )}
               >
                 <Mascot mood="idle" size="md" outfits={[o.id]} />
-                <p className="text-sm font-black text-center leading-tight">{t(o.name)}</p>
+                <p className="flex min-h-9 items-center text-sm font-black text-center leading-tight">
+                  {t(o.name)}
+                </p>
                 {have ? (
                   <Button
                     size="sm"
-                    variant={on ? 'ghost' : 'primary'}
-                    className="w-full"
+                    variant={on ? 'ghost' : 'secondary'}
+                    className="mt-auto w-full"
                     disabled={busy !== null}
                     onClick={() => void toggle(o, !on)}
                   >
@@ -133,7 +135,7 @@ export default function ShopPage() {
                 ) : (
                   <Button
                     size="sm"
-                    className="w-full"
+                    className="mt-auto w-full"
                     disabled={!account || busy !== null || cantAfford}
                     onClick={() => void buy(o)}
                   >
