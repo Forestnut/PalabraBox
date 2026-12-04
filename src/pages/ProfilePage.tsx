@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import type { SupabaseClient } from '@supabase/supabase-js'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faGear } from '@fortawesome/free-solid-svg-icons'
 import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
@@ -108,6 +110,14 @@ export default function ProfilePage() {
         <div className="flex items-center gap-4">
           <BackButton fallbackUrl="/menu" />
           <h1 className="text-2xl font-black text-pb-dark tracking-tight">{t('profile')}</h1>
+          <button
+            type="button"
+            onClick={() => navigate('/settings')}
+            aria-label={t('settingsOpen')}
+            className="ml-auto w-11 h-11 flex items-center justify-center rounded-full bg-white border-2 border-pb-line shadow-soft text-pb-text-light cursor-pointer active:translate-y-0.5"
+          >
+            <FontAwesomeIcon icon={faGear} />
+          </button>
         </div>
 
         {auth.status !== 'account' ? (

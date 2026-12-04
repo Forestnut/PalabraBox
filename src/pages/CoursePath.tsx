@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { useNavigate } from 'react-router-dom'
 import { motion } from 'motion/react'
@@ -162,10 +162,43 @@ export default function CoursePath() {
     return () => window.cancelAnimationFrame(id)
   }, [currentId, tree])
 
+  // Which chapter is under the header while scrolling, so the header can always say where you are.
+  const [viewUnitId, setViewUnitId] = useState<string | null>(null)
+  const scrollRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const box = scrollRef.current
+    if (!box || !tree) return
+    let frame = 0
+    const update = () => {
+      frame = 0
+      const line = box.getBoundingClientRect().top + 120
+      let active = tree.units[0]?.id ?? null
+      for (const unit of tree.units) {
+        const el = document.getElementById(`unit-${unit.id}`)
+        if (el && el.getBoundingClientRect().top <= line) active = unit.id
+      }
+      setViewUnitId(active)
+    }
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update)
+    }
+    update()
+    box.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      box.removeEventListener('scroll', onScroll)
+      if (frame) window.cancelAnimationFrame(frame)
+    }
+  }, [tree])
+  const viewUnit = tree?.units.find((u) => u.id === viewUnitId) ?? null
+  const viewUnitIndex = viewUnit && tree ? tree.units.indexOf(viewUnit) : -1
+
   const open = (lesson: CourseLessonRef) => navigate(`/lesson/${lesson.id}`)
 
   return (
-    <div className="h-dvh w-full overflow-y-auto overscroll-contain bg-pb-bg">
+    <div
+      ref={scrollRef}
+      className="h-[calc(100dvh-var(--pb-tabbar))] w-full overflow-y-auto overscroll-contain bg-pb-bg"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-8 pb-20">
         <header className="sticky top-0 z-30 -mx-4 sm:-mx-8 px-4 sm:px-8 pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 mb-2 flex items-center gap-3 bg-pb-bg border-b-2 border-pb-line">
           <button
@@ -177,9 +210,16 @@ export default function CoursePath() {
             <FontAwesomeIcon icon={faArrowLeft} />
           </button>
           {tree && (
-            <h1 className="min-w-0 truncate text-base sm:text-2xl font-black text-pb-dark leading-tight">
-              {tree.title}
-            </h1>
+            <div className="min-w-0">
+              <h1 className="truncate text-base sm:text-2xl font-black text-pb-dark leading-tight">
+                {tree.title}
+              </h1>
+              {viewUnit && (
+                <p className="xl:hidden truncate text-xs font-extrabold text-pb-text-light leading-tight">
+                  {t('unit', { n: viewUnitIndex + 1 })} · {viewUnit.title}
+                </p>
+              )}
+            </div>
           )}
           {tree && (
             <span className="ml-auto lg:hidden inline-flex items-center gap-1.5 rounded-full bg-orange-50 border-2 border-orange-100 px-3 py-1 text-sm font-black text-pb-dark">
