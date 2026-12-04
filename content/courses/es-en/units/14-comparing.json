@@ -176,9 +176,9 @@
             "pl": "More + długi przymiotnik"
           },
           "body_md": {
-            "es": "Con adjetivos **largos** (dos o más sílabas) no se añade *-er*: se pone **more** delante: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*.",
-            "en": "With **long** adjectives (two or more syllables) you do not add *-er*: put **more** in front: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*.",
-            "pl": "Z **długimi** przymiotnikami (dwie lub więcej sylab) nie dodajesz *-er*: stawiasz przed nimi **more**: *expensive → more expensive than*, *beautiful → more beautiful than*. ✗ *expensiver*."
+            "es": "Con adjetivos **largos** (dos o más sílabas) no se añade *-er*: se pone **more** delante: *expensive → more expensive than*, *beautiful → more beautiful than*. Excepción: los de dos sílabas que acaban en **-y** también añaden *-er*: *happy → happier*. ✗ *expensiver*.",
+            "en": "With **long** adjectives (two or more syllables) you do not add *-er*: put **more** in front: *expensive → more expensive than*, *beautiful → more beautiful than*. Exception: two-syllable adjectives ending in **-y** also take *-er*: *happy → happier*. ✗ *expensiver*.",
+            "pl": "Z **długimi** przymiotnikami (dwie lub więcej sylab) nie dodajesz *-er*: stawiasz przed nimi **more**: *expensive → more expensive than*, *beautiful → more beautiful than*. Wyjątek: dwusylabowe przymiotniki kończące się na **-y** też biorą *-er*: *happy → happier*. ✗ *expensiver*."
           },
           "examples": [
             {
@@ -459,9 +459,9 @@
             "pl": "The + -est / the most"
           },
           "body_md": {
-            "es": "Para \"el más…\" usa **the + adjetivo corto + -est** (*the cheapest*, *the oldest*) o **the most + adjetivo largo** (*the most expensive*). Irregular: *good → the **best***. Siempre con **the**.",
-            "en": "For “the most…” use **the + short adjective + -est** (*the cheapest*, *the oldest*) or **the most + long adjective** (*the most expensive*). Irregular: *good → the **best***. Always with **the**.",
-            "pl": "Na „najbardziej…” użyj **the + krótki przymiotnik + -est** (*the cheapest*, *the oldest*) albo **the most + długi przymiotnik** (*the most expensive*). Nieregularne: *good → the **best***. Zawsze z **the**."
+            "es": "Para \"el más…\" usa **the + adjetivo corto + -est** (*the cheapest*, *the oldest*) o **the most + adjetivo largo** (*the most expensive*). Los de dos sílabas en **-y** llevan *-est* (*the happiest*). Irregular: *good → the **best***. Siempre con **the**.",
+            "en": "For “the most…” use **the + short adjective + -est** (*the cheapest*, *the oldest*) or **the most + long adjective** (*the most expensive*). Two-syllable adjectives in **-y** take *-est* (*the happiest*). Irregular: *good → the **best***. Always with **the**.",
+            "pl": "Na „najbardziej…” użyj **the + krótki przymiotnik + -est** (*the cheapest*, *the oldest*) albo **the most + długi przymiotnik** (*the most expensive*). Dwusylabowe na **-y** biorą *-est* (*the happiest*). Nieregularne: *good → the **best***. Zawsze z **the**."
           },
           "examples": [
             {
