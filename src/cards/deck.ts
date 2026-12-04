@@ -12,6 +12,8 @@ export interface CardFace {
 export interface Card {
   /** The lexeme id: stable across lessons and devices. */
   id: string
+  /** The chapter (unit) whose lesson introduced the word: the card belongs to that chapter's set. */
+  unitId: string
   slug: string
   pos: string
   front: CardFace
@@ -42,6 +44,7 @@ export function buildDeck(lessons: readonly Lesson[]): Card[] {
         }
         cards.set(lx.id, {
           id: lx.id,
+          unitId: lesson.unit_id,
           slug: lx.slug,
           pos: lx.pos,
           front: { text: formLabel(tf), lang: target },
@@ -53,4 +56,34 @@ export function buildDeck(lessons: readonly Lesson[]): Card[] {
     }
   }
   return [...cards.values()]
+}
+
+/** A study set: the cards of one chapter the learner has played, shown in the order of the course. */
+export interface DeckSet {
+  id: string
+  title: string
+  iconKey: string | null
+  /** 1-based chapter number in the course. */
+  index: number
+  cardIds: string[]
+}
+
+/** Groups cards by chapter; chapters without a card are left out, so nothing "not yet reached" shows up. */
+export function buildSets(
+  units: readonly { id: string; title: string | null; icon_key?: string | null }[],
+  cards: readonly Card[],
+): DeckSet[] {
+  const sets: DeckSet[] = []
+  units.forEach((unit, i) => {
+    const cardIds = cards.filter((c) => c.unitId === unit.id).map((c) => c.id)
+    if (cardIds.length === 0) return
+    sets.push({
+      id: unit.id,
+      title: unit.title ?? '',
+      iconKey: unit.icon_key ?? null,
+      index: i + 1,
+      cardIds,
+    })
+  })
+  return sets
 }

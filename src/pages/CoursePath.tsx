@@ -6,23 +6,24 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faArrowLeft,
   faRotateLeft,
+  faCheckDouble,
   faCheck,
   faFire,
   faLock,
   faPlay,
 } from '@fortawesome/free-solid-svg-icons'
 import { DEFAULT_COURSE_SLUG, fetchCourseTree, prefetchLesson } from '../course/api'
-import { lessonStatuses, type LessonStatus } from '../course/pathStatus'
+import {
+  lessonIdsFrom,
+  lessonIdsThrough,
+  lessonStatuses,
+  type LessonStatus,
+} from '../course/pathStatus'
 import { type StringKey } from '../course/strings'
 import { useUiLang } from '../course/useUiLang'
 import type { CourseLessonRef, CourseTree, CourseUnit } from '../course/types'
 import { unitIcon } from '../course/unitIcons'
-import {
-  adminCompleteUnit,
-  adminResetMyProgress,
-  adminUndoLesson,
-  adminUndoUnit,
-} from '../admin/adminApi'
+import { adminCompleteThrough, adminResetMyProgress, adminUndoFrom } from '../admin/adminApi'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { supabase } from '../lib/supabase'
 import { Button } from '../components/ui/Button'
@@ -78,40 +79,26 @@ export default function CoursePath() {
   const progress = useCourseProgressStore((s) => s.lessons)
   const streakDays = useProgressStore((s) => s.streakDays)
   const isAdmin = useIsAdmin()
-  const recordLesson = useCourseProgressStore((s) => s.recordLesson)
+  const recordMany = useCourseProgressStore((s) => s.recordMany)
   const replaceLessons = useCourseProgressStore((s) => s.replaceLessons)
   const [adminNote, setAdminNote] = useState<string | null>(null)
 
   const db = supabase as unknown as SupabaseClient
-  /** Completes this chapter and every earlier one that is not done yet, so the path never has gaps. */
-  const completeUnit = async (unit: CourseUnit) => {
-    const units = load.status === 'ready' ? load.tree.units : [unit]
-    const upTo = units.slice(0, units.findIndex((u) => u.id === unit.id) + 1)
-    const done = useCourseProgressStore.getState().lessons
-    let total = 0
-    for (const u of upTo) {
-      if (u.lessons.every((l) => done[l.id])) continue
-      const n = await adminCompleteUnit(db, u.id)
-      if (n === null) return setAdminNote(t('adminFailed'))
-      for (const l of u.lessons) recordLesson(l.id, 1)
-      total += n
-    }
-    setAdminNote(t('adminUnitDone', { n: total }))
-  }
-  const dropLocal = (ids: string[]) => {
-    const rest = { ...useCourseProgressStore.getState().lessons }
-    for (const id of ids) delete rest[id]
-    replaceLessons(rest)
-  }
-  const undoLesson = async (lesson: CourseLessonRef) => {
-    if (!(await adminUndoLesson(db, lesson.id))) return setAdminNote(t('adminFailed'))
-    dropLocal([lesson.id])
-    setAdminNote(null)
-  }
-  const undoUnit = async (unit: CourseUnit) => {
-    const n = await adminUndoUnit(db, unit.id)
+  const units = load.status === 'ready' ? load.tree.units : []
+  /** The path is linear: completing a lesson completes everything before it, in one step. */
+  const completeThrough = async (lesson: CourseLessonRef) => {
+    const n = await adminCompleteThrough(db, lesson.id)
     if (n === null) return setAdminNote(t('adminFailed'))
-    dropLocal(unit.lessons.map((l) => l.id))
+    recordMany(lessonIdsThrough(units, lesson.id), 1)
+    setAdminNote(t('adminUnitDone', { n }))
+  }
+  /** ...and taking one back takes back everything after it. */
+  const undoFrom = async (lesson: CourseLessonRef) => {
+    const n = await adminUndoFrom(db, lesson.id)
+    if (n === null) return setAdminNote(t('adminFailed'))
+    const rest = { ...useCourseProgressStore.getState().lessons }
+    for (const id of lessonIdsFrom(units, lesson.id)) delete rest[id]
+    replaceLessons(rest)
     setAdminNote(t('adminUnitUndone', { n }))
   }
   const resetProgress = async () => {
@@ -355,9 +342,8 @@ export default function CoursePath() {
                   index={i}
                   statuses={statuses}
                   onOpen={open}
-                  onCompleteUnit={isAdmin ? () => void completeUnit(unit) : null}
-                  onUndoUnit={isAdmin ? () => void undoUnit(unit) : null}
-                  onUndoLesson={isAdmin ? (l) => void undoLesson(l) : null}
+                  onCompleteThrough={isAdmin ? (l) => void completeThrough(l) : null}
+                  onUndoFrom={isAdmin ? (l) => void undoFrom(l) : null}
                   unlockAll={isAdmin}
                   t={t}
                 />
@@ -390,11 +376,10 @@ interface UnitSectionProps {
   index: number
   statuses: Record<string, LessonStatus>
   onOpen: (lesson: CourseLessonRef) => void
-  /** Owner test tool: completes every lesson of the unit; null for everyone else. */
-  onCompleteUnit: (() => void) | null
-  onUndoUnit: (() => void) | null
-  /** Owner test tool: takes one completed lesson back. */
-  onUndoLesson: ((lesson: CourseLessonRef) => void) | null
+  /** Owner test tool: completes this lesson and everything before it; null for everyone else. */
+  onCompleteThrough: ((lesson: CourseLessonRef) => void) | null
+  /** Owner test tool: takes this lesson and everything after it back. */
+  onUndoFrom: ((lesson: CourseLessonRef) => void) | null
   /** Owner test tool: locked lessons can be opened. */
   unlockAll: boolean
   t: (key: StringKey, vars?: Record<string, string | number>) => string
@@ -405,9 +390,8 @@ function UnitSection({
   index,
   statuses,
   onOpen,
-  onCompleteUnit,
-  onUndoUnit,
-  onUndoLesson,
+  onCompleteThrough,
+  onUndoFrom,
   unlockAll,
   t,
 }: UnitSectionProps) {
@@ -446,26 +430,24 @@ function UnitSection({
               {unit.description}
             </p>
           )}
-          {onCompleteUnit && (
+          {onCompleteThrough && onUndoFrom && unit.lessons.length > 0 && (
             <div className="mt-3 flex flex-wrap gap-2">
               <button
                 type="button"
-                onClick={onCompleteUnit}
+                onClick={() => onCompleteThrough(unit.lessons[unit.lessons.length - 1])}
                 className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 min-h-9 py-1.5 text-xs font-black text-pb-dark cursor-pointer shadow-[0_2px_0_0_rgba(29,22,17,0.25)] active:translate-y-0.5 active:shadow-none"
               >
                 <FontAwesomeIcon icon={faCheck} />
                 {t('adminCompleteUnit')}
               </button>
-              {onUndoUnit && (
-                <button
-                  type="button"
-                  onClick={onUndoUnit}
-                  className="inline-flex items-center gap-1.5 rounded-full border-2 border-white/70 px-3.5 min-h-9 py-1 text-xs font-black text-white cursor-pointer hover:bg-white/15 active:translate-y-0.5"
-                >
-                  <FontAwesomeIcon icon={faRotateLeft} />
-                  {t('adminUndoUnit')}
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={() => onUndoFrom(unit.lessons[0])}
+                className="inline-flex items-center gap-1.5 rounded-full border-2 border-white/70 px-3.5 min-h-9 py-1 text-xs font-black text-white cursor-pointer hover:bg-white/15 active:translate-y-0.5"
+              >
+                <FontAwesomeIcon icon={faRotateLeft} />
+                {t('adminUndoUnit')}
+              </button>
             </div>
           )}
         </div>
@@ -516,7 +498,10 @@ function UnitSection({
                   lesson={lesson}
                   status={status}
                   unlocked={unlockAll}
-                  onUndo={onUndoLesson && status === 'done' ? () => onUndoLesson(lesson) : null}
+                  onUndo={onUndoFrom && status === 'done' ? () => onUndoFrom(lesson) : null}
+                  onCompleteHere={
+                    onCompleteThrough && status !== 'done' ? () => onCompleteThrough(lesson) : null
+                  }
                   nodeClass={theme.node}
                   ringClass={theme.ring}
                   bubbleLeft={offset > 0}
@@ -537,6 +522,7 @@ interface LessonNodeProps {
   status: LessonStatus
   unlocked: boolean
   onUndo: (() => void) | null
+  onCompleteHere: (() => void) | null
   nodeClass: string
   ringClass: string
   bubbleLeft: boolean
@@ -549,6 +535,7 @@ function LessonNode({
   status,
   unlocked,
   onUndo,
+  onCompleteHere,
   nodeClass,
   ringClass,
   bubbleLeft,
@@ -562,12 +549,12 @@ function LessonNode({
         {status === 'current' && (
           <div
             className={cn(
-              'hidden sm:flex absolute top-1/2 -translate-y-1/2 items-center gap-2 pointer-events-none',
+              'flex absolute top-1/2 -translate-y-1/2 items-center gap-2 pointer-events-none',
               bubbleLeft ? 'right-full mr-5 flex-row-reverse' : 'left-full ml-5',
             )}
           >
             <Mascot mood="happy" size="sm" />
-            <span className="whitespace-nowrap rounded-2xl bg-white px-3 py-2 text-sm font-black text-pb-dark shadow-glass border-2 border-pb-line">
+            <span className="hidden sm:inline whitespace-nowrap rounded-2xl bg-white px-3 py-2 text-sm font-black text-pb-dark shadow-glass border-2 border-pb-line">
               {t('letsGo')}
             </span>
           </div>
@@ -596,6 +583,17 @@ function LessonNode({
           )}
           <FontAwesomeIcon icon={locked ? faLock : status === 'done' ? faCheck : faPlay} />
         </motion.button>
+        {onCompleteHere && (
+          <button
+            type="button"
+            onClick={onCompleteHere}
+            aria-label={t('adminCompleteThrough')}
+            title={t('adminCompleteThrough')}
+            className="absolute -bottom-1 -right-3 w-8 h-8 min-h-0 rounded-full bg-white border-2 border-pb-line shadow-[0_2px_0_0_#e6dfd2] flex items-center justify-center text-pb-text-light text-xs cursor-pointer hover:text-pb-dark active:translate-y-0.5 active:shadow-none"
+          >
+            <FontAwesomeIcon icon={faCheckDouble} />
+          </button>
+        )}
         {onUndo && (
           <button
             type="button"
