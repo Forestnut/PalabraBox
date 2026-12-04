@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { lessonStatuses } from './pathStatus'
+import { lessonIdsFrom, lessonIdsThrough, lessonStatuses } from './pathStatus'
 
 const units = [{ lessons: [{ id: 'l1' }, { id: 'l2' }] }, { lessons: [{ id: 'l3' }] }]
 
@@ -30,5 +30,18 @@ describe('lessonStatuses', () => {
 
   it('a lesson done out of order (e.g. after content changed) stays open', () => {
     expect(lessonStatuses(units, { l2: true })).toEqual({ l1: 'current', l2: 'done', l3: 'locked' })
+  })
+})
+
+describe('path cascades', () => {
+  it('lists a lesson and everything before it', () => {
+    expect(lessonIdsThrough(units, 'l2')).toEqual(['l1', 'l2'])
+    expect(lessonIdsThrough(units, 'l3')).toEqual(['l1', 'l2', 'l3'])
+    expect(lessonIdsThrough(units, 'nope')).toEqual([])
+  })
+  it('lists a lesson and everything after it', () => {
+    expect(lessonIdsFrom(units, 'l2')).toEqual(['l2', 'l3'])
+    expect(lessonIdsFrom(units, 'l1')).toEqual(['l1', 'l2', 'l3'])
+    expect(lessonIdsFrom(units, 'nope')).toEqual([])
   })
 })

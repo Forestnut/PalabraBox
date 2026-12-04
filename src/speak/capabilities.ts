@@ -14,7 +14,13 @@ export interface SpeechCapabilities {
   supported: boolean
   /** Voices per supported language code, sorted best-first by scoreVoice. */
   voices: Record<LangCode, SpeechSynthesisVoice[]>
-  /** Returns true when at least one usable voice exists for the language. */
+  /** False when the browser exposes no voice list at all (it may still speak: see canPlay). */
+  listed: boolean
+  /**
+   * True when the language can be spoken. Normally that means a listed voice exists. Some browsers speak
+   * perfectly without listing it, so the list is not trusted when it is empty, or on Android where
+   * Chrome hides most voices and picks one from the utterance's language tag itself.
+   */
   canPlay: (lang: LangCode) => boolean
   /** Pick the best voice for a language, or null if none available. */
   bestVoice: (lang: LangCode) => SpeechSynthesisVoice | null
@@ -85,6 +91,11 @@ function scoreVoiceForSort(voice: SpeechSynthesisVoice): number {
   return score
 }
 
+/** Chrome on Android lists few voices (often only the phone's language) but speaks any installed language. */
+function hidesVoices(): boolean {
+  return typeof navigator !== 'undefined' && /android/i.test(navigator.userAgent)
+}
+
 function buildCapabilities(allVoices: readonly SpeechSynthesisVoice[]): SpeechCapabilities {
   const grouped = groupVoicesByLang(allVoices)
   const sorted: Record<LangCode, SpeechSynthesisVoice[]> = {
@@ -92,10 +103,14 @@ function buildCapabilities(allVoices: readonly SpeechSynthesisVoice[]): SpeechCa
     es: sortVoicesBestFirst(grouped.es),
     pl: sortVoicesBestFirst(grouped.pl),
   }
+  const supported = typeof window !== 'undefined' && 'speechSynthesis' in window
+  const listed = allVoices.length > 0
+  const lenient = supported && (!listed || hidesVoices())
   return {
-    supported: typeof window !== 'undefined' && 'speechSynthesis' in window,
+    supported,
     voices: sorted,
-    canPlay: (lang: LangCode) => sorted[lang].length > 0,
+    listed,
+    canPlay: (lang: LangCode) => sorted[lang].length > 0 || lenient,
     bestVoice: (lang: LangCode) => {
       const list = sorted[lang]
       if (list.length === 0) return null
