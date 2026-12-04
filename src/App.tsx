@@ -28,6 +28,7 @@ const LegalPage = lazy(() => import('./pages/LegalPage'))
 const ProfilePage = lazy(() => import('./pages/ProfilePage'))
 const AdminPanel = lazy(() => import('./pages/AdminPanel'))
 const ShopPage = lazy(() => import('./pages/ShopPage'))
+const FriendsPage = lazy(() => import('./pages/FriendsPage'))
 
 function RouteLoader() {
   return (
@@ -63,6 +64,7 @@ function AppRoutes() {
             <Route path="/cards/set/:unitId" element={<CardsDeck />} />
             <Route path="/results" element={<ResultsScreen />} />
             <Route path="/shop" element={<ShopPage />} />
+            <Route path="/friends" element={<FriendsPage />} />
             <Route path="/profile" element={<ProfilePage />} />
             <Route path="/admin" element={<AdminPanel />} />
             <Route path="/privacy" element={<LegalPage kind="privacy" />} />

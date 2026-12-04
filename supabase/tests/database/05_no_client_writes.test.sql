@@ -16,7 +16,7 @@ select is(
   (select count(*)::int
      from information_schema.role_table_grants g
     where g.table_schema = 'public' and g.grantee = 'anon' and g.table_name in
-      ('profiles', 'enrollments', 'lesson_progress', 'daily_activity', 'wallet_ledger', 'user_outfits', 'quest_claims')),
+      ('profiles', 'enrollments', 'lesson_progress', 'daily_activity', 'wallet_ledger', 'user_outfits', 'quest_claims', 'friendships')),
   0, 'anon has no privilege on user tables');
 
 select * from finish();
