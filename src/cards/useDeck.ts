@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import { DEFAULT_COURSE_SLUG, fetchCourseTree, fetchLesson } from '../course/api'
 import { useSettingsStore } from '../store/settingsStore'
 import { useCourseProgressStore } from '../store/courseProgressStore'
-import { buildDeck, type Card } from './deck'
+import { buildDeck, buildSets, type Card, type DeckSet } from './deck'
 
 export type DeckState =
-  { status: 'loading' } | { status: 'error' } | { status: 'ready'; cards: Card[] }
+  { status: 'loading' } | { status: 'error' } | { status: 'ready'; cards: Card[]; sets: DeckSet[] }
 
 /** The cards for every lesson the learner has finished, in course order. */
 export function useDeck(): DeckState & { retry: () => void } {
@@ -26,7 +26,10 @@ export function useDeck(): DeckState & { retry: () => void } {
           .map((l) => l.id)
           .filter((id) => doneKey.split(',').includes(id))
         const lessons = await Promise.all(ids.map((id) => fetchLesson(id, uiLang)))
-        if (alive) setState({ status: 'ready', cards: buildDeck(lessons) })
+        if (alive) {
+          const cards = buildDeck(lessons)
+          setState({ status: 'ready', cards, sets: buildSets(tree.units, cards) })
+        }
       } catch {
         if (alive) setState({ status: 'error' })
       }

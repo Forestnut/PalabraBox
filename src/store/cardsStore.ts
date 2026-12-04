@@ -11,6 +11,8 @@ interface CardsState {
   review: (id: string, result: Grade, now?: Date) => void
   /** Undo: put a card back to how it was before it was graded (undefined = never studied). */
   restore: (id: string, state: CardState | undefined) => void
+  /** Forget the study state of some cards (a set's "reset"). */
+  resetCards: (ids: readonly string[]) => void
   /** Sign-out: the next person on a shared device starts clean. */
   resetLocal: () => void
 }
@@ -28,6 +30,12 @@ export const useCardsStore = create<CardsState>()(
           const states = { ...s.states }
           if (state) states[id] = state
           else delete states[id]
+          return { states }
+        }),
+      resetCards: (ids) =>
+        set((s) => {
+          const states = { ...s.states }
+          for (const id of ids) delete states[id]
           return { states }
         }),
       resetLocal: () => set({ states: {} }),
