@@ -33,24 +33,14 @@ export async function adminCompleteLesson(db: SupabaseClient, lessonId: string):
   return (await call(db, 'admin_complete_lesson', { p_lesson_id: lessonId })) !== null
 }
 
-/** A perfect run of every lesson of a unit; resolves to how many were completed (null on failure). */
-export function adminCompleteUnit(db: SupabaseClient, unitId: string): Promise<number | null> {
-  return call<number>(db, 'admin_complete_unit', { p_unit_id: unitId })
+/** A perfect run of this lesson and every earlier one still open, in one call; resolves to how many were completed (null on failure). */
+export function adminCompleteThrough(db: SupabaseClient, lessonId: string): Promise<number | null> {
+  return call<number>(db, 'admin_complete_through', { p_lesson_id: lessonId })
 }
 
-/** Takes a completion of one lesson back (its stamp and coins); resolves to false when refused or failed. */
-export async function adminUndoLesson(db: SupabaseClient, lessonId: string): Promise<boolean> {
-  try {
-    const { error } = await db.rpc('admin_undo_lesson', { p_lesson_id: lessonId })
-    return !error
-  } catch {
-    return false
-  }
-}
-
-/** Takes back every lesson of a unit; resolves to how many were undone (null on failure). */
-export function adminUndoUnit(db: SupabaseClient, unitId: string): Promise<number | null> {
-  return call<number>(db, 'admin_undo_unit', { p_unit_id: unitId })
+/** Takes this lesson and every later one back (the path is linear); resolves to how many were undone (null on failure). */
+export function adminUndoFrom(db: SupabaseClient, lessonId: string): Promise<number | null> {
+  return call<number>(db, 'admin_undo_from', { p_lesson_id: lessonId })
 }
 
 /** Forgets the admin's own progress, tape and coins. */

@@ -67,6 +67,19 @@ describe('lesson state machine', () => {
     expect(lessonProgress(s)).toBe(1)
   })
 
+  it('takes the progress back together with the position when going back', () => {
+    let s = createLessonState(['a', 'b', 'c'], 0)
+    s = run(s, right, next, right, next)
+    expect(lessonProgress(s)).toBeCloseTo(2 / 3)
+    s = run(s, { type: 'back' })
+    expect(lessonProgress(s)).toBeCloseTo(1 / 3)
+    s = run(s, { type: 'back' })
+    expect(lessonProgress(s)).toBe(0)
+    // answering again moves it forward once, not twice
+    s = run(s, right)
+    expect(lessonProgress(s)).toBeCloseTo(1 / 3)
+  })
+
   it('summarises first-try accuracy and the mistakes', () => {
     const s = run(
       createLessonState(['a', 'b', 'c', 'd'], 0),

@@ -22,6 +22,8 @@ interface CourseProgressState {
   /** Sign-out: forget the account's cache. */
   resetLocal: () => void
   recordLesson: (lessonId: string, accuracy: number, at?: string) => void
+  /** Several lessons in one update (the owner's "complete up to here"); lessons already done are kept as they are. */
+  recordMany: (lessonIds: string[], accuracy: number, at?: string) => void
 }
 
 export const useCourseProgressStore = create<CourseProgressState>()(
@@ -50,6 +52,15 @@ export const useCourseProgressStore = create<CourseProgressState>()(
               },
             },
           }
+        }),
+      recordMany: (lessonIds, accuracy, at = new Date().toISOString()) =>
+        set((state) => {
+          const lessons = { ...state.lessons }
+          for (const id of lessonIds) {
+            if (lessons[id]) continue
+            lessons[id] = { bestAccuracy: accuracy, completions: 1, lastCompletedAt: at }
+          }
+          return { lessons }
         }),
     }),
     { name: 'palabrabox-course-progress', version: 1 },
