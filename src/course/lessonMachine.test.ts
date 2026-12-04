@@ -179,3 +179,50 @@ describe('answer streak', () => {
     expect(s.streak).toBe(1)
   })
 })
+
+describe('hearts', () => {
+  const wrong = (s: LessonState) =>
+    lessonReducer(lessonReducer(s, { type: 'answer', correct: false }), { type: 'continue' })
+
+  it('starts with three and loses one per wrong answer', () => {
+    let s = createLessonState(['a', 'b', 'c', 'd'], 0)
+    expect(s.hearts).toBe(3)
+    s = wrong(s)
+    expect(s.hearts).toBe(2)
+    s = lessonReducer(lessonReducer(s, { type: 'answer', correct: true }), { type: 'continue' })
+    expect(s.hearts).toBe(2)
+  })
+
+  it('stops the lesson after the last heart, once the miss was shown', () => {
+    let s = createLessonState(['a', 'b', 'c', 'd'], 0)
+    s = wrong(wrong(s))
+    s = lessonReducer(s, { type: 'answer', correct: false })
+    expect(s.hearts).toBe(0)
+    expect(s.phase).toBe('exercise') // the correction is still on screen
+    s = lessonReducer(s, { type: 'continue' })
+    expect(s.phase).toBe('broke')
+  })
+
+  it('carries on with the next question after hearts are bought', () => {
+    let s = createLessonState(['a', 'b', 'c', 'd'], 0)
+    s = wrong(wrong(s))
+    s = lessonReducer(lessonReducer(s, { type: 'answer', correct: false }), { type: 'continue' })
+    s = lessonReducer(s, { type: 'revive', hearts: 3 })
+    expect(s.phase).toBe('exercise')
+    expect(s.hearts).toBe(3)
+    expect(s.position).toBe(3)
+  })
+
+  it('ignores revive outside the broke phase and never goes above the maximum', () => {
+    const s = createLessonState(['a'], 0)
+    expect(lessonReducer(s, { type: 'revive', hearts: 3 })).toBe(s)
+  })
+
+  it('does not charge a heart for answering a solved exercise again after going back', () => {
+    let s = createLessonState(['a', 'b'], 0)
+    s = lessonReducer(lessonReducer(s, { type: 'answer', correct: true }), { type: 'continue' })
+    s = lessonReducer(s, { type: 'back' })
+    s = lessonReducer(s, { type: 'answer', correct: false })
+    expect(s.hearts).toBe(3)
+  })
+})

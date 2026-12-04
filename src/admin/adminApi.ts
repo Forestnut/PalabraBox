@@ -43,7 +43,7 @@ export function adminUndoFrom(db: SupabaseClient, lessonId: string): Promise<num
   return call<number>(db, 'admin_undo_from', { p_lesson_id: lessonId })
 }
 
-/** Forgets the admin's own progress, tape and coins. */
+/** Forgets the admin's own progress, streak and coins. */
 export async function adminResetMyProgress(db: SupabaseClient): Promise<boolean> {
   try {
     const { error } = await db.rpc('admin_reset_my_progress')

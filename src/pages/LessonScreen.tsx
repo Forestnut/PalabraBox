@@ -3,7 +3,7 @@ import { useNavigate, useParams } from 'react-router-dom'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faChevronLeft, faXmark } from '@fortawesome/free-solid-svg-icons'
+import { faChevronLeft, faHeart, faXmark } from '@fortawesome/free-solid-svg-icons'
 import { DEFAULT_COURSE_SLUG, fetchCourseTree, fetchLesson, prefetchLesson } from '../course/api'
 import { buildExercise, type ExerciseView } from '../course/exercises'
 import {
@@ -13,6 +13,7 @@ import {
   lessonProgress,
   lessonReducer,
   lessonSummary,
+  MAX_HEARTS,
 } from '../course/lessonMachine'
 import { languageName, type stringsFor } from '../course/strings'
 import { useUiLang } from '../course/useUiLang'
@@ -24,6 +25,7 @@ import { ChoiceExercise } from '../components/lesson/ChoiceExercise'
 import { ExplanationCard } from '../components/lesson/ExplanationCard'
 import { FeedbackBar, type Feedback } from '../components/lesson/FeedbackBar'
 import { LessonSummary } from '../components/lesson/LessonSummary'
+import { OutOfHearts } from '../components/lesson/OutOfHearts'
 import { TypeExercise } from '../components/lesson/TypeExercise'
 import { TypeExerciseHint } from '../components/lesson/TypeExerciseHint'
 import { Button } from '../components/ui/Button'
@@ -217,6 +219,24 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
               <div className="absolute inset-x-2 top-1 h-1 rounded-full bg-white/40" />
             </motion.div>
           </div>
+          <div
+            className="flex items-center gap-1 text-pb-error"
+            role="img"
+            aria-label={`${t('heartsLabel')}: ${state.hearts}`}
+          >
+            {Array.from({ length: MAX_HEARTS }, (_, i) => (
+              <motion.span
+                key={i}
+                animate={i < state.hearts ? { scale: 1 } : { scale: 0.85 }}
+                transition={{ type: 'spring', stiffness: 400, damping: 14 }}
+              >
+                <FontAwesomeIcon
+                  icon={faHeart}
+                  className={i < state.hearts ? 'text-lg' : 'text-lg opacity-25'}
+                />
+              </motion.span>
+            ))}
+          </div>
           {isAdmin && (
             <AdminLessonBar
               key={`admin-${state.position}`}
@@ -284,6 +304,15 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
           }}
           onContinue={() => dispatch({ type: 'continue' })}
           streak={state.streak}
+        />
+      )}
+
+      {state.phase === 'broke' && (
+        <OutOfHearts
+          hasAccount={auth.status === 'account'}
+          onRevive={(hearts) => dispatch({ type: 'revive', hearts })}
+          onLeave={() => navigate('/learn')}
+          t={t}
         />
       )}
 
