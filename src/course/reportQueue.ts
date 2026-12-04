@@ -3,7 +3,7 @@
 // `complete_lesson` is what grades a run and pays Boxcoins, so a result lost to a bad connection would
 // silently cost the learner their reward. Failed reports are kept in localStorage and replayed when the
 // user is back online. The server stays the judge: replaying the same answers is safe because coins are
-// only paid on the first completion.
+// only paid on the first completion, and the run id makes the server count a replayed run once.
 
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { submitLesson, type LessonAnswer } from './progressSync'
@@ -12,6 +12,8 @@ export interface QueuedReport {
   userId: string
   lessonId: string
   answers: LessonAnswer[]
+  /** Identifies this run to the server so a replay is not counted twice (absent on old entries). */
+  runId?: string
   queuedAt: number
 }
 
@@ -74,8 +76,9 @@ export async function reportLessonQueued(
   lessonId: string,
   answers: LessonAnswer[],
 ) {
-  const outcome = await submitLesson(db, lessonId, answers)
-  if (outcome.retry) enqueueReport({ userId, lessonId, answers, queuedAt: Date.now() })
+  const runId = crypto.randomUUID()
+  const outcome = await submitLesson(db, lessonId, answers, runId)
+  if (outcome.retry) enqueueReport({ userId, lessonId, answers, runId, queuedAt: Date.now() })
   return outcome.result
 }
 
@@ -92,7 +95,7 @@ export async function flushQueue(db: SupabaseClient, userId: string): Promise<nu
   let delivered = 0
   try {
     for (const entry of loadQueue().filter((e) => e.userId === userId)) {
-      const outcome = await submitLesson(db, entry.lessonId, entry.answers)
+      const outcome = await submitLesson(db, entry.lessonId, entry.answers, entry.runId)
       if (outcome.retry) break
       saveQueue(loadQueue().filter((e) => !(e.userId === userId && e.lessonId === entry.lessonId)))
       if (outcome.result) delivered++
