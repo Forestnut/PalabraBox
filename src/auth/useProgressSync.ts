@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { supabase } from '../lib/supabase'
 import { syncProgress } from '../course/progressSync'
+import { flushQueue } from '../course/reportQueue'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { useAuth } from './AuthProvider'
 import type { SupabaseClient } from '@supabase/supabase-js'
@@ -16,14 +17,19 @@ export function useProgressSync() {
     let alive = true
     const store = useCourseProgressStore.getState()
     store.switchOwner(userId)
-    void syncProgress(
-      supabase as unknown as SupabaseClient,
-      useCourseProgressStore.getState().lessons,
-    ).then((merged) => {
-      if (alive && merged) useCourseProgressStore.getState().replaceLessons(merged)
-    })
+    const db = supabase as unknown as SupabaseClient
+    // Queued results go first: syncProgress would otherwise import those lessons as unverified
+    // guest progress, and the server would then pay no coins when the real report arrives.
+    void flushQueue(db, userId)
+      .then(() => syncProgress(db, useCourseProgressStore.getState().lessons))
+      .then((merged) => {
+        if (alive && merged) useCourseProgressStore.getState().replaceLessons(merged)
+      })
+    const retry = () => void flushQueue(db, userId)
+    window.addEventListener('online', retry)
     return () => {
       alive = false
+      window.removeEventListener('online', retry)
     }
   }, [userId])
 }
