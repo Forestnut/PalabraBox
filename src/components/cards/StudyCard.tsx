@@ -125,8 +125,8 @@ export function StudyCard({
         transition={{ duration: 0.45, ease: [0.4, 0, 0.2, 1] }}
         style={{ transformStyle: 'preserve-3d' }}
       >
-        <div className={cn(face, 'bg-white border-pb-line')} style={hidden}>
-          <span className="rounded-full bg-pb-sand px-2.5 py-0.5 text-[11px] font-black uppercase tracking-widest text-pb-text-light">
+        <div className={cn(face, 'bg-orange-50 border-orange-200')} style={hidden}>
+          <span className="rounded-full bg-white/80 px-2.5 py-0.5 text-[11px] font-black uppercase tracking-widest text-pb-text-light">
             {card.front.lang}
           </span>
           <h2 className="text-4xl sm:text-5xl font-black tracking-tight text-pb-dark break-words">
@@ -141,13 +141,13 @@ export function StudyCard({
         </div>
 
         <div
-          className={cn(face, 'bg-orange-50 border-orange-200')}
+          className={cn(face, 'bg-white border-pb-line')}
           style={{ ...hidden, transform: 'rotateY(180deg)' }}
         >
-          <span className="rounded-full bg-white/80 px-2.5 py-0.5 text-[11px] font-black uppercase tracking-widest text-pb-text-light">
+          <span className="rounded-full bg-pb-sand px-2.5 py-0.5 text-[11px] font-black uppercase tracking-widest text-pb-text-light">
             {card.back.lang}
           </span>
-          <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-pb-emerald break-words">
+          <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-pb-dark break-words">
             {card.back.text}
           </h2>
           <SpeakButton
@@ -156,7 +156,7 @@ export function StudyCard({
             onClick={() => onSpeak(card.back.text, card.back.lang)}
           />
           {card.example && (
-            <div className="mt-1 w-full rounded-2xl bg-white/80 border-2 border-orange-100 px-4 py-3 text-left">
+            <div className="mt-1 w-full rounded-2xl bg-pb-sand/60 border-2 border-pb-line px-4 py-3 text-left">
               <p className="text-[11px] font-black uppercase tracking-widest text-pb-text-light">
                 {labels.example}
               </p>
