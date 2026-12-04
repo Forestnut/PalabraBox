@@ -70,6 +70,17 @@ textarea {
   min-height: 100dvh;
 }
 
+/* Height of the bottom tab bar (phones and tablets), 0 where it is not shown. Pages size themselves
+   to 100dvh minus this, so nothing hides behind it. */
+:root {
+  --pb-tabbar: 0px;
+}
+@media (max-width: 1023px) {
+  :root[data-tabs] {
+    --pb-tabbar: calc(4.25rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 /* Ensure all interactive elements have minimum touch target */
 button,
 a,
