@@ -4,6 +4,7 @@ import {
   fetchFriendCode,
   fetchFriends,
   fetchNewGifts,
+  fetchWeeklyRanking,
   respondFriendRequest,
   sendFriendRequest,
   sendGift,
@@ -99,5 +100,23 @@ describe('friends api', () => {
       .mockResolvedValue({ data: [{ sender_name: 'Ola', amount: 10 }], error: null })
     expect(await fetchNewGifts(db(rpc))).toEqual([{ from: 'Ola', amount: 10 }])
     expect(await fetchNewGifts(fail('x'))).toEqual([])
+  })
+})
+
+describe('weekly ranking', () => {
+  it('maps the rows and returns null on failure', async () => {
+    const rpc = vi.fn().mockResolvedValue({
+      data: [{ user_id: 'u1', display_name: 'Ola', is_me: true, lessons: 4, outfits: ['cap'] }],
+      error: null,
+    })
+    expect(await fetchWeeklyRanking(db(rpc))).toEqual([
+      { id: 'u1', name: 'Ola', isMe: true, lessons: 4, outfits: ['cap'] },
+    ])
+    expect(await fetchWeeklyRanking(fail('account required'))).toBeNull()
+    expect(
+      await fetchWeeklyRanking(
+        db(vi.fn().mockResolvedValue({ data: [{ lessons: 'x' }], error: null })),
+      ),
+    ).toBeNull()
   })
 })

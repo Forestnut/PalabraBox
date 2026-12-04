@@ -25,11 +25,13 @@ import {
   fetchFriendCode,
   fetchFriends,
   fetchNewGifts,
+  fetchWeeklyRanking,
   removeFriend,
   respondFriendRequest,
   sendFriendRequest,
   sendGift,
   type Friend,
+  type RankingRow,
   type FriendsError,
 } from '../economy/friendsApi'
 import { sortOutfits } from '../economy/wardrobeStore'
@@ -77,6 +79,7 @@ export default function FriendsPage() {
   const [notice, setNotice] = useState<Notice>(null)
   const [sheetOpen, setSheetOpen] = useState(false)
   const [gifts, setGifts] = useState<string[]>([])
+  const [ranking, setRanking] = useState<RankingRow[]>([])
 
   const refresh = useCallback(async () => {
     const list = await fetchFriends(db)
@@ -86,16 +89,18 @@ export default function FriendsPage() {
   useEffect(() => {
     if (!account) return
     let alive = true
-    void Promise.all([fetchFriendCode(db), fetchFriends(db), fetchNewGifts(db)]).then(
-      ([c, list, got]) => {
-        if (!alive) return
-        if (c) setCode(c)
-        if (list) setFriends(list)
-        setGifts(
-          got.map((g) => t('giftReceived', { name: g.from ?? t('friendsAnon'), n: g.amount })),
-        )
-      },
-    )
+    void Promise.all([
+      fetchFriendCode(db),
+      fetchFriends(db),
+      fetchNewGifts(db),
+      fetchWeeklyRanking(db),
+    ]).then(([c, list, got, board]) => {
+      if (!alive) return
+      if (c) setCode(c)
+      if (list) setFriends(list)
+      if (board) setRanking(board)
+      setGifts(got.map((g) => t('giftReceived', { name: g.from ?? t('friendsAnon'), n: g.amount })))
+    })
     return () => {
       alive = false
     }
@@ -253,6 +258,43 @@ export default function FriendsPage() {
                     </Button>
                   </Card>
                 ))}
+              </section>
+            )}
+
+            {ranking.length > 1 && (
+              <section className="flex flex-col gap-3">
+                <h2 className="text-sm font-bold uppercase tracking-wider text-pb-text-light">
+                  {t('rankingTitle')}
+                </h2>
+                <Card className="flex flex-col gap-1 !p-2">
+                  <ol>
+                    {ranking.map((r, i) => (
+                      <li
+                        key={r.id}
+                        className={`flex items-center gap-3 rounded-xl px-2 py-1.5 ${r.isMe ? 'bg-amber-50' : ''}`}
+                      >
+                        <span className="w-6 text-center font-black text-pb-text-light">
+                          {i < 3 && r.lessons > 0 ? (
+                            <FontAwesomeIcon
+                              icon={faMedal}
+                              className={['text-amber-500', 'text-slate-400', 'text-orange-700'][i]}
+                              aria-label={String(i + 1)}
+                            />
+                          ) : (
+                            i + 1
+                          )}
+                        </span>
+                        <Mascot mood="idle" size="sm" outfits={sortOutfits(r.outfits)} />
+                        <span className="flex-1 min-w-0 truncate font-extrabold">
+                          {r.name ?? t('friendsAnon')}
+                        </span>
+                        <span className="text-sm font-bold text-pb-text-light">
+                          {t('rankingLessons', { n: r.lessons })}
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
+                </Card>
               </section>
             )}
 
