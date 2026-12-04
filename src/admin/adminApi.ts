@@ -103,6 +103,7 @@ const userRowSchema = z.object({
   last_sign_in_at: z.string().nullable(),
   lessons_done: z.number().int(),
   boxcoins: z.number().int(),
+  total: z.coerce.number().int(),
 })
 
 export interface AdminUser {
@@ -117,24 +118,44 @@ export interface AdminUser {
   boxcoins: number
 }
 
-/** Every user with their role and a little activity; null when the server refused or failed. */
-export async function fetchAdminUsers(db: SupabaseClient): Promise<AdminUser[] | null> {
+export const ADMIN_PAGE_SIZE = 20
+
+export interface AdminUsersPage {
+  users: AdminUser[]
+  /** How many users match the search in all, not just on this page. */
+  total: number
+}
+
+/** One page of users matching the name or e-mail (empty = everyone); null when the server refused or failed. */
+export async function fetchAdminUsers(
+  db: SupabaseClient,
+  query = '',
+  offset = 0,
+  limit = ADMIN_PAGE_SIZE,
+): Promise<AdminUsersPage | null> {
   try {
-    const { data, error } = await db.rpc('admin_list_users')
+    const { data, error } = await db.rpc('admin_search_users', {
+      p_query: query,
+      p_limit: limit,
+      p_offset: offset,
+    })
     if (error) return null
     const rows = z.array(userRowSchema).safeParse(data)
     if (!rows.success) return null
-    return rows.data.map((r) => ({
-      id: r.user_id,
-      email: r.email,
-      displayName: r.display_name,
-      role: r.role,
-      providers: r.providers,
-      createdAt: r.created_at,
-      lastSignInAt: r.last_sign_in_at,
-      lessonsDone: r.lessons_done,
-      boxcoins: r.boxcoins,
-    }))
+    return {
+      total: rows.data[0]?.total ?? 0,
+      users: rows.data.map((r) => ({
+        id: r.user_id,
+        email: r.email,
+        displayName: r.display_name,
+        role: r.role,
+        providers: r.providers,
+        createdAt: r.created_at,
+        lastSignInAt: r.last_sign_in_at,
+        lessonsDone: r.lessons_done,
+        boxcoins: r.boxcoins,
+      })),
+    }
   } catch {
     return null
   }
