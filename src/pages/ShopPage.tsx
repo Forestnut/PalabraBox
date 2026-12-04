@@ -34,7 +34,7 @@ export default function ShopPage() {
     if (coins !== null) setBalance(coins)
     if (all) {
       useWardrobeStore.getState().setOutfits(all)
-      setNotice(null)
+      setNotice((n) => (n === 'load' ? null : n))
     } else {
       setNotice('load')
     }
