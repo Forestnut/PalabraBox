@@ -2,6 +2,9 @@ import { describe, expect, it, vi } from 'vitest'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import {
   adminCompleteLesson,
+  adminGrantBoxcoins,
+  adminSetOutfit,
+  fetchAdminUserOutfits,
   adminCompleteThrough,
   adminResetMyProgress,
   adminUndoFrom,
@@ -101,5 +104,31 @@ describe('user management', () => {
     expect(await setUserRole(dbWith(rpc), 'u2', 'user')).toBe(true)
     expect(rpc).toHaveBeenCalledWith('admin_set_role', { p_user_id: 'u2', p_role: 'user' })
     expect(await setUserRole(dbWith(refused()), 'u2', 'user')).toBe(false)
+  })
+})
+
+describe('shop and coin tools', () => {
+  it('grants coins and returns the balance', async () => {
+    const rpc = ok(120)
+    expect(await adminGrantBoxcoins(dbWith(rpc), 'u1', 20)).toBe(120)
+    expect(rpc).toHaveBeenCalledWith('admin_grant_boxcoins', { p_user_id: 'u1', p_amount: 20 })
+    expect(await adminGrantBoxcoins(dbWith(refused()), 'u1', -500)).toBeNull()
+  })
+
+  it('lists and changes owned outfits', async () => {
+    expect(await fetchAdminUserOutfits(dbWith(ok(['crown', 'cap'])), 'u1')).toEqual([
+      'crown',
+      'cap',
+    ])
+    expect(await fetchAdminUserOutfits(dbWith(ok([1])), 'u1')).toBeNull()
+    expect(await fetchAdminUserOutfits(dbWith(refused()), 'u1')).toBeNull()
+    const rpc = ok(null)
+    expect(await adminSetOutfit(dbWith(rpc), 'u1', 'crown', true)).toBe(true)
+    expect(rpc).toHaveBeenCalledWith('admin_set_outfit', {
+      p_user_id: 'u1',
+      p_outfit_id: 'crown',
+      p_owned: true,
+    })
+    expect(await adminSetOutfit(dbWith(offline()), 'u1', 'crown', false)).toBe(false)
   })
 })

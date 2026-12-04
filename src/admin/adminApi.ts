@@ -18,7 +18,7 @@ export async function fetchIsAdmin(db: SupabaseClient): Promise<boolean> {
 async function call<T>(
   db: SupabaseClient,
   fn: string,
-  args?: Record<string, string>,
+  args?: Record<string, string | number | boolean>,
 ): Promise<T | null> {
   try {
     const { data, error } = await db.rpc(fn, args)
@@ -47,6 +47,44 @@ export function adminUndoFrom(db: SupabaseClient, lessonId: string): Promise<num
 export async function adminResetMyProgress(db: SupabaseClient): Promise<boolean> {
   try {
     const { error } = await db.rpc('admin_reset_my_progress')
+    return !error
+  } catch {
+    return false
+  }
+}
+
+/** Gives (or with a negative amount takes) Boxcoins; resolves to the new balance, null when refused. */
+export function adminGrantBoxcoins(
+  db: SupabaseClient,
+  userId: string,
+  amount: number,
+): Promise<number | null> {
+  return call<number>(db, 'admin_grant_boxcoins', { p_user_id: userId, p_amount: amount })
+}
+
+/** The outfit ids a user owns; null when refused or failed. */
+export async function fetchAdminUserOutfits(
+  db: SupabaseClient,
+  userId: string,
+): Promise<string[] | null> {
+  const rows = await call<unknown>(db, 'admin_user_outfits', { p_user_id: userId })
+  const parsed = z.array(z.string()).safeParse(rows)
+  return parsed.success ? parsed.data : null
+}
+
+/** Gives a user an outfit for free, or takes it back. */
+export async function adminSetOutfit(
+  db: SupabaseClient,
+  userId: string,
+  outfitId: string,
+  owned: boolean,
+): Promise<boolean> {
+  try {
+    const { error } = await db.rpc('admin_set_outfit', {
+      p_user_id: userId,
+      p_outfit_id: outfitId,
+      p_owned: owned,
+    })
     return !error
   } catch {
     return false

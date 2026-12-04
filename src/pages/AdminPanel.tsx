@@ -13,6 +13,7 @@ import { type AdminUser, type AppRole, fetchAdminUsers, setUserRole } from '../a
 import { useAdminStatus } from '../admin/useIsAdmin'
 import { useAuth } from '../auth/AuthProvider'
 import { Mascot } from '../components/ui/Mascot'
+import { ShopCoinsTools } from '../components/admin/ShopCoinsTools'
 import { useUiLang } from '../course/useUiLang'
 import { supabase } from '../lib/supabase'
 import { cn } from '../utils/cn'
@@ -102,6 +103,16 @@ export default function AdminPanel() {
             </button>
           </div>
         </section>
+
+        {users && users.length > 0 && (
+          <ShopCoinsTools
+            db={db}
+            users={users}
+            onBalance={(id, boxcoins) =>
+              setUsers((list) => list?.map((u) => (u.id === id ? { ...u, boxcoins } : u)) ?? list)
+            }
+          />
+        )}
 
         <section aria-labelledby="admin-users" className="mt-8">
           <div className="flex items-center gap-3 mb-2">
