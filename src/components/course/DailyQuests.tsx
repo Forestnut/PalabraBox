@@ -7,13 +7,15 @@ import { supabase } from '../../lib/supabase'
 import { useUiLang } from '../../course/useUiLang'
 import { claimQuest, fetchDailyQuests, type DailyQuest } from '../../economy/questApi'
 import { Button } from '../ui/Button'
+import { lessonsKey } from '../../course/plurals'
 
 const db = supabase as unknown as SupabaseClient
 
 /** Today's quests for a signed-in account; renders nothing until the server has answered. */
 export function DailyQuests() {
-  const { t } = useUiLang()
+  const { t, uiLang } = useUiLang()
   const [quests, setQuests] = useState<DailyQuest[] | null>(null)
+  const [loadFailed, setLoadFailed] = useState(false)
   const [busy, setBusy] = useState<string | null>(null)
   const [failed, setFailed] = useState(false)
 
@@ -25,7 +27,9 @@ export function DailyQuests() {
   useEffect(() => {
     let alive = true
     void fetchDailyQuests(db).then((list) => {
-      if (alive && list) setQuests(list)
+      if (!alive) return
+      if (list) setQuests(list)
+      else setLoadFailed(true)
     })
     return () => {
       alive = false
@@ -41,7 +45,21 @@ export function DailyQuests() {
     setBusy(null)
   }
 
-  if (!quests || quests.length === 0) return null
+  if (!quests && loadFailed) return null
+  if (!quests) {
+    return (
+      <section
+        aria-busy="true"
+        className="w-full rounded-2xl bg-white border-2 border-pb-line shadow-glass p-4 flex flex-col gap-3"
+      >
+        <div className="h-5 w-32 rounded-full bg-pb-sand animate-pulse" />
+        {[0, 1, 2].map((i) => (
+          <div key={i} className="h-10 rounded-xl bg-pb-sand/70 animate-pulse" />
+        ))}
+      </section>
+    )
+  }
+  if (quests.length === 0) return null
 
   return (
     <section className="w-full rounded-2xl bg-white border-2 border-pb-line shadow-glass p-4 flex flex-col gap-3">
@@ -54,7 +72,7 @@ export function DailyQuests() {
               <div className="flex-1 min-w-0 flex flex-col gap-1.5">
                 <div className="flex items-baseline justify-between gap-2">
                   <span className="text-sm font-extrabold truncate">
-                    {t(q.target === 1 ? 'questLessonsOne' : 'questLessonsMany', { n: q.target })}
+                    {t(lessonsKey(uiLang, q.target), { n: q.target })}
                   </span>
                   <span className="text-xs font-bold text-pb-text-light shrink-0">
                     {q.progress}/{q.target}

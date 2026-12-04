@@ -167,29 +167,33 @@ export default function ProfilePage() {
                     label: t('profileStatStreak'),
                     value: String(streakDays),
                     tint: 'text-pb-amber-ink',
+                    tile: 'bg-orange-50 border-orange-200 shadow-[0_3px_0_0_#fed7aa]',
                   },
                   {
                     icon: faBookOpen,
                     label: t('profileStatLessons'),
                     value: String(lessonCount),
                     tint: 'text-pb-emerald',
+                    tile: 'bg-emerald-50 border-emerald-200 shadow-[0_3px_0_0_#a7f3d0]',
                   },
                   {
                     icon: faCoins,
                     label: t('profileStatCoins'),
                     value: coins === null ? '–' : String(coins),
                     tint: 'text-pb-amber-ink',
+                    tile: 'bg-amber-50 border-amber-200 shadow-[0_3px_0_0_#fde68a]',
                   },
                   {
                     icon: faMedal,
                     label: t('profileStatStamps'),
                     value: `${stamps.gold} / ${stamps.silver} / ${stamps.bronze}`,
-                    tint: 'text-pb-text-light',
+                    tint: 'text-amber-500',
+                    tile: 'bg-sky-50 border-sky-200 shadow-[0_3px_0_0_#bae6fd]',
                   },
                 ].map((x) => (
                   <div
                     key={x.label}
-                    className="rounded-xl bg-pb-bg border-2 border-pb-line px-3 py-2.5 flex items-center gap-3"
+                    className={`rounded-xl border-2 px-3 py-2.5 flex items-center gap-3 ${x.tile}`}
                   >
                     <FontAwesomeIcon icon={x.icon} className={`text-xl ${x.tint}`} />
                     <div className="leading-tight min-w-0">

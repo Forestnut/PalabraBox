@@ -11,6 +11,7 @@ import {
   faBookOpen,
   faCloud,
   faShieldHalved,
+  faUser,
 } from '@fortawesome/free-solid-svg-icons'
 import { CourseSwitcher } from '../components/course/CourseSwitcher'
 import { DailyQuests } from '../components/course/DailyQuests'
@@ -115,25 +116,45 @@ export default function MainMenu() {
               <FontAwesomeIcon icon={faPlay} className="mr-2 text-base" />
               {t('menuPlay').toUpperCase()}
             </Button>
-            {/* On phones and tablets the tab bar already leads to the flashcards. */}
-            <Button
-              variant="secondary"
-              size="lg"
-              className="hidden lg:flex"
-              onClick={() => navigate('/cards')}
-            >
-              <FontAwesomeIcon icon={faLayerGroup} className="mr-2 text-base" />
-              {t('menuCards').toUpperCase()}
-            </Button>
-            <Button
-              variant="ghost"
-              size="lg"
-              className="hidden lg:flex"
-              onClick={() => navigate('/shop')}
-            >
-              <FontAwesomeIcon icon={faShirt} className="mr-2 text-base" />
-              {t('shopTitle').toUpperCase()}
-            </Button>
+            {/* On phones and tablets the tab bar already leads here; on a desktop these are the doors. */}
+            <div className="hidden lg:grid grid-cols-3 gap-3">
+              {[
+                {
+                  to: '/cards',
+                  icon: faLayerGroup,
+                  label: t('menuCards'),
+                  tint: 'bg-emerald-100 text-pb-emerald',
+                },
+                {
+                  to: '/shop',
+                  icon: faShirt,
+                  label: t('shopTitle'),
+                  tint: 'bg-pink-100 text-pink-600',
+                },
+                {
+                  to: '/profile',
+                  icon: faUser,
+                  label: t('tabProfile'),
+                  tint: 'bg-sky-100 text-sky-600',
+                },
+              ].map((x) => (
+                <button
+                  key={x.to}
+                  type="button"
+                  onClick={() => navigate(x.to)}
+                  className="group flex flex-col items-center gap-2 rounded-2xl bg-white border-2 border-pb-line px-2 py-3 shadow-[0_3px_0_0_#e6dfd2] transition-[box-shadow,border-color] hover:border-pb-amber/50 hover:shadow-[0_5px_0_0_#e6dfd2] active:shadow-none cursor-pointer"
+                >
+                  <span
+                    className={`flex h-11 w-11 items-center justify-center rounded-xl text-lg transition-transform duration-200 group-hover:scale-110 group-hover:-rotate-6 ${x.tint}`}
+                  >
+                    <FontAwesomeIcon icon={x.icon} />
+                  </span>
+                  <span className="text-xs font-black uppercase tracking-wide text-pb-dark">
+                    {x.label}
+                  </span>
+                </button>
+              ))}
+            </div>
           </div>
 
           {/* Progress: three facts, nothing else */}
