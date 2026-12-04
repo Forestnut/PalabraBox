@@ -61,7 +61,11 @@ describe('getCapabilities', () => {
     vi.advanceTimersByTime(1000)
     const caps = await capsPromise
     expect(caps.supported).toBe(true)
-    expect(caps.canPlay('en')).toBe(false)
+    expect(caps.listed).toBe(false)
+    // An empty list is not proof of silence: Chrome on Android hides its voices yet speaks en/es fine.
+    expect(caps.canPlay('en')).toBe(true)
+    expect(caps.canPlay('es')).toBe(true)
+    expect(caps.bestVoice('en')).toBeNull()
     vi.useRealTimers()
   })
 
@@ -79,5 +83,24 @@ describe('getCapabilities', () => {
     expect(caps.voices.es).toEqual([])
     expect(caps.voices.pl).toEqual([])
     expect(caps.bestVoice('en')).toBeNull()
+  })
+
+  it('believes a real list without the language on desktop', async () => {
+    installSpeechSynthesisMock([mockVoice('Google 日本語', 'ja-JP')])
+    const caps = await getCapabilities()
+    expect(caps.listed).toBe(true)
+    expect(caps.canPlay('en')).toBe(false)
+  })
+
+  it('does not trust a partial voice list on Android', async () => {
+    const ua = vi
+      .spyOn(navigator, 'userAgent', 'get')
+      .mockReturnValue('Mozilla/5.0 (Linux; Android 14) Chrome/130 Mobile')
+    installSpeechSynthesisMock([mockVoice('Polski', 'pl-PL')])
+    const caps = await getCapabilities()
+    expect(caps.listed).toBe(true)
+    expect(caps.canPlay('en')).toBe(true)
+    expect(caps.canPlay('es')).toBe(true)
+    ua.mockRestore()
   })
 })
