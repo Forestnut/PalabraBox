@@ -12,6 +12,8 @@ const rowSchema = z.object({
   lessons: z.number().int(),
   gold: z.number().int(),
   outfits: z.array(z.string()),
+  shared_streak: z.number().int(),
+  gifted_today: z.boolean(),
 })
 
 export type FriendRelation = 'friend' | 'incoming' | 'outgoing'
@@ -24,6 +26,9 @@ export interface Friend {
   lessons: number
   gold: number
   outfits: string[]
+  /** Days in a row both of you did a lesson. */
+  sharedStreak: number
+  giftedToday: boolean
 }
 
 export type FriendsError = 'unknown_code' | 'self' | 'connected' | 'too_many' | 'failed'
@@ -44,6 +49,8 @@ export async function fetchFriends(db: SupabaseClient): Promise<Friend[] | null>
       lessons: r.lessons,
       gold: r.gold,
       outfits: r.outfits,
+      sharedStreak: r.shared_streak,
+      giftedToday: r.gifted_today,
     }))
   } catch {
     return null
@@ -88,3 +95,43 @@ export const respondFriendRequest = (db: SupabaseClient, userId: string, accept:
 
 export const removeFriend = (db: SupabaseClient, userId: string) =>
   run(db, 'remove_friend', { p_user: userId })
+
+/** What a gift between friends moves (the database has the same number). */
+export const GIFT_AMOUNT = 10
+
+export type GiftResult =
+  { ok: true; balance: number } | { ok: false; reason: 'short' | 'today' | 'failed' }
+
+/** Sends 10 of your Boxcoins to a friend; one gift per friend per day. */
+export async function sendGift(db: SupabaseClient, userId: string): Promise<GiftResult> {
+  try {
+    const { data, error } = await db.rpc('send_gift', { p_user: userId })
+    if (error) {
+      if (error.message.includes('insufficient_boxcoins')) return { ok: false, reason: 'short' }
+      if (error.message.includes('gift_today')) return { ok: false, reason: 'today' }
+      return { ok: false, reason: 'failed' }
+    }
+    return typeof data === 'number' ? { ok: true, balance: data } : { ok: false, reason: 'failed' }
+  } catch {
+    return { ok: false, reason: 'failed' }
+  }
+}
+
+const giftRowSchema = z.object({ sender_name: z.string().nullable(), amount: z.number().int() })
+
+export interface NewGift {
+  from: string | null
+  amount: number
+}
+
+/** Gifts not seen yet (asking marks them seen); empty on any failure. */
+export async function fetchNewGifts(db: SupabaseClient): Promise<NewGift[]> {
+  try {
+    const { data, error } = await db.rpc('get_new_gifts')
+    if (error) return []
+    const rows = z.array(giftRowSchema).safeParse(data)
+    return rows.success ? rows.data.map((r) => ({ from: r.sender_name, amount: r.amount })) : []
+  } catch {
+    return []
+  }
+}

@@ -1,7 +1,15 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { SupabaseClient } from '@supabase/supabase-js'
+import type { IconDefinition } from '@fortawesome/fontawesome-svg-core'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faFire, faMedal, faUserPlus } from '@fortawesome/free-solid-svg-icons'
+import {
+  faBookOpen,
+  faFire,
+  faGift,
+  faMedal,
+  faUserGroup,
+  faUserPlus,
+} from '@fortawesome/free-solid-svg-icons'
 import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
@@ -16,9 +24,11 @@ import { supabase } from '../lib/supabase'
 import {
   fetchFriendCode,
   fetchFriends,
+  fetchNewGifts,
   removeFriend,
   respondFriendRequest,
   sendFriendRequest,
+  sendGift,
   type Friend,
   type FriendsError,
 } from '../economy/friendsApi'
@@ -34,6 +44,25 @@ const ERROR_TEXT: Record<FriendsError, StringKey> = {
   failed: 'friendsFailed',
 }
 
+function Stat({
+  icon,
+  tint,
+  label,
+  value,
+}: {
+  icon: IconDefinition
+  tint: string
+  label: string
+  value: number
+}) {
+  return (
+    <span className="flex items-center gap-1.5" title={label} aria-label={`${label}: ${value}`}>
+      <FontAwesomeIcon icon={icon} className={tint} />
+      {value}
+    </span>
+  )
+}
+
 type Notice = { ok: boolean; text: StringKey } | null
 
 export default function FriendsPage() {
@@ -47,6 +76,7 @@ export default function FriendsPage() {
   const [copied, setCopied] = useState(false)
   const [notice, setNotice] = useState<Notice>(null)
   const [sheetOpen, setSheetOpen] = useState(false)
+  const [gifts, setGifts] = useState<string[]>([])
 
   const refresh = useCallback(async () => {
     const list = await fetchFriends(db)
@@ -56,15 +86,20 @@ export default function FriendsPage() {
   useEffect(() => {
     if (!account) return
     let alive = true
-    void Promise.all([fetchFriendCode(db), fetchFriends(db)]).then(([c, list]) => {
-      if (!alive) return
-      if (c) setCode(c)
-      if (list) setFriends(list)
-    })
+    void Promise.all([fetchFriendCode(db), fetchFriends(db), fetchNewGifts(db)]).then(
+      ([c, list, got]) => {
+        if (!alive) return
+        if (c) setCode(c)
+        if (list) setFriends(list)
+        setGifts(
+          got.map((g) => t('giftReceived', { name: g.from ?? t('friendsAnon'), n: g.amount })),
+        )
+      },
+    )
     return () => {
       alive = false
     }
-  }, [account])
+  }, [account, t])
 
   async function add(e: React.FormEvent) {
     e.preventDefault()
@@ -85,6 +120,16 @@ export default function FriendsPage() {
     setBusy(true)
     const res = await fn()
     setNotice(res.ok ? null : { ok: false, text: 'friendsFailed' })
+    await refresh()
+    setBusy(false)
+  }
+
+  async function gift(f: Friend) {
+    setBusy(true)
+    const res = await sendGift(db, f.id)
+    if (res.ok) setNotice({ ok: true, text: 'friendsGiftSent' })
+    else if (res.reason === 'short') setNotice({ ok: false, text: 'friendsGiftShort' })
+    else if (res.reason === 'failed') setNotice({ ok: false, text: 'friendsFailed' })
     await refresh()
     setBusy(false)
   }
@@ -124,6 +169,16 @@ export default function FriendsPage() {
           </Card>
         ) : (
           <>
+            {gifts.map((g) => (
+              <p
+                key={g}
+                role="status"
+                className="rounded-2xl bg-amber-50 border-2 border-amber-200 px-4 py-3 text-sm font-extrabold text-pb-dark flex items-center gap-2"
+              >
+                <FontAwesomeIcon icon={faGift} className="text-pb-amber-ink" />
+                {g}
+              </p>
+            ))}
             <Card className="flex flex-col gap-3">
               <p className="text-xs font-bold uppercase tracking-wider text-pb-text-light">
                 {t('friendsMyCode')}
@@ -211,41 +266,68 @@ export default function FriendsPage() {
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {rest.map((f) => (
                     <li key={f.id}>
-                      <Card className="flex items-center gap-3">
-                        <Mascot mood="idle" size="sm" outfits={sortOutfits(f.outfits)} />
-                        <div className="flex-1 min-w-0 leading-tight">
-                          <p className="truncate font-extrabold">{nameOf(f)}</p>
-                          {f.relation === 'friend' ? (
-                            <p className="mt-1 flex items-center gap-3 text-sm font-bold text-pb-text-light">
-                              <span
-                                className="flex items-center gap-1.5"
-                                aria-label={t('profileStatStreak')}
-                              >
-                                <FontAwesomeIcon icon={faFire} className="text-pb-amber-ink" />
-                                {f.streak}
-                              </span>
-                              <span
-                                className="flex items-center gap-1.5"
-                                aria-label={t('profileStatStamps')}
-                              >
-                                <FontAwesomeIcon icon={faMedal} className="text-amber-500" />
-                                {f.gold}
-                              </span>
-                            </p>
-                          ) : (
-                            <p className="mt-1 text-sm font-semibold text-pb-text-light">
-                              {t('friendsWaiting')}
-                            </p>
-                          )}
+                      <Card className="flex flex-col gap-3">
+                        <div className="flex items-center gap-3">
+                          <Mascot mood="idle" size="sm" outfits={sortOutfits(f.outfits)} />
+                          <div className="flex-1 min-w-0 leading-tight">
+                            <p className="truncate font-extrabold">{nameOf(f)}</p>
+                            {f.relation === 'friend' ? (
+                              <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-bold text-pb-text-light">
+                                <Stat
+                                  icon={faFire}
+                                  tint="text-pb-amber-ink"
+                                  label={t('profileStatStreak')}
+                                  value={f.streak}
+                                />
+                                <Stat
+                                  icon={faBookOpen}
+                                  tint="text-pb-emerald"
+                                  label={t('profileStatLessons')}
+                                  value={f.lessons}
+                                />
+                                <Stat
+                                  icon={faMedal}
+                                  tint="text-amber-500"
+                                  label={t('profileStatStamps')}
+                                  value={f.gold}
+                                />
+                                {f.sharedStreak > 0 && (
+                                  <Stat
+                                    icon={faUserGroup}
+                                    tint="text-pb-amber-ink"
+                                    label={t('friendsTogether')}
+                                    value={f.sharedStreak}
+                                  />
+                                )}
+                              </p>
+                            ) : (
+                              <p className="mt-1 text-sm font-semibold text-pb-text-light">
+                                {t('friendsWaiting')}
+                              </p>
+                            )}
+                          </div>
                         </div>
-                        <Button
-                          size="sm"
-                          variant="ghost"
-                          disabled={busy}
-                          onClick={() => void act(() => removeFriend(db, f.id))}
-                        >
-                          {t('friendsRemove')}
-                        </Button>
+                        <div className="flex gap-2">
+                          {f.relation === 'friend' && (
+                            <Button
+                              size="sm"
+                              className="flex-1"
+                              disabled={busy || f.giftedToday}
+                              onClick={() => void gift(f)}
+                            >
+                              <FontAwesomeIcon icon={faGift} className="mr-1.5" />
+                              {f.giftedToday ? t('friendsGifted') : t('friendsGift')}
+                            </Button>
+                          )}
+                          <Button
+                            size="sm"
+                            variant="ghost"
+                            disabled={busy}
+                            onClick={() => void act(() => removeFriend(db, f.id))}
+                          >
+                            {t('friendsRemove')}
+                          </Button>
+                        </div>
                       </Card>
                     </li>
                   ))}
