@@ -201,9 +201,14 @@ export default function ProfilePage() {
                   </div>
                 ))}
               </dl>
-              <Button variant="ghost" onClick={() => navigate('/shop')}>
-                {t('profileToShop')}
-              </Button>
+              <div className="flex flex-wrap justify-center gap-3">
+                <Button variant="ghost" onClick={() => navigate('/shop')}>
+                  {t('profileToShop')}
+                </Button>
+                <Button variant="ghost" onClick={() => navigate('/friends')}>
+                  {t('profileFriends')}
+                </Button>
+              </div>
             </Card>
 
             <Card className="flex flex-col gap-1">
