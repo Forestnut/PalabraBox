@@ -1,10 +1,12 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faArrowLeft,
   faArrowsRotate,
+  faCoins,
+  faMagnifyingGlass,
   faRoute,
   faShieldHalved,
   faUserShield,
@@ -13,7 +15,7 @@ import { type AdminUser, type AppRole, fetchAdminUsers, setUserRole } from '../a
 import { useAdminStatus } from '../admin/useIsAdmin'
 import { useAuth } from '../auth/AuthProvider'
 import { Mascot } from '../components/ui/Mascot'
-import { ShopCoinsTools } from '../components/admin/ShopCoinsTools'
+import { AdminUserDetail } from '../components/admin/AdminUserDetail'
 import { useUiLang } from '../course/useUiLang'
 import { supabase } from '../lib/supabase'
 import { cn } from '../utils/cn'
@@ -31,21 +33,38 @@ export default function AdminPanel() {
   const navigate = useNavigate()
   const { userId } = useAuth()
   const status = useAdminStatus()
+  const [input, setInput] = useState('')
+  const [query, setQuery] = useState('')
+  const [reloads, setReloads] = useState(0)
   const [users, setUsers] = useState<AdminUser[] | null>(null)
+  const [total, setTotal] = useState(0)
   const [failed, setFailed] = useState(false)
+  const [moreBusy, setMoreBusy] = useState(false)
   const [notice, setNotice] = useState<string | null>(null)
-  const [busyId, setBusyId] = useState<string | null>(null)
+  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const detailRef = useRef<HTMLDivElement>(null)
 
-  const load = useCallback(() => {
-    void fetchAdminUsers(db).then((list) => {
-      setFailed(list === null)
-      if (list) setUsers(list)
-    })
-  }, [])
+  // Typing waits a moment before it searches, so every keystroke is not a request.
+  useEffect(() => {
+    const timer = window.setTimeout(() => setQuery(input.trim()), 300)
+    return () => window.clearTimeout(timer)
+  }, [input])
 
   useEffect(() => {
-    if (status === 'admin') load()
-  }, [status, load])
+    if (status !== 'admin') return
+    let alive = true
+    void fetchAdminUsers(db, query, 0).then((page) => {
+      if (!alive) return
+      setFailed(page === null)
+      if (page) {
+        setUsers(page.users)
+        setTotal(page.total)
+      }
+    })
+    return () => {
+      alive = false
+    }
+  }, [status, query, reloads])
 
   if (status === 'loading') {
     return (
@@ -56,18 +75,38 @@ export default function AdminPanel() {
   }
   if (status === 'no') return <Navigate to="/menu" replace />
 
+  const loadMore = async () => {
+    if (!users) return
+    setMoreBusy(true)
+    const page = await fetchAdminUsers(db, query, users.length)
+    setMoreBusy(false)
+    if (!page) return setFailed(true)
+    setUsers((list) => [...(list ?? []), ...page.users])
+    setTotal(page.total)
+  }
+
   const changeRole = async (user: AdminUser, role: AppRole) => {
-    setBusyId(user.id)
     setNotice(null)
     const ok = await setUserRole(db, user.id, role)
-    setBusyId(null)
     if (!ok) return setNotice(t('adminRoleFailed'))
     setUsers((list) => list?.map((u) => (u.id === user.id ? { ...u, role } : u)) ?? list)
   }
 
+  const select = (id: string) => {
+    setSelectedId(id)
+    if (window.matchMedia('(max-width: 1023px)').matches) {
+      window.setTimeout(
+        () => detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+        50,
+      )
+    }
+  }
+
+  const selected = users?.find((u) => u.id === selectedId) ?? null
+
   return (
     <div className="h-dvh w-full overflow-y-auto bg-pb-bg text-pb-dark">
-      <div className="max-w-5xl mx-auto px-4 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-8 pt-[max(1rem,env(safe-area-inset-top))] pb-16">
         <header className="flex items-center gap-3 py-3">
           <button
             type="button"
@@ -104,28 +143,18 @@ export default function AdminPanel() {
           </div>
         </section>
 
-        {users && users.length > 0 && (
-          <ShopCoinsTools
-            db={db}
-            users={users}
-            onBalance={(id, boxcoins) =>
-              setUsers((list) => list?.map((u) => (u.id === id ? { ...u, boxcoins } : u)) ?? list)
-            }
-          />
-        )}
-
         <section aria-labelledby="admin-users" className="mt-8">
-          <div className="flex items-center gap-3 mb-2">
+          <div className="flex items-center gap-3 mb-3">
             <h2
               id="admin-users"
               className="text-xs font-black uppercase tracking-widest text-pb-text-light"
             >
               {t('adminUsers')}
-              {users ? ` · ${users.length}` : ''}
+              {users ? ` · ${total}` : ''}
             </h2>
             <button
               type="button"
-              onClick={load}
+              onClick={() => setReloads((n) => n + 1)}
               className="ml-auto inline-flex items-center gap-2 rounded-lg px-3 py-1.5 text-xs font-bold text-pb-dark hover:bg-black/5 cursor-pointer"
             >
               <FontAwesomeIcon icon={faArrowsRotate} />
@@ -133,99 +162,137 @@ export default function AdminPanel() {
             </button>
           </div>
 
-          {notice && (
-            <p role="alert" className="mb-2 text-sm font-bold text-pb-error">
-              {notice}
-            </p>
-          )}
-          {failed && (
-            <p role="alert" className="text-sm font-bold text-pb-error">
-              {t('loadError')}
-            </p>
-          )}
-          {users && users.length === 0 && (
-            <p className="text-sm text-pb-text-light">{t('adminUsersEmpty')}</p>
-          )}
+          <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-6 lg:items-start">
+            <div className="flex flex-col gap-3 lg:order-1">
+              <label className="relative block">
+                <FontAwesomeIcon
+                  icon={faMagnifyingGlass}
+                  className="absolute left-3.5 top-1/2 -translate-y-1/2 text-pb-text-light"
+                />
+                <input
+                  type="search"
+                  value={input}
+                  onChange={(e) => setInput(e.target.value)}
+                  placeholder={t('adminSearch')}
+                  aria-label={t('adminSearch')}
+                  className="h-11 w-full rounded-xl border-2 border-pb-line bg-white pl-10 pr-3 font-semibold focus:outline-none focus:ring-2 focus:ring-pb-amber"
+                />
+              </label>
 
-          {users && users.length > 0 && (
-            <>
-              <div
-                aria-hidden
-                className="hidden md:grid grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto] gap-3 px-4 pb-1 text-xs font-black uppercase tracking-widest text-pb-text-light"
-              >
-                <span>{t('adminColUser')}</span>
-                <span>{t('adminColProgress')}</span>
-                <span>{t('adminColLastSeen')}</span>
-                <span className="text-right">{t('adminColRole')}</span>
-              </div>
-              <ul className="flex flex-col gap-3">
-                {users.map((u) => {
-                  const isMe = u.id === userId
-                  const next: AppRole = u.role === 'admin' ? 'user' : 'admin'
-                  return (
-                    <li
-                      key={u.id}
-                      className="rounded-2xl bg-white p-4 shadow-glass border-2 border-pb-line grid gap-3 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto] md:items-center"
-                    >
-                      <div className="min-w-0">
-                        <p className="font-extrabold truncate">
-                          {u.displayName ?? u.email ?? u.id}
-                          {isMe && (
-                            <span className="ml-2 text-xs font-black text-pb-text-light">
-                              ({t('adminYou')})
-                            </span>
-                          )}
-                        </p>
-                        {u.displayName && u.email && (
-                          <p className="text-sm text-pb-text-light truncate">{u.email}</p>
-                        )}
-                        <p className="text-xs text-pb-text-light">{u.providers || '—'}</p>
-                      </div>
-                      <div className="text-sm">
-                        <p className="text-xs font-black uppercase tracking-widest text-pb-text-light md:hidden">
-                          {t('adminColProgress')}
-                        </p>
-                        <p className="font-bold">
-                          {u.lessonsDone} · {u.boxcoins}
-                        </p>
-                      </div>
-                      <div className="text-sm">
-                        <p className="text-xs font-black uppercase tracking-widest text-pb-text-light md:hidden">
-                          {t('adminColLastSeen')}
-                        </p>
-                        <p className="font-semibold">
-                          {formatDate(u.lastSignInAt, t('adminNever'), uiLang)}
-                        </p>
-                      </div>
-                      <div className="flex items-center gap-2 md:justify-end">
-                        <span
-                          className={cn(
-                            'inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-black',
-                            u.role === 'admin'
-                              ? 'bg-pb-amber/20 text-[#9a5b0c]'
-                              : 'bg-black/5 text-pb-text-light',
-                          )}
-                        >
-                          {u.role === 'admin' && <FontAwesomeIcon icon={faUserShield} />}
-                          {u.role === 'admin' ? t('adminRoleAdmin') : t('adminRoleUser')}
-                        </span>
-                        {!isMe && (
+              {notice && (
+                <p role="alert" className="text-sm font-bold text-pb-error">
+                  {notice}
+                </p>
+              )}
+              {failed && (
+                <p role="alert" className="text-sm font-bold text-pb-error">
+                  {t('loadError')}
+                </p>
+              )}
+              {users && users.length === 0 && (
+                <p className="text-sm text-pb-text-light">{t('adminUsersEmpty')}</p>
+              )}
+
+              {users && users.length > 0 && (
+                <>
+                  <ul className="flex flex-col gap-2">
+                    {users.map((u) => {
+                      const isMe = u.id === userId
+                      const active = u.id === selectedId
+                      return (
+                        <li key={u.id}>
                           <button
                             type="button"
-                            disabled={busyId === u.id}
-                            onClick={() => void changeRole(u, next)}
-                            className="rounded-lg border border-black/15 bg-white px-2.5 py-1 text-xs font-bold hover:bg-black/5 disabled:opacity-40 cursor-pointer"
+                            onClick={() => select(u.id)}
+                            aria-pressed={active}
+                            className={cn(
+                              'w-full rounded-2xl bg-white p-3 text-left shadow-glass border-2 flex items-center gap-3 cursor-pointer transition-colors',
+                              active
+                                ? 'border-pb-amber'
+                                : 'border-pb-line hover:border-pb-amber/40',
+                            )}
                           >
-                            {next === 'admin' ? t('adminMakeAdmin') : t('adminMakeUser')}
+                            <div className="min-w-0 flex-1">
+                              <p
+                                className={cn(
+                                  'font-extrabold truncate',
+                                  !u.displayName && 'italic text-pb-text-light',
+                                )}
+                              >
+                                {u.displayName ?? t('adminNoNick')}
+                                {isMe && (
+                                  <span className="ml-2 text-xs font-black text-pb-text-light not-italic">
+                                    ({t('adminYou')})
+                                  </span>
+                                )}
+                              </p>
+                              {u.email && (
+                                <p className="text-sm text-pb-text-light truncate">{u.email}</p>
+                              )}
+                              <p className="text-xs text-pb-text-light">
+                                {formatDate(u.lastSignInAt, t('adminNever'), uiLang)}
+                              </p>
+                            </div>
+                            <div className="flex flex-col items-end gap-1 text-sm font-black">
+                              <span
+                                className="flex items-center gap-1.5 text-pb-amber-ink"
+                                title={t('adminCoins')}
+                                aria-label={`${t('adminCoins')}: ${u.boxcoins}`}
+                              >
+                                <FontAwesomeIcon icon={faCoins} />
+                                {u.boxcoins}
+                              </span>
+                              {u.role === 'admin' && (
+                                <span className="flex items-center gap-1 text-xs text-[#9a5b0c]">
+                                  <FontAwesomeIcon icon={faUserShield} />
+                                  {t('adminRoleAdmin')}
+                                </span>
+                              )}
+                            </div>
                           </button>
-                        )}
-                      </div>
-                    </li>
-                  )
-                })}
-              </ul>
-            </>
-          )}
+                        </li>
+                      )
+                    })}
+                  </ul>
+                  <div className="flex items-center gap-3">
+                    <p className="text-xs font-bold text-pb-text-light">
+                      {t('adminShown', { n: users.length, total })}
+                    </p>
+                    {users.length < total && (
+                      <button
+                        type="button"
+                        disabled={moreBusy}
+                        onClick={() => void loadMore()}
+                        className="ml-auto rounded-lg border border-black/15 bg-white px-3 py-1.5 text-xs font-bold hover:bg-black/5 disabled:opacity-40 cursor-pointer"
+                      >
+                        {t('adminLoadMore')}
+                      </button>
+                    )}
+                  </div>
+                </>
+              )}
+            </div>
+
+            <div ref={detailRef} className="mt-4 lg:mt-0 lg:order-2 lg:sticky lg:top-4 scroll-mt-4">
+              {selected ? (
+                <AdminUserDetail
+                  db={db}
+                  user={selected}
+                  isMe={selected.id === userId}
+                  onBalance={(id, boxcoins) =>
+                    setUsers(
+                      (list) => list?.map((u) => (u.id === id ? { ...u, boxcoins } : u)) ?? list,
+                    )
+                  }
+                  onRole={(u, role) => void changeRole(u, role)}
+                />
+              ) : (
+                <p className="rounded-2xl border-2 border-dashed border-pb-line p-6 text-center text-sm font-semibold text-pb-text-light">
+                  {t('adminSelectUser')}
+                </p>
+              )}
+            </div>
+          </div>
         </section>
       </div>
     </div>

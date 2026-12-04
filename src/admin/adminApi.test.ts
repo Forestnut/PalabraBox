@@ -75,27 +75,35 @@ describe('user management', () => {
     boxcoins: 40,
   }
 
-  it('lists users with their role', async () => {
-    const rpc = ok([row])
-    expect(await fetchAdminUsers(dbWith(rpc))).toEqual([
-      {
-        id: 'u1',
-        email: 'a@b.c',
-        displayName: null,
-        role: 'admin',
-        providers: 'google',
-        createdAt: '2026-12-02T10:00:00Z',
-        lastSignInAt: null,
-        lessonsDone: 4,
-        boxcoins: 40,
-      },
-    ])
-    expect(rpc).toHaveBeenCalledWith('admin_list_users')
+  it('searches users page by page', async () => {
+    const rpc = ok([{ ...row, total: 41 }])
+    expect(await fetchAdminUsers(dbWith(rpc), 'ola', 20, 10)).toEqual({
+      total: 41,
+      users: [
+        {
+          id: 'u1',
+          email: 'a@b.c',
+          displayName: null,
+          role: 'admin',
+          providers: 'google',
+          createdAt: '2026-12-02T10:00:00Z',
+          lastSignInAt: null,
+          lessonsDone: 4,
+          boxcoins: 40,
+        },
+      ],
+    })
+    expect(rpc).toHaveBeenCalledWith('admin_search_users', {
+      p_query: 'ola',
+      p_limit: 10,
+      p_offset: 20,
+    })
+    expect(await fetchAdminUsers(dbWith(ok([])))).toEqual({ users: [], total: 0 })
   })
 
   it('returns null when refused or when the reply has an unknown role', async () => {
     expect(await fetchAdminUsers(dbWith(refused()))).toBeNull()
-    expect(await fetchAdminUsers(dbWith(ok([{ ...row, role: 'root' }])))).toBeNull()
+    expect(await fetchAdminUsers(dbWith(ok([{ ...row, total: 1, role: 'root' }])))).toBeNull()
     expect(await fetchAdminUsers(dbWith(offline()))).toBeNull()
   })
 
