@@ -1,16 +1,19 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faArrowRight, faCheck, faChevronDown, faXmark } from '@fortawesome/free-solid-svg-icons'
+import { faCheck, faChevronDown, faXmark } from '@fortawesome/free-solid-svg-icons'
 import { useUiLang } from '../../course/useUiLang'
-import { languageLabel } from '../../course/strings'
+import { languageLabel, languageName, type StringKey } from '../../course/strings'
+import { CourseFlag, Flag } from '../ui/Flag'
 import { UI_LANGS, useSettingsStore, type UiLang } from '../../store/settingsStore'
 import { cn } from '../../utils/cn'
 
 const UI_LANG_NAMES: Record<UiLang, string> = { es: 'Español', en: 'English', pl: 'Polski' }
 
+type Lang = 'es' | 'en' | 'pl'
+
 /** The 3x3 language matrix. Only the first course exists so far; the rest are announced, not hidden. */
-const COURSES: { source: string; target: string; available: boolean }[] = [
+const COURSES: { source: Lang; target: Lang; available: boolean }[] = [
   { source: 'es', target: 'en', available: true },
   { source: 'pl', target: 'en', available: false },
   { source: 'en', target: 'es', available: false },
@@ -18,9 +21,10 @@ const COURSES: { source: string; target: string; available: boolean }[] = [
   { source: 'en', target: 'pl', available: false },
   { source: 'es', target: 'pl', available: false },
 ]
+/** The course the app opens (see DEFAULT_COURSE_SLUG). */
+const CURRENT = COURSES[0]
 
-const codeBadge =
-  'inline-flex items-center justify-center rounded-md bg-pb-sand px-1.5 text-[11px] font-black uppercase tracking-wide text-pb-dark'
+const COURSES_FOR = { en: 'coursesForEn', es: 'coursesForEs', pl: 'coursesForPl' } as const
 
 /**
  * Compact "ES → EN" pill that opens a sheet with the course list and the interface language,
@@ -30,7 +34,11 @@ export function CourseSwitcher({ className }: { className?: string }) {
   const { uiLang, t } = useUiLang()
   const setUiLang = useSettingsStore((s) => s.setUiLang)
   const [open, setOpen] = useState(false)
-  const current = COURSES[0]
+  const close = () => setOpen(false)
+  // Only courses for people who speak the chosen language are listed. When there is none yet, the
+  // course that exists is offered with explanations in that language.
+  const forLang = COURSES.filter((c) => c.source === uiLang)
+  const playable = forLang.some((c) => c.available)
 
   return (
     <>
@@ -44,9 +52,8 @@ export function CourseSwitcher({ className }: { className?: string }) {
           className,
         )}
       >
-        <span className="uppercase">{current.source}</span>
-        <FontAwesomeIcon icon={faArrowRight} className="text-pb-amber-ink text-xs" />
-        <span className="uppercase">{current.target}</span>
+        <CourseFlag source={CURRENT.source} target={CURRENT.target} size="sm" />
+        <span className="uppercase ml-1">{CURRENT.target}</span>
         <FontAwesomeIcon icon={faChevronDown} className="text-pb-text-light text-xs" />
       </button>
 
@@ -83,47 +90,12 @@ export function CourseSwitcher({ className }: { className?: string }) {
               </div>
 
               <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mb-2">
-                {t('courseLabel')}
-              </p>
-              <ul className="flex flex-col gap-2 mb-5">
-                {COURSES.map((c) => (
-                  <li key={`${c.source}-${c.target}`}>
-                    <button
-                      type="button"
-                      disabled={!c.available}
-                      onClick={() => setOpen(false)}
-                      className={cn(
-                        'w-full flex items-center gap-3 rounded-2xl border-2 px-3.5 py-3 text-left',
-                        c.available
-                          ? 'border-pb-emerald bg-emerald-50 cursor-pointer'
-                          : 'border-pb-line bg-white opacity-60 cursor-not-allowed',
-                      )}
-                    >
-                      <span className={codeBadge}>{c.source}</span>
-                      <FontAwesomeIcon icon={faArrowRight} className="text-xs text-pb-text-light" />
-                      <span className={codeBadge}>{c.target}</span>
-                      <span className="flex-1 min-w-0 text-sm font-extrabold text-pb-dark truncate">
-                        {languageLabel(uiLang, c.source)} → {languageLabel(uiLang, c.target)}
-                      </span>
-                      {c.available ? (
-                        <FontAwesomeIcon icon={faCheck} className="text-pb-emerald" />
-                      ) : (
-                        <span className="text-[11px] font-black uppercase tracking-wide text-pb-text-light">
-                          {t('comingSoon')}
-                        </span>
-                      )}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mb-2">
-                {t('interfaceLanguage')}
+                {t('courseISpeak')}
               </p>
               <div
-                className="grid grid-cols-3 gap-2"
+                className="grid grid-cols-3 gap-2 mb-5"
                 role="radiogroup"
-                aria-label={t('interfaceLanguage')}
+                aria-label={t('courseISpeak')}
               >
                 {UI_LANGS.map((code) => (
                   <button
@@ -133,20 +105,105 @@ export function CourseSwitcher({ className }: { className?: string }) {
                     aria-checked={uiLang === code}
                     onClick={() => setUiLang(code)}
                     className={cn(
-                      'py-3 rounded-xl font-black text-sm cursor-pointer transition-all',
+                      'py-2.5 px-1 rounded-2xl border-2 flex flex-col items-center gap-1.5 text-sm font-black cursor-pointer transition active:scale-95',
                       uiLang === code
-                        ? 'bg-pb-amber text-white shadow-[0_3px_0_0_#ad570f]'
-                        : 'bg-white text-pb-dark border-2 border-pb-line active:scale-95',
+                        ? 'border-pb-amber bg-pb-amber/10 text-pb-dark'
+                        : 'border-pb-line bg-white text-pb-text-light',
                     )}
                   >
+                    <Flag lang={code} className="w-9 h-6" />
                     {UI_LANG_NAMES[code]}
                   </button>
                 ))}
               </div>
+
+              <p className="text-xs font-black uppercase tracking-widest text-pb-text-light mb-2">
+                {t(COURSES_FOR[uiLang])}
+              </p>
+              <ul className="flex flex-col gap-2">
+                {forLang.map((c) => (
+                  <CourseRow
+                    key={`${c.source}-${c.target}`}
+                    course={c}
+                    uiLang={uiLang}
+                    onPick={close}
+                    t={t}
+                  />
+                ))}
+              </ul>
+              {!playable && (
+                <>
+                  <p className="mt-4 mb-2 text-sm font-semibold text-pb-text-light">
+                    {t('courseNoneForLang')}
+                  </p>
+                  <ul>
+                    <CourseRow
+                      course={CURRENT}
+                      uiLang={uiLang}
+                      onPick={close}
+                      t={t}
+                      explainedIn={uiLang}
+                    />
+                  </ul>
+                </>
+              )}
             </motion.div>
           </motion.div>
         )}
       </AnimatePresence>
     </>
+  )
+}
+
+function CourseRow({
+  course,
+  uiLang,
+  onPick,
+  t,
+  explainedIn,
+}: {
+  course: { source: Lang; target: Lang; available: boolean }
+  uiLang: string
+  onPick: () => void
+  t: (key: StringKey, vars?: Record<string, string | number>) => string
+  /** Shown under the name when the course is offered for a language it was not written for. */
+  explainedIn?: string
+}) {
+  const current = course.source === CURRENT.source && course.target === CURRENT.target
+  return (
+    <li>
+      <button
+        type="button"
+        disabled={!course.available}
+        onClick={onPick}
+        className={cn(
+          'w-full flex items-center gap-4 rounded-2xl border-2 px-3.5 py-3 text-left',
+          course.available
+            ? 'border-pb-emerald bg-emerald-50 cursor-pointer'
+            : 'border-pb-line bg-white opacity-60 cursor-not-allowed',
+        )}
+      >
+        <CourseFlag source={course.source} target={course.target} />
+        <span className="flex-1 min-w-0">
+          <span className="block text-base font-extrabold text-pb-dark truncate">
+            {languageLabel(uiLang, course.target)}
+          </span>
+          <span className="block text-xs font-bold text-pb-text-light">
+            {languageLabel(uiLang, course.source)} → {languageLabel(uiLang, course.target)}
+            {explainedIn &&
+              ` · ${t('courseExplainedIn', { lang: languageName(explainedIn, explainedIn) })}`}
+          </span>
+        </span>
+        {course.available && current ? (
+          <FontAwesomeIcon icon={faCheck} className="text-pb-emerald" />
+        ) : (
+          !course.available && (
+            <span className="text-[11px] font-black uppercase tracking-wide text-pb-text-light">
+              {t('comingSoon')}
+            </span>
+          )
+        )}
+      </button>
+    </li>
   )
 }
