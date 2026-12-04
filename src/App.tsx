@@ -1,6 +1,6 @@
 import { AnimatePresence } from 'motion/react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
-import { Suspense, lazy, useEffect, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { sfxService } from './services/sfxService'
 import { runMigrations } from './services/migrationService'
 import { useProgressSync } from './auth/useProgressSync'
@@ -15,26 +15,30 @@ import MainMenu from './pages/MainMenu'
 import LanguageSelect from './pages/LanguageSelect'
 import LevelSelect from './pages/LevelSelect'
 import ScenarioSelect from './pages/ScenarioSelect'
-
-// Heavier screens are code-split — they are not needed for the first paint.
-const GameScreen = lazy(() => import('./pages/GameScreen'))
-const CardsHub = lazy(() => import('./pages/CardsHub'))
-const CardsDeck = lazy(() => import('./pages/CardsDeck'))
-const ResultsScreen = lazy(() => import('./pages/ResultsScreen'))
-const SettingsScreen = lazy(() => import('./pages/SettingsScreen'))
-const CoursePath = lazy(() => import('./pages/CoursePath'))
-const LessonScreen = lazy(() => import('./pages/LessonScreen'))
-const LegalPage = lazy(() => import('./pages/LegalPage'))
-const ProfilePage = lazy(() => import('./pages/ProfilePage'))
-const AdminPanel = lazy(() => import('./pages/AdminPanel'))
-const ShopPage = lazy(() => import('./pages/ShopPage'))
-const FriendsPage = lazy(() => import('./pages/FriendsPage'))
+import {
+  AdminPanel,
+  CardsDeck,
+  CardsHub,
+  CoursePath,
+  FriendsPage,
+  GameScreen,
+  LegalPage,
+  LessonScreen,
+  ProfilePage,
+  ResultsScreen,
+  SettingsScreen,
+  ShopPage,
+  preloadPages,
+} from './pages/lazyPages'
+import { warmDeck } from './cards/useDeck'
+import { useUiLang } from './course/useUiLang'
 
 function RouteLoader() {
+  const { t } = useUiLang()
   return (
     <div className="h-dvh w-full flex flex-col items-center justify-center gap-4">
       <Mascot mood="idle" size="lg" />
-      <p className="text-sm font-bold text-pb-text-light animate-pulse">Cargando…</p>
+      <p className="text-sm font-bold text-pb-text-light animate-pulse">{t('loading')}</p>
     </div>
   )
 }
@@ -93,7 +97,15 @@ export default function App() {
 
     // Brief splash so the LoaderOverlay can act as the loading screen
     const timeout = window.setTimeout(() => setIsInitializing(false), 1600)
-    return () => window.clearTimeout(timeout)
+    // While the splash plays, start fetching the other screens and the flashcard deck.
+    const warm = window.setTimeout(() => {
+      preloadPages()
+      warmDeck()
+    }, 300)
+    return () => {
+      window.clearTimeout(timeout)
+      window.clearTimeout(warm)
+    }
   }, [])
 
   return (
