@@ -50,14 +50,18 @@ interface UndoStep {
 
 interface Session {
   key: string
+  /** Distinct per started session, so a restarted session never reuses a flipped card's key. */
+  run: number
   queue: string[]
   total: number
   tally: SessionTally
   history: UndoStep[]
 }
 
+let sessionRuns = 0
 const newSession = (key: string, queue: string[]): Session => ({
   key,
+  run: ++sessionRuns,
   queue,
   total: queue.length,
   tally: { again: 0, know: 0 },
@@ -171,7 +175,8 @@ export default function CardsDeck() {
   const scopeKey = `${unitId ?? 'review'}:${scopeIds.join(',')}`
 
   const [view, setView] = useState<'study' | 'list'>('study')
-  const [flipped, setFlipped] = useState(false)
+  // Flip state belongs to one card (keyed), so a card that is leaving never flips back mid-exit.
+  const [flippedKey, setFlippedKey] = useState<string | null>(null)
   const [exitDir, setExitDir] = useState<ExitDir>('right')
 
   // The queue is built once per scope (and again when the deck itself changes, e.g. server progress
@@ -184,13 +189,20 @@ export default function CardsDeck() {
   )
   if (deck.status === 'ready' && scopeIds.length > 0 && session?.key !== scopeKey) {
     setSession(newSession(scopeKey, buildQueue()))
-    setFlipped(false)
   }
   const queue = session?.queue ?? NO_QUEUE
   const total = session?.total ?? 0
   const history = session?.history ?? NO_HISTORY
   const tallyNow = session?.tally ?? { again: 0, know: 0 }
   const current: Card | undefined = queue.length > 0 ? byId.get(queue[0]) : undefined
+  const cardKey = current
+    ? `${session?.run ?? 0}:${current.id}:${tallyNow.again}:${tallyNow.know}`
+    : ''
+  const flipped = flippedKey === cardKey
+  const toggleFlip = useCallback(
+    () => setFlippedKey((k) => (k === cardKey ? null : cardKey)),
+    [cardKey],
+  )
 
   const speakIt = useCallback(
     (text: string, lang: string) => {
@@ -224,7 +236,6 @@ export default function CardsDeck() {
             }
           : cur,
       )
-      setFlipped(false)
     },
     [session, queue, review],
   )
@@ -239,12 +250,10 @@ export default function CardsDeck() {
         ? { ...cur, queue: last.queue, tally: last.tally, history: cur.history.slice(0, -1) }
         : cur,
     )
-    setFlipped(false)
   }, [history, restore])
 
   const startWith = (ids: string[]) => {
     setSession(newSession(scopeKey, ids))
-    setFlipped(false)
   }
 
   useEffect(() => {
@@ -260,18 +269,18 @@ export default function CardsDeck() {
         return
       } else if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault()
-        setFlipped((f) => !f)
+        toggleFlip()
       } else if (e.key === 'ArrowLeft') answer('again')
       else if (e.key === 'ArrowRight') answer('good')
       else if (e.key === 'ArrowUp') answer('easy')
       else if (e.key === 'ArrowDown') {
         e.preventDefault()
-        setFlipped((f) => !f)
+        toggleFlip()
       }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [view, current, answer, undo])
+  }, [view, current, answer, undo, toggleFlip])
 
   // ---- list view state
   const [filter, setFilter] = useState<StatusFilter>('all')
@@ -338,7 +347,6 @@ export default function CardsDeck() {
       aria-selected={view === v}
       onClick={() => {
         setView(v)
-        setFlipped(false)
       }}
       className={cn(
         'flex-1 h-10 rounded-xl text-sm font-black cursor-pointer transition',
@@ -408,10 +416,10 @@ export default function CardsDeck() {
             <AnimatePresence mode="wait" custom={exitDir}>
               {current && (
                 <StudyCard
-                  key={current.id + ':' + tallyNow.again + ':' + tallyNow.know}
+                  key={cardKey}
                   card={current}
                   flipped={flipped}
-                  onFlip={() => setFlipped((f) => !f)}
+                  onFlip={() => toggleFlip()}
                   onSpeak={speakIt}
                   onSwipe={answer}
                   exitDir={exitDir}

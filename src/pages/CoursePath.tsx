@@ -187,7 +187,7 @@ export default function CoursePath() {
       className="h-[calc(100dvh-var(--pb-tabbar))] w-full overflow-y-auto overscroll-contain bg-pb-bg"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-8 pb-20">
-        <header className="sticky top-0 z-30 -mx-4 sm:-mx-8 px-4 sm:px-8 pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 mb-2 flex items-center gap-3 bg-pb-bg border-b-2 border-pb-line">
+        <header className="sticky top-0 z-30 -mx-4 sm:-mx-8 px-4 sm:px-8 pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 mb-2 flex items-center gap-3 bg-white/95 backdrop-blur border-b-2 border-pb-line">
           <button
             type="button"
             onClick={() => navigate('/menu')}
@@ -349,7 +349,7 @@ export default function CoursePath() {
                 />
               ))}
               {isAdmin && (
-                <div className="flex flex-wrap items-center gap-3 rounded-2xl border-2 border-dashed border-pb-amber/60 bg-pb-amber/10 p-4">
+                <div className="mx-auto flex w-full max-w-sm flex-col items-center gap-3 rounded-2xl border-2 border-dashed border-pb-amber/60 bg-white p-4 text-center shadow-soft">
                   <span className="rounded-md bg-pb-dark px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-white">
                     {t('adminBadge')}
                   </span>
