@@ -19,6 +19,8 @@ describe('detectUiLang', () => {
     expect(detectUiLang(['en-US'], 'Europe/Warsaw')).toBe('pl')
     expect(detectUiLang(['en-US'], 'Europe/Madrid')).toBe('es')
     expect(detectUiLang(['en-US'], 'America/Mexico_City')).toBe('es')
+    expect(detectUiLang(['en-US'], 'America/Chihuahua')).toBe('es')
+    expect(detectUiLang(['en-US'], 'America/Mazatlan')).toBe('es')
     expect(detectUiLang(['en-US'], 'America/New_York')).toBe('en')
   })
   it('respects the browser order', () => {

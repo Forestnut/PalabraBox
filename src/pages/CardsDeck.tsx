@@ -50,14 +50,18 @@ interface UndoStep {
 
 interface Session {
   key: string
+  /** Distinct per started session, so a restarted session never reuses a flipped card's key. */
+  run: number
   queue: string[]
   total: number
   tally: SessionTally
   history: UndoStep[]
 }
 
+let sessionRuns = 0
 const newSession = (key: string, queue: string[]): Session => ({
   key,
+  run: ++sessionRuns,
   queue,
   total: queue.length,
   tally: { again: 0, know: 0 },
@@ -191,7 +195,9 @@ export default function CardsDeck() {
   const history = session?.history ?? NO_HISTORY
   const tallyNow = session?.tally ?? { again: 0, know: 0 }
   const current: Card | undefined = queue.length > 0 ? byId.get(queue[0]) : undefined
-  const cardKey = current ? `${current.id}:${tallyNow.again}:${tallyNow.know}` : ''
+  const cardKey = current
+    ? `${session?.run ?? 0}:${current.id}:${tallyNow.again}:${tallyNow.know}`
+    : ''
   const flipped = flippedKey === cardKey
   const toggleFlip = useCallback(
     () => setFlippedKey((k) => (k === cardKey ? null : cardKey)),

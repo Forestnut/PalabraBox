@@ -9,7 +9,7 @@ export type UiLang = 'es' | 'en' | 'pl'
 export const UI_LANGS: readonly UiLang[] = ['es', 'en', 'pl']
 
 const SPANISH_ZONES =
-  /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta|America\/(Mexico_City|Bogota|Lima|Santiago|Argentina\/|Caracas|Guayaquil|La_Paz|Montevideo|Asuncion|Costa_Rica|Panama|Guatemala|El_Salvador|Tegucigalpa|Managua|Havana|Santo_Domingo|Monterrey|Merida|Cancun|Tijuana))/
+  /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta|America\/(Mexico_City|Chihuahua|Mazatlan|Hermosillo|Matamoros|Ojinaga|Bahia_Banderas|Bogota|Lima|Santiago|Argentina\/|Caracas|Guayaquil|La_Paz|Montevideo|Asuncion|Costa_Rica|Panama|Guatemala|El_Salvador|Tegucigalpa|Managua|Havana|Santo_Domingo|Monterrey|Merida|Cancun|Tijuana))/
 
 /**
  * First guess at the interface language: Polish or Spanish (any region, e.g. es-MX) if the browser
