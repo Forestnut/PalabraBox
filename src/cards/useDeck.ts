@@ -34,12 +34,38 @@ export function clearDeckCache(): void {
   decks.clear()
 }
 
+async function buildReady(uiLang: string, doneKey: string): Promise<Ready> {
+  const tree = await remember(trees, uiLang, () => fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang))
+  const doneIds = new Set(doneKey.split(','))
+  const ids = tree.units
+    .flatMap((u) => u.lessons)
+    .map((l) => l.id)
+    .filter((id) => doneIds.has(id))
+  const fetched = await Promise.all(
+    ids.map((id) => remember(lessons, `${uiLang}|${id}`, () => fetchLesson(id, uiLang))),
+  )
+  const cards = buildDeck(fetched)
+  const ready: Ready = { status: 'ready', cards, sets: buildSets(tree.units, cards) }
+  decks.set(`${uiLang}|${doneKey}`, ready)
+  return ready
+}
+
+const doneKeyOf = (done: Record<string, unknown>) => Object.keys(done).sort().join(',')
+
+/** Builds the deck in the background (at start-up) so the flashcards open without a wait. Never throws. */
+export function warmDeck(): void {
+  const { uiLang } = useSettingsStore.getState()
+  const doneKey = doneKeyOf(useCourseProgressStore.getState().lessons)
+  if (!doneKey || decks.has(`${uiLang}|${doneKey}`)) return
+  void buildReady(uiLang, doneKey).catch(() => trees.delete(uiLang))
+}
+
 /** The cards for every lesson the learner has finished, in course order. */
 export function useDeck(): DeckState & { retry: () => void } {
   const done = useCourseProgressStore((s) => s.lessons)
   const uiLang = useSettingsStore((s) => s.uiLang)
   // A stable key so finishing nothing new does not refetch.
-  const doneKey = Object.keys(done).sort().join(',')
+  const doneKey = doneKeyOf(done)
   const cacheKey = `${uiLang}|${doneKey}`
   const [loaded, setLoaded] = useState<{ key: string; state: DeckState } | null>(null)
   const [attempt, setAttempt] = useState(0)
@@ -47,28 +73,15 @@ export function useDeck(): DeckState & { retry: () => void } {
   useEffect(() => {
     if (decks.has(cacheKey)) return
     let alive = true
-    ;(async () => {
-      try {
-        const tree = await remember(trees, uiLang, () =>
-          fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang),
-        )
-        const doneIds = new Set(doneKey.split(','))
-        const ids = tree.units
-          .flatMap((u) => u.lessons)
-          .map((l) => l.id)
-          .filter((id) => doneIds.has(id))
-        const fetched = await Promise.all(
-          ids.map((id) => remember(lessons, `${uiLang}|${id}`, () => fetchLesson(id, uiLang))),
-        )
-        const cards = buildDeck(fetched)
-        const ready: Ready = { status: 'ready', cards, sets: buildSets(tree.units, cards) }
-        decks.set(cacheKey, ready)
+    buildReady(uiLang, doneKey).then(
+      (ready) => {
         if (alive) setLoaded({ key: cacheKey, state: ready })
-      } catch {
+      },
+      () => {
         trees.delete(uiLang)
         if (alive) setLoaded({ key: cacheKey, state: { status: 'error' } })
-      }
-    })()
+      },
+    )
     return () => {
       alive = false
     }
