@@ -109,10 +109,15 @@ export function importItems(
   return lessonIds.map((id) => ({ lesson_id: id, accuracy: local[id].bestAccuracy }))
 }
 
-/** Pulls the server's progress, imports lessons it does not know, and returns the merged result. */
+/**
+ * Pulls the server's progress, imports lessons it does not know, and returns the merged result.
+ * `holdBack` lists lessons whose verified report is still waiting to be sent: importing them as guest
+ * progress would make the server skip the first-completion coins when the report finally arrives.
+ */
 export async function syncProgress(
   db: SupabaseClient,
   local: Record<string, LessonProgress>,
+  holdBack: ReadonlySet<string> = new Set(),
 ): Promise<Record<string, LessonProgress> | null> {
   try {
     const { data, error } = await db
@@ -120,7 +125,8 @@ export async function syncProgress(
       .select('lesson_id, best_accuracy, completions, last_completed_at')
     if (error) return null
     const rows = z.array(progressRowSchema).parse(data)
-    const { merged, toPush } = mergeProgress(local, rows)
+    const { merged, toPush: unknown } = mergeProgress(local, rows)
+    const toPush = unknown.filter((id) => !holdBack.has(id))
     for (let i = 0; i < toPush.length; i += 300) {
       // 300 = the server's cap per call
       await db.rpc('import_guest_progress', {

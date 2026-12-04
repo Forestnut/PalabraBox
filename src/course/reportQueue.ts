@@ -58,6 +58,15 @@ export function pendingCount(userId: string): number {
   return loadQueue().filter((e) => e.userId === userId).length
 }
 
+/** Lessons of this user whose result has not reached the server yet. */
+export function pendingLessonIds(userId: string): Set<string> {
+  return new Set(
+    loadQueue()
+      .filter((e) => e.userId === userId)
+      .map((e) => e.lessonId),
+  )
+}
+
 /** Sends a finished lesson; if the server cannot be reached the run is queued for a later retry. */
 export async function reportLessonQueued(
   db: SupabaseClient,
