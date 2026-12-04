@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faGear } from '@fortawesome/free-solid-svg-icons'
+import { faCoins, faFire, faGear, faMedal, faBookOpen } from '@fortawesome/free-solid-svg-icons'
 import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
@@ -13,6 +13,11 @@ import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
 import { useAuth } from '../auth/AuthProvider'
 import { supabase } from '../lib/supabase'
 import { useUiLang } from '../course/useUiLang'
+import { fetchBoxcoins } from '../economy/walletApi'
+import { sortOutfits, useWardrobeStore } from '../economy/wardrobeStore'
+import { useCourseProgressStore } from '../store/courseProgressStore'
+import { useProgressStore } from '../store/progressStore'
+import { countStamps, greetingName } from '../profile/profileStats'
 import {
   MAX_DAILY_GOAL,
   MAX_NAME_LENGTH,
@@ -40,6 +45,13 @@ export default function ProfilePage() {
   const [notice, setNotice] = useState<Notice>(null)
   const [confirmDelete, setConfirmDelete] = useState(false)
   const [sheetOpen, setSheetOpen] = useState(false)
+  const [coins, setCoins] = useState<number | null>(null)
+  const worn = useWardrobeStore((st) => st.worn)
+  const lessons = useCourseProgressStore((st) => st.lessons)
+  const streakDays = useProgressStore((st) => st.streakDays)
+  const stamps = countStamps(lessons)
+  const lessonCount = Object.keys(lessons).length
+  const hello = greetingName(name, auth.email)
 
   useEffect(() => {
     if (auth.status !== 'account') return
@@ -60,6 +72,15 @@ export default function ProfilePage() {
       alive = false
     }
   }, [auth.status, reloadKey])
+
+  useEffect(() => {
+    if (auth.status !== 'account') return
+    let alive = true
+    void fetchBoxcoins(db).then((n) => alive && setCoins(n))
+    return () => {
+      alive = false
+    }
+  }, [auth.status])
 
   async function onSave(e: React.FormEvent) {
     e.preventDefault()
@@ -132,6 +153,59 @@ export default function ProfilePage() {
           </Card>
         ) : (
           <>
+            <Card className="flex flex-col items-center gap-4 text-center">
+              <Mascot mood="happy" size="xl" outfits={sortOutfits(worn)} />
+              {hello && (
+                <p className="text-xl font-black text-pb-dark">
+                  {t('profileHello', { name: hello })}
+                </p>
+              )}
+              <dl className="grid w-full grid-cols-2 gap-3 text-left">
+                {[
+                  {
+                    icon: faFire,
+                    label: t('profileStatStreak'),
+                    value: String(streakDays),
+                    tint: 'text-pb-amber-ink',
+                  },
+                  {
+                    icon: faBookOpen,
+                    label: t('profileStatLessons'),
+                    value: String(lessonCount),
+                    tint: 'text-pb-emerald',
+                  },
+                  {
+                    icon: faCoins,
+                    label: t('profileStatCoins'),
+                    value: coins === null ? '–' : String(coins),
+                    tint: 'text-pb-amber-ink',
+                  },
+                  {
+                    icon: faMedal,
+                    label: t('profileStatStamps'),
+                    value: `${stamps.gold} / ${stamps.silver} / ${stamps.bronze}`,
+                    tint: 'text-pb-text-light',
+                  },
+                ].map((x) => (
+                  <div
+                    key={x.label}
+                    className="rounded-xl bg-pb-bg border-2 border-pb-line px-3 py-2.5 flex items-center gap-3"
+                  >
+                    <FontAwesomeIcon icon={x.icon} className={`text-xl ${x.tint}`} />
+                    <div className="leading-tight min-w-0">
+                      <dt className="text-[11px] font-bold uppercase tracking-wider text-pb-text-light">
+                        {x.label}
+                      </dt>
+                      <dd className="text-lg font-black tabular-nums truncate">{x.value}</dd>
+                    </div>
+                  </div>
+                ))}
+              </dl>
+              <Button variant="ghost" onClick={() => navigate('/shop')}>
+                {t('profileToShop')}
+              </Button>
+            </Card>
+
             <Card className="flex flex-col gap-1">
               <p className="text-xs font-bold uppercase tracking-wider text-pb-text-light">
                 {t('signedInAs', { email: '' }).trim()}
