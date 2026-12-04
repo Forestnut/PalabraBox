@@ -32,13 +32,24 @@ export function NamePrompt({ onName }: { onName?: (name: string) => void }) {
   useEffect(() => {
     if (!account) return
     let alive = true
-    void fetchProfile(db).then((p) => {
-      if (!alive || !p) return
-      if (p.displayName) onName?.(p.displayName)
-      else setOpen(true)
-    })
+    let timer: number | undefined
+    const look = (attempt: number) => {
+      void fetchProfile(db).then((p) => {
+        if (!alive) return
+        if (!p) {
+          // A failed read is retried a couple of times so a blip does not skip the question.
+          if (attempt < 3) timer = window.setTimeout(() => look(attempt + 1), 2000 * attempt)
+          return
+        }
+        if (p.displayName) onName?.(p.displayName)
+        else setOpen(true)
+      })
+    }
+    look(1)
     return () => {
       alive = false
+      window.clearTimeout(timer)
+      setOpen(false) // the account went away: never leave the dialog behind
     }
   }, [account, onName])
 
