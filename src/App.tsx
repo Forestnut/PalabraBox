@@ -15,6 +15,7 @@ import ScenarioSelect from './pages/ScenarioSelect'
 
 // Heavier screens are code-split — they are not needed for the first paint.
 const GameScreen = lazy(() => import('./pages/GameScreen'))
+const CardsHub = lazy(() => import('./pages/CardsHub'))
 const CardsDeck = lazy(() => import('./pages/CardsDeck'))
 const ResultsScreen = lazy(() => import('./pages/ResultsScreen'))
 const SettingsScreen = lazy(() => import('./pages/SettingsScreen'))
@@ -47,7 +48,9 @@ function AppRoutes() {
             <Route path="/lesson/:lessonId" element={<LessonScreen />} />
             <Route path="/scenarios" element={<ScenarioSelect />} />
             <Route path="/game/:scenarioId" element={<GameScreen />} />
-            <Route path="/cards" element={<CardsDeck />} />
+            <Route path="/cards" element={<CardsHub />} />
+            <Route path="/cards/review" element={<CardsDeck />} />
+            <Route path="/cards/set/:unitId" element={<CardsDeck />} />
             <Route path="/results" element={<ResultsScreen />} />
             <Route path="/profile" element={<ProfilePage />} />
             <Route path="/admin" element={<AdminPanel />} />
