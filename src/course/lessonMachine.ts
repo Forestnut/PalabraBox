@@ -16,6 +16,8 @@ export interface LessonState {
   firstTry: Record<string, boolean>
   solved: string[]
   total: number
+  /** Answers right in a row (any attempt); a miss resets it. Boxik cheers on the longer runs. */
+  streak: number
 }
 
 export type LessonAction =
@@ -39,6 +41,7 @@ export function createLessonState(exerciseIds: string[], introCount: number): Le
     firstTry: {},
     solved: [],
     total: exerciseIds.length,
+    streak: 0,
   }
 }
 
@@ -65,6 +68,7 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
           ...state,
           queue,
           feedback: { correct: true },
+          streak: state.streak + 1,
           firstTry,
           solved: state.solved.includes(id) ? state.solved : [...state.solved, id],
         }
@@ -75,6 +79,7 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
       return {
         ...state,
         feedback: { correct: false },
+        streak: 0,
         firstTry,
         queue: queuedLater ? state.queue : [...state.queue, id],
       }

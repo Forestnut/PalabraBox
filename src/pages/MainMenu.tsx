@@ -15,6 +15,7 @@ import { CourseSwitcher } from '../components/course/CourseSwitcher'
 import { PageTransition } from '../components/layout/PageTransition'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
+import { SpeechBubble } from '../components/ui/SpeechBubble'
 import { useAuth } from '../auth/AuthProvider'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
@@ -93,6 +94,9 @@ export default function MainMenu() {
         {/* Hero + actions, centred in the free space */}
         <div className="flex-1 flex flex-col items-center justify-center gap-4 [@media(min-height:760px)]:gap-5 py-3">
           <div className="flex flex-col items-center gap-3">
+            <SpeechBubble className="[@media(max-height:660px)]:hidden">
+              {streakDays > 0 ? t('boxikStreak', { n: streakDays }) : t('boxikHello')}
+            </SpeechBubble>
             <Mascot mood="happy" size="hero" />
             <div className="text-center">
               <h1 className="text-4xl sm:text-5xl font-black tracking-tight">

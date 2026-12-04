@@ -7,8 +7,10 @@ type Strings = ReturnType<typeof stringsFor>
 
 interface AdminLessonBarProps {
   t: Strings
-  /** The correct answer of the current exercise, when one is showing. */
-  solution: string | null
+  /** The exact correct answer of the current exercise (the word to pick, the text to type). */
+  answer: string | null
+  /** The whole sentence around it, shown small underneath when it differs from the answer. */
+  context: string | null
   canPass: boolean
   onPass: () => void
   onFinish: () => void
@@ -19,7 +21,14 @@ interface AdminLessonBarProps {
  * A shield button in the lesson header opens a small menu, so the tools cost no screen space
  * while you play (important on phones).
  */
-export function AdminLessonBar({ t, solution, canPass, onPass, onFinish }: AdminLessonBarProps) {
+export function AdminLessonBar({
+  t,
+  answer,
+  context,
+  canPass,
+  onPass,
+  onFinish,
+}: AdminLessonBarProps) {
   const [open, setOpen] = useState(false)
   const [revealed, setRevealed] = useState(false)
   const item =
@@ -45,18 +54,26 @@ export function AdminLessonBar({ t, solution, canPass, onPass, onFinish }: Admin
             type="button"
             role="menuitem"
             className={item}
-            disabled={!solution}
+            disabled={!answer}
             onClick={() => setRevealed((r) => !r)}
           >
             {t('adminReveal')}
           </button>
-          {revealed && solution && (
-            <p
+          {revealed && answer && (
+            <div
               role="status"
-              className="mx-1 mb-1 rounded-lg bg-pb-sand px-3 py-2 text-sm font-extrabold text-pb-dark break-words"
+              className="mx-1 mb-1 rounded-xl bg-pb-amber/15 border-2 border-pb-amber/40 px-3 py-2.5"
             >
-              {solution}
-            </p>
+              <p className="text-[10px] font-black uppercase tracking-widest text-pb-amber-ink">
+                {t('adminAnswerLabel')}
+              </p>
+              <p className="text-xl font-black text-pb-dark break-words leading-tight">{answer}</p>
+              {context && context !== answer && (
+                <p className="mt-1 text-xs font-semibold text-pb-text-light break-words">
+                  {context}
+                </p>
+              )}
+            </div>
           )}
           <button
             type="button"

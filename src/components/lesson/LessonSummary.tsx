@@ -3,6 +3,7 @@ import type { LessonSummary as Summary } from '../../course/lessonMachine'
 import type { StringKey } from '../../course/strings'
 import { Button } from '../ui/Button'
 import { Mascot } from '../ui/Mascot'
+import { SpeechBubble } from '../ui/SpeechBubble'
 
 interface LessonSummaryProps {
   summary: Summary
@@ -25,7 +26,16 @@ export function LessonSummary({
   const percent = Math.round(summary.accuracy * 100)
   return (
     <div className="flex-1 flex flex-col items-center justify-center gap-6 px-5 py-10 text-center">
-      <Mascot mood={percent >= 80 ? 'celebrate' : 'happy'} size="xl" />
+      <div className="flex flex-col items-center gap-3">
+        <SpeechBubble>{t(percent >= 80 ? 'boxikSummaryGreat' : 'boxikSummaryOk')}</SpeechBubble>
+        <motion.div
+          initial={{ scale: 0.5, y: 30 }}
+          animate={{ scale: 1, y: 0 }}
+          transition={{ type: 'spring', stiffness: 260, damping: 12 }}
+        >
+          <Mascot mood={percent >= 80 ? 'celebrate' : 'happy'} size="xl" />
+        </motion.div>
+      </div>
       <div>
         <h1 className="text-3xl sm:text-4xl font-black text-pb-dark">{t('summaryTitle')}</h1>
         {title && <p className="mt-1 text-lg font-bold text-pb-text-light">{title}</p>}
