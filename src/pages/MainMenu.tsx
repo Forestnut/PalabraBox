@@ -5,6 +5,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faPlay,
   faLayerGroup,
+  faShirt,
   faGear,
   faFire,
   faBookOpen,
@@ -122,6 +123,15 @@ export default function MainMenu() {
             >
               <FontAwesomeIcon icon={faLayerGroup} className="mr-2 text-base" />
               {t('menuCards').toUpperCase()}
+            </Button>
+            <Button
+              variant="ghost"
+              size="lg"
+              className="hidden lg:flex"
+              onClick={() => navigate('/shop')}
+            >
+              <FontAwesomeIcon icon={faShirt} className="mr-2 text-base" />
+              {t('shopTitle').toUpperCase()}
             </Button>
           </div>
 
