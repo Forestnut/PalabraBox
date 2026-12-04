@@ -14,6 +14,8 @@ interface MascotProps {
   message?: string | null
   /** Outfits to draw; by default what the signed-in person has put on (the shop previews its own). */
   outfits?: readonly string[]
+  /** A one-off trick (new `id` = do it again): wink, close and reopen the flaps, or hop. */
+  gesture?: { kind: 'wink' | 'close' | 'hop'; id: number } | null
 }
 
 const sizeMap: Record<MascotSize, string> = {
@@ -26,13 +28,43 @@ const sizeMap: Record<MascotSize, string> = {
   hero: 'w-48 h-48 [@media(max-height:780px)]:w-36 [@media(max-height:780px)]:h-36 [@media(max-height:660px)]:w-24 [@media(max-height:660px)]:h-24',
 }
 
-export function Mascot({ mood = 'idle', size = 'md', className, message, outfits }: MascotProps) {
+export function Mascot({
+  mood = 'idle',
+  size = 'md',
+  className,
+  message,
+  outfits,
+  gesture,
+}: MascotProps) {
   const worn = useWardrobeStore((s) => s.worn)
   const shown = outfits ?? worn
   const [isBlinking, setIsBlinking] = useState(false)
+  const [winking, setWinking] = useState(false)
 
   // Interactive state - allows the mascot to dynamically react to user actions
   const [interactionMood, setInteractionMood] = useState<MascotMood | null>(null)
+
+  // One-off tricks, played over whatever the mascot is doing and then undone again.
+  const gestureId = gesture?.id
+  const gestureKind = gesture?.kind
+  useEffect(() => {
+    if (gestureId === undefined || !gestureKind || mood === 'sleeping') return
+    const duration = gestureKind === 'wink' ? 700 : gestureKind === 'close' ? 1500 : 1200
+    const start = setTimeout(() => {
+      if (gestureKind === 'wink') setWinking(true)
+      else setInteractionMood(gestureKind === 'close' ? 'idle' : 'celebrate')
+    }, 0)
+    const end = setTimeout(() => {
+      if (gestureKind === 'wink') setWinking(false)
+      else setInteractionMood(null)
+    }, duration)
+    return () => {
+      clearTimeout(start)
+      clearTimeout(end)
+      setWinking(false)
+      setInteractionMood(null)
+    }
+  }, [gestureId, gestureKind, mood])
 
   const uniqueId = useId()
   const safeUniqueId = uniqueId.replace(/:/g, '')
@@ -317,15 +349,26 @@ export function Mascot({ mood = 'idle', size = 'md', className, message, outfits
                 </>
               )}
 
-              {/* LEFT EYE */}
+              {/* LEFT EYE (a wink keeps this one open) */}
               {currentMood === 'happy' || currentMood === 'celebrate' ? (
-                <path
-                  d="M -25 -2 Q -15 -10 -5 -2"
-                  fill="none"
-                  stroke="#290F02"
-                  strokeWidth="6"
-                  strokeLinecap="round"
-                />
+                winking ? (
+                  <motion.ellipse
+                    cx="-15"
+                    cy="0"
+                    rx="6"
+                    ry={8}
+                    fill="#290F02"
+                    transition={{ duration: 0.1 }}
+                  />
+                ) : (
+                  <path
+                    d="M -25 -2 Q -15 -10 -5 -2"
+                    fill="none"
+                    stroke="#290F02"
+                    strokeWidth="6"
+                    strokeLinecap="round"
+                  />
+                )
               ) : currentMood === 'wrong' || currentMood === 'sad' ? (
                 <path d="M -25 2 L -10 -4" stroke="#290F02" strokeWidth="6" strokeLinecap="round" />
               ) : currentMood === 'sleeping' ? (
@@ -373,7 +416,7 @@ export function Mascot({ mood = 'idle', size = 'md', className, message, outfits
                   cx="15"
                   cy="0"
                   rx="6"
-                  ry={isBlinking ? 0.5 : 8}
+                  ry={isBlinking || winking ? 0.5 : 8}
                   fill="#290F02"
                   transition={{ duration: 0.1 }}
                 />

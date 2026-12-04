@@ -14,10 +14,12 @@ import {
 } from '@fortawesome/free-solid-svg-icons'
 import { CourseSwitcher } from '../components/course/CourseSwitcher'
 import { DailyQuests } from '../components/course/DailyQuests'
+import { NamePrompt } from '../components/auth/NamePrompt'
+import { RoamingBoxik } from '../components/ui/RoamingBoxik'
+import { BoxikBubble } from '../components/ui/BoxikBubble'
+import { useBoxikSpeech } from '../boxik/useBoxikSpeech'
 import { PageTransition } from '../components/layout/PageTransition'
 import { Button } from '../components/ui/Button'
-import { Mascot } from '../components/ui/Mascot'
-import { SpeechBubble } from '../components/ui/SpeechBubble'
 import { useAuth } from '../auth/AuthProvider'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
@@ -37,11 +39,18 @@ export default function MainMenu() {
   const auth = useAuth()
   const isAdmin = useIsAdmin()
   const [sheetOpen, setSheetOpen] = useState(false)
+  const [nick, setNick] = useState<string | null>(null)
   const { uiLang, t } = useUiLang()
   const [tree, setTree] = useState<CourseTree | null>(null)
   const done = useCourseProgressStore((s) => s.lessons)
   const streakDays = useProgressStore((s) => s.streakDays)
   const updateStreak = useProgressStore((s) => s.updateStreak)
+  const { line, poke } = useBoxikSpeech({
+    hour: new Date().getHours(),
+    streak: streakDays,
+    name: nick,
+    account: auth.status === 'account',
+  })
 
   useEffect(() => {
     const id = window.setTimeout(updateStreak, 0)
@@ -96,10 +105,11 @@ export default function MainMenu() {
         {/* Hero + actions, centred in the free space */}
         <div className="flex-1 flex flex-col items-center justify-center gap-4 [@media(min-height:760px)]:gap-5 py-3">
           <div className="flex flex-col items-center gap-3">
-            <SpeechBubble className="[@media(max-height:660px)]:hidden">
-              {streakDays > 0 ? t('boxikStreak', { n: streakDays }) : t('boxikHello')}
-            </SpeechBubble>
-            <Mascot mood="happy" size="hero" />
+            <div className="relative">
+              <RoamingBoxik mood="happy" size="hero" onPoke={poke}>
+                <BoxikBubble line={line} />
+              </RoamingBoxik>
+            </div>
             <div className="text-center">
               <h1 className="text-4xl sm:text-5xl font-black tracking-tight">
                 Palabra<span className="text-pb-amber-ink">Box</span>
@@ -223,6 +233,7 @@ export default function MainMenu() {
             />
           </a>
         </footer>
+        <NamePrompt onName={setNick} />
         <SaveProgressSheet open={sheetOpen} onClose={() => setSheetOpen(false)} uiLang={uiLang} />
       </div>
     </PageTransition>
