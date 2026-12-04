@@ -1,6 +1,8 @@
 import { motion, AnimatePresence } from 'motion/react'
 import { useEffect, useState, useId } from 'react'
 import { cn } from '../../utils/cn'
+import { useWardrobeStore } from '../../economy/wardrobeStore'
+import { OutfitLayer } from './OutfitLayer'
 
 export type MascotMood = 'idle' | 'happy' | 'wrong' | 'sad' | 'celebrate' | 'sleeping'
 export type MascotSize = 'sm' | 'md' | 'lg' | 'xl' | '2xl' | 'hero'
@@ -10,6 +12,8 @@ interface MascotProps {
   size?: MascotSize
   className?: string
   message?: string | null
+  /** Outfits to draw; by default what the signed-in person has put on (the shop previews its own). */
+  outfits?: readonly string[]
 }
 
 const sizeMap: Record<MascotSize, string> = {
@@ -22,7 +26,9 @@ const sizeMap: Record<MascotSize, string> = {
   hero: 'w-48 h-48 [@media(max-height:780px)]:w-36 [@media(max-height:780px)]:h-36 [@media(max-height:660px)]:w-24 [@media(max-height:660px)]:h-24',
 }
 
-export function Mascot({ mood = 'idle', size = 'md', className, message }: MascotProps) {
+export function Mascot({ mood = 'idle', size = 'md', className, message, outfits }: MascotProps) {
+  const worn = useWardrobeStore((s) => s.worn)
+  const shown = outfits ?? worn
   const [isBlinking, setIsBlinking] = useState(false)
 
   // Interactive state - allows the mascot to dynamically react to user actions
@@ -491,6 +497,8 @@ export function Mascot({ mood = 'idle', size = 'md', className, message }: Masco
                 </motion.g>
               )}
             </AnimatePresence>
+
+            <OutfitLayer ids={shown} />
 
             {/* --- ZZZ EFFECT --- */}
             {currentMood === 'sleeping' && (
