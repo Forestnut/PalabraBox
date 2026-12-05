@@ -1,0 +1,399 @@
+{
+  "slug": "yesterday",
+  "cefr": "A1",
+  "icon": "clock-rotate-left",
+  "title": {
+    "pl": "Wczoraj",
+    "es": "Ayer"
+  },
+  "description": {
+    "pl": "Opowiedz, co robiłeś i gdzie byłeś wczoraj.",
+    "es": "Cuenta lo que hiciste y dónde estuviste ayer."
+  },
+  "lessons": [
+    {
+      "slug": "ayer-trabaje",
+      "kind": "learn",
+      "title": {
+        "pl": "Wczoraj pracowałem",
+        "es": "Ayer trabajé"
+      },
+      "introduces": [
+        "yesterday",
+        "last-night",
+        "trabajar-1sg-past",
+        "trabajar-3sg-past",
+        "comer-1sg-past",
+        "comer-3sg-past"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Skończone wczoraj: pretérito indefinido"
+          },
+          "body_md": {
+            "pl": "Gdy mówisz o czymś, co **się skończyło** (wczoraj, anoche), użyj *pretérito indefinido*. Czasowniki na **-ar** dostają **-é** (ja) i **-ó** (on, ona): *trabajar → trabajé, trabajó*. Czasowniki na **-er** dostają **-í** i **-ió**: *comer → comí, comió*."
+          },
+          "examples": [
+            {
+              "source": "Wczoraj pracowałem.",
+              "target": "Ayer trabajé."
+            },
+            {
+              "source": "On jadł kurczaka.",
+              "target": "Él comió pollo."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Akcent robi różnicę"
+          },
+          "body_md": {
+            "pl": "*Trabajo* (bez akcentu) to „pracuję”, a *trabajé* i *trabajó* z akcentem to „pracowałem” i „pracował”. Przy czytaniu i pisaniu zwracaj uwagę na tę małą kreskę."
+          },
+          "examples": [
+            {
+              "source": "Pracuję.",
+              "target": "Trabajo."
+            },
+            {
+              "source": "Pracowałem.",
+              "target": "Trabajé."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Po polsku płeć, po hiszpańsku nie"
+          },
+          "body_md": {
+            "pl": "Polskie „pracowałem” i „pracowałam” różnią się płcią mówiącego. Po hiszpańsku *trabajé* jest takie samo dla każdego. Wskazówki czasu to *ayer* („wczoraj”) i *anoche* („wczoraj w nocy”)."
+          },
+          "examples": [
+            {
+              "source": "Wczoraj w nocy jadłem ryż.",
+              "target": "Anoche comí arroz."
+            },
+            {
+              "source": "Nie jadłem chleba.",
+              "target": "No comí pan."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "yesterday",
+          "distractors": ["now", "where", "well"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "last-night",
+          "distractors": ["good-night", "good-morning", "see-you-later"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "trabajar-1sg-past",
+          "distractors": ["trabajar-3sg-past", "comer-1sg-past", "trabajar-1sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "comer-3sg-past",
+          "distractors": ["comer-1sg-past", "trabajar-3sg-past", "comer-3sg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "comer-1sg-past",
+          "distractors": ["comer-3sg-past", "trabajar-1sg-past", "comer-1sg"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-ayer-trabaje",
+          "subject": "trabajar-1sg-past",
+          "distractors": ["trabajar-1sg", "trabajar-3sg-past", "comer-1sg-past"],
+          "blank_slot": "work-1sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-el-trabajo-ayer",
+          "subject": "trabajar-3sg-past",
+          "distractors": ["trabajar-3sg", "trabajar-1sg-past", "comer-3sg-past"],
+          "blank_slot": "work-3sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-comi-pan",
+          "subject": "comer-1sg-past",
+          "distractors": ["comer-1sg", "comer-3sg-past", "trabajar-1sg-past"],
+          "blank_slot": "eat-1sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-comio-pescado",
+          "subject": "comer-3sg-past",
+          "distractors": ["comer-3sg", "comer-1sg-past", "trabajar-3sg-past"],
+          "blank_slot": "eat-3sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "y-el-comio-pollo",
+          "payload": {
+            "extra_tokens": {
+              "es": ["comí", "pescado"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "y-no-trabaje",
+          "payload": {
+            "extra_tokens": {
+              "es": ["trabajó", "hoy"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "y-ella-trabajo-anoche",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "y-anoche-comi-arroz",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "y-no-comi",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "y-comio-pescado"
+        }
+      ]
+    },
+    {
+      "slug": "ayer-estuve",
+      "kind": "learn",
+      "title": {
+        "pl": "Wczoraj byłem w parku",
+        "es": "Ayer estuve en el parque"
+      },
+      "introduces": ["estar-1sg-past", "estar-3sg-past", "estudiar-1sg-past", "bailar-1sg-past"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Estar w przeszłości: estuve, estuvo"
+          },
+          "body_md": {
+            "pl": "*Estar* ma w przeszłości własny temat **estuv-**: *estuve* („byłem”) i *estuvo* („był”). Używasz go, gdy mówisz, gdzie ktoś **był** w skończonym czasie: *Ayer estuve en el parque*."
+          },
+          "examples": [
+            {
+              "source": "Wczoraj byłem w parku.",
+              "target": "Ayer estuve en el parque."
+            },
+            {
+              "source": "Ona była w szkole.",
+              "target": "Ella estuvo en la escuela."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Regularne czasowniki na -ar"
+          },
+          "body_md": {
+            "pl": "*Estudiar* i *bailar* odmieniają się regularnie: *estudié*, *bailé* („uczyłem się”, „tańczyłem”). Znasz już wzór z *trabajé*: temat plus **-é** dla „ja”."
+          },
+          "examples": [
+            {
+              "source": "Wczoraj się uczyłem.",
+              "target": "Ayer estudié."
+            },
+            {
+              "source": "Wczoraj w nocy tańczyłem.",
+              "target": "Anoche bailé."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Przeczenie jak zawsze: no przed czasownikiem"
+          },
+          "body_md": {
+            "pl": "Małe *no* stoi tuż przed czasownikiem: *No estuve en la escuela* („Nie byłem w szkole”), *No estudié ayer* („Nie uczyłem się wczoraj”). Nic więcej się nie zmienia."
+          },
+          "examples": [
+            {
+              "source": "Nie byłem w szkole.",
+              "target": "No estuve en la escuela."
+            },
+            {
+              "source": "Nie uczyłem się wczoraj.",
+              "target": "No estudié ayer."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "estar-1sg-past",
+          "distractors": ["estar-1sg", "estar-3sg-past", "ir-1sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "estar-3sg-past",
+          "distractors": ["estar-3sg", "estar-1sg-past", "ir-3sg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "estudiar-1sg-past",
+          "distractors": ["estudiar-1sg", "bailar-1sg-past", "trabajar-1sg-past"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "bailar-1sg-past",
+          "distractors": ["estudiar-1sg-past", "trabajar-1sg-past", "comer-1sg-past"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "estudiar-1sg-past",
+          "distractors": ["estudiar-1sg", "trabajar-1sg-past", "bailar-1sg-past"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-estuve-parque",
+          "subject": "estar-1sg-past",
+          "distractors": ["estar-1sg", "estar-3sg-past", "ir-1sg"],
+          "blank_slot": "be-1sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-estuvo-escuela",
+          "subject": "estar-3sg-past",
+          "distractors": ["estar-3sg", "estar-1sg-past", "ir-3sg"],
+          "blank_slot": "be-3sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "y-estudie-tarde",
+          "subject": "estudiar-1sg-past",
+          "distractors": ["estudiar-1sg", "bailar-1sg-past", "trabajar-1sg-past"],
+          "blank_slot": "study-1sg-past",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "y-estuvo-hotel",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estuve", "parque"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "y-baile-anoche",
+          "payload": {
+            "extra_tokens": {
+              "es": ["bailó", "hoy"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "y-estuve-tienda",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "y-no-estudie",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "y-baile-noche",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "y-estuvo-escuela"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "y-no-estuve"
+        }
+      ]
+    }
+  ]
+}

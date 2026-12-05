@@ -1,0 +1,345 @@
+[
+  {
+    "slug": "y-ayer-trabaje",
+    "cefr": "A1",
+    "lexemes": ["yesterday", "trabajar-1sg-past"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ayer trabajé.",
+          "variants": ["Trabajé ayer."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj pracowałem.",
+          "variants": ["Wczoraj pracowałam."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-el-trabajo-ayer",
+    "cefr": "A1",
+    "lexemes": ["he", "trabajar-3sg-past", "yesterday"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él trabajó ayer."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On pracował wczoraj.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-ella-trabajo-anoche",
+    "cefr": "A1",
+    "lexemes": ["she", "trabajar-3sg-past", "last-night"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella trabajó anoche."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona pracowała wczoraj w nocy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-comi-pan",
+    "cefr": "A1",
+    "lexemes": ["yesterday", "comer-1sg-past", "bread"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ayer comí pan."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj jadłem chleb.",
+          "variants": ["Wczoraj jadłam chleb."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-comio-pescado",
+    "cefr": "A1",
+    "lexemes": ["she", "comer-3sg-past", "fish"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella comió pescado."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jadła rybę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-anoche-comi-arroz",
+    "cefr": "A1",
+    "lexemes": ["last-night", "comer-1sg-past", "rice"],
+    "texts": {
+      "es": [
+        {
+          "text": "Anoche comí arroz."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj w nocy jadłem ryż.",
+          "variants": ["Wczoraj w nocy jadłam ryż."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-el-comio-pollo",
+    "cefr": "A1",
+    "lexemes": ["he", "comer-3sg-past", "chicken"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él comió pollo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On jadł kurczaka.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-no-trabaje",
+    "cefr": "A1",
+    "lexemes": ["no", "trabajar-1sg-past", "yesterday"],
+    "texts": {
+      "es": [
+        {
+          "text": "No trabajé ayer."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie pracowałem wczoraj.",
+          "variants": ["Nie pracowałam wczoraj."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-no-comi",
+    "cefr": "A1",
+    "lexemes": ["no", "comer-1sg-past", "bread"],
+    "texts": {
+      "es": [
+        {
+          "text": "No comí pan."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie jadłem chleba.",
+          "variants": ["Nie jadłam chleba."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-estuve-parque",
+    "cefr": "A1",
+    "lexemes": ["yesterday", "estar-1sg-past", "en-loc", "park"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ayer estuve en el parque."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj byłem w parku.",
+          "variants": ["Wczoraj byłam w parku."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-estuvo-escuela",
+    "cefr": "A1",
+    "lexemes": ["she", "estar-3sg-past", "en-loc", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella estuvo en la escuela."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona była w szkole.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-estuvo-hotel",
+    "cefr": "A1",
+    "lexemes": ["he", "estar-3sg-past", "en-loc", "hotel"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él estuvo en el hotel."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On był w hotelu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-estuve-tienda",
+    "cefr": "A1",
+    "lexemes": ["yesterday", "estar-1sg-past", "en-loc", "shop"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ayer estuve en la tienda."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj byłem w sklepie.",
+          "variants": ["Wczoraj byłam w sklepie."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-estudie",
+    "cefr": "A1",
+    "lexemes": ["yesterday", "estudiar-1sg-past"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ayer estudié."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj się uczyłem.",
+          "variants": ["Wczoraj uczyłem się.", "Wczoraj się uczyłam.", "Wczoraj uczyłam się."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-estudie-tarde",
+    "cefr": "A1",
+    "lexemes": ["estudiar-1sg-past", "afternoon"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estudié por la tarde."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Uczyłem się po południu.",
+          "variants": ["Uczyłam się po południu."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-baile-anoche",
+    "cefr": "A1",
+    "lexemes": ["last-night", "bailar-1sg-past"],
+    "texts": {
+      "es": [
+        {
+          "text": "Anoche bailé."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Wczoraj w nocy tańczyłem.",
+          "variants": ["Wczoraj w nocy tańczyłam."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-baile-noche",
+    "cefr": "A1",
+    "lexemes": ["bailar-1sg-past", "night"],
+    "texts": {
+      "es": [
+        {
+          "text": "Bailé por la noche."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Tańczyłem w nocy.",
+          "variants": ["Tańczyłam w nocy."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-no-estuve",
+    "cefr": "A1",
+    "lexemes": ["no", "estar-1sg-past", "en-loc", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "No estuve en la escuela."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie byłem w szkole.",
+          "variants": ["Nie byłam w szkole."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "y-no-estudie",
+    "cefr": "A1",
+    "lexemes": ["no", "estudiar-1sg-past", "yesterday"],
+    "texts": {
+      "es": [
+        {
+          "text": "No estudié ayer."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie uczyłem się wczoraj.",
+          "variants": ["Nie uczyłam się wczoraj."]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "trabajar-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["work-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "trabajé"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pracowałem"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "trabajar-3sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["work-3sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "trabajó"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pracował"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "comer-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["eat-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "comí"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jadłem"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "comer-3sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["eat-3sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "comió"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jadł"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estudiar-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["study-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estudié"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "uczyłem się"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bailar-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["dance-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "bailé"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "tańczyłem"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estuve"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "byłem"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-3sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-3sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estuvo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "był"
+        }
+      ]
+    }
+  }
+]
