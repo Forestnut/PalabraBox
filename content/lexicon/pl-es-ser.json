@@ -16,6 +16,12 @@
           "lemma": "być",
           "note": "kim ktoś jest, jaki jest"
         }
+      ],
+      "en": [
+        {
+          "lemma": "to be",
+          "note": "who or what you are"
+        }
       ]
     }
   },
@@ -35,6 +41,12 @@
         {
           "lemma": "jestem",
           "note": "kim ktoś jest, jaki jest"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I am",
+          "note": "who or what you are"
         }
       ]
     }
@@ -56,6 +68,12 @@
           "lemma": "jesteś",
           "note": "kim ktoś jest, jaki jest"
         }
+      ],
+      "en": [
+        {
+          "lemma": "you are",
+          "note": "who or what you are"
+        }
       ]
     }
   },
@@ -75,6 +93,12 @@
         {
           "lemma": "jest",
           "note": "kim ktoś jest, jaki jest"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he is, she is",
+          "note": "who or what you are"
         }
       ]
     }
@@ -96,6 +120,12 @@
           "lemma": "jesteśmy",
           "note": "kim ktoś jest, jaki jest"
         }
+      ],
+      "en": [
+        {
+          "lemma": "we are",
+          "note": "who or what you are"
+        }
       ]
     }
   },
@@ -116,6 +146,12 @@
           "lemma": "są",
           "note": "kim ktoś jest, jaki jest"
         }
+      ],
+      "en": [
+        {
+          "lemma": "they are",
+          "note": "who or what you are"
+        }
       ]
     }
   },
@@ -134,6 +170,11 @@
       "pl": [
         {
           "lemma": "one"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "they (f)"
         }
       ]
     }
@@ -157,6 +198,11 @@
           "lemma": "lekarz",
           "gender": "m"
         }
+      ],
+      "en": [
+        {
+          "lemma": "doctor (m)"
+        }
       ]
     }
   },
@@ -178,6 +224,11 @@
         {
           "lemma": "lekarka",
           "gender": "f"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "doctor (f)"
         }
       ]
     }
@@ -201,6 +252,11 @@
           "lemma": "nauczycielka",
           "gender": "f"
         }
+      ],
+      "en": [
+        {
+          "lemma": "teacher (f)"
+        }
       ]
     }
   },
@@ -222,6 +278,11 @@
         {
           "lemma": "przyjaciółka",
           "gender": "f"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "friend (f)"
         }
       ]
     }

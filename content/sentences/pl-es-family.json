@@ -33,6 +33,12 @@
           "text": "Mam brata.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I have a brother.",
+          "variants": ["I've got a brother."]
+        }
       ]
     }
   },
@@ -51,6 +57,12 @@
         {
           "text": "Mam siostrę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I have a sister.",
+          "variants": ["I've got a sister."]
         }
       ]
     }
@@ -71,6 +83,12 @@
           "text": "Masz brata.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "You have a brother.",
+          "variants": ["You've got a brother."]
+        }
       ]
     }
   },
@@ -88,6 +106,12 @@
         {
           "text": "Ona ma siostrę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She has a sister.",
+          "variants": ["She's got a sister."]
         }
       ]
     }
@@ -107,6 +131,12 @@
           "text": "On ma brata.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He has a brother.",
+          "variants": ["He's got a brother."]
+        }
       ]
     }
   },
@@ -124,6 +154,11 @@
         {
           "text": "Mój brat jest nauczycielem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "My brother is a teacher."
         }
       ]
     }
@@ -143,6 +178,11 @@
           "text": "Moja siostra jest lekarką.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "My sister is a doctor."
+        }
       ]
     }
   },
@@ -160,6 +200,11 @@
         {
           "text": "Twój brat jest zmęczony.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Your brother is tired."
         }
       ]
     }
@@ -197,6 +242,12 @@
           "text": "Moja matka jest nauczycielką.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "My mother is a teacher.",
+          "variants": ["My mum is a teacher.", "My mom is a teacher."]
+        }
       ]
     }
   },
@@ -214,6 +265,12 @@
         {
           "text": "Mój ojciec jest lekarzem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "My father is a doctor.",
+          "variants": ["My dad is a doctor."]
         }
       ]
     }
@@ -253,6 +310,12 @@
           "text": "Mam córkę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I have a daughter.",
+          "variants": ["I've got a daughter."]
+        }
       ]
     }
   },
@@ -271,6 +334,12 @@
         {
           "text": "Mamy syna.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "We have a son.",
+          "variants": ["We've got a son."]
         }
       ]
     }
@@ -291,6 +360,12 @@
           "text": "Mamy córkę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "We have a daughter.",
+          "variants": ["We've got a daughter."]
+        }
       ]
     }
   },
@@ -308,6 +383,12 @@
         {
           "text": "Oni mają syna.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "They have a son.",
+          "variants": ["They've got a son."]
         }
       ]
     }
@@ -327,6 +408,12 @@
           "text": "Oni mają córkę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "They have a daughter.",
+          "variants": ["They've got a daughter."]
+        }
       ]
     }
   },
@@ -345,6 +432,16 @@
           "text": "Twój ojciec jest w hotelu.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Your father is at the hotel.",
+          "variants": [
+            "Your dad is at the hotel.",
+            "Your father is in the hotel.",
+            "Your dad is in the hotel."
+          ]
+        }
       ]
     }
   },
@@ -362,6 +459,21 @@
         {
           "text": "Moja matka jest w sklepie.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "My mother is at the shop.",
+          "variants": [
+            "My mum is at the shop.",
+            "My mom is at the store.",
+            "My mother is in the shop.",
+            "My mum is in the shop.",
+            "My mother is at the store.",
+            "My mum is at the store.",
+            "My mother is in the store.",
+            "My mom is at the shop."
+          ]
         }
       ]
     }

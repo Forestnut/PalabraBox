@@ -1,0 +1,279 @@
+{
+  "slug": "greetings",
+  "cefr": "A1",
+  "icon": "wave",
+  "title": {
+    "en": "Greetings and politeness",
+    "es": "Saludos y cortesía"
+  },
+  "description": {
+    "en": "Say hello, say goodbye and be polite in Spanish.",
+    "es": "Saluda, despídete y sé amable en español."
+  },
+  "lessons": [
+    {
+      "slug": "hello-goodbye",
+      "kind": "learn",
+      "title": {
+        "en": "Hello and goodbye",
+        "es": "Hola y adiós"
+      },
+      "introduces": ["hello", "goodbye", "yes", "no", "please", "thank-you", "sorry"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "The upside-down mark"
+          },
+          "body_md": {
+            "en": "*Hola* works for anyone at any time of day, a friend or a neighbour. To say goodbye, use *adiós*. Spanish also puts an exclamation mark at the *start* of a sentence, upside down: *¡Hola!*"
+          },
+          "examples": [
+            {
+              "source": "Hello!",
+              "target": "¡Hola!"
+            },
+            {
+              "source": "Goodbye!",
+              "target": "¡Adiós!"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "The silent h"
+          },
+          "body_md": {
+            "en": "In English you say the *h* in \"hello\". In Spanish it is silent, so *hola* sounds like \"ola\". Just say *o-la*. Try it out loud!"
+          },
+          "examples": [
+            {
+              "source": "Hello. (sounds like \"ola\")",
+              "target": "Hola. /ˈo.la/"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Thanks and please"
+          },
+          "body_md": {
+            "en": "*Gracias* is \"thank you\" and *por favor* is \"please\". Careful with the reply: to answer \"thank you\" you say *de nada* (\"you are welcome\"), not *por favor*."
+          },
+          "examples": [
+            {
+              "source": "Yes, please.",
+              "target": "Sí, por favor."
+            },
+            {
+              "source": "No, thank you.",
+              "target": "No, gracias."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "hello",
+          "distractors": ["goodbye", "please", "sorry"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "thank-you",
+          "distractors": ["please", "sorry", "goodbye"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "goodbye",
+          "distractors": ["hello", "yes", "no"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sorry",
+          "distractors": ["please", "thank-you", "yes"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "thank-you-very-much",
+          "payload": {
+            "extra_tokens": {
+              "es": ["mucho", "favor"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "no-thank-you",
+          "payload": {
+            "extra_tokens": {
+              "es": ["sí", "favor"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "yes-please",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "thank-you-very-much",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "no-thank-you"
+        },
+        {
+          "type": "listen_choice",
+          "subject": "please",
+          "distractors": ["thank-you", "yes", "no"]
+        }
+      ]
+    },
+    {
+      "slug": "good-morning-good-night",
+      "kind": "practice",
+      "title": {
+        "en": "Good morning, good night",
+        "es": "Buenos días, buenas noches"
+      },
+      "introduces": [
+        "good-morning",
+        "good-night",
+        "see-you-later",
+        "nice-to-meet-you",
+        "excuse-me"
+      ],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Days and nights in the plural"
+          },
+          "body_md": {
+            "en": "Spanish wishes you \"days\" and \"nights\" in the plural: *buenos días* (morning until lunch) and *buenas noches* (evening and bedtime). English uses one phrase for each, Spanish just adds the *s*."
+          },
+          "examples": [
+            {
+              "source": "Good morning!",
+              "target": "¡Buenos días!"
+            },
+            {
+              "source": "Good night!",
+              "target": "¡Buenas noches!"
+            }
+          ]
+        },
+        {
+          "kind": "culture",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "See you later and nice to meet you"
+          },
+          "body_md": {
+            "en": "*Hasta luego* means \"see you later\". When you meet someone, say *mucho gusto*, \"nice to meet you\". In Spain friends often greet each other with two kisses (*dos besos*), and a handshake is enough in formal situations."
+          },
+          "examples": [
+            {
+              "source": "Nice to meet you.",
+              "target": "Mucho gusto."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "good-morning",
+          "distractors": ["good-night", "see-you-later", "nice-to-meet-you"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "good-night",
+          "distractors": ["good-morning", "see-you-later", "excuse-me"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "see-you-later",
+          "distractors": ["good-morning", "good-night", "excuse-me"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "nice-to-meet-you",
+          "distractors": ["good-morning", "good-night", "see-you-later"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "nice-to-meet-you",
+          "distractors": ["excuse-me", "good-morning", "see-you-later"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "good-morning-sentence",
+          "payload": {
+            "extra_tokens": {
+              "es": ["noches", "hola"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "see-you-later-sentence",
+          "payload": {
+            "extra_tokens": {
+              "es": ["noche", "días"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "good-night-sentence",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "nice-to-meet-you-sentence",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "excuse-me-sentence"
+        }
+      ]
+    }
+  ]
+}

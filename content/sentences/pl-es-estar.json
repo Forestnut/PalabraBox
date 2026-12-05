@@ -15,6 +15,12 @@
           "text": "Jestem zmęczony.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am tired.",
+          "variants": ["I'm tired."]
+        }
       ]
     }
   },
@@ -33,6 +39,12 @@
         {
           "text": "Jestem zadowolony.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I am happy.",
+          "variants": ["I'm happy."]
         }
       ]
     }
@@ -53,6 +65,12 @@
           "text": "Jesteś chory.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "You are ill.",
+          "variants": ["You're ill.", "You are sick.", "You're sick."]
+        }
       ]
     }
   },
@@ -70,6 +88,12 @@
         {
           "text": "On jest zajęty.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He is busy.",
+          "variants": ["He's busy."]
         }
       ]
     }
@@ -90,6 +114,11 @@
           "text": "Jak się masz?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "How are you?"
+        }
       ]
     }
   },
@@ -107,6 +136,11 @@
         {
           "text": "Być zadowolonym.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "To be happy."
         }
       ]
     }
@@ -127,6 +161,12 @@
           "text": "Mam się dobrze.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am well.",
+          "variants": ["I'm well.", "I am fine.", "I'm fine.", "I am good.", "I'm good."]
+        }
       ]
     }
   },
@@ -146,6 +186,11 @@
           "text": "Gdzie jesteś?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Where are you?"
+        }
       ]
     }
   },
@@ -163,6 +208,18 @@
         {
           "text": "Jestem w szkole.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I am at school.",
+          "variants": [
+            "I'm at school.",
+            "I am in school.",
+            "I'm in school.",
+            "I am at the school.",
+            "I'm at the school."
+          ]
         }
       ]
     }
@@ -200,6 +257,16 @@
           "text": "Jestem w supermarkecie.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am at the supermarket.",
+          "variants": [
+            "I'm at the supermarket.",
+            "I am in the supermarket.",
+            "I'm in the supermarket."
+          ]
+        }
       ]
     }
   },
@@ -217,6 +284,12 @@
         {
           "text": "On jest w hotelu.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He is at the hotel.",
+          "variants": ["He's at the hotel.", "He is in the hotel.", "He's in the hotel."]
         }
       ]
     }
@@ -236,6 +309,20 @@
           "text": "Ona jest w sklepie.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She is at the shop.",
+          "variants": [
+            "She's at the shop.",
+            "She is in the shop.",
+            "She's in the shop.",
+            "She is at the store.",
+            "She's at the store.",
+            "She is in the store.",
+            "She's in the store."
+          ]
+        }
       ]
     }
   },
@@ -253,6 +340,16 @@
         {
           "text": "Ona jest w szpitalu.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She is at the hospital.",
+          "variants": [
+            "She's at the hospital.",
+            "She is in the hospital.",
+            "She's in the hospital."
+          ]
         }
       ]
     }
@@ -273,6 +370,12 @@
           "text": "Jesteśmy na dworcu.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "We are at the station.",
+          "variants": ["We're at the station.", "We are in the station.", "We're in the station."]
+        }
       ]
     }
   },
@@ -290,6 +393,12 @@
         {
           "text": "Oni są w banku.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "They are at the bank.",
+          "variants": ["They're at the bank.", "They are in the bank.", "They're in the bank."]
         }
       ]
     }
@@ -310,6 +419,12 @@
           "text": "Jesteśmy zadowoleni.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "We are happy.",
+          "variants": ["We're happy."]
+        }
       ]
     }
   },
@@ -327,6 +442,12 @@
         {
           "text": "Oni są zmęczeni.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "They are tired.",
+          "variants": ["They're tired."]
         }
       ]
     }
