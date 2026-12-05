@@ -1,0 +1,297 @@
+{
+  "slug": "places",
+  "cefr": "A1",
+  "icon": "map",
+  "title": {
+    "pl": "Miejsca i położenie",
+    "es": "Lugares y posición"
+  },
+  "description": {
+    "pl": "Powiedz, co jest w okolicy i gdzie co leży.",
+    "es": "Di qué hay por aquí y dónde están las cosas."
+  },
+  "lessons": [
+    {
+      "slug": "hay",
+      "kind": "learn",
+      "title": {
+        "pl": "Jest tu bank",
+        "es": "Hay un banco"
+      },
+      "introduces": ["hay"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Hay: jest, są, istnieje"
+          },
+          "body_md": {
+            "pl": "*Hay* mówi, że coś **istnieje** w jakimś miejscu: *Hay un banco* (jest bank). Słowo się nie zmienia, ani dla jednego, ani dla wielu: to jedna forma na „jest” i „są”."
+          },
+          "examples": [
+            {
+              "source": "Jest park.",
+              "target": "Hay un parque."
+            },
+            {
+              "source": "Czy jest hotel?",
+              "target": "¿Hay un hotel?"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Hay czy está?"
+          },
+          "body_md": {
+            "pl": "Gdy pytasz, **gdzie** jest coś konkretnego, użyj *está*: *¿Dónde está el banco?* Gdy mówisz, że coś **w ogóle jest**, użyj *hay* z *un* albo *una*: *Hay un banco*. Rodzajnik *el* wskazuje na rzecz, którą już znasz."
+          },
+          "examples": [
+            {
+              "source": "Gdzie jest bank?",
+              "target": "¿Dónde está el banco?"
+            },
+            {
+              "source": "Jest bank.",
+              "target": "Hay un banco."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "park",
+          "distractors": ["bank", "school", "hotel"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hospital",
+          "distractors": ["school", "shop", "station"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "shop",
+          "distractors": ["school", "bank", "park"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "p-hay-banco",
+          "subject": "hay",
+          "distractors": ["estar-3sg", "tener-3sg", "ir-3sg"],
+          "blank_slot": "there-is",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "p-hay-escuela",
+          "subject": "hay",
+          "distractors": ["estar-3sg", "tener-3sg", "ir-3sg"],
+          "blank_slot": "there-is",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "p-hay-parque",
+          "payload": {
+            "extra_tokens": {
+              "es": ["está", "una"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "p-donde-banco",
+          "payload": {
+            "extra_tokens": {
+              "es": ["hay", "la"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-hay-tienda",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-hay-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-donde-escuela",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-donde-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "p-hay-banco"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "p-donde-banco"
+        }
+      ]
+    },
+    {
+      "slug": "sobre-debajo",
+      "kind": "learn",
+      "title": {
+        "pl": "Na, pod, za, obok",
+        "es": "Sobre, debajo, detrás"
+      },
+      "introduces": ["cat", "book", "bag", "table", "chair", "on", "under", "behind", "next-to"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Gdzie leży rzecz"
+          },
+          "body_md": {
+            "pl": "Położenie podajesz czasownikiem *estar* i przyimkiem: *sobre* (na), *debajo de* (pod), *detrás de* (za), *al lado de* (obok). Przy *de* rodzajnik *el* zlewa się w *del*, a *la* zostaje: *detrás de la silla*."
+          },
+          "examples": [
+            {
+              "source": "Książka leży na stole.",
+              "target": "El libro está sobre la mesa."
+            },
+            {
+              "source": "Kot jest pod krzesłem.",
+              "target": "El gato está debajo de la silla."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Jeden przyimek zamiast przypadków"
+          },
+          "body_md": {
+            "pl": "Po polsku zmieniasz końcówkę rzeczownika („na stole”, „pod krzesłem”). Po hiszpańsku rzeczownik zostaje taki sam, a robotę wykonuje przyimek. Dlatego wystarczy zapamiętać cztery małe słowa."
+          },
+          "examples": [
+            {
+              "source": "Torba jest obok stołu.",
+              "target": "La bolsa está al lado de la mesa."
+            },
+            {
+              "source": "Kot jest za krzesłem.",
+              "target": "El gato está detrás de la silla."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "table",
+          "distractors": ["chair", "bag", "book"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "chair",
+          "distractors": ["table", "bag", "cat"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "on",
+          "distractors": ["under", "behind", "next-to"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "under",
+          "distractors": ["on", "behind", "next-to"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cat",
+          "distractors": ["book", "bag", "chair"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "p-libro-sobre-mesa",
+          "payload": {
+            "extra_tokens": {
+              "es": ["debajo", "gato"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "p-gato-debajo-silla",
+          "payload": {
+            "extra_tokens": {
+              "es": ["detrás", "mesa"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-libro-sobre-mesa",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-gato-detras-silla",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "p-bolsa-lado-mesa",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "p-gato-debajo-silla"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "p-bolsa-lado-mesa"
+        }
+      ]
+    }
+  ]
+}

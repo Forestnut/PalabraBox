@@ -1,0 +1,21 @@
+[
+  {
+    "slug": "hay",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["there-is"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "hay"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jest, są (istnieje)"
+        }
+      ]
+    }
+  }
+]
