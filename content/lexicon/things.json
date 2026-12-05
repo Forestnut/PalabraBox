@@ -58,6 +58,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "książka",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -146,6 +152,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "torba",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -168,6 +180,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "stół",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -189,6 +207,12 @@
           "lemma": "silla",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "krzesło",
+          "gender": "n"
         }
       ]
     }

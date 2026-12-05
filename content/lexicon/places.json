@@ -17,6 +17,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "kot",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -271,6 +277,11 @@
         {
           "lemma": "sobre / encima de"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "na"
+        }
       ]
     }
   },
@@ -289,6 +300,11 @@
       "es": [
         {
           "lemma": "debajo de"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pod"
         }
       ]
     }
@@ -309,6 +325,11 @@
         {
           "lemma": "detrás de"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "za"
+        }
       ]
     }
   },
@@ -327,6 +348,11 @@
       "es": [
         {
           "lemma": "al lado de"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "obok"
         }
       ]
     }

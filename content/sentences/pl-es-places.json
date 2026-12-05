@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "p-hay-banco",
+    "cefr": "A1",
+    "lexemes": ["hay", "bank"],
+    "texts": {
+      "es": [
+        {
+          "text": "Hay un banco."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jest bank.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-hay-parque",
+    "cefr": "A1",
+    "lexemes": ["hay", "park"],
+    "texts": {
+      "es": [
+        {
+          "text": "Hay un parque."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jest park.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-hay-tienda",
+    "cefr": "A1",
+    "lexemes": ["hay", "shop"],
+    "texts": {
+      "es": [
+        {
+          "text": "Hay una tienda."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jest sklep.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-hay-escuela",
+    "cefr": "A1",
+    "lexemes": ["hay", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "Hay una escuela."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jest szkoła.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-hay-hotel",
+    "cefr": "A1",
+    "lexemes": ["hay", "hotel"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Hay un hotel?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy jest hotel?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-donde-banco",
+    "cefr": "A1",
+    "lexemes": ["where", "estar-3sg", "bank"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Dónde está el banco?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Gdzie jest bank?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-donde-escuela",
+    "cefr": "A1",
+    "lexemes": ["where", "estar-3sg", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Dónde está la escuela?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Gdzie jest szkoła?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-donde-hospital",
+    "cefr": "A1",
+    "lexemes": ["where", "estar-3sg", "hospital"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Dónde está el hospital?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Gdzie jest szpital?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-libro-sobre-mesa",
+    "cefr": "A1",
+    "lexemes": ["book", "estar-3sg", "on", "table"],
+    "texts": {
+      "es": [
+        {
+          "text": "El libro está sobre la mesa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Książka leży na stole.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-gato-debajo-silla",
+    "cefr": "A1",
+    "lexemes": ["cat", "estar-3sg", "under", "chair"],
+    "texts": {
+      "es": [
+        {
+          "text": "El gato está debajo de la silla."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kot jest pod krzesłem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-gato-detras-silla",
+    "cefr": "A1",
+    "lexemes": ["cat", "estar-3sg", "behind", "chair"],
+    "texts": {
+      "es": [
+        {
+          "text": "El gato está detrás de la silla."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kot jest za krzesłem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "p-bolsa-lado-mesa",
+    "cefr": "A1",
+    "lexemes": ["bag", "estar-3sg", "next-to", "table"],
+    "texts": {
+      "es": [
+        {
+          "text": "La bolsa está al lado de la mesa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Torba jest obok stołu.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]
