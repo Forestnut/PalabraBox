@@ -16,6 +16,12 @@
           "lemma": "muszę",
           "note": "obowiązek: tener que + bezokolicznik"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I have to",
+          "note": "duty: tener que + infinitive"
+        }
       ]
     }
   },
@@ -35,6 +41,12 @@
         {
           "lemma": "musisz",
           "note": "obowiązek: tener que + bezokolicznik"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "you have to",
+          "note": "duty: tener que + infinitive"
         }
       ]
     }
@@ -56,6 +68,12 @@
           "lemma": "musi",
           "note": "obowiązek: tener que + bezokolicznik"
         }
+      ],
+      "en": [
+        {
+          "lemma": "he has to, she has to",
+          "note": "duty: tener que + infinitive"
+        }
       ]
     }
   },
@@ -76,6 +94,12 @@
           "lemma": "powinienem / powinnam",
           "note": "rada lub powinność: deber + bezokolicznik"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I should",
+          "note": "advice: deber + infinitive"
+        }
       ]
     }
   },
@@ -95,6 +119,12 @@
         {
           "lemma": "powinieneś / powinnaś",
           "note": "rada lub powinność: deber + bezokolicznik"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "you should",
+          "note": "advice: deber + infinitive"
         }
       ]
     }

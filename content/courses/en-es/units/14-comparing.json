@@ -1,0 +1,519 @@
+{
+  "slug": "comparing",
+  "cefr": "A1",
+  "icon": "scale-balanced",
+  "title": {
+    "en": "Comparing",
+    "es": "Comparamos"
+  },
+  "description": {
+    "en": "Say what is bigger, cheaper or better.",
+    "es": "Di qué es más grande, más barato o mejor."
+  },
+  "lessons": [
+    {
+      "slug": "grande-pequeno",
+      "kind": "learn",
+      "title": {
+        "en": "Big, small, new, old",
+        "es": "Grande, pequeño, nuevo, viejo"
+      },
+      "introduces": ["big", "small", "new", "old", "good", "bad"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "What is it like? ser + adjective"
+          },
+          "body_md": {
+            "en": "Describe a quality with *ser* and an adjective: *El hotel es grande* (\"The hotel is big\"). The adjective usually matches the gender: *nuevo* with a masculine noun, *nueva* with a feminine one (*la casa es nueva*). English adjectives never change."
+          },
+          "examples": [
+            {
+              "source": "The hotel is big.",
+              "target": "El hotel es grande."
+            },
+            {
+              "source": "The book is new.",
+              "target": "El libro es nuevo."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Grande does not change"
+          },
+          "body_md": {
+            "en": "*Grande* has one form for both genders: *el hotel es grande*, *la tienda es grande*. *Pequeño* works like *nuevo*: *pequeña* for something feminine."
+          },
+          "examples": [
+            {
+              "source": "The cat is small.",
+              "target": "El gato es pequeño."
+            },
+            {
+              "source": "The shop is big.",
+              "target": "La tienda es grande."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Bueno and malo"
+          },
+          "body_md": {
+            "en": "*Bueno* means \"good\" and *malo* means \"bad\". For food and drink Spanish speakers often say *está*: *El café está bueno* (\"The coffee is good\"), but *es* is correct too."
+          },
+          "examples": [
+            {
+              "source": "The coffee is good.",
+              "target": "El café es bueno."
+            },
+            {
+              "source": "The coffee is bad.",
+              "target": "El café es malo."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "big",
+          "distractors": ["small", "new", "old"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "small",
+          "distractors": ["big", "old", "bad"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "new",
+          "distractors": ["old", "good", "bad"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "old",
+          "distractors": ["new", "small", "big"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "good",
+          "distractors": ["bad", "big", "new"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "bad",
+          "distractors": ["good", "old", "small"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "big",
+          "distractors": ["small", "old", "new"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "bad",
+          "distractors": ["good", "new", "old"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "cmp-hotel-grande",
+          "subject": "ser-3sg",
+          "distractors": ["tener-3sg", "ir-3sg", "comer-3sg"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-gato-pequeno",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tiene", "viejo"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-mi-libro-nuevo",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tu", "malo"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-sombrero-viejo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-cafe-malo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-no-grande",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "cmp-profesor-bueno"
+        }
+      ]
+    },
+    {
+      "slug": "mas-que",
+      "kind": "learn",
+      "title": {
+        "en": "Bigger than",
+        "es": "Más grande que"
+      },
+      "introduces": ["more", "than", "bigger", "smaller", "cheaper"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Comparing: más ... que"
+          },
+          "body_md": {
+            "en": "English adds *-er* (\"big, bigger\") or \"more\". Spanish always uses **más** + adjective, and \"than\" is **que**: *más grande que* (\"bigger than\"), *más barato que* (\"cheaper than\")."
+          },
+          "examples": [
+            {
+              "source": "The hotel is bigger than the bank.",
+              "target": "El hotel es más grande que el banco."
+            },
+            {
+              "source": "The bread is cheaper than the cheese.",
+              "target": "El pan es más barato que el queso."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "Any adjective: just add más"
+          },
+          "body_md": {
+            "en": "There are no new forms to learn. Take an adjective you know and put *más* before it: *caro* → *más caro* (\"more expensive\"), *nuevo* → *más nuevo* (\"newer\"). Only the gender endings still change."
+          },
+          "examples": [
+            {
+              "source": "The chicken is more expensive than the fish.",
+              "target": "El pollo es más caro que el pescado."
+            },
+            {
+              "source": "The hotel is newer than the bank.",
+              "target": "El hotel es más nuevo que el banco."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "bigger",
+          "distractors": ["smaller", "cheaper", "big"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "smaller",
+          "distractors": ["bigger", "cheaper", "small"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cheaper",
+          "distractors": ["bigger", "smaller", "expensive"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "more",
+          "distractors": ["now", "where", "how"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "bigger",
+          "distractors": ["smaller", "cheaper", "big"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cheaper",
+          "distractors": ["bigger", "smaller", "cheap"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "cmp-pollo-mas-caro",
+          "subject": "more",
+          "distractors": ["now", "where", "how"],
+          "blank_slot": "compare",
+          "payload": {
+            "blank_token_index": 3
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-hotel-mas-grande",
+          "payload": {
+            "extra_tokens": {
+              "es": ["muy", "pequeño"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-pan-mas-barato",
+          "payload": {
+            "extra_tokens": {
+              "es": ["caro", "cómo"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-cafe-mas-caro",
+          "payload": {
+            "extra_tokens": {
+              "es": ["barato", "porque"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-hotel-mas-grande",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-pollo-mas-caro",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-libro-mas-barato",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "cmp-parque-mas-pequeno"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "cmp-gato-mas-pequeno"
+        }
+      ]
+    },
+    {
+      "slug": "mejor-peor",
+      "kind": "learn",
+      "title": {
+        "en": "Better and worse",
+        "es": "Mejor y peor"
+      },
+      "introduces": ["better", "worse"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Mejor and peor are exceptions"
+          },
+          "body_md": {
+            "en": "You cannot say *más bueno* or *más malo*. They have their own forms, **mejor** (\"better\") and **peor** (\"worse\"), just like English \"good, better\" and \"bad, worse\". No *más*, but *que* stays: *El té es mejor que el café*."
+          },
+          "examples": [
+            {
+              "source": "The tea is better than the coffee.",
+              "target": "El té es mejor que el café."
+            },
+            {
+              "source": "The coffee is worse than the tea.",
+              "target": "El café es peor que el té."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "One form for both genders"
+          },
+          "body_md": {
+            "en": "*Mejor* and *peor* have no separate feminine form: *mi libro es mejor*, *mi tienda es mejor*."
+          },
+          "examples": [
+            {
+              "source": "My book is better than your book.",
+              "target": "Mi libro es mejor que tu libro."
+            },
+            {
+              "source": "My cat is better than your cat.",
+              "target": "Mi gato es mejor que tu gato."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "better",
+          "distractors": ["worse", "good", "bigger"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "worse",
+          "distractors": ["better", "bad", "smaller"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "better",
+          "distractors": ["worse", "good", "bad"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "worse",
+          "distractors": ["better", "bad", "cheaper"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "cmp-te-mejor",
+          "subject": "ser-3sg",
+          "distractors": ["tener-3sg", "ir-3sg", "comer-3sg"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-te-mejor",
+          "payload": {
+            "extra_tokens": {
+              "es": ["peor", "más"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-cafe-peor",
+          "payload": {
+            "extra_tokens": {
+              "es": ["mejor", "bueno"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "cmp-mi-gato-mejor",
+          "payload": {
+            "extra_tokens": {
+              "es": ["peor", "tus"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-te-mejor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-cafe-peor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-super-peor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-mi-libro-mejor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "cmp-pescado-mejor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "cmp-mi-gato-mejor"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "cmp-hotel-peor"
+        }
+      ]
+    }
+  ]
+}

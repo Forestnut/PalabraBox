@@ -1,0 +1,330 @@
+{
+  "slug": "rules",
+  "cefr": "A1",
+  "icon": "lightbulb",
+  "title": {
+    "en": "Duties and advice",
+    "es": "Deberes y consejos"
+  },
+  "description": {
+    "en": "Say what you must, what you should and what you cannot do.",
+    "es": "Di lo que tienes que hacer, lo que debes y lo que no puedes."
+  },
+  "lessons": [
+    {
+      "slug": "tengo-que",
+      "kind": "learn",
+      "title": {
+        "en": "I have to",
+        "es": "Tengo que"
+      },
+      "introduces": [
+        "tener-que-1sg",
+        "tener-que-2sg",
+        "tener-que-3sg",
+        "work",
+        "study",
+        "sleep",
+        "read"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Duty: tener que + infinitive"
+          },
+          "body_md": {
+            "en": "When you **have to** do something, use *tener que* and an infinitive: *Tengo que trabajar* (\"I have to work\"). *Tener* changes with the person (*tengo*, *tienes*, *tiene*), while *que* and the verb after it stay the same."
+          },
+          "examples": [
+            {
+              "source": "I have to work.",
+              "target": "Tengo que trabajar."
+            },
+            {
+              "source": "She has to sleep.",
+              "target": "Ella tiene que dormir."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Beware of the negative"
+          },
+          "body_md": {
+            "en": "*No tienes que cantar* means \"you **do not have to** sing\" (you may, but you need not). It is not the same as \"you must not\". A prohibition is said differently, in the next lesson."
+          },
+          "examples": [
+            {
+              "source": "You do not have to sing.",
+              "target": "No tienes que cantar."
+            },
+            {
+              "source": "I do not have to work.",
+              "target": "No tengo que trabajar."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "tener-que-1sg",
+          "distractors": ["ir-a-1sg", "poder-1sg", "querer-1sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "tener-que-2sg",
+          "distractors": ["ir-a-2sg", "poder-2sg", "querer-2sg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "tener-que-3sg",
+          "distractors": ["ir-a-3sg", "tener-3sg", "ir-3sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "work",
+          "distractors": ["study", "sleep", "read"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sleep",
+          "distractors": ["work", "read", "study"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "study",
+          "distractors": ["work", "read", "cook"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "read",
+          "distractors": ["work", "sleep", "study"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "sleep",
+          "distractors": ["work", "read", "dance"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "r-tengo-trabajar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tienes", "estudiar"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "r-ella-dormir",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tengo", "leer"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-tienes-estudiar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-tengo-cocinar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-no-tienes-cantar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "r-el-leer"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "r-manana-estudiar"
+        }
+      ]
+    },
+    {
+      "slug": "debes",
+      "kind": "learn",
+      "title": {
+        "en": "You should, you cannot",
+        "es": "Debes y no puedes"
+      },
+      "introduces": ["deber-1sg", "deber-2sg"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Advice: deber + infinitive"
+          },
+          "body_md": {
+            "en": "**Debo** and **debes** are \"I should\" and \"you should\". Use them for advice: *Debes estudiar* (\"You should study\"). After *deber* the verb stays in the infinitive."
+          },
+          "examples": [
+            {
+              "source": "You should study.",
+              "target": "Debes estudiar."
+            },
+            {
+              "source": "I should sleep.",
+              "target": "Debo dormir."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Must, should, can"
+          },
+          "body_md": {
+            "en": "Three verbs, three meanings: *tengo que* is duty (\"I have to\"), *debo* is advice (\"I should\"), *puedo* is possibility (\"I can\"). All of them are followed by an infinitive: *Tengo que dormir*, *Debo dormir*, *Puedo dormir*."
+          },
+          "examples": [
+            {
+              "source": "You should not drive.",
+              "target": "No debes conducir."
+            },
+            {
+              "source": "You cannot drive.",
+              "target": "No puedes conducir."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "deber-1sg",
+          "distractors": ["tener-que-1sg", "poder-1sg", "querer-1sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "deber-2sg",
+          "distractors": ["tener-que-2sg", "poder-2sg", "querer-2sg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "deber-2sg",
+          "distractors": ["poder-2sg", "querer-2sg", "tener-2sg"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "deber-1sg",
+          "distractors": ["poder-1sg", "querer-1sg", "tener-1sg"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "r-debes-ayudar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["puedo", "trabajar"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "r-puedes-dormir",
+          "payload": {
+            "extra_tokens": {
+              "es": ["debes", "leer"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "r-no-puedo-trabajar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["debo", "tengo"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-debo-dormir",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-debes-estudiar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-no-debes-conducir",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-puedo-ayudar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "r-no-puedes-conducir",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "r-debo-leer"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "r-no-tengo-trabajar"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "slug": "health",
+  "cefr": "A1",
+  "icon": "heart-pulse",
+  "title": {
+    "en": "Health",
+    "es": "La salud"
+  },
+  "description": {
+    "en": "Say what hurts and ask for help at the doctor.",
+    "es": "Di qué te duele y pide ayuda en el médico."
+  },
+  "lessons": [
+    {
+      "slug": "me-duele",
+      "kind": "learn",
+      "title": {
+        "en": "My head hurts",
+        "es": "Me duele la cabeza"
+      },
+      "introduces": ["me-dat", "doler-3sg", "head", "hand", "leg", "stomach", "throat", "arm"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "It hurts me: me duele"
+          },
+          "body_md": {
+            "en": "English says \"My head hurts\", Spanish says **me duele la cabeza**, literally \"to me hurts the head\". The order is *me* (\"to me\"), *duele* (\"hurts\"), then the body part. Use the article, not \"my\": *la cabeza*, *el brazo*."
+          },
+          "examples": [
+            {
+              "source": "My head hurts.",
+              "target": "Me duele la cabeza."
+            },
+            {
+              "source": "My arm hurts.",
+              "target": "Me duele el brazo."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Negatives: no first"
+          },
+          "body_md": {
+            "en": "Put *no* before *me*: *No me duele la cabeza* (\"My head does not hurt\"). The rest of the sentence stays the same."
+          },
+          "examples": [
+            {
+              "source": "My head does not hurt.",
+              "target": "No me duele la cabeza."
+            },
+            {
+              "source": "My throat hurts.",
+              "target": "Me duele la garganta."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Mano is feminine"
+          },
+          "body_md": {
+            "en": "*La mano* ends in **-o** but is feminine: *la mano*, not *el mano*. So you say *Me duele la mano*. *Estómago* means \"stomach\" in every sense, so *Me duele el estómago* covers a stomach ache too."
+          },
+          "examples": [
+            {
+              "source": "My hand hurts.",
+              "target": "Me duele la mano."
+            },
+            {
+              "source": "My stomach hurts.",
+              "target": "Me duele el estómago."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "head",
+          "distractors": ["hand", "leg", "stomach"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hand",
+          "distractors": ["head", "arm", "throat"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "leg",
+          "distractors": ["arm", "hand", "head"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "stomach",
+          "distractors": ["throat", "head", "leg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "throat",
+          "distractors": ["stomach", "arm", "hand"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "arm",
+          "distractors": ["leg", "hand", "head"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "head",
+          "distractors": ["hand", "leg", "arm"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "stomach",
+          "distractors": ["throat", "head", "leg"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "b-cabeza",
+          "subject": "doler-3sg",
+          "distractors": ["tener-3sg", "ir-3sg", "comer-3sg"],
+          "blank_slot": "hurt-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "b-pierna",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tiene", "los"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "b-garganta",
+          "payload": {
+            "extra_tokens": {
+              "es": ["duelen", "mi"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-mano",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-no-cabeza",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "b-estomago"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "b-brazo"
+        }
+      ]
+    },
+    {
+      "slug": "me-duelen",
+      "kind": "learn",
+      "title": {
+        "en": "My eyes hurt",
+        "es": "Me duelen los ojos"
+      },
+      "introduces": ["doler-3pl", "eye", "foot", "tooth"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "One hurts, several hurt: duele and duelen"
+          },
+          "body_md": {
+            "en": "When **one** thing hurts, say *duele*: *Me duele el ojo*. When **several** things hurt, say *duelen* and use the plural noun: *Me duelen los ojos* (\"My eyes hurt\"). English does the same with \"hurts\" and \"hurt\"."
+          },
+          "examples": [
+            {
+              "source": "My eye hurts.",
+              "target": "Me duele el ojo."
+            },
+            {
+              "source": "My eyes hurt.",
+              "target": "Me duelen los ojos."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "Plural: -s and los / las"
+          },
+          "body_md": {
+            "en": "Make the plural with **-s**: *ojo → ojos*, *pie → pies*, *diente → dientes*, and the article becomes *los* (masculine) or *las* (feminine): *los pies*, *las manos*, *las piernas*."
+          },
+          "examples": [
+            {
+              "source": "My teeth hurt.",
+              "target": "Me duelen los dientes."
+            },
+            {
+              "source": "My legs hurt.",
+              "target": "Me duelen las piernas."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "eye",
+          "distractors": ["foot", "tooth", "head"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "foot",
+          "distractors": ["eye", "tooth", "leg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "tooth",
+          "distractors": ["eye", "foot", "arm"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "doler-3pl",
+          "distractors": ["doler-3sg", "tener-3sg", "ir-3sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "eye",
+          "distractors": ["foot", "tooth", "head"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "tooth",
+          "distractors": ["eye", "foot", "hand"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "b-ojos",
+          "subject": "doler-3pl",
+          "distractors": ["doler-3sg", "tener-3sg", "ir-3sg"],
+          "blank_slot": "hurt-3pl",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "b-ojo",
+          "subject": "doler-3sg",
+          "distractors": ["doler-3pl", "tener-3sg", "ir-3sg"],
+          "blank_slot": "hurt-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "b-pies",
+          "payload": {
+            "extra_tokens": {
+              "es": ["duele", "las"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "b-dientes",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tienen", "el"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-manos",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-ojo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-no-pies",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "b-piernas"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "b-diente"
+        }
+      ]
+    },
+    {
+      "slug": "estoy-enfermo",
+      "kind": "learn",
+      "title": {
+        "en": "At the doctor",
+        "es": "En el médico"
+      },
+      "introduces": ["fever", "cough", "necesitar-1sg"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Tengo + illness"
+          },
+          "body_md": {
+            "en": "Symptoms use *tener*: *Tengo fiebre* (\"I have a fever\"), *Tengo tos* (\"I have a cough\"). The negative is just *no* before the verb: *No tengo fiebre*."
+          },
+          "examples": [
+            {
+              "source": "I have a fever.",
+              "target": "Tengo fiebre."
+            },
+            {
+              "source": "I do not have a fever.",
+              "target": "No tengo fiebre."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Necesito: I need"
+          },
+          "body_md": {
+            "en": "*Necesito* means \"I need\", and then you simply say what you need: *Necesito un médico*, *Necesito ayuda*. Nothing extra, just like English \"I need a doctor\"."
+          },
+          "examples": [
+            {
+              "source": "I need a doctor.",
+              "target": "Necesito un médico."
+            },
+            {
+              "source": "I need coffee.",
+              "target": "Necesito café."
+            }
+          ]
+        },
+        {
+          "kind": "culture",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "To the doctor: al médico"
+          },
+          "body_md": {
+            "en": "You go **to the doctor**: *Voy al médico*. In an emergency in Spain call **112**. *Médico* is \"doctor\" and *enfermo* is \"ill\": *Mi hermano está enfermo*."
+          },
+          "examples": [
+            {
+              "source": "I am going to the doctor.",
+              "target": "Voy al médico."
+            },
+            {
+              "source": "My brother is ill.",
+              "target": "Mi hermano está enfermo."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "fever",
+          "distractors": ["cough", "head", "throat"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cough",
+          "distractors": ["fever", "stomach", "arm"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "necesitar-1sg",
+          "distractors": ["tener-1sg", "ir-1sg", "comprar-1sg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "fever",
+          "distractors": ["cough", "stomach", "head"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cough",
+          "distractors": ["fever", "throat", "arm"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "b-fiebre",
+          "subject": "tener-1sg",
+          "distractors": ["necesitar-1sg", "ir-1sg", "comer-1sg"],
+          "blank_slot": "have-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "b-hermano-fiebre",
+          "subject": "tener-3sg",
+          "distractors": ["necesitar-1sg", "ir-3sg", "comer-3sg"],
+          "blank_slot": "have-3sg",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "b-necesito-medico",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tengo", "voy"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "b-ella-tos",
+          "payload": {
+            "extra_tokens": {
+              "es": ["fiebre", "tengo"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-tos",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-no-fiebre",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-voy-medico",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "b-hermano-enfermo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "b-necesito-medico"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "b-hermano-fiebre"
+        }
+      ]
+    }
+  ]
+}
