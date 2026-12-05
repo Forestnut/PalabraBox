@@ -226,8 +226,8 @@
         },
         {
           "type": "listen_choice",
-          "subject": "excuse-me",
-          "distractors": ["nice-to-meet-you", "good-night", "see-you-later"]
+          "subject": "nice-to-meet-you",
+          "distractors": ["good-morning", "good-night", "see-you-later"]
         },
         {
           "type": "translate_choice",
