@@ -15,6 +15,11 @@
         {
           "lemma": "poszedłem / poszłam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I went"
+        }
       ]
     }
   },
@@ -33,6 +38,11 @@
       "pl": [
         {
           "lemma": "poszedł / poszła"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he went, she went"
         }
       ]
     }
@@ -53,6 +63,11 @@
         {
           "lemma": "kupiłem / kupiłam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I bought"
+        }
       ]
     }
   },
@@ -71,6 +86,11 @@
       "pl": [
         {
           "lemma": "piłem / piłam"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I drank"
         }
       ]
     }
@@ -91,6 +111,11 @@
         {
           "lemma": "spałem / spałam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I slept"
+        }
       ]
     }
   },
@@ -109,6 +134,11 @@
       "pl": [
         {
           "lemma": "zrobiłem / zrobiłam"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I did, I made"
         }
       ]
     }

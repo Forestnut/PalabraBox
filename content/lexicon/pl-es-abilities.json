@@ -16,6 +16,12 @@
           "lemma": "umiem",
           "note": "umieć, coś wyuczonego"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I know how to",
+          "note": "a skill you have learned"
+        }
       ]
     }
   },
@@ -35,6 +41,12 @@
         {
           "lemma": "umiesz",
           "note": "umieć, coś wyuczonego"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "you know how to",
+          "note": "a skill you have learned"
         }
       ]
     }
@@ -56,6 +68,12 @@
           "lemma": "umie",
           "note": "umieć, coś wyuczonego"
         }
+      ],
+      "en": [
+        {
+          "lemma": "he knows how to, she knows how to",
+          "note": "a skill you have learned"
+        }
       ]
     }
   },
@@ -75,6 +93,12 @@
         {
           "lemma": "mogę",
           "note": "móc, mieć możliwość"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I can",
+          "note": "being able, having the chance"
         }
       ]
     }
@@ -96,6 +120,12 @@
           "lemma": "możesz",
           "note": "móc, mieć możliwość"
         }
+      ],
+      "en": [
+        {
+          "lemma": "you can",
+          "note": "being able, having the chance"
+        }
       ]
     }
   },
@@ -114,6 +144,11 @@
       "pl": [
         {
           "lemma": "gram"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I play"
         }
       ]
     }

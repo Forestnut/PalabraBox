@@ -15,6 +15,12 @@
           "text": "Teraz pracuję.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am working now.",
+          "variants": ["I'm working now."]
+        }
       ]
     }
   },
@@ -32,6 +38,12 @@
         {
           "text": "Ona gotuje.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She is cooking.",
+          "variants": ["She's cooking."]
         }
       ]
     }
@@ -52,6 +64,12 @@
           "text": "Oni jedzą.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "They are eating.",
+          "variants": ["They're eating."]
+        }
       ]
     }
   },
@@ -69,6 +87,12 @@
         {
           "text": "On czyta.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He is reading.",
+          "variants": ["He's reading."]
         }
       ]
     }
@@ -89,6 +113,12 @@
           "text": "Śpimy.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "We are sleeping.",
+          "variants": ["We're sleeping."]
+        }
       ]
     }
   },
@@ -107,6 +137,12 @@
         {
           "text": "Czytam książkę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I am reading a book.",
+          "variants": ["I'm reading a book."]
         }
       ]
     }
@@ -127,6 +163,12 @@
           "text": "Pływam.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am swimming.",
+          "variants": ["I'm swimming."]
+        }
       ]
     }
   },
@@ -145,6 +187,12 @@
           "text": "Ona tańczy.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She is dancing.",
+          "variants": ["She's dancing."]
+        }
       ]
     }
   },
@@ -162,6 +210,12 @@
         {
           "text": "On prowadzi samochód.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He is driving.",
+          "variants": ["He's driving."]
         }
       ]
     }
@@ -182,6 +236,12 @@
           "text": "Pływamy.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "We are swimming.",
+          "variants": ["We're swimming."]
+        }
       ]
     }
   },
@@ -201,6 +261,11 @@
           "text": "Czy teraz pracujesz?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Are you working now?"
+        }
       ]
     }
   },
@@ -218,6 +283,11 @@
         {
           "text": "Czy śpisz?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Are you sleeping?"
         }
       ]
     }
@@ -238,6 +308,12 @@
           "text": "Nie pracuję.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am not working.",
+          "variants": ["I'm not working."]
+        }
       ]
     }
   },
@@ -257,6 +333,12 @@
           "text": "Oni nie jedzą.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "They are not eating.",
+          "variants": ["They aren't eating.", "They're not eating."]
+        }
       ]
     }
   },
@@ -275,6 +357,12 @@
         {
           "text": "Nie tańczymy.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "We are not dancing.",
+          "variants": ["We aren't dancing.", "We're not dancing."]
         }
       ]
     }
