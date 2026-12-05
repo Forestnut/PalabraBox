@@ -1,0 +1,403 @@
+{
+  "slug": "day",
+  "cefr": "A1",
+  "icon": "clock",
+  "title": {
+    "pl": "Mój dzień",
+    "es": "Mi día"
+  },
+  "description": {
+    "pl": "Opowiedz, co robisz rano, po południu i w nocy.",
+    "es": "Cuenta qué haces por la mañana, por la tarde y por la noche."
+  },
+  "lessons": [
+    {
+      "slug": "trabajo-estudio",
+      "kind": "learn",
+      "title": {
+        "pl": "Pracuję, uczę się",
+        "es": "Trabajo, estudio"
+      },
+      "introduces": [
+        "trabajar-1sg",
+        "estudiar-1sg",
+        "leer-1sg",
+        "dormir-1sg",
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Czasowniki na -ar, -er, -ir"
+          },
+          "body_md": {
+            "pl": "Hiszpańskie czasowniki mają trzy końcówki: *-ar* (*trabajar*), *-er* (*leer*) i *-ir* (*dormir*). W pierwszej osobie wszystkie kończą się na *-o*: *trabajo*, *estudio*, *leo*, *duermo*."
+          },
+          "examples": [
+            {
+              "source": "Pracuję rano.",
+              "target": "Trabajo por la mañana."
+            },
+            {
+              "source": "Czytam w nocy.",
+              "target": "Leo por la noche."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Pora dnia: por la mañana"
+          },
+          "body_md": {
+            "pl": "Po polsku „rano”, „po południu”, „w nocy” to jedno słowo, a po hiszpańsku mówisz *por la mañana*, *por la tarde*, *por la noche*. Zapamiętaj *por la* jako stały początek."
+          },
+          "examples": [
+            {
+              "source": "Uczę się po południu.",
+              "target": "Estudio por la tarde."
+            },
+            {
+              "source": "Śpię w nocy.",
+              "target": "Duermo por la noche."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Dormir zmienia samogłoskę"
+          },
+          "body_md": {
+            "pl": "W *dormir* samogłoska *o* zmienia się w *ue*: *duermo*, *duerme*. To samo dzieje się w *querer* (*quiero*) i *tener* (*tienes*). Hiszpanie nazywają to czasownikami „z pauzą w środku”."
+          },
+          "examples": [
+            {
+              "source": "Śpię po południu.",
+              "target": "Duermo por la tarde."
+            },
+            {
+              "source": "Pracuję po południu.",
+              "target": "Trabajo por la tarde."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "morning",
+          "distractors": ["afternoon", "evening", "night"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "night",
+          "distractors": ["morning", "afternoon", "evening"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "afternoon",
+          "distractors": ["morning", "evening", "night"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-trabajo-manana",
+          "subject": "trabajar-1sg",
+          "distractors": ["estudiar-1sg", "leer-1sg", "dormir-1sg"],
+          "blank_slot": "work-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-estudio-tarde",
+          "subject": "estudiar-1sg",
+          "distractors": ["trabajar-1sg", "leer-1sg", "dormir-1sg"],
+          "blank_slot": "study-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-leo-noche",
+          "subject": "leer-1sg",
+          "distractors": ["trabajar-1sg", "estudiar-1sg", "dormir-1sg"],
+          "blank_slot": "read-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-duermo-noche",
+          "subject": "dormir-1sg",
+          "distractors": ["trabajar-1sg", "estudiar-1sg", "leer-1sg"],
+          "blank_slot": "sleep-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "d-estudio-manana",
+          "payload": {
+            "extra_tokens": {
+              "es": ["trabajo", "tarde"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "d-leo-tarde",
+          "payload": {
+            "extra_tokens": {
+              "es": ["noche", "duermo"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-trabajo-tarde",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-duermo-tarde",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-leo-atardecer",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "d-duermo-noche"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "d-trabajo-manana"
+        }
+      ]
+    },
+    {
+      "slug": "voy-a",
+      "kind": "learn",
+      "title": {
+        "pl": "Idę do szkoły",
+        "es": "Voy a la escuela"
+      },
+      "introduces": [
+        "ir-1sg",
+        "ir-3sg",
+        "trabajar-3sg",
+        "dormir-3sg",
+        "six",
+        "seven",
+        "eight",
+        "twelve"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Iść to ir: voy, va"
+          },
+          "body_md": {
+            "pl": "*Ir* (iść, jechać) jest nieregularny: *voy*, *va*. Dokąd? Dodajesz *a* („do”): *Voy a la escuela*. Przy rodzaju męskim *a + el* zlewa się w *al*: *Voy al parque*, *Él va al banco*."
+          },
+          "examples": [
+            {
+              "source": "Idę do szkoły.",
+              "target": "Voy a la escuela."
+            },
+            {
+              "source": "Idę do parku.",
+              "target": "Voy al parque."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "O której godzinie: a las"
+          },
+          "body_md": {
+            "pl": "Godzinę podajesz z *a las*: *a las siete* (o siódmej), *a las ocho* (o ósmej). Jedyny wyjątek to pierwsza: *a la una*."
+          },
+          "examples": [
+            {
+              "source": "Pracuję o ósmej.",
+              "target": "Trabajo a las ocho."
+            },
+            {
+              "source": "Czytam o szóstej.",
+              "target": "Leo a las seis."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "On i ona: trabaja, duerme, va"
+          },
+          "body_md": {
+            "pl": "Dla „on, ona” końcówka to *-a* (czasowniki na *-ar*) albo *-e* (na *-er*, *-ir*): *trabaja*, *come*, *duerme*. Wyjątkiem jest *va*."
+          },
+          "examples": [
+            {
+              "source": "Ona pracuje rano.",
+              "target": "Ella trabaja por la mañana."
+            },
+            {
+              "source": "On śpi w nocy.",
+              "target": "Él duerme por la noche."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "eight",
+          "distractors": ["seven", "twelve", "six"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "twelve",
+          "distractors": ["seven", "eight", "six"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "seven",
+          "distractors": ["eight", "twelve", "six"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "ir-3sg",
+          "distractors": ["ir-1sg", "trabajar-3sg", "dormir-3sg"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-voy-escuela",
+          "subject": "ir-1sg",
+          "distractors": ["ir-3sg", "trabajar-1sg", "dormir-1sg"],
+          "blank_slot": "go-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-ella-va-escuela",
+          "subject": "ir-3sg",
+          "distractors": ["ir-1sg", "trabajar-3sg", "dormir-3sg"],
+          "blank_slot": "go-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-ella-trabaja-manana",
+          "subject": "trabajar-3sg",
+          "distractors": ["ir-3sg", "dormir-3sg", "estudiar-1sg"],
+          "blank_slot": "work-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "d-el-duerme-noche",
+          "subject": "dormir-3sg",
+          "distractors": ["ir-3sg", "trabajar-3sg", "estudiar-1sg"],
+          "blank_slot": "sleep-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "d-voy-tienda",
+          "payload": {
+            "extra_tokens": {
+              "es": ["va", "parque"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "d-trabajo-ocho",
+          "payload": {
+            "extra_tokens": {
+              "es": ["siete", "tres"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-el-va-banco",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-voy-escuela-siete",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-estudio-doce",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "d-leo-seis",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "d-el-va-banco"
+        }
+      ]
+    }
+  ]
+}
