@@ -179,7 +179,8 @@
     "texts": {
       "es": [
         {
-          "text": "Ella está bailando."
+          "text": "Ella está bailando.",
+          "variants": ["Está bailando."]
         }
       ],
       "pl": [
