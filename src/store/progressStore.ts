@@ -39,7 +39,7 @@ export interface ProgressState {
    */
   updateStreak: () => void
   /** Adopts the server's count (signed-in users), so the streak survives a new device. */
-  applyServerStreak: (streak: number, activeToday: boolean) => void
+  applyServerStreak: (streak: number, lastActive: string | null) => void
   /**
    * Appends score points earned from an individual finished scenario to the total pool.
    * @param points - The score to add.
@@ -123,13 +123,16 @@ export const useProgressStore = create<ProgressState>()(
         set({ streakDays: newStreak, lastActiveDate: today })
       },
 
-      applyServerStreak: (streak, activeToday) => {
-        if (streak <= 0) {
-          // The server knows of no run: keep a streak already started on this device today
-          if (!get().lastActiveDate) set({ streakDays: 0 })
+      applyServerStreak: (streak, lastActive) => {
+        if (streak <= 0 || !lastActive) {
+          // The server knows of no run. Only a lesson finished today on this device (not synced yet)
+          // may outlive that; an older local streak is stale.
+          if (get().lastActiveDate !== localDate(0)) set({ streakDays: 0, lastActiveDate: null })
           return
         }
-        set({ streakDays: streak, lastActiveDate: localDate(activeToday ? 0 : -1) })
+        // lastActive is the newest day of the run in the profile's calendar, so later local updates
+        // count days from the same date the server counted.
+        set({ streakDays: streak, lastActiveDate: lastActive })
       },
 
       addPoints: (points: number) => {

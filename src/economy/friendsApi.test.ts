@@ -126,8 +126,8 @@ describe('fetchMyStreak', () => {
   it('reads the server streak', async () => {
     const rpc = vi
       .fn()
-      .mockResolvedValue({ data: [{ streak: 4, active_today: true }], error: null })
-    expect(await fetchMyStreak(db(rpc))).toEqual({ streak: 4, activeToday: true })
+      .mockResolvedValue({ data: [{ streak: 4, last_active: '2026-12-05' }], error: null })
+    expect(await fetchMyStreak(db(rpc))).toEqual({ streak: 4, lastActive: '2026-12-05' })
     expect(rpc).toHaveBeenCalledWith('get_my_streak')
   })
 

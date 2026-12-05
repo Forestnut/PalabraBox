@@ -33,7 +33,7 @@ export function useProgressSync() {
       })
       .then((server) => {
         if (alive && server)
-          useProgressStore.getState().applyServerStreak(server.streak, server.activeToday)
+          useProgressStore.getState().applyServerStreak(server.streak, server.lastActive)
       })
     const retry = () => void flushQueue(db, userId)
     window.addEventListener('online', retry)
