@@ -1,0 +1,399 @@
+[
+  {
+    "slug": "t-tengo-billete",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "ticket"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo un billete."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam bilet.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-tren-estacion",
+    "cefr": "A1",
+    "lexemes": ["train", "estar-3sg", "en-loc", "station"],
+    "texts": {
+      "es": [
+        {
+          "text": "El tren está en la estación."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Pociąg jest na dworcu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-autobus-hotel",
+    "cefr": "A1",
+    "lexemes": ["bus", "estar-3sg", "behind", "hotel"],
+    "texts": {
+      "es": [
+        {
+          "text": "El autobús está detrás del hotel."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Autobus jest za hotelem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-taxi-aeropuerto",
+    "cefr": "A1",
+    "lexemes": ["taxi", "estar-3sg", "en-loc", "airport"],
+    "texts": {
+      "es": [
+        {
+          "text": "El taxi está en el aeropuerto."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Taksówka jest na lotnisku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-avion-aeropuerto",
+    "cefr": "A1",
+    "lexemes": ["plane", "estar-3sg", "en-loc", "airport"],
+    "texts": {
+      "es": [
+        {
+          "text": "El avión está en el aeropuerto."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Samolot jest na lotnisku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-manana-estamos",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "estar-1pl", "en-loc", "airport"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana estamos en el aeropuerto."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro jesteśmy na lotnisku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-manana-trabajo",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "trabajar-1sg"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana trabajo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro pracuję.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-voy-taxi",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "airport", "taxi"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy al aeropuerto en taxi."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jadę na lotnisko taksówką.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-voy-autobus",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "school", "bus"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy a la escuela en autobús."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jadę do szkoły autobusem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-ella-tren",
+    "cefr": "A1",
+    "lexemes": ["she", "ir-3sg", "station", "train"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella va a la estación en tren."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jedzie na dworzec pociągiem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-compro-billete",
+    "cefr": "A1",
+    "lexemes": ["comprar-1sg", "ticket"],
+    "texts": {
+      "es": [
+        {
+          "text": "Compro un billete."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kupuję bilet.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-manana-compro",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "comprar-1sg", "ticket"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana compro un billete."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro kupuję bilet.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-manana-voy-viajar",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "ir-a-1sg", "travel"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana voy a viajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro zamierzam podróżować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-ella-va-viajar",
+    "cefr": "A1",
+    "lexemes": ["she", "ir-a-3sg", "travel"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella va a viajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona zamierza podróżować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-voy-conducir",
+    "cefr": "A1",
+    "lexemes": ["ir-a-1sg", "drive"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy a conducir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Zamierzam prowadzić samochód.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-ella-va-cocinar",
+    "cefr": "A1",
+    "lexemes": ["she", "ir-a-3sg", "cook"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella va a cocinar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona zamierza gotować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-manana-voy-nadar",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "ir-a-1sg", "swim"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana voy a nadar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro zamierzam pływać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-el-va-cantar",
+    "cefr": "A1",
+    "lexemes": ["he", "ir-a-3sg", "sing"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él va a cantar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On zamierza śpiewać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-no-voy-viajar",
+    "cefr": "A1",
+    "lexemes": ["no", "ir-a-1sg", "travel"],
+    "texts": {
+      "es": [
+        {
+          "text": "No voy a viajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie zamierzam podróżować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-no-va-conducir",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "no", "ir-a-3sg", "drive"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana no va a conducir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro nie zamierza prowadzić samochodu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-vas-viajar",
+    "cefr": "A1",
+    "lexemes": ["ir-a-2sg", "travel", "tomorrow"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Vas a viajar mañana?",
+          "variants": ["¿Mañana vas a viajar?"]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy jutro zamierzasz podróżować?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "t-vas-nadar",
+    "cefr": "A1",
+    "lexemes": ["ir-a-2sg", "swim"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Vas a nadar?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy zamierzasz pływać?",
+          "variants": []
+        }
+      ]
+    }
+  }
+]
