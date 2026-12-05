@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "r-tengo-trabajar",
+    "cefr": "A1",
+    "lexemes": ["tener-que-1sg", "work"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo que trabajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Muszę pracować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-tienes-estudiar",
+    "cefr": "A1",
+    "lexemes": ["tener-que-2sg", "study"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tienes que estudiar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Musisz się uczyć.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-ella-dormir",
+    "cefr": "A1",
+    "lexemes": ["she", "tener-que-3sg", "sleep"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella tiene que dormir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona musi spać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-el-leer",
+    "cefr": "A1",
+    "lexemes": ["he", "tener-que-3sg", "read"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él tiene que leer."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On musi czytać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-tengo-cocinar",
+    "cefr": "A1",
+    "lexemes": ["tener-que-1sg", "cook"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo que cocinar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Muszę gotować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-tienes-conducir",
+    "cefr": "A1",
+    "lexemes": ["tener-que-2sg", "drive"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tienes que conducir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Musisz prowadzić samochód.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-manana-estudiar",
+    "cefr": "A1",
+    "lexemes": ["tomorrow", "tener-que-1sg", "study"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mañana tengo que estudiar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jutro muszę się uczyć.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-no-tienes-cantar",
+    "cefr": "A1",
+    "lexemes": ["no", "tener-que-2sg", "sing"],
+    "texts": {
+      "es": [
+        {
+          "text": "No tienes que cantar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie musisz śpiewać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-no-tengo-trabajar",
+    "cefr": "A1",
+    "lexemes": ["no", "tener-que-1sg", "work"],
+    "texts": {
+      "es": [
+        {
+          "text": "No tengo que trabajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie muszę pracować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-ella-viajar",
+    "cefr": "A1",
+    "lexemes": ["she", "tener-que-3sg", "travel"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella tiene que viajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona musi podróżować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-debo-dormir",
+    "cefr": "A1",
+    "lexemes": ["deber-1sg", "sleep"],
+    "texts": {
+      "es": [
+        {
+          "text": "Debo dormir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Powinienem spać.",
+          "variants": ["Powinnam spać."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-debes-estudiar",
+    "cefr": "A1",
+    "lexemes": ["deber-2sg", "study"],
+    "texts": {
+      "es": [
+        {
+          "text": "Debes estudiar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Powinieneś się uczyć.",
+          "variants": ["Powinnaś się uczyć."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-debes-ayudar",
+    "cefr": "A1",
+    "lexemes": ["deber-2sg", "help"],
+    "texts": {
+      "es": [
+        {
+          "text": "Debes ayudar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Powinieneś pomagać.",
+          "variants": ["Powinnaś pomagać."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-no-debes-conducir",
+    "cefr": "A1",
+    "lexemes": ["no", "deber-2sg", "drive"],
+    "texts": {
+      "es": [
+        {
+          "text": "No debes conducir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie powinieneś prowadzić samochodu.",
+          "variants": ["Nie powinnaś prowadzić samochodu."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-debo-leer",
+    "cefr": "A1",
+    "lexemes": ["deber-1sg", "read"],
+    "texts": {
+      "es": [
+        {
+          "text": "Debo leer."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Powinienem czytać.",
+          "variants": ["Powinnam czytać."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-puedo-ayudar",
+    "cefr": "A1",
+    "lexemes": ["poder-1sg", "help"],
+    "texts": {
+      "es": [
+        {
+          "text": "Puedo ayudar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mogę pomagać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-puedes-dormir",
+    "cefr": "A1",
+    "lexemes": ["poder-2sg", "sleep"],
+    "texts": {
+      "es": [
+        {
+          "text": "Puedes dormir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Możesz spać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-no-puedo-trabajar",
+    "cefr": "A1",
+    "lexemes": ["no", "poder-1sg", "work"],
+    "texts": {
+      "es": [
+        {
+          "text": "No puedo trabajar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie mogę pracować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "r-no-puedes-conducir",
+    "cefr": "A1",
+    "lexemes": ["no", "poder-2sg", "drive"],
+    "texts": {
+      "es": [
+        {
+          "text": "No puedes conducir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie możesz prowadzić samochodu.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]
