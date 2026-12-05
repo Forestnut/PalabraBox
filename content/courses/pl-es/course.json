@@ -1,0 +1,16 @@
+{
+  "slug": "pl-es",
+  "source_lang": "pl",
+  "target_lang": "es",
+  "source_dialect": "pl-PL",
+  "target_dialect": "es-ES",
+  "status": "draft",
+  "title": {
+    "pl": "Hiszpański dla Polaków",
+    "es": "Español para polacos"
+  },
+  "description": {
+    "pl": "Naucz się hiszpańskiego od zera z Boxikiem, krok po kroku.",
+    "es": "Aprende español desde cero con Boxik, paso a paso."
+  }
+}

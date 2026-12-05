@@ -16,6 +16,11 @@
         {
           "lemma": "hola"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "cześć"
+        }
       ]
     }
   },
@@ -35,6 +40,11 @@
       "es": [
         {
           "lemma": "adiós"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "do widzenia"
         }
       ]
     }
@@ -56,6 +66,11 @@
         {
           "lemma": "sí"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "tak"
+        }
       ]
     }
   },
@@ -75,6 +90,11 @@
       "es": [
         {
           "lemma": "no"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "nie"
         }
       ]
     }
@@ -96,6 +116,11 @@
         {
           "lemma": "por favor"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "proszę"
+        }
       ]
     }
   },
@@ -115,6 +140,11 @@
       "es": [
         {
           "lemma": "gracias"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "dziękuję"
         }
       ]
     }
@@ -136,6 +166,11 @@
         {
           "lemma": "lo siento"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "przykro mi"
+        }
       ]
     }
   },
@@ -155,6 +190,11 @@
       "es": [
         {
           "lemma": "buenos días"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "dzień dobry"
         }
       ]
     }
@@ -176,6 +216,11 @@
         {
           "lemma": "buenas noches"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "dobranoc"
+        }
       ]
     }
   },
@@ -195,6 +240,11 @@
       "es": [
         {
           "lemma": "hasta luego"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "do zobaczenia"
         }
       ]
     }
@@ -216,6 +266,11 @@
         {
           "lemma": "mucho gusto"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "miło mi cię poznać"
+        }
       ]
     }
   },
@@ -235,6 +290,11 @@
       "es": [
         {
           "lemma": "perdone / disculpe"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "przepraszam"
         }
       ]
     }
