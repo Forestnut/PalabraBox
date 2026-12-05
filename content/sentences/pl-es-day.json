@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "d-trabajo-manana",
+    "cefr": "A1",
+    "lexemes": ["trabajar-1sg", "morning"],
+    "texts": {
+      "es": [
+        {
+          "text": "Trabajo por la mañana."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Pracuję rano.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-trabajo-tarde",
+    "cefr": "A1",
+    "lexemes": ["trabajar-1sg", "afternoon"],
+    "texts": {
+      "es": [
+        {
+          "text": "Trabajo por la tarde."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Pracuję po południu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-estudio-manana",
+    "cefr": "A1",
+    "lexemes": ["estudiar-1sg", "morning"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estudio por la mañana."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Uczę się rano.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-estudio-tarde",
+    "cefr": "A1",
+    "lexemes": ["estudiar-1sg", "afternoon"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estudio por la tarde."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Uczę się po południu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-leo-tarde",
+    "cefr": "A1",
+    "lexemes": ["leer-1sg", "afternoon"],
+    "texts": {
+      "es": [
+        {
+          "text": "Leo por la tarde."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czytam po południu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-leo-atardecer",
+    "cefr": "A1",
+    "lexemes": ["leer-1sg", "evening"],
+    "texts": {
+      "es": [
+        {
+          "text": "Leo al atardecer."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czytam wieczorem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-leo-noche",
+    "cefr": "A1",
+    "lexemes": ["leer-1sg", "night"],
+    "texts": {
+      "es": [
+        {
+          "text": "Leo por la noche."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czytam w nocy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-duermo-noche",
+    "cefr": "A1",
+    "lexemes": ["dormir-1sg", "night"],
+    "texts": {
+      "es": [
+        {
+          "text": "Duermo por la noche."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Śpię w nocy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-duermo-tarde",
+    "cefr": "A1",
+    "lexemes": ["dormir-1sg", "afternoon"],
+    "texts": {
+      "es": [
+        {
+          "text": "Duermo por la tarde."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Śpię po południu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-voy-escuela",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy a la escuela."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Idę do szkoły.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-voy-parque",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "park"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy al parque."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Idę do parku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-voy-tienda",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "shop"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy a la tienda."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Idę do sklepu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-ella-va-escuela",
+    "cefr": "A1",
+    "lexemes": ["she", "ir-3sg", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella va a la escuela."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona idzie do szkoły.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-el-va-banco",
+    "cefr": "A1",
+    "lexemes": ["he", "ir-3sg", "bank"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él va al banco."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On idzie do banku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-ella-trabaja-manana",
+    "cefr": "A1",
+    "lexemes": ["she", "trabajar-3sg", "morning"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella trabaja por la mañana."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona pracuje rano.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-el-duerme-noche",
+    "cefr": "A1",
+    "lexemes": ["he", "dormir-3sg", "night"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él duerme por la noche."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On śpi w nocy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-trabajo-ocho",
+    "cefr": "A1",
+    "lexemes": ["trabajar-1sg", "eight"],
+    "texts": {
+      "es": [
+        {
+          "text": "Trabajo a las ocho."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Pracuję o ósmej.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-voy-escuela-siete",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "school", "seven"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy a la escuela a las siete."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Idę do szkoły o siódmej.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-estudio-doce",
+    "cefr": "A1",
+    "lexemes": ["estudiar-1sg", "twelve"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estudio a las doce."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Uczę się o dwunastej.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "d-leo-seis",
+    "cefr": "A1",
+    "lexemes": ["leer-1sg", "six"],
+    "texts": {
+      "es": [
+        {
+          "text": "Leo a las seis."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czytam o szóstej.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

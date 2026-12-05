@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "trabajar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["work-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "trabajo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pracuję"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "trabajar-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["work-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "trabaja"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pracuje"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estudiar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["study-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estudio"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "uczę się"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "leer-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["read-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "leo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "czytam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dormir-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["sleep-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "duermo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "śpię"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dormir-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["sleep-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "duerme"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "śpi"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ir-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["go-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "voy"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "idę"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ir-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["go-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "va"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "idzie"
+        }
+      ]
+    }
+  }
+]

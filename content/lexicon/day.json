@@ -283,6 +283,11 @@
         {
           "lemma": "seis"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "sześć"
+        }
       ]
     }
   },
@@ -302,6 +307,11 @@
         {
           "lemma": "siete"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "siedem"
+        }
       ]
     }
   },
@@ -320,6 +330,11 @@
       "es": [
         {
           "lemma": "ocho"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "osiem"
         }
       ]
     }
@@ -397,6 +412,11 @@
         {
           "lemma": "doce"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "dwanaście"
+        }
       ]
     }
   },
@@ -418,6 +438,12 @@
           "gender": "f",
           "article": "la",
           "note": "la parte del día (por la mañana)"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "poranek",
+          "gender": "m"
         }
       ]
     }
@@ -441,6 +467,12 @@
           "article": "la",
           "note": "hasta las 6 más o menos"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "popołudnie",
+          "gender": "n"
+        }
       ]
     }
   },
@@ -463,6 +495,12 @@
           "article": "el",
           "note": "el final del día, antes de la noche"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "wieczór",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -483,6 +521,12 @@
           "lemma": "noche",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "noc",
+          "gender": "f"
         }
       ]
     }
