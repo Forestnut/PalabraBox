@@ -1,0 +1,380 @@
+{
+  "slug": "food",
+  "cefr": "A1",
+  "icon": "utensils",
+  "title": {
+    "pl": "Jedzenie i picie",
+    "es": "Comida y bebida"
+  },
+  "description": {
+    "pl": "Powiedz, co jesz, pijesz i czego chcesz.",
+    "es": "Di lo que comes, bebes y quieres."
+  },
+  "lessons": [
+    {
+      "slug": "como-bebo",
+      "kind": "learn",
+      "title": {
+        "pl": "Jem i piję",
+        "es": "Como y bebo"
+      },
+      "introduces": [
+        "bread",
+        "milk",
+        "coffee",
+        "tea",
+        "juice",
+        "cheese",
+        "comer-1sg",
+        "comer-3sg",
+        "beber-1sg",
+        "beber-3sg"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Jem, piję: końcówki -o i -e"
+          },
+          "body_md": {
+            "pl": "Czasowniki *comer* (jeść) i *beber* (pić) w pierwszej osobie kończą się na *-o*: *como*, *bebo*. Dla „on, ona” dostają *-e*: *come*, *bebe*. Zaimka nie trzeba: *Como pan* to „Jem chleb”."
+          },
+          "examples": [
+            {
+              "source": "Jem chleb.",
+              "target": "Como pan."
+            },
+            {
+              "source": "On pije kawę.",
+              "target": "Él bebe café."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Bez rodzajnika, jak po polsku"
+          },
+          "body_md": {
+            "pl": "Gdy mówisz ogólnie, co jesz albo pijesz, nie dajesz rodzajnika: *Como pan*, *Bebo leche*. Dokładnie jak „Jem chleb”, „Piję mleko”."
+          },
+          "examples": [
+            {
+              "source": "Piję mleko.",
+              "target": "Bebo leche."
+            },
+            {
+              "source": "Jem ser.",
+              "target": "Como queso."
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Hiszpańskie z i akcent"
+          },
+          "body_md": {
+            "pl": "W Hiszpanii *z* w słowie *zumo* czyta się jak angielskie *th*, czyli język lekko między zębami. Akcent w *café* i *té* jest ważny: *té* to herbata, a *te* to „ciebie”."
+          },
+          "examples": [
+            {
+              "source": "Piję sok.",
+              "target": "Bebo zumo."
+            },
+            {
+              "source": "Ona pije herbatę.",
+              "target": "Ella bebe té."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "bread",
+          "distractors": ["cheese", "milk", "juice"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "coffee",
+          "distractors": ["tea", "juice", "milk"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "juice",
+          "distractors": ["milk", "tea", "cheese"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "es-como-pan",
+          "subject": "comer-1sg",
+          "distractors": ["beber-1sg", "comer-3sg", "beber-3sg"],
+          "blank_slot": "eat-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "es-bebo-cafe",
+          "subject": "beber-1sg",
+          "distractors": ["comer-1sg", "comer-3sg", "beber-3sg"],
+          "blank_slot": "drink-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "es-ella-bebe-te",
+          "subject": "beber-3sg",
+          "distractors": ["comer-1sg", "beber-1sg", "comer-3sg"],
+          "blank_slot": "drink-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "es-el-come-queso",
+          "subject": "comer-3sg",
+          "distractors": ["comer-1sg", "beber-1sg", "beber-3sg"],
+          "blank_slot": "eat-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "es-bebo-leche",
+          "payload": {
+            "extra_tokens": {
+              "es": ["come", "pan"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "es-ella-come-pan",
+          "payload": {
+            "extra_tokens": {
+              "es": ["como", "bebe"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-bebo-zumo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-como-queso",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-el-bebe-cafe",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "es-ella-bebe-te"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "es-como-pan"
+        }
+      ]
+    },
+    {
+      "slug": "quiero",
+      "kind": "learn",
+      "title": {
+        "pl": "Chcę, jestem głodny",
+        "es": "Quiero, tengo hambre"
+      },
+      "introduces": ["rice", "fish", "chicken", "querer-1sg", "querer-2sg", "hunger", "thirst"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Chcę i chcesz: quiero, quieres"
+          },
+          "body_md": {
+            "pl": "*Querer* to „chcieć”. Zwróć uwagę na *ie* w środku: *quiero*, *quieres*. Tak jak przy *tienes*, tej odmiany po prostu warto się nauczyć na pamięć."
+          },
+          "examples": [
+            {
+              "source": "Chcę kawę.",
+              "target": "Quiero café."
+            },
+            {
+              "source": "Chcesz sok?",
+              "target": "¿Quieres zumo?"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Głodny to „mieć głód”"
+          },
+          "body_md": {
+            "pl": "Po polsku „jestem głodny”, a po hiszpańsku dosłownie „mam głód”: *Tengo hambre*. Tak samo „mam pragnienie”: *Tengo sed*. To zadanie dla *tener*, nie dla *ser* ani *estar*!"
+          },
+          "examples": [
+            {
+              "source": "Jestem głodny.",
+              "target": "Tengo hambre."
+            },
+            {
+              "source": "Ona jest głodna.",
+              "target": "Ella tiene hambre."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Pytanie bez zmiany szyku"
+          },
+          "body_md": {
+            "pl": "Pytanie tworzysz tak jak po polsku, głosem, i dodajesz znaki *¿ ?* na początku i na końcu: *¿Quieres pollo?*"
+          },
+          "examples": [
+            {
+              "source": "Chcesz kurczaka?",
+              "target": "¿Quieres pollo?"
+            },
+            {
+              "source": "Jem kurczaka.",
+              "target": "Como pollo."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "fish",
+          "distractors": ["chicken", "rice", "cheese"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "rice",
+          "distractors": ["fish", "chicken", "bread"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "chicken",
+          "distractors": ["fish", "rice", "cheese"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "querer-2sg",
+          "distractors": ["querer-1sg", "tener-2sg", "comer-3sg"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "es-quiero-cafe",
+          "subject": "querer-1sg",
+          "distractors": ["querer-2sg", "tener-1sg", "comer-1sg"],
+          "blank_slot": "want-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "es-quieres-zumo",
+          "subject": "querer-2sg",
+          "distractors": ["querer-1sg", "tener-2sg", "beber-3sg"],
+          "blank_slot": "want-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "es-quiero-te",
+          "payload": {
+            "extra_tokens": {
+              "es": ["quieres", "café"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "es-ella-tiene-hambre",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tengo", "sed"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-como-pescado",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-como-arroz",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-tengo-hambre",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "es-quieres-pollo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "es-tengo-sed"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "es-el-tiene-sed"
+        }
+      ]
+    }
+  ]
+}
