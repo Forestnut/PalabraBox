@@ -14,6 +14,12 @@
           "text": "Hotel jest duży.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The hotel is big.",
+          "variants": ["The hotel is large."]
+        }
       ]
     }
   },
@@ -31,6 +37,11 @@
         {
           "text": "Kot jest mały.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The cat is small."
         }
       ]
     }
@@ -67,6 +78,11 @@
         {
           "text": "Kapelusz jest stary.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The hat is old."
         }
       ]
     }
@@ -106,6 +122,11 @@
           "text": "Kawa jest zła.",
           "variants": ["Kawa jest niedobra.", "Kawa jest kiepska."]
         }
+      ],
+      "en": [
+        {
+          "text": "The coffee is bad."
+        }
       ]
     }
   },
@@ -123,6 +144,12 @@
         {
           "text": "Kot nie jest duży.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The cat is not big.",
+          "variants": ["The cat isn't big.", "The cat isn't large.", "The cat is not large."]
         }
       ]
     }
@@ -142,6 +169,11 @@
           "text": "Moja książka jest nowa.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "My book is new."
+        }
       ]
     }
   },
@@ -159,6 +191,11 @@
         {
           "text": "Mój nauczyciel jest dobry.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "My teacher is good."
         }
       ]
     }
@@ -196,6 +233,12 @@
           "text": "Hotel jest większy niż bank.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The hotel is bigger than the bank.",
+          "variants": ["The hotel is larger than the bank."]
+        }
       ]
     }
   },
@@ -213,6 +256,11 @@
         {
           "text": "Park jest mniejszy niż hotel.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The park is smaller than the hotel."
         }
       ]
     }
@@ -232,6 +280,11 @@
           "text": "Chleb jest tańszy niż ser.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The bread is cheaper than the cheese."
+        }
       ]
     }
   },
@@ -249,6 +302,11 @@
         {
           "text": "Książka jest tańsza niż kapelusz.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The book is cheaper than the hat."
         }
       ]
     }
@@ -268,6 +326,11 @@
           "text": "Kurczak jest droższy niż ryba.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The chicken is more expensive than the fish."
+        }
       ]
     }
   },
@@ -285,6 +348,11 @@
         {
           "text": "Kawa jest droższa niż herbata.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The coffee is more expensive than the tea."
         }
       ]
     }
@@ -322,6 +390,11 @@
           "text": "Mój kot jest mniejszy niż twój kot.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "My cat is smaller than your cat."
+        }
       ]
     }
   },
@@ -339,6 +412,11 @@
         {
           "text": "Herbata jest lepsza niż kawa.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The tea is better than the coffee."
         }
       ]
     }
@@ -358,6 +436,11 @@
           "text": "Kawa jest gorsza niż herbata.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The coffee is worse than the tea."
+        }
       ]
     }
   },
@@ -375,6 +458,11 @@
         {
           "text": "Ryba jest lepsza niż kurczak.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The fish is better than the chicken."
         }
       ]
     }
@@ -394,6 +482,12 @@
           "text": "Supermarket jest gorszy niż sklep.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The supermarket is worse than the shop.",
+          "variants": ["The supermarket is worse than the store."]
+        }
       ]
     }
   },
@@ -411,6 +505,11 @@
         {
           "text": "Moja książka jest lepsza niż twoja książka.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "My book is better than your book."
         }
       ]
     }
@@ -430,6 +529,11 @@
           "text": "Mój kot jest lepszy niż twój kot.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "My cat is better than your cat."
+        }
       ]
     }
   },
@@ -447,6 +551,11 @@
         {
           "text": "Mój hotel jest gorszy niż twój hotel.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "My hotel is worse than your hotel."
         }
       ]
     }

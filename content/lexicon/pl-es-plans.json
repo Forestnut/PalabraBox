@@ -15,6 +15,11 @@
         {
           "lemma": "zamierzam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I am going to"
+        }
       ]
     }
   },
@@ -34,6 +39,11 @@
         {
           "lemma": "zamierzasz"
         }
+      ],
+      "en": [
+        {
+          "lemma": "you are going to"
+        }
       ]
     }
   },
@@ -52,6 +62,11 @@
       "pl": [
         {
           "lemma": "zamierza"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he is going to, she is going to"
         }
       ]
     }

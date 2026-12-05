@@ -18,6 +18,11 @@
           "lemma": "brzuch",
           "gender": "m"
         }
+      ],
+      "en": [
+        {
+          "lemma": "stomach"
+        }
       ]
     }
   },
@@ -39,6 +44,11 @@
         {
           "lemma": "gardło",
           "gender": "n"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "throat"
         }
       ]
     }
@@ -62,6 +72,11 @@
           "lemma": "ramię",
           "gender": "n"
         }
+      ],
+      "en": [
+        {
+          "lemma": "arm"
+        }
       ]
     }
   },
@@ -83,6 +98,11 @@
         {
           "lemma": "oko",
           "gender": "n"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "eye"
         }
       ]
     }
@@ -106,6 +126,11 @@
           "lemma": "stopa",
           "gender": "f"
         }
+      ],
+      "en": [
+        {
+          "lemma": "foot"
+        }
       ]
     }
   },
@@ -127,6 +152,11 @@
         {
           "lemma": "ząb",
           "gender": "m"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "tooth"
         }
       ]
     }
@@ -150,6 +180,11 @@
           "lemma": "gorączka",
           "gender": "f"
         }
+      ],
+      "en": [
+        {
+          "lemma": "fever"
+        }
       ]
     }
   },
@@ -172,6 +207,11 @@
           "lemma": "kaszel",
           "gender": "m"
         }
+      ],
+      "en": [
+        {
+          "lemma": "cough"
+        }
       ]
     }
   },
@@ -190,6 +230,11 @@
       "pl": [
         {
           "lemma": "mnie"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "me"
         }
       ]
     }
@@ -210,6 +255,11 @@
         {
           "lemma": "boli"
         }
+      ],
+      "en": [
+        {
+          "lemma": "it hurts"
+        }
       ]
     }
   },
@@ -229,6 +279,11 @@
         {
           "lemma": "bolą"
         }
+      ],
+      "en": [
+        {
+          "lemma": "they hurt"
+        }
       ]
     }
   },
@@ -247,6 +302,11 @@
       "pl": [
         {
           "lemma": "potrzebuję"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I need"
         }
       ]
     }

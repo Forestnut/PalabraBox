@@ -1,0 +1,374 @@
+{
+  "slug": "plans-travel",
+  "cefr": "A1",
+  "icon": "suitcase-rolling",
+  "title": {
+    "en": "Plans and travel",
+    "es": "Planes y viajes"
+  },
+  "description": {
+    "en": "Choose how you travel and talk about your plans.",
+    "es": "Elige el medio de transporte y cuenta tus planes."
+  },
+  "lessons": [
+    {
+      "slug": "transporte",
+      "kind": "learn",
+      "title": {
+        "en": "Train, bus, plane",
+        "es": "Tren, autobús, avión"
+      },
+      "introduces": ["tomorrow", "train", "bus", "plane", "taxi", "ticket", "airport"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "How you travel: en"
+          },
+          "body_md": {
+            "en": "You say how you travel with **en**: *en taxi*, *en autobús*, *en tren* (\"by taxi, by bus, by train\"). English uses \"by\", Spanish uses *en*. Where you go takes **a**: *Voy al aeropuerto*, *Voy a la escuela*."
+          },
+          "examples": [
+            {
+              "source": "I go to the airport by taxi.",
+              "target": "Voy al aeropuerto en taxi."
+            },
+            {
+              "source": "I go to school by bus.",
+              "target": "Voy a la escuela en autobús."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Mañana: tomorrow or morning"
+          },
+          "body_md": {
+            "en": "You know *por la mañana* (\"in the morning\"). Just *mañana*, without *por la*, means \"tomorrow\": *Mañana trabajo* (\"Tomorrow I work\"). The rest of the sentence tells you which one."
+          },
+          "examples": [
+            {
+              "source": "Tomorrow I work.",
+              "target": "Mañana trabajo."
+            },
+            {
+              "source": "I work in the morning.",
+              "target": "Trabajo por la mañana."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "A ticket is a billete"
+          },
+          "body_md": {
+            "en": "In Spain a train or plane ticket is a **billete**: *Tengo un billete*, *Compro un billete*. The airport is the *aeropuerto* and the station is the *estación*."
+          },
+          "examples": [
+            {
+              "source": "I have a ticket.",
+              "target": "Tengo un billete."
+            },
+            {
+              "source": "Tomorrow I am buying a ticket.",
+              "target": "Mañana compro un billete."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "tomorrow",
+          "distractors": ["now", "where", "how"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "train",
+          "distractors": ["bus", "plane", "taxi"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "plane",
+          "distractors": ["train", "taxi", "bus"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ticket",
+          "distractors": ["bag", "book", "hat"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "airport",
+          "distractors": ["station", "hotel", "school"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "taxi",
+          "distractors": ["train", "bus", "plane"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "t-tengo-billete",
+          "subject": "tener-1sg",
+          "distractors": ["tener-3sg", "comprar-1sg", "estar-1sg"],
+          "blank_slot": "have-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "t-ella-tren",
+          "subject": "ir-3sg",
+          "distractors": ["ir-1sg", "estar-3sg", "tener-3sg"],
+          "blank_slot": "go-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "t-voy-autobus",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tren", "vas"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "t-manana-estamos",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "hotel"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-compro-billete",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-ella-tren",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-taxi-aeropuerto",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "t-voy-taxi"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "t-manana-compro"
+        }
+      ]
+    },
+    {
+      "slug": "voy-a-viajar",
+      "kind": "learn",
+      "title": {
+        "en": "I am going to travel",
+        "es": "Voy a viajar"
+      },
+      "introduces": ["ir-a-1sg", "ir-a-2sg", "ir-a-3sg", "travel"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Plans: ir a + infinitive"
+          },
+          "body_md": {
+            "en": "Just like English \"I am going to travel\", Spanish uses *ir* + **a** + infinitive: *voy a*, *vas a*, *va a*, and then the verb stays unchanged: *Voy a viajar*."
+          },
+          "examples": [
+            {
+              "source": "Tomorrow I am going to travel.",
+              "target": "Mañana voy a viajar."
+            },
+            {
+              "source": "She is going to cook.",
+              "target": "Ella va a cocinar."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "A before a noun and before a verb"
+          },
+          "body_md": {
+            "en": "You already know *a* for places: *Voy a la playa* (\"I go to the beach\"). When a **verb** follows *a*, you are talking about a plan: *Voy a nadar* (\"I am going to swim\"). The form *voy* is the same, only the meaning changes."
+          },
+          "examples": [
+            {
+              "source": "I go to the beach.",
+              "target": "Voy a la playa."
+            },
+            {
+              "source": "Tomorrow I am going to swim.",
+              "target": "Mañana voy a nadar."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Negatives and questions"
+          },
+          "body_md": {
+            "en": "*No* goes before *voy a* and *va a*: *No voy a viajar* (\"I am not going to travel\"). A question keeps the same order with *¿ ?*: *¿Vas a nadar?* (\"Are you going to swim?\")."
+          },
+          "examples": [
+            {
+              "source": "I am not going to travel.",
+              "target": "No voy a viajar."
+            },
+            {
+              "source": "Are you going to swim?",
+              "target": "¿Vas a nadar?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "ir-a-1sg",
+          "distractors": ["ir-1sg", "ir-a-3sg", "ir-a-2sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ir-a-3sg",
+          "distractors": ["ir-3sg", "ir-a-1sg", "ir-a-2sg"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "travel",
+          "distractors": ["swim", "sing", "drive"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "travel",
+          "distractors": ["swim", "dance", "cook"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "ir-a-1sg",
+          "distractors": ["ir-a-2sg", "ir-a-3sg", "ir-1sg"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "t-manana-voy-viajar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["va", "viajó"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "t-ella-va-cocinar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["voy", "cantar"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "t-vas-nadar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["voy", "bailar"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-voy-conducir",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-manana-voy-nadar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-el-va-cantar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-no-voy-viajar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "t-vas-viajar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "t-ella-va-viajar"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "t-no-va-conducir"
+        }
+      ]
+    }
+  ]
+}

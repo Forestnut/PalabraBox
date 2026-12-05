@@ -14,6 +14,12 @@
           "text": "Mam bilet.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I have a ticket.",
+          "variants": ["I've got a ticket."]
+        }
       ]
     }
   },
@@ -68,6 +74,11 @@
           "text": "Taksówka jest na lotnisku.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The taxi is at the airport."
+        }
       ]
     }
   },
@@ -103,6 +114,12 @@
         {
           "text": "Jutro jesteśmy na lotnisku.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Tomorrow we are at the airport.",
+          "variants": ["Tomorrow we will be at the airport.", "Tomorrow we'll be at the airport."]
         }
       ]
     }
@@ -140,6 +157,12 @@
           "text": "Jadę na lotnisko taksówką.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I go to the airport by taxi.",
+          "variants": ["I am going to the airport by taxi.", "I'm going to the airport by taxi."]
+        }
       ]
     }
   },
@@ -157,6 +180,12 @@
         {
           "text": "Jadę do szkoły autobusem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I go to school by bus.",
+          "variants": ["I am going to school by bus.", "I'm going to school by bus."]
         }
       ]
     }
@@ -176,6 +205,15 @@
           "text": "Ona jedzie na dworzec pociągiem.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She goes to the station by train.",
+          "variants": [
+            "She is going to the station by train.",
+            "She's going to the station by train."
+          ]
+        }
       ]
     }
   },
@@ -193,6 +231,12 @@
         {
           "text": "Kupuję bilet.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I buy a ticket.",
+          "variants": ["I am buying a ticket.", "I'm buying a ticket."]
         }
       ]
     }
@@ -212,6 +256,12 @@
           "text": "Jutro kupuję bilet.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Tomorrow I am buying a ticket.",
+          "variants": ["Tomorrow I'm buying a ticket.", "Tomorrow I buy a ticket."]
+        }
       ]
     }
   },
@@ -229,6 +279,12 @@
         {
           "text": "Jutro zamierzam podróżować.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Tomorrow I am going to travel.",
+          "variants": ["Tomorrow I'm going to travel."]
         }
       ]
     }
@@ -248,6 +304,12 @@
           "text": "Ona zamierza podróżować.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She is going to travel.",
+          "variants": ["She's going to travel."]
+        }
       ]
     }
   },
@@ -265,6 +327,12 @@
         {
           "text": "Zamierzam prowadzić samochód.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I am going to drive.",
+          "variants": ["I'm going to drive."]
         }
       ]
     }
@@ -284,6 +352,12 @@
           "text": "Ona zamierza gotować.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She is going to cook.",
+          "variants": ["She's going to cook."]
+        }
       ]
     }
   },
@@ -301,6 +375,12 @@
         {
           "text": "Jutro zamierzam pływać.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Tomorrow I am going to swim.",
+          "variants": ["Tomorrow I'm going to swim."]
         }
       ]
     }
@@ -320,6 +400,12 @@
           "text": "On zamierza śpiewać.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He is going to sing.",
+          "variants": ["He's going to sing."]
+        }
       ]
     }
   },
@@ -338,6 +424,12 @@
           "text": "Nie zamierzam podróżować.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am not going to travel.",
+          "variants": ["I'm not going to travel."]
+        }
       ]
     }
   },
@@ -355,6 +447,16 @@
         {
           "text": "Jutro nie zamierza prowadzić samochodu.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Tomorrow he is not going to drive.",
+          "variants": [
+            "Tomorrow he isn't going to drive.",
+            "Tomorrow she is not going to drive.",
+            "Tomorrow she isn't going to drive."
+          ]
         }
       ]
     }
@@ -375,6 +477,11 @@
           "text": "Czy jutro zamierzasz podróżować?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Are you going to travel tomorrow?"
+        }
       ]
     }
   },
@@ -392,6 +499,11 @@
         {
           "text": "Czy zamierzasz pływać?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Are you going to swim?"
         }
       ]
     }
