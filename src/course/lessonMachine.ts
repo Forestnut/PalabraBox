@@ -23,6 +23,8 @@ export interface LessonState {
   streak: number
   /** Hearts left; each wrong answer costs one and at zero the lesson stops until hearts are bought. */
   hearts: number
+  /** Practice session: mistakes cost no hearts and nothing here is recorded as lesson progress. */
+  practice: boolean
 }
 
 export type LessonAction =
@@ -37,7 +39,11 @@ export type LessonAction =
   /** Hearts were bought after running out: carry on with the next question. */
   | { type: 'revive'; hearts: number }
 
-export function createLessonState(exerciseIds: string[], introCount: number): LessonState {
+export function createLessonState(
+  exerciseIds: string[],
+  introCount: number,
+  options: { practice?: boolean } = {},
+): LessonState {
   return {
     phase: exerciseIds.length === 0 ? 'summary' : introCount > 0 ? 'intro' : 'exercise',
     introIndex: 0,
@@ -50,6 +56,7 @@ export function createLessonState(exerciseIds: string[], introCount: number): Le
     total: exerciseIds.length,
     streak: 0,
     hearts: MAX_HEARTS,
+    practice: options.practice ?? false,
   }
 }
 
@@ -85,7 +92,8 @@ export function lessonReducer(state: LessonState, action: LessonAction): LessonS
       const queuedLater =
         state.solved.includes(id) || state.queue.indexOf(id, state.position + 1) !== -1
       // Answering again an exercise that is already solved (after going back) costs no heart.
-      const hearts = state.solved.includes(id) ? state.hearts : Math.max(0, state.hearts - 1)
+      const hearts =
+        state.practice || state.solved.includes(id) ? state.hearts : Math.max(0, state.hearts - 1)
       return {
         ...state,
         feedback: { correct: false },
