@@ -1,0 +1,416 @@
+[
+  {
+    "slug": "b-cabeza",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "head"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele la cabeza."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie głowa.",
+          "variants": ["Głowa mnie boli."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-mano",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "hand"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele la mano."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie ręka.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-pierna",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "leg"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele la pierna."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie noga.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-estomago",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "stomach"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele el estómago."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie brzuch.",
+          "variants": ["Boli mnie żołądek."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-garganta",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "throat"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele la garganta."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie gardło.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-brazo",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "arm"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele el brazo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie ramię.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-no-cabeza",
+    "cefr": "A1",
+    "lexemes": ["no", "me-dat", "doler-3sg", "head"],
+    "texts": {
+      "es": [
+        {
+          "text": "No me duele la cabeza."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie boli mnie głowa.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-ojos",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3pl", "eye"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duelen los ojos."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Bolą mnie oczy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-pies",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3pl", "foot"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duelen los pies."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Bolą mnie stopy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-dientes",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3pl", "tooth"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duelen los dientes."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Bolą mnie zęby.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-manos",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3pl", "hand"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duelen las manos."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Bolą mnie ręce.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-piernas",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3pl", "leg"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duelen las piernas."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Bolą mnie nogi.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-ojo",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "eye"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele el ojo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie oko.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-diente",
+    "cefr": "A1",
+    "lexemes": ["me-dat", "doler-3sg", "tooth"],
+    "texts": {
+      "es": [
+        {
+          "text": "Me duele un diente."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Boli mnie ząb.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-no-pies",
+    "cefr": "A1",
+    "lexemes": ["no", "me-dat", "doler-3pl", "foot"],
+    "texts": {
+      "es": [
+        {
+          "text": "No me duelen los pies."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie bolą mnie stopy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-fiebre",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "fever"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo fiebre."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam gorączkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-tos",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "cough"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo tos."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam kaszel.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-necesito-medico",
+    "cefr": "A1",
+    "lexemes": ["necesitar-1sg", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Necesito un médico."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Potrzebuję lekarza.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-voy-medico",
+    "cefr": "A1",
+    "lexemes": ["ir-1sg", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Voy al médico."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Idę do lekarza.",
+          "variants": ["Jadę do lekarza."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-hermano-enfermo",
+    "cefr": "A1",
+    "lexemes": ["mi", "brother", "estar-3sg", "ill-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi hermano está enfermo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój brat jest chory.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-hermano-fiebre",
+    "cefr": "A1",
+    "lexemes": ["mi", "brother", "tener-3sg", "fever"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi hermano tiene fiebre."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój brat ma gorączkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-no-fiebre",
+    "cefr": "A1",
+    "lexemes": ["no", "tener-1sg", "fever"],
+    "texts": {
+      "es": [
+        {
+          "text": "No tengo fiebre."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie mam gorączki.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "b-ella-tos",
+    "cefr": "A1",
+    "lexemes": ["she", "tener-3sg", "cough"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella tiene tos."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona ma kaszel.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

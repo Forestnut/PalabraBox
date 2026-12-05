@@ -8,6 +8,7 @@ import {
   faCloudSun,
   faDumbbell,
   faHand,
+  faHeartPulse,
   faLightbulb,
   faMap,
   faPlane,
@@ -37,6 +38,7 @@ const icons: Record<string, IconDefinition> = {
   'scale-balanced': faScaleBalanced,
   'suitcase-rolling': faSuitcaseRolling,
   lightbulb: faLightbulb,
+  'heart-pulse': faHeartPulse,
 }
 
 export function unitIcon(key: string | null | undefined): IconDefinition {
