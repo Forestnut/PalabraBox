@@ -398,8 +398,8 @@
               "target": "Necesito un médico."
             },
             {
-              "source": "Potrzebuję pomocy.",
-              "target": "Necesito ayuda."
+              "source": "Potrzebuję kawy.",
+              "target": "Necesito café."
             }
           ]
         },
@@ -527,7 +527,7 @@
         },
         {
           "type": "listen_type",
-          "sentence": "b-necesito-ayuda"
+          "sentence": "b-necesito-medico"
         },
         {
           "type": "listen_type",

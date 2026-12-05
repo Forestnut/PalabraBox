@@ -324,24 +324,6 @@
     }
   },
   {
-    "slug": "b-necesito-ayuda",
-    "cefr": "A1",
-    "lexemes": ["necesitar-1sg", "help"],
-    "texts": {
-      "es": [
-        {
-          "text": "Necesito ayuda."
-        }
-      ],
-      "pl": [
-        {
-          "text": "Potrzebuję pomocy.",
-          "variants": []
-        }
-      ]
-    }
-  },
-  {
     "slug": "b-voy-medico",
     "cefr": "A1",
     "lexemes": ["ir-1sg", "doctor-m"],
