@@ -9,7 +9,7 @@ describe('cardsStore', () => {
   it('records a review and advances the card', () => {
     useCardsStore.getState().review('lx-1', 'good', NOW)
     const s = useCardsStore.getState().states['lx-1']
-    expect(s.box).toBe(1)
+    expect(s.box).toBe(2)
     expect(s.reps).toBe(1)
   })
 

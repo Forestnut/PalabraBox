@@ -12,6 +12,8 @@ const rowSchema = z.object({
   reps: z.number().int().min(0),
   lapses: z.number().int().min(0),
   updated_at: z.string(),
+  stability: z.number().nullish(),
+  difficulty: z.number().nullish(),
 })
 
 const EPOCH = new Date(0).toISOString()
@@ -42,6 +44,8 @@ function toPayload(states: Record<string, CardState>) {
     reps: s.reps,
     lapses: s.lapses,
     updated_at: stamp(s),
+    stability: s.stability ?? null,
+    difficulty: s.difficulty ?? null,
   }))
 }
 
@@ -66,6 +70,9 @@ export async function syncCards(
         dueAt: r.due_at,
         reps: r.reps,
         lapses: r.lapses,
+        ...(r.stability != null && r.difficulty != null
+          ? { stability: r.stability, difficulty: r.difficulty }
+          : {}),
         updatedAt: r.updated_at,
       }
     }
