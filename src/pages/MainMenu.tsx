@@ -24,8 +24,9 @@ import { Button } from '../components/ui/Button'
 import { useAuth } from '../auth/AuthProvider'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
-import { DEFAULT_COURSE_SLUG, fetchCourseTree } from '../course/api'
+import { fetchCourseTree } from '../course/api'
 import type { CourseTree } from '../course/types'
+import { useCourse } from '../course/useCourse'
 import { useUiLang } from '../course/useUiLang'
 import { useCourseProgressStore } from '../store/courseProgressStore'
 import { useProgressStore } from '../store/progressStore'
@@ -42,6 +43,7 @@ export default function MainMenu() {
   const [sheetOpen, setSheetOpen] = useState(false)
   const [nick, setNick] = useState<string | null>(null)
   const { uiLang, t } = useUiLang()
+  const course = useCourse()
   const [tree, setTree] = useState<CourseTree | null>(null)
   const done = useCourseProgressStore((s) => s.lessons)
   const streakDays = useProgressStore((s) => s.streakDays)
@@ -60,13 +62,13 @@ export default function MainMenu() {
 
   useEffect(() => {
     let alive = true
-    fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang)
+    fetchCourseTree(course.slug, uiLang)
       .then((tr) => alive && setTree(tr))
       .catch(() => alive && setTree(null))
     return () => {
       alive = false
     }
-  }, [uiLang])
+  }, [uiLang, course.slug])
 
   const lessons = tree?.units.flatMap((u) => u.lessons) ?? []
   const doneCount = lessons.filter((l) => done[l.id]).length

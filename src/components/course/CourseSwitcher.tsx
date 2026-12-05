@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faCheck, faChevronDown, faXmark } from '@fortawesome/free-solid-svg-icons'
+import { COURSES, type CourseInfo } from '../../course/courses'
+import { useCourse } from '../../course/useCourse'
 import { useUiLang } from '../../course/useUiLang'
 import { languageLabel, languageName, type StringKey } from '../../course/strings'
 import { CourseFlag, Flag } from '../ui/Flag'
@@ -9,20 +11,6 @@ import { UI_LANGS, useSettingsStore, type UiLang } from '../../store/settingsSto
 import { cn } from '../../utils/cn'
 
 const UI_LANG_NAMES: Record<UiLang, string> = { es: 'Español', en: 'English', pl: 'Polski' }
-
-type Lang = 'es' | 'en' | 'pl'
-
-/** The 3x3 language matrix. Only the first course exists so far; the rest are announced, not hidden. */
-const COURSES: { source: Lang; target: Lang; available: boolean }[] = [
-  { source: 'es', target: 'en', available: true },
-  { source: 'pl', target: 'en', available: false },
-  { source: 'en', target: 'es', available: false },
-  { source: 'pl', target: 'es', available: false },
-  { source: 'en', target: 'pl', available: false },
-  { source: 'es', target: 'pl', available: false },
-]
-/** The course the app opens (see DEFAULT_COURSE_SLUG). */
-const CURRENT = COURSES[0]
 
 const COURSES_FOR = { en: 'coursesForEn', es: 'coursesForEs', pl: 'coursesForPl' } as const
 
@@ -33,6 +21,8 @@ const COURSES_FOR = { en: 'coursesForEn', es: 'coursesForEs', pl: 'coursesForPl'
 export function CourseSwitcher({ className }: { className?: string }) {
   const { uiLang, t } = useUiLang()
   const setUiLang = useSettingsStore((s) => s.setUiLang)
+  const setCourse = useSettingsStore((s) => s.setCourse)
+  const current = useCourse()
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)
   // Only courses for people who speak the chosen language are listed. When there is none yet, the
@@ -52,8 +42,8 @@ export function CourseSwitcher({ className }: { className?: string }) {
           className,
         )}
       >
-        <CourseFlag source={CURRENT.source} target={CURRENT.target} size="sm" />
-        <span className="uppercase ml-1">{CURRENT.target}</span>
+        <CourseFlag source={current.source} target={current.target} size="sm" />
+        <span className="uppercase ml-1">{current.target}</span>
         <FontAwesomeIcon icon={faChevronDown} className="text-pb-text-light text-xs" />
       </button>
 
@@ -126,7 +116,11 @@ export function CourseSwitcher({ className }: { className?: string }) {
                     key={`${c.source}-${c.target}`}
                     course={c}
                     uiLang={uiLang}
-                    onPick={close}
+                    current={current}
+                    onPick={() => {
+                      setCourse(c.slug)
+                      close()
+                    }}
                     t={t}
                   />
                 ))}
@@ -138,7 +132,8 @@ export function CourseSwitcher({ className }: { className?: string }) {
                   </p>
                   <ul>
                     <CourseRow
-                      course={CURRENT}
+                      course={current}
+                      current={current}
                       uiLang={uiLang}
                       onPick={close}
                       t={t}
@@ -157,19 +152,21 @@ export function CourseSwitcher({ className }: { className?: string }) {
 
 function CourseRow({
   course,
+  current: playing,
   uiLang,
   onPick,
   t,
   explainedIn,
 }: {
-  course: { source: Lang; target: Lang; available: boolean }
+  course: CourseInfo
+  current: CourseInfo
   uiLang: string
   onPick: () => void
   t: (key: StringKey, vars?: Record<string, string | number>) => string
   /** Shown under the name when the course is offered for a language it was not written for. */
   explainedIn?: string
 }) {
-  const current = course.source === CURRENT.source && course.target === CURRENT.target
+  const current = course.slug === playing.slug
   return (
     <li>
       <button

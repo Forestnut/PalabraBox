@@ -4,7 +4,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import { motion } from 'motion/react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faChevronLeft, faHeart, faXmark } from '@fortawesome/free-solid-svg-icons'
-import { DEFAULT_COURSE_SLUG, fetchCourseTree, fetchLesson, prefetchLesson } from '../course/api'
+import { fetchCourseTree, fetchLesson, prefetchLesson } from '../course/api'
 import { buildExercise, type ExerciseView } from '../course/exercises'
 import {
   canGoBack,
@@ -16,6 +16,7 @@ import {
   MAX_HEARTS,
 } from '../course/lessonMachine'
 import { languageName, type stringsFor } from '../course/strings'
+import { useCourse } from '../course/useCourse'
 import { useUiLang } from '../course/useUiLang'
 import { gradeText, isPass } from '../course/text'
 import type { CourseTree, Lesson } from '../course/types'
@@ -69,12 +70,13 @@ export default function LessonScreen() {
   const [load, setLoad] = useState<Load>({ status: 'loading' })
   const [attempt, setAttempt] = useState(0)
   const { uiLang, t } = useUiLang()
+  const course = useCourse()
 
   useEffect(() => {
     let alive = true
     Promise.all([
       fetchLesson(lessonId, uiLang),
-      fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang).catch(() => null),
+      fetchCourseTree(course.slug, uiLang).catch(() => null),
     ])
       .then(([lesson, tree]) => {
         if (alive) setLoad({ status: 'ready', lesson, tree })
@@ -85,7 +87,7 @@ export default function LessonScreen() {
     return () => {
       alive = false
     }
-  }, [lessonId, attempt, uiLang])
+  }, [lessonId, attempt, uiLang, course.slug])
 
   if (load.status === 'loading') {
     return (

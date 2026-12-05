@@ -12,7 +12,7 @@ import {
   faLock,
   faPlay,
 } from '@fortawesome/free-solid-svg-icons'
-import { DEFAULT_COURSE_SLUG, fetchCourseTree, prefetchLesson } from '../course/api'
+import { fetchCourseTree, prefetchLesson } from '../course/api'
 import {
   lessonIdsFrom,
   lessonIdsThrough,
@@ -20,6 +20,7 @@ import {
   type LessonStatus,
 } from '../course/pathStatus'
 import { type StringKey } from '../course/strings'
+import { useCourse } from '../course/useCourse'
 import { useUiLang } from '../course/useUiLang'
 import type { CourseLessonRef, CourseTree, CourseUnit } from '../course/types'
 import { unitIcon } from '../course/unitIcons'
@@ -74,6 +75,7 @@ const HEADER_H = 190 // px, rough height of a chapter's banner plus spacing (scr
 export default function CoursePath() {
   const navigate = useNavigate()
   const { uiLang, t } = useUiLang()
+  const course = useCourse()
   const [load, setLoad] = useState<Load>({ status: 'loading' })
   const [attempt, setAttempt] = useState(0)
   const progress = useCourseProgressStore((s) => s.lessons)
@@ -111,7 +113,7 @@ export default function CoursePath() {
 
   useEffect(() => {
     let alive = true
-    fetchCourseTree(DEFAULT_COURSE_SLUG, uiLang)
+    fetchCourseTree(course.slug, uiLang)
       .then((tree) => {
         if (alive) setLoad({ status: 'ready', tree })
       })
@@ -121,7 +123,7 @@ export default function CoursePath() {
     return () => {
       alive = false
     }
-  }, [attempt, uiLang])
+  }, [attempt, uiLang, course.slug])
 
   const tree = load.status === 'ready' ? load.tree : null
   const statuses = useMemo(() => {
