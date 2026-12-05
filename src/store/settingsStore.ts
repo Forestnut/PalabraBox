@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { courseFor, DEFAULT_COURSE_SLUG } from '../course/courses'
 
 /** Language codes follow the DB convention (en/es/pl). The product currently teaches English. */
 export type LearningLanguage = 'en'
@@ -46,12 +47,16 @@ interface SettingsState {
   uiLang: UiLang
   /** True once the person picked the language themselves, so detection never overrides it. */
   uiLangChosen: boolean
+  /** The course being played (slug such as 'es-en'); see src/course/courses.ts. */
+  courseSlug: string
   learningLanguage: LearningLanguage | null
   learningLevel: LearningLevel | null
   setSoundVolume: (val: number) => void
   setTtsVolume: (val: number) => void
   setSpeechSpeed: (val: number) => void
   setUiLang: (lang: UiLang) => void
+  /** Switches course and the interface language with it (a course is written for its source language). */
+  setCourse: (slug: string) => void
   setLearningLanguage: (lang: LearningLanguage) => void
   setLearningLevel: (level: LearningLevel) => void
 }
@@ -66,6 +71,7 @@ export const useSettingsStore = create<SettingsState>()(
       speechSpeed: 1,
       uiLang: detectUiLang(),
       uiLangChosen: false,
+      courseSlug: DEFAULT_COURSE_SLUG,
       learningLanguage: null,
       learningLevel: null,
 
@@ -73,12 +79,16 @@ export const useSettingsStore = create<SettingsState>()(
       setTtsVolume: (val) => set((state) => ({ volume: { ...state.volume, tts: val } })),
       setSpeechSpeed: (val) => set({ speechSpeed: val }),
       setUiLang: (lang) => set({ uiLang: lang, uiLangChosen: true }),
+      setCourse: (slug) => {
+        const course = courseFor(slug)
+        set({ courseSlug: course.slug, uiLang: course.source, uiLangChosen: true })
+      },
       setLearningLanguage: (lang) => set({ learningLanguage: lang }),
       setLearningLevel: (level) => set({ learningLevel: level }),
     }),
     {
       name: 'palabrabox-settings-storage',
-      version: 3,
+      version: 4,
       migrate: (persistedState: unknown, version: number) => {
         const state = persistedState as { learningLanguage?: unknown; uiLang?: unknown } | undefined
         // v0→v1: language codes moved from full names ('english') to ISO codes ('en')
@@ -97,6 +107,9 @@ export const useSettingsStore = create<SettingsState>()(
           if (!keep) state.uiLang = detectUiLang()
           ;(state as { uiLangChosen?: boolean }).uiLangChosen = keep
         }
+        // v3→v4: the course used to be fixed; everyone stays on the first one.
+        if (state && version < 4)
+          (state as { courseSlug?: string }).courseSlug = DEFAULT_COURSE_SLUG
         return persistedState as SettingsState
       },
     },

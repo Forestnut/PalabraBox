@@ -5,8 +5,6 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import { isSupabaseConfigured, supabase, SUPABASE_CONFIG_ERROR } from '../lib/supabase'
 import { courseTreeSchema, lessonSchema, type CourseTree, type Lesson } from './types'
 
-/** The course the app opens. Course choice arrives with profiles/enrollments (stage 2). */
-export const DEFAULT_COURSE_SLUG = 'es-en'
 /** UI language until profiles store one (stage 2): the source language of the default course. */
 export const DEFAULT_UI_LANG = 'es'
 
