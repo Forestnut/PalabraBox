@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "tener-que-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["must-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tengo que"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "muszę",
+          "note": "obowiązek: tener que + bezokolicznik"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-que-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["must-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tienes que"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "musisz",
+          "note": "obowiązek: tener que + bezokolicznik"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-que-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["must-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tiene que"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "musi",
+          "note": "obowiązek: tener que + bezokolicznik"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "deber-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["should-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "debo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "powinienem / powinnam",
+          "note": "rada lub powinność: deber + bezokolicznik"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "deber-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["should-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "debes"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "powinieneś / powinnaś",
+          "note": "rada lub powinność: deber + bezokolicznik"
+        }
+      ]
+    }
+  }
+]

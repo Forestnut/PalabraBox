@@ -72,6 +72,11 @@
         {
           "lemma": "trabajar"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "pracować"
+        }
       ]
     }
   },
@@ -91,6 +96,11 @@
         {
           "lemma": "estudiar"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "uczyć się"
+        }
       ]
     }
   },
@@ -109,6 +119,11 @@
       "es": [
         {
           "lemma": "dormir"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "spać"
         }
       ]
     }
@@ -147,6 +162,11 @@
       "es": [
         {
           "lemma": "leer"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "czytać"
         }
       ]
     }
