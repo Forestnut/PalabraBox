@@ -271,6 +271,11 @@
         {
           "lemma": "viejo"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "stary"
+        }
       ]
     }
   },
@@ -574,6 +579,11 @@
         {
           "lemma": "grande"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "duży"
+        }
       ]
     }
   },
@@ -593,6 +603,11 @@
         {
           "lemma": "pequeño"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "mały"
+        }
       ]
     }
   },
@@ -611,6 +626,11 @@
       "es": [
         {
           "lemma": "nuevo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "nowy"
         }
       ]
     }
