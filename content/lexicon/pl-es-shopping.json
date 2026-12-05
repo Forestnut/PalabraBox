@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "comprar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["buy-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "compro"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "kupuję"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pagar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["pay-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "pago"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "płacę"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "costar-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["cost-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "cuesta"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "kosztuje"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how-many",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["question-count"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "cuántos"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ile",
+          "note": "ile sztuk, ile lat"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how-much",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["question-price"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "cuánto"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ile",
+          "note": "ile kosztuje"
+        }
+      ]
+    }
+  }
+]

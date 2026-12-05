@@ -1,0 +1,291 @@
+[
+  {
+    "slug": "n-tengo-veinte-anos",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "twenty", "year"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo veinte años.",
+          "variants": ["Yo tengo veinte años."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam dwadzieścia lat.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-ella-tiene-treinta",
+    "cefr": "A1",
+    "lexemes": ["she", "tener-3sg", "thirty", "year"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella tiene treinta años."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona ma trzydzieści lat.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-cuantos-anos",
+    "cefr": "A1",
+    "lexemes": ["how-many", "year", "tener-2sg"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Cuántos años tienes?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ile masz lat?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-tengo-cincuenta-euros",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "fifty", "euro"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo cincuenta euros."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam pięćdziesiąt euro.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-tengo-cien-euros",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "hundred", "euro"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo cien euros."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam sto euro.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-tengo-diez-euros",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "ten", "euro"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo diez euros."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam dziesięć euro.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-pago-veinte",
+    "cefr": "A1",
+    "lexemes": ["pagar-1sg", "twenty", "euro"],
+    "texts": {
+      "es": [
+        {
+          "text": "Pago veinte euros."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Płacę dwadzieścia euro.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-compro-camisa",
+    "cefr": "A1",
+    "lexemes": ["comprar-1sg", "shirt"],
+    "texts": {
+      "es": [
+        {
+          "text": "Compro una camisa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kupuję koszulę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-compro-chaqueta",
+    "cefr": "A1",
+    "lexemes": ["comprar-1sg", "jacket"],
+    "texts": {
+      "es": [
+        {
+          "text": "Compro una chaqueta."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kupuję kurtkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-compro-sombrero",
+    "cefr": "A1",
+    "lexemes": ["comprar-1sg", "hat"],
+    "texts": {
+      "es": [
+        {
+          "text": "Compro un sombrero."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kupuję kapelusz.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-es-barato",
+    "cefr": "A1",
+    "lexemes": ["ser-3sg", "cheap"],
+    "texts": {
+      "es": [
+        {
+          "text": "Es barato."
+        }
+      ],
+      "pl": [
+        {
+          "text": "To tanie.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-es-caro",
+    "cefr": "A1",
+    "lexemes": ["ser-3sg", "expensive"],
+    "texts": {
+      "es": [
+        {
+          "text": "Es caro."
+        }
+      ],
+      "pl": [
+        {
+          "text": "To drogie.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-camisa-barata",
+    "cefr": "A1",
+    "lexemes": ["shirt", "ser-3sg", "cheap"],
+    "texts": {
+      "es": [
+        {
+          "text": "La camisa es barata."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Koszula jest tania.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-zapatos-caros",
+    "cefr": "A1",
+    "lexemes": ["shoes", "ser-3pl", "expensive"],
+    "texts": {
+      "es": [
+        {
+          "text": "Los zapatos son caros."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Buty są drogie.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-cuesta-diez",
+    "cefr": "A1",
+    "lexemes": ["costar-3sg", "ten", "euro"],
+    "texts": {
+      "es": [
+        {
+          "text": "Cuesta diez euros."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kosztuje dziesięć euro.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-cuanto-cuesta",
+    "cefr": "A1",
+    "lexemes": ["how-much", "costar-3sg"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Cuánto cuesta?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ile to kosztuje?",
+          "variants": []
+        }
+      ]
+    }
+  }
+]
