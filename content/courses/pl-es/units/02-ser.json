@@ -1,0 +1,363 @@
+{
+  "slug": "ser",
+  "cefr": "A1",
+  "icon": "person",
+  "title": {
+    "pl": "Ser: kim jestem",
+    "es": "Ser: quién soy"
+  },
+  "description": {
+    "pl": "Powiedz, kim jesteś i kim są inni, czasownikiem ser.",
+    "es": "Di quién eres y quiénes son los demás con el verbo ser."
+  },
+  "lessons": [
+    {
+      "slug": "yo-soy-tu-eres",
+      "kind": "learn",
+      "title": {
+        "pl": "Ja jestem, ty jesteś",
+        "es": "Yo soy, tú eres"
+      },
+      "introduces": [
+        "i",
+        "you",
+        "he",
+        "she",
+        "ser",
+        "ser-1sg",
+        "ser-2sg",
+        "ser-3sg",
+        "teacher",
+        "doctor-m"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Zaimek można pominąć, jak po polsku"
+          },
+          "body_md": {
+            "pl": "Po polsku mówisz „jestem nauczycielem”, bez „ja”, i po hiszpańsku jest tak samo: *Soy profesor*. Końcówka czasownika zdradza, kto działa. Zaimek (*yo*, *tú*) dodajesz tylko dla podkreślenia: *Yo soy profesor* to „to ja jestem nauczycielem”."
+          },
+          "examples": [
+            {
+              "source": "Jestem nauczycielem.",
+              "target": "Soy profesor."
+            },
+            {
+              "source": "Ja jestem nauczycielem.",
+              "target": "Yo soy profesor."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Dwa razy „być”: ser i estar"
+          },
+          "body_md": {
+            "pl": "Po polsku „być” to jedno słowo, a po hiszpańsku są dwa: *ser* i *estar*. Teraz poznajesz *ser*: mówi, kim ktoś jest i jaki jest (zawód, cecha). *Estar* (gdzie ktoś jest i jak się czuje) przyjdzie w następnej jednostce. Odmiana: *soy*, *eres*, *es*."
+          },
+          "examples": [
+            {
+              "source": "Jesteś lekarzem.",
+              "target": "Eres médico."
+            },
+            {
+              "source": "On jest nauczycielem.",
+              "target": "Él es profesor."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Rodzaj jak po polsku"
+          },
+          "body_md": {
+            "pl": "Zawody mają rodzaj męski i żeński, tak jak po polsku (nauczyciel, nauczycielka): *profesor* i *profesora*, *médico* i *médica*. Kobieta powie więc *Soy médica*."
+          },
+          "examples": [
+            {
+              "source": "Jestem lekarką.",
+              "target": "Soy médica."
+            },
+            {
+              "source": "Ona jest nauczycielką.",
+              "target": "Ella es profesora."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "i",
+          "distractors": ["you", "he", "she"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "she",
+          "distractors": ["he", "you", "i"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "he",
+          "distractors": ["she", "you", "i"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "ser-2sg",
+          "distractors": ["ser-1sg", "ser-3sg", "ser"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "soy-profesor",
+          "subject": "ser-1sg",
+          "distractors": ["ser-2sg", "ser-3sg", "ser"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "eres-medico",
+          "subject": "ser-2sg",
+          "distractors": ["ser-1sg", "ser-3sg", "ser"],
+          "blank_slot": "be-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "el-es-profesor",
+          "subject": "ser-3sg",
+          "distractors": ["ser-1sg", "ser-2sg", "ser"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "ella-es-medica",
+          "subject": "she",
+          "distractors": ["he", "you", "i"],
+          "blank_slot": "subj-3sg-f",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "soy-medica",
+          "payload": {
+            "extra_tokens": {
+              "es": ["es", "médico"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "tu-eres-medico",
+          "payload": {
+            "extra_tokens": {
+              "es": ["soy", "es", "ella"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "yo-soy-profesor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "el-es-profesor"
+        },
+        {
+          "type": "type_translation",
+          "sentence": "ser-medico",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "somos-son",
+      "kind": "practice",
+      "title": {
+        "pl": "Jesteśmy, są",
+        "es": "Somos, son"
+      },
+      "introduces": [
+        "we",
+        "they",
+        "they-f",
+        "ser-1pl",
+        "ser-3pl",
+        "friend",
+        "friend-f",
+        "teacher-f",
+        "doctor-f"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Liczba mnoga i odmiana"
+          },
+          "body_md": {
+            "pl": "Rzeczowniki w liczbie mnogiej dostają *-s*: *amigo → amigos*. Dla „my” czasownik to *somos*, a dla „oni, one” to *son*."
+          },
+          "examples": [
+            {
+              "source": "Jesteśmy przyjaciółmi.",
+              "target": "Somos amigos."
+            },
+            {
+              "source": "Oni są lekarzami.",
+              "target": "Ellos son médicos."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Ellos czy ellas?"
+          },
+          "body_md": {
+            "pl": "Tak jak po polsku „oni” i „one”: *ellos* to mężczyźni albo grupa mieszana, *ellas* to same kobiety. Podobnie *amigos* i *amigas*."
+          },
+          "examples": [
+            {
+              "source": "One są nauczycielkami.",
+              "target": "Ellas son profesoras."
+            },
+            {
+              "source": "Jesteśmy przyjaciółkami.",
+              "target": "Somos amigas."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "we",
+          "distractors": ["they", "you", "i"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "they",
+          "distractors": ["we", "he", "she"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "we",
+          "distractors": ["they", "you", "he"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "they-f",
+          "distractors": ["they", "she", "we"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "somos-amigos",
+          "subject": "ser-1pl",
+          "distractors": ["ser-3pl", "ser-1sg", "ser"],
+          "blank_slot": "be-1pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "ellos-son-medicos",
+          "subject": "ser-3pl",
+          "distractors": ["ser-1pl", "ser-3sg", "ser"],
+          "blank_slot": "be-3pl",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "ellas-son-profesoras",
+          "subject": "they-f",
+          "distractors": ["they", "we", "she"],
+          "blank_slot": "subj-3pl-f",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "somos-amigas",
+          "payload": {
+            "extra_tokens": {
+              "es": ["son", "amigos"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "ellos-son-medicos",
+          "payload": {
+            "extra_tokens": {
+              "es": ["somos", "médica"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "somos-amigos",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "ellas-son-profesoras",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "ella-es-profesora"
+        },
+        {
+          "type": "type_translation",
+          "sentence": "ella-es-medica",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        }
+      ]
+    }
+  ]
+}

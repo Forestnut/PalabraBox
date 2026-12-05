@@ -15,6 +15,11 @@
         {
           "lemma": "yo"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "ja"
+        }
       ]
     }
   },
@@ -33,6 +38,11 @@
       "es": [
         {
           "lemma": "tú"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ty"
         }
       ]
     }
@@ -53,6 +63,11 @@
         {
           "lemma": "él"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "on"
+        }
       ]
     }
   },
@@ -71,6 +86,11 @@
       "es": [
         {
           "lemma": "ella"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ona"
         }
       ]
     }
@@ -91,6 +111,11 @@
         {
           "lemma": "nosotros"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "my"
+        }
       ]
     }
   },
@@ -109,6 +134,11 @@
       "es": [
         {
           "lemma": "ellos"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "oni"
         }
       ]
     }
@@ -246,6 +276,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "przyjaciel",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -267,6 +303,12 @@
           "lemma": "profesor",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "nauczyciel",
+          "gender": "m"
         }
       ]
     }

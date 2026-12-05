@@ -1,0 +1,223 @@
+[
+  {
+    "slug": "ser",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-infinitive"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "ser"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "być"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ser-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "soy"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jestem"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ser-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "eres"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ser-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "es"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jest"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ser-1pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-1pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "somos"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jesteśmy"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ser-3pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-3pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "son"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "są"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "they-f",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["subj-3pl-f"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "ellas"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "one"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "doctor-m",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "médico",
+          "gender": "m",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "lekarz",
+          "gender": "m"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "doctor-f",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "médica",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "lekarka",
+          "gender": "f"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "teacher-f",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "profesora",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "nauczycielka",
+          "gender": "f"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "friend-f",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["person"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "amiga",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "przyjaciółka",
+          "gender": "f"
+        }
+      ]
+    }
+  }
+]
