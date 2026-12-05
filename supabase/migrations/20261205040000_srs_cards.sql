@@ -12,6 +12,9 @@ create table public.srs_cards (
   updated_at timestamptz not null default now(),
   primary key (user_id, lexeme_id)
 );
+
+create index srs_cards_lexeme_id_idx on public.srs_cards (lexeme_id);
+
 alter table public.srs_cards enable row level security;
 create policy srs_cards_select on public.srs_cards for select to authenticated
   using (user_id = (select auth.uid()));
