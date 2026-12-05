@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "saber-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["know-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "sé"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "umiem",
+          "note": "umieć, coś wyuczonego"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "saber-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["know-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "sabes"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "umiesz",
+          "note": "umieć, coś wyuczonego"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "saber-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["know-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "sabe"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "umie",
+          "note": "umieć, coś wyuczonego"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "poder-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["can-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "puedo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mogę",
+          "note": "móc, mieć możliwość"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "poder-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["can-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "puedes"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "możesz",
+          "note": "móc, mieć możliwość"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jugar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["play-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "juego"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "gram"
+        }
+      ]
+    }
+  }
+]
