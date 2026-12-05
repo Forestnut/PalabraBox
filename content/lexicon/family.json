@@ -18,6 +18,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "matka",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -39,6 +45,12 @@
           "lemma": "padre",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ojciec",
+          "gender": "m"
         }
       ]
     }
@@ -62,6 +74,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "brat",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -83,6 +101,12 @@
           "lemma": "hermana",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "siostra",
+          "gender": "f"
         }
       ]
     }
@@ -106,6 +130,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "syn",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -127,6 +157,12 @@
           "lemma": "hija",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "córka",
+          "gender": "f"
         }
       ]
     }

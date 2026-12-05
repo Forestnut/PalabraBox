@@ -1,0 +1,369 @@
+[
+  {
+    "slug": "tener-hermano",
+    "cefr": "A1",
+    "lexemes": ["tener", "brother"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tener un hermano."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mieć brata.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tengo-hermano",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "brother"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo un hermano.",
+          "variants": ["Yo tengo un hermano."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam brata.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tengo-hermana",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "sister"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo una hermana.",
+          "variants": ["Yo tengo una hermana."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam siostrę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tienes-hermano",
+    "cefr": "A1",
+    "lexemes": ["tener-2sg", "brother"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tienes un hermano.",
+          "variants": ["Tú tienes un hermano."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Masz brata.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ella-tiene-hermana",
+    "cefr": "A1",
+    "lexemes": ["she", "tener-3sg", "sister"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella tiene una hermana."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona ma siostrę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "el-tiene-hermano",
+    "cefr": "A1",
+    "lexemes": ["he", "tener-3sg", "brother"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él tiene un hermano."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On ma brata.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi-hermano-es-profesor",
+    "cefr": "A1",
+    "lexemes": ["mi", "brother", "ser-3sg", "teacher"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi hermano es profesor."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój brat jest nauczycielem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi-hermana-es-medica",
+    "cefr": "A1",
+    "lexemes": ["mi", "sister", "ser-3sg", "doctor-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi hermana es médica."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Moja siostra jest lekarką.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tu-hermano-esta-cansado",
+    "cefr": "A1",
+    "lexemes": ["tu", "brother", "estar-3sg", "tired"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tu hermano está cansado."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Twój brat jest zmęczony.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tu-hermana-esta-ocupada",
+    "cefr": "A1",
+    "lexemes": ["tu", "sister", "estar-3sg", "busy"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tu hermana está ocupada."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Twoja siostra jest zajęta.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi-madre-es-profesora",
+    "cefr": "A1",
+    "lexemes": ["mi", "mother", "ser-3sg", "teacher-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi madre es profesora."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Moja matka jest nauczycielką.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi-padre-es-medico",
+    "cefr": "A1",
+    "lexemes": ["mi", "father", "ser-3sg", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi padre es médico."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój ojciec jest lekarzem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tengo-hijo",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "son"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo un hijo.",
+          "variants": ["Yo tengo un hijo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam syna.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tengo-hija",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "daughter"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo una hija.",
+          "variants": ["Yo tengo una hija."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam córkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tenemos-hijo",
+    "cefr": "A1",
+    "lexemes": ["tener-1pl", "son"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tenemos un hijo.",
+          "variants": ["Nosotros tenemos un hijo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mamy syna.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tenemos-hija",
+    "cefr": "A1",
+    "lexemes": ["tener-1pl", "daughter"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tenemos una hija.",
+          "variants": ["Nosotros tenemos una hija."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mamy córkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ellos-tienen-hijo",
+    "cefr": "A1",
+    "lexemes": ["they", "tener-3pl", "son"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos tienen un hijo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni mają syna.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ellos-tienen-hija",
+    "cefr": "A1",
+    "lexemes": ["they", "tener-3pl", "daughter"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos tienen una hija."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni mają córkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tu-padre-esta-en-el-hotel",
+    "cefr": "A1",
+    "lexemes": ["tu", "father", "estar-3sg", "en-loc", "hotel"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tu padre está en el hotel."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Twój ojciec jest w hotelu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi-madre-esta-en-la-tienda",
+    "cefr": "A1",
+    "lexemes": ["mi", "mother", "estar-3sg", "en-loc", "shop"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi madre está en la tienda."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Moja matka jest w sklepie.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]
