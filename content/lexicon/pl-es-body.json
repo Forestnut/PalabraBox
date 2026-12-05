@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "stomach",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estómago",
+          "gender": "m",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "brzuch",
+          "gender": "m"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "throat",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "garganta",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "gardło",
+          "gender": "n"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "arm",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "brazo",
+          "gender": "m",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ramię",
+          "gender": "n"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eye",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "ojo",
+          "gender": "m",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "oko",
+          "gender": "n"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "foot",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "pie",
+          "gender": "m",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "stopa",
+          "gender": "f"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tooth",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["body"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "diente",
+          "gender": "m",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ząb",
+          "gender": "m"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "fever",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["health"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "fiebre",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "gorączka",
+          "gender": "f"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cough",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["health"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tos",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "kaszel",
+          "gender": "m"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "me-dat",
+    "pos": "pronoun",
+    "cefr": "A1",
+    "tags": ["obj-1sg-dat"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "me"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mnie"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "doler-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["hurt-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "duele"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "boli"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "doler-3pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["hurt-3pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "duelen"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "bolą"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "necesitar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["need-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "necesito"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "potrzebuję"
+        }
+      ]
+    }
+  }
+]

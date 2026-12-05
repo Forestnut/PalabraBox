@@ -440,6 +440,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "głowa",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -462,6 +468,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "ręka",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -483,6 +495,12 @@
           "lemma": "pierna",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "noga",
+          "gender": "f"
         }
       ]
     }
