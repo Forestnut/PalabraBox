@@ -60,6 +60,8 @@ describe('syncCards', () => {
           reps: 1,
           lapses: 0,
           updated_at: '2026-12-01T00:00:00Z',
+          stability: null,
+          difficulty: null,
         },
       ],
       p_forget: ['z'],
@@ -73,6 +75,28 @@ describe('syncCards', () => {
         updatedAt: '2026-12-02T00:00:00Z',
       },
     })
+  })
+
+  it('carries FSRS stability and difficulty both ways', async () => {
+    const rpc = vi.fn().mockResolvedValue({
+      data: [
+        {
+          id: 'x',
+          box: 3,
+          due_at: '2026-12-10T00:00:00Z',
+          reps: 2,
+          lapses: 0,
+          updated_at: '2026-12-02T00:00:00Z',
+          stability: 8.5,
+          difficulty: 5.2,
+        },
+      ],
+      error: null,
+    })
+    const mine = { ...card(1, '2026-12-01T00:00:00Z'), stability: 3.1, difficulty: 6 }
+    const out = await syncCards(db(rpc), { y: mine }, [])
+    expect(rpc.mock.calls[0][1].p_cards[0]).toMatchObject({ stability: 3.1, difficulty: 6 })
+    expect(out?.x).toMatchObject({ stability: 8.5, difficulty: 5.2 })
   })
 
   it('is null when the call fails or the rows are malformed', async () => {
