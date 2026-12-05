@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "tener",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["tener-infinitive"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tener"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mieć"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tengo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tienes"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "masz"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tiene"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "ma"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-1pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-1pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tenemos"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mamy"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tener-3pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["have-3pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tienen"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mają"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["poss-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "mi"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "mój, moja"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tu",
+    "pos": "determiner",
+    "cefr": "A1",
+    "tags": ["poss-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "tu"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "twój, twoja"
+        }
+      ]
+    }
+  }
+]
