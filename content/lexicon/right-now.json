@@ -15,6 +15,11 @@
         {
           "lemma": "ahora"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "teraz"
+        }
       ]
     }
   },
@@ -53,6 +58,12 @@
         {
           "lemma": "trabajando"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "pracując",
+          "note": "imiesłów przysłówkowy; estoy trabajando = pracuję teraz"
+        }
       ]
     }
   },
@@ -71,6 +82,12 @@
       "es": [
         {
           "lemma": "comiendo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jedząc",
+          "note": "imiesłów przysłówkowy; estoy comiendo = jem teraz"
         }
       ]
     }
@@ -91,6 +108,12 @@
         {
           "lemma": "leyendo"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "czytając",
+          "note": "imiesłów przysłówkowy; estoy leyendo = czytam teraz"
+        }
       ]
     }
   },
@@ -109,6 +132,12 @@
       "es": [
         {
           "lemma": "cocinando"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "gotując",
+          "note": "imiesłów przysłówkowy; estoy cocinando = gotuję teraz"
         }
       ]
     }
@@ -129,6 +158,12 @@
         {
           "lemma": "durmiendo"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "śpiąc",
+          "note": "imiesłów przysłówkowy; estoy durmiendo = śpię teraz"
+        }
       ]
     }
   },
@@ -147,6 +182,12 @@
       "es": [
         {
           "lemma": "nadando"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pływając",
+          "note": "imiesłów przysłówkowy; estoy nadando = pływam teraz"
         }
       ]
     }
@@ -167,6 +208,12 @@
         {
           "lemma": "bailando"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "tańcząc",
+          "note": "imiesłów przysłówkowy; estoy bailando = tańczę teraz"
+        }
       ]
     }
   },
@@ -185,6 +232,12 @@
       "es": [
         {
           "lemma": "conduciendo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "prowadząc samochód",
+          "note": "imiesłów przysłówkowy; estoy conduciendo = prowadzę samochód teraz"
         }
       ]
     }

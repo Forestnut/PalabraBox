@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "n-estoy-trabajando-ahora",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "working", "now"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy trabajando ahora.",
+          "variants": ["Ahora estoy trabajando.", "Yo estoy trabajando ahora."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Teraz pracuję.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-ella-esta-cocinando",
+    "cefr": "A1",
+    "lexemes": ["she", "estar-3sg", "cooking"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella está cocinando."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona gotuje.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-ellos-estan-comiendo",
+    "cefr": "A1",
+    "lexemes": ["they", "estar-3pl", "eating"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos están comiendo.",
+          "variants": ["Están comiendo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni jedzą.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-el-esta-leyendo",
+    "cefr": "A1",
+    "lexemes": ["he", "estar-3sg", "reading"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él está leyendo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On czyta.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-estamos-durmiendo",
+    "cefr": "A1",
+    "lexemes": ["estar-1pl", "sleeping"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estamos durmiendo.",
+          "variants": ["Nosotros estamos durmiendo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Śpimy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-estoy-leyendo-un-libro",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "reading", "book"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy leyendo un libro.",
+          "variants": ["Yo estoy leyendo un libro."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czytam książkę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-estoy-nadando",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "swimming"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy nadando.",
+          "variants": ["Yo estoy nadando."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Pływam.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-ella-esta-bailando",
+    "cefr": "A1",
+    "lexemes": ["she", "estar-3sg", "dancing"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella está bailando."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona tańczy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-el-esta-conduciendo",
+    "cefr": "A1",
+    "lexemes": ["he", "estar-3sg", "driving"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él está conduciendo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On prowadzi samochód.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-estamos-nadando",
+    "cefr": "A1",
+    "lexemes": ["estar-1pl", "swimming"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estamos nadando.",
+          "variants": ["Nosotros estamos nadando."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Pływamy.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-estas-trabajando-ahora",
+    "cefr": "A1",
+    "lexemes": ["estar-2sg", "working", "now"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Estás trabajando ahora?",
+          "variants": ["¿Ahora estás trabajando?", "¿Tú estás trabajando ahora?"]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy teraz pracujesz?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-estas-durmiendo",
+    "cefr": "A1",
+    "lexemes": ["estar-2sg", "sleeping"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Estás durmiendo?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy śpisz?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-no-estoy-trabajando",
+    "cefr": "A1",
+    "lexemes": ["no", "estar-1sg", "working"],
+    "texts": {
+      "es": [
+        {
+          "text": "No estoy trabajando.",
+          "variants": ["Yo no estoy trabajando."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie pracuję.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-ellos-no-estan-comiendo",
+    "cefr": "A1",
+    "lexemes": ["they", "no", "estar-3pl", "eating"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos no están comiendo.",
+          "variants": ["No están comiendo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni nie jedzą.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "n-no-estamos-bailando",
+    "cefr": "A1",
+    "lexemes": ["no", "estar-1pl", "dancing"],
+    "texts": {
+      "es": [
+        {
+          "text": "No estamos bailando.",
+          "variants": ["Nosotros no estamos bailando."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie tańczymy.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

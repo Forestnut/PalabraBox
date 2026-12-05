@@ -1,0 +1,377 @@
+{
+  "slug": "now",
+  "cefr": "A1",
+  "icon": "cloud-sun",
+  "title": {
+    "pl": "Teraz",
+    "es": "Ahora mismo"
+  },
+  "description": {
+    "pl": "Opowiedz, co dzieje się w tej chwili.",
+    "es": "Cuenta lo que está pasando ahora mismo."
+  },
+  "lessons": [
+    {
+      "slug": "estoy-trabajando",
+      "kind": "learn",
+      "title": {
+        "pl": "Teraz pracuję",
+        "es": "Estoy trabajando"
+      },
+      "introduces": ["now", "working", "eating", "reading", "cooking", "sleeping"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Co robisz teraz: estar + gerundio"
+          },
+          "body_md": {
+            "pl": "Gdy mówisz, co dzieje się **właśnie teraz**, użyj *estar* + gerundio: *Estoy trabajando*. Gerundio kończy się na **-ando** (czasowniki na -ar) lub **-iendo** (na -er i -ir): *trabajar → trabajando*, *comer → comiendo*. Odmieniasz tylko *estar*, gerundio zostaje bez zmian."
+          },
+          "examples": [
+            {
+              "source": "Teraz pracuję.",
+              "target": "Estoy trabajando ahora."
+            },
+            {
+              "source": "Oni jedzą.",
+              "target": "Ellos están comiendo."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Kilka gerundiów trzeba zapamiętać"
+          },
+          "body_md": {
+            "pl": "Przy *leer* i *dormir* końcówka lekko się zmienia: *leyendo* (nie *leiendo*) i *durmiendo* (*o* przechodzi w *u*). Reszta, jak *cocinando*, jest regularna."
+          },
+          "examples": [
+            {
+              "source": "On czyta.",
+              "target": "Él está leyendo."
+            },
+            {
+              "source": "Śpimy.",
+              "target": "Estamos durmiendo."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Teraz czy zwykle?"
+          },
+          "body_md": {
+            "pl": "Po polsku „pracuję” znaczy i „teraz”, i „zwykle”. W hiszpańskim rutynę opisujesz zwykłą formą (*trabajo*), a to, co dzieje się w tej chwili, formą z *estar* (*estoy trabajando*). *Ahora* („teraz”) pasuje do obu, ale podkreśla chwilę obecną."
+          },
+          "examples": [
+            {
+              "source": "Teraz czytam książkę.",
+              "target": "Estoy leyendo un libro."
+            },
+            {
+              "source": "Ona gotuje.",
+              "target": "Ella está cocinando."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "now",
+          "distractors": ["how", "well", "where"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "working",
+          "distractors": ["eating", "reading", "cooking"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "eating",
+          "distractors": ["working", "sleeping", "reading"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "cooking",
+          "distractors": ["eating", "reading", "sleeping"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "sleeping",
+          "distractors": ["working", "eating", "cooking"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-estoy-trabajando-ahora",
+          "subject": "estar-1sg",
+          "distractors": ["estar-2sg", "estar-3sg", "estar-3pl"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-ella-esta-cocinando",
+          "subject": "estar-3sg",
+          "distractors": ["estar-1sg", "estar-2sg", "estar-1pl"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-ellos-estan-comiendo",
+          "subject": "estar-3pl",
+          "distractors": ["estar-1sg", "estar-3sg", "estar-1pl"],
+          "blank_slot": "be-3pl",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-el-esta-leyendo",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "durmiendo"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-estamos-durmiendo",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "leyendo"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-estoy-trabajando-ahora",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-ella-esta-cocinando",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-estoy-leyendo-un-libro",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-ellos-estan-comiendo"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-estamos-durmiendo"
+        }
+      ]
+    },
+    {
+      "slug": "estas-nadando",
+      "kind": "learn",
+      "title": {
+        "pl": "Czy teraz pływasz?",
+        "es": "¿Estás nadando?"
+      },
+      "introduces": ["swimming", "dancing", "driving"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Pytanie i przeczenie z estar"
+          },
+          "body_md": {
+            "pl": "Pytanie to ten sam szyk z *¿ ?*: *¿Estás trabajando ahora?* („Czy teraz pracujesz?”). Przeczenie to małe *no* przed formą *estar*: *No estoy trabajando* („Nie pracuję”). Gerundio dalej stoi bez zmian."
+          },
+          "examples": [
+            {
+              "source": "Czy teraz pracujesz?",
+              "target": "¿Estás trabajando ahora?"
+            },
+            {
+              "source": "Nie pracuję.",
+              "target": "No estoy trabajando."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Więcej gerundiów"
+          },
+          "body_md": {
+            "pl": "*Nadar → nadando*, *bailar → bailando* (-ar), a *conducir → conduciendo* (-ir). Gerundio nie zmienia się według osoby: *estoy nadando*, *estamos nadando*, *está nadando*."
+          },
+          "examples": [
+            {
+              "source": "Pływam.",
+              "target": "Estoy nadando."
+            },
+            {
+              "source": "Pływamy.",
+              "target": "Estamos nadando."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Zaimek można pominąć"
+          },
+          "body_md": {
+            "pl": "Forma *estar* mówi już, kto coś robi, więc *yo*, *nosotros* czy *ellos* nie są konieczne. Używasz ich, gdy chcesz coś podkreślić: *Ellos no están comiendo*."
+          },
+          "examples": [
+            {
+              "source": "Oni nie jedzą.",
+              "target": "Ellos no están comiendo."
+            },
+            {
+              "source": "Nie tańczymy.",
+              "target": "No estamos bailando."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "swimming",
+          "distractors": ["dancing", "driving", "working"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "dancing",
+          "distractors": ["swimming", "driving", "sleeping"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "driving",
+          "distractors": ["swimming", "dancing", "cooking"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-estas-trabajando-ahora",
+          "subject": "estar-2sg",
+          "distractors": ["estar-1sg", "estar-3sg", "estar-1pl"],
+          "blank_slot": "be-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-estamos-nadando",
+          "subject": "estar-1pl",
+          "distractors": ["estar-1sg", "estar-3sg", "estar-3pl"],
+          "blank_slot": "be-1pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-no-estoy-trabajando",
+          "subject": "estar-1sg",
+          "distractors": ["estar-2sg", "estar-3sg", "estar-3pl"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-estas-durmiendo",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "nadando"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-no-estamos-bailando",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "comiendo"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-estoy-nadando",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-ella-esta-bailando",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-el-esta-conduciendo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-ellos-no-estan-comiendo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-estas-trabajando-ahora"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-estoy-nadando"
+        }
+      ]
+    }
+  ]
+}
