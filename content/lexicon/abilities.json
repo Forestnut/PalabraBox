@@ -55,6 +55,11 @@
         {
           "lemma": "nadar"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "pływać"
+        }
       ]
     }
   },
@@ -73,6 +78,11 @@
       "es": [
         {
           "lemma": "cantar"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "śpiewać"
         }
       ]
     }
@@ -93,6 +103,11 @@
         {
           "lemma": "cocinar"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "gotować"
+        }
       ]
     }
   },
@@ -112,6 +127,11 @@
         {
           "lemma": "bailar"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "tańczyć"
+        }
       ]
     }
   },
@@ -130,6 +150,11 @@
       "es": [
         {
           "lemma": "conducir"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "prowadzić samochód"
         }
       ]
     }
@@ -170,6 +195,12 @@
           "lemma": "fútbol",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "piłka nożna",
+          "gender": "f"
         }
       ]
     }
@@ -254,6 +285,11 @@
       "es": [
         {
           "lemma": "ayudar"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pomagać"
         }
       ]
     }

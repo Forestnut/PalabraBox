@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "a-se-nadar",
+    "cefr": "A1",
+    "lexemes": ["saber-1sg", "swim"],
+    "texts": {
+      "es": [
+        {
+          "text": "Sé nadar.",
+          "variants": ["Yo sé nadar."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Umiem pływać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-se-cantar",
+    "cefr": "A1",
+    "lexemes": ["saber-1sg", "sing"],
+    "texts": {
+      "es": [
+        {
+          "text": "Sé cantar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Umiem śpiewać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-se-cocinar",
+    "cefr": "A1",
+    "lexemes": ["saber-1sg", "cook"],
+    "texts": {
+      "es": [
+        {
+          "text": "Sé cocinar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Umiem gotować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-sabes-bailar",
+    "cefr": "A1",
+    "lexemes": ["saber-2sg", "dance"],
+    "texts": {
+      "es": [
+        {
+          "text": "Sabes bailar.",
+          "variants": ["Tú sabes bailar."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Umiesz tańczyć.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-sabes-nadar",
+    "cefr": "A1",
+    "lexemes": ["saber-2sg", "swim"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Sabes nadar?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Umiesz pływać?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-ella-sabe-cantar",
+    "cefr": "A1",
+    "lexemes": ["she", "saber-3sg", "sing"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella sabe cantar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona umie śpiewać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-el-sabe-conducir",
+    "cefr": "A1",
+    "lexemes": ["he", "saber-3sg", "drive"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él sabe conducir."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On umie prowadzić samochód.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-no-se-nadar",
+    "cefr": "A1",
+    "lexemes": ["no", "saber-1sg", "swim"],
+    "texts": {
+      "es": [
+        {
+          "text": "No sé nadar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie umiem pływać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-no-se-cocinar",
+    "cefr": "A1",
+    "lexemes": ["no", "saber-1sg", "cook"],
+    "texts": {
+      "es": [
+        {
+          "text": "No sé cocinar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie umiem gotować.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-juego-futbol",
+    "cefr": "A1",
+    "lexemes": ["jugar-1sg", "football"],
+    "texts": {
+      "es": [
+        {
+          "text": "Juego al fútbol."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Gram w piłkę nożną.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-puedo-ayudarte",
+    "cefr": "A1",
+    "lexemes": ["poder-1sg", "help"],
+    "texts": {
+      "es": [
+        {
+          "text": "Puedo ayudarte."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mogę ci pomóc.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-puedes-ayudarme",
+    "cefr": "A1",
+    "lexemes": ["poder-2sg", "help"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Puedes ayudarme?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy możesz mi pomóc?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-puedes-ayudarme-favor",
+    "cefr": "A1",
+    "lexemes": ["poder-2sg", "help", "please"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Puedes ayudarme, por favor?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy możesz mi pomóc, proszę?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-puedes-cantar",
+    "cefr": "A1",
+    "lexemes": ["poder-2sg", "sing"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Puedes cantar?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Czy możesz zaśpiewać?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-no-puedo-nadar",
+    "cefr": "A1",
+    "lexemes": ["no", "poder-1sg", "swim"],
+    "texts": {
+      "es": [
+        {
+          "text": "No puedo nadar."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie mogę pływać.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-no-puedo-ayudarte",
+    "cefr": "A1",
+    "lexemes": ["no", "poder-1sg", "help"],
+    "texts": {
+      "es": [
+        {
+          "text": "No puedo ayudarte."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie mogę ci pomóc.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

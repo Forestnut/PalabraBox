@@ -1,0 +1,370 @@
+{
+  "slug": "can",
+  "cefr": "A1",
+  "icon": "dumbbell",
+  "title": {
+    "pl": "Umiem i mogę",
+    "es": "Sé y puedo"
+  },
+  "description": {
+    "pl": "Powiedz, co umiesz, i poproś o pomoc.",
+    "es": "Di lo que sabes hacer y pide ayuda."
+  },
+  "lessons": [
+    {
+      "slug": "se-nadar",
+      "kind": "learn",
+      "title": {
+        "pl": "Umiem pływać",
+        "es": "Sé nadar"
+      },
+      "introduces": [
+        "saber-1sg",
+        "saber-2sg",
+        "saber-3sg",
+        "swim",
+        "sing",
+        "cook",
+        "dance",
+        "drive"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Umieć to saber"
+          },
+          "body_md": {
+            "pl": "Gdy mówisz, że **czegoś się nauczyłeś** (pływać, gotować, śpiewać), użyj *saber* i dodaj bezokolicznik: *Sé nadar*. Odmiana: *sé*, *sabes*, *sabe*. To dokładnie nasze „umiem pływać”."
+          },
+          "examples": [
+            {
+              "source": "Umiem pływać.",
+              "target": "Sé nadar."
+            },
+            {
+              "source": "Ona umie śpiewać.",
+              "target": "Ella sabe cantar."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Bezokolicznik kończy się na -ar, -er, -ir"
+          },
+          "body_md": {
+            "pl": "Hiszpańskie bezokoliczniki to *nadar*, *cantar*, *cocinar*, *bailar* (-ar) oraz *conducir* (-ir). Po *sé* i *sabes* zostają w tej formie, nic nie odmieniasz."
+          },
+          "examples": [
+            {
+              "source": "Umiesz tańczyć.",
+              "target": "Sabes bailar."
+            },
+            {
+              "source": "On umie prowadzić samochód.",
+              "target": "Él sabe conducir."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Nie umiem: no przed czasownikiem"
+          },
+          "body_md": {
+            "pl": "Przeczenie to małe *no* tuż przed czasownikiem: *No sé nadar* („Nie umiem pływać”). Pytanie to ten sam szyk z *¿ ?*: *¿Sabes nadar?*"
+          },
+          "examples": [
+            {
+              "source": "Nie umiem gotować.",
+              "target": "No sé cocinar."
+            },
+            {
+              "source": "Umiesz pływać?",
+              "target": "¿Sabes nadar?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "swim",
+          "distractors": ["sing", "cook", "dance"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cook",
+          "distractors": ["swim", "sing", "drive"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "dance",
+          "distractors": ["swim", "sing", "cook"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "drive",
+          "distractors": ["swim", "dance", "cook"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-se-nadar",
+          "subject": "saber-1sg",
+          "distractors": ["saber-2sg", "saber-3sg", "ir-1sg"],
+          "blank_slot": "know-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-sabes-bailar",
+          "subject": "saber-2sg",
+          "distractors": ["saber-1sg", "saber-3sg", "ir-1sg"],
+          "blank_slot": "know-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-ella-sabe-cantar",
+          "subject": "saber-3sg",
+          "distractors": ["saber-1sg", "saber-2sg", "ir-3sg"],
+          "blank_slot": "know-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-se-cocinar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["sabes", "nadar"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-no-se-nadar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["sabe", "cantar"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-se-cantar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-el-sabe-conducir",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-no-se-cocinar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-sabes-nadar"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-ella-sabe-cantar"
+        }
+      ]
+    },
+    {
+      "slug": "puedes-ayudarme",
+      "kind": "learn",
+      "title": {
+        "pl": "Czy możesz mi pomóc?",
+        "es": "¿Puedes ayudarme?"
+      },
+      "introduces": ["poder-1sg", "poder-2sg", "help", "jugar-1sg", "football"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Móc to poder"
+          },
+          "body_md": {
+            "pl": "Gdy pytasz o **możliwość** albo prosisz o pomoc, użyj *poder*: *puedo* (mogę), *puedes* (możesz). Znowu *o* zmienia się w *ue*. *No puedo nadar* znaczy „nie mogę (teraz) pływać”, a *No sé nadar* „nie umiem pływać”."
+          },
+          "examples": [
+            {
+              "source": "Mogę ci pomóc.",
+              "target": "Puedo ayudarte."
+            },
+            {
+              "source": "Nie mogę pływać.",
+              "target": "No puedo nadar."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Zaimek dokleja się do czasownika"
+          },
+          "body_md": {
+            "pl": "W *ayudarme* („pomóc mi”) i *ayudarte* („pomóc ci”) zaimek *me* i *te* przykleja się do końca bezokolicznika. Po polsku stoi osobno: „pomóc mi”. Uprzejmie dodajesz *por favor* na końcu."
+          },
+          "examples": [
+            {
+              "source": "Czy możesz mi pomóc?",
+              "target": "¿Puedes ayudarme?"
+            },
+            {
+              "source": "Czy możesz mi pomóc, proszę?",
+              "target": "¿Puedes ayudarme, por favor?"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Gram w piłkę: jugar al fútbol"
+          },
+          "body_md": {
+            "pl": "*Jugar* to „grać” i też zmienia samogłoskę: *juego*. Gdy mówisz o grze, dodajesz *al* (a + el): *Juego al fútbol* to „Gram w piłkę nożną”."
+          },
+          "examples": [
+            {
+              "source": "Gram w piłkę nożną.",
+              "target": "Juego al fútbol."
+            },
+            {
+              "source": "Czy możesz zaśpiewać?",
+              "target": "¿Puedes cantar?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "help",
+          "distractors": ["swim", "sing", "cook"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "help",
+          "distractors": ["swim", "sing", "dance"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-puedo-ayudarte",
+          "subject": "poder-1sg",
+          "distractors": ["poder-2sg", "saber-1sg", "ir-1sg"],
+          "blank_slot": "can-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-puedes-cantar",
+          "subject": "poder-2sg",
+          "distractors": ["poder-1sg", "saber-2sg", "ir-3sg"],
+          "blank_slot": "can-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-juego-futbol",
+          "subject": "jugar-1sg",
+          "distractors": ["poder-1sg", "saber-1sg", "ir-1sg"],
+          "blank_slot": "play-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-puedes-ayudarme",
+          "payload": {
+            "extra_tokens": {
+              "es": ["puedo", "sabes"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-no-puedo-nadar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["puedes", "sé"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-puedo-ayudarte",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-puedes-ayudarme-favor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-no-puedo-ayudarte",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-juego-futbol",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-puedes-ayudarme-favor"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-no-puedo-nadar"
+        }
+      ]
+    }
+  ]
+}
