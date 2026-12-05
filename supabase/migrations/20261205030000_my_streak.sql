@@ -1,0 +1,28 @@
+-- The signed-in user's day streak as the server counts it (days in a row with a finished lesson,
+-- ending today or yesterday), so the streak survives a new device or cleared browser data.
+create function public.get_my_streak()
+returns table (streak integer, active_today boolean)
+language plpgsql
+stable
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  v_user uuid := auth.uid();
+begin
+  if v_user is null then
+    return;
+  end if;
+  return query
+    select public.pb_streak(v_user),
+           exists (
+             select 1 from public.daily_activity
+              where user_id = v_user
+                and local_date = public.pb_user_today(v_user)
+                and lessons_done > 0
+           );
+end
+$$;
+
+revoke all on function public.get_my_streak() from public, anon;
+grant execute on function public.get_my_streak() to authenticated;
