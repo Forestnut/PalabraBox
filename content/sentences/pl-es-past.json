@@ -15,6 +15,11 @@
           "text": "Wczoraj pracowałem.",
           "variants": ["Wczoraj pracowałam."]
         }
+      ],
+      "en": [
+        {
+          "text": "Yesterday I worked."
+        }
       ]
     }
   },
@@ -32,6 +37,11 @@
         {
           "text": "On pracował wczoraj.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He worked yesterday."
         }
       ]
     }
@@ -51,6 +61,11 @@
           "text": "Ona pracowała wczoraj w nocy.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She worked last night."
+        }
       ]
     }
   },
@@ -68,6 +83,11 @@
         {
           "text": "Wczoraj jadłem chleb.",
           "variants": ["Wczoraj jadłam chleb."]
+        }
+      ],
+      "en": [
+        {
+          "text": "Yesterday I ate bread."
         }
       ]
     }
@@ -87,6 +107,11 @@
           "text": "Ona jadła rybę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She ate fish."
+        }
       ]
     }
   },
@@ -104,6 +129,11 @@
         {
           "text": "Wczoraj w nocy jadłem ryż.",
           "variants": ["Wczoraj w nocy jadłam ryż."]
+        }
+      ],
+      "en": [
+        {
+          "text": "Last night I ate rice."
         }
       ]
     }
@@ -123,6 +153,11 @@
           "text": "On jadł kurczaka.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He ate chicken."
+        }
       ]
     }
   },
@@ -140,6 +175,12 @@
         {
           "text": "Nie pracowałem wczoraj.",
           "variants": ["Nie pracowałam wczoraj."]
+        }
+      ],
+      "en": [
+        {
+          "text": "I did not work yesterday.",
+          "variants": ["I didn't work yesterday."]
         }
       ]
     }
@@ -159,6 +200,12 @@
           "text": "Nie jadłem chleba.",
           "variants": ["Nie jadłam chleba."]
         }
+      ],
+      "en": [
+        {
+          "text": "I did not eat bread.",
+          "variants": ["I didn't eat bread."]
+        }
       ]
     }
   },
@@ -176,6 +223,12 @@
         {
           "text": "Wczoraj byłem w parku.",
           "variants": ["Wczoraj byłam w parku."]
+        }
+      ],
+      "en": [
+        {
+          "text": "Yesterday I was in the park.",
+          "variants": ["Yesterday I was at the park."]
         }
       ]
     }
@@ -195,6 +248,12 @@
           "text": "Ona była w szkole.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She was at school.",
+          "variants": ["She was in school."]
+        }
       ]
     }
   },
@@ -213,6 +272,12 @@
           "text": "On był w hotelu.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He was at the hotel.",
+          "variants": ["He was in the hotel."]
+        }
       ]
     }
   },
@@ -230,6 +295,16 @@
         {
           "text": "Wczoraj byłem w sklepie.",
           "variants": ["Wczoraj byłam w sklepie."]
+        }
+      ],
+      "en": [
+        {
+          "text": "Yesterday I was at the shop.",
+          "variants": [
+            "Yesterday I was in the shop.",
+            "Yesterday I was at the store.",
+            "Yesterday I was in the store."
+          ]
         }
       ]
     }
@@ -267,6 +342,11 @@
           "text": "Uczyłem się po południu.",
           "variants": ["Uczyłam się po południu."]
         }
+      ],
+      "en": [
+        {
+          "text": "I studied in the afternoon."
+        }
       ]
     }
   },
@@ -284,6 +364,11 @@
         {
           "text": "Wczoraj w nocy tańczyłem.",
           "variants": ["Wczoraj w nocy tańczyłam."]
+        }
+      ],
+      "en": [
+        {
+          "text": "Last night I danced."
         }
       ]
     }
@@ -303,6 +388,11 @@
           "text": "Tańczyłem w nocy.",
           "variants": ["Tańczyłam w nocy."]
         }
+      ],
+      "en": [
+        {
+          "text": "I danced at night."
+        }
       ]
     }
   },
@@ -321,6 +411,12 @@
           "text": "Nie byłem w szkole.",
           "variants": ["Nie byłam w szkole."]
         }
+      ],
+      "en": [
+        {
+          "text": "I was not at school.",
+          "variants": ["I wasn't at school.", "I was not in school.", "I wasn't in school."]
+        }
       ]
     }
   },
@@ -338,6 +434,12 @@
         {
           "text": "Nie uczyłem się wczoraj.",
           "variants": ["Nie uczyłam się wczoraj."]
+        }
+      ],
+      "en": [
+        {
+          "text": "I did not study yesterday.",
+          "variants": ["I didn't study yesterday."]
         }
       ]
     }

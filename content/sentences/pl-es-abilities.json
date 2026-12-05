@@ -15,6 +15,12 @@
           "text": "Umiem pływać.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I know how to swim.",
+          "variants": ["I can swim."]
+        }
       ]
     }
   },
@@ -33,6 +39,12 @@
           "text": "Umiem śpiewać.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I know how to sing.",
+          "variants": ["I can sing."]
+        }
       ]
     }
   },
@@ -50,6 +62,12 @@
         {
           "text": "Umiem gotować.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I know how to cook.",
+          "variants": ["I can cook."]
         }
       ]
     }
@@ -70,6 +88,12 @@
           "text": "Umiesz tańczyć.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "You know how to dance.",
+          "variants": ["You can dance."]
+        }
       ]
     }
   },
@@ -87,6 +111,12 @@
         {
           "text": "Umiesz pływać?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Do you know how to swim?",
+          "variants": ["Can you swim?"]
         }
       ]
     }
@@ -106,6 +136,12 @@
           "text": "Ona umie śpiewać.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She knows how to sing.",
+          "variants": ["She can sing."]
+        }
       ]
     }
   },
@@ -123,6 +159,12 @@
         {
           "text": "On umie prowadzić samochód.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He knows how to drive.",
+          "variants": ["He can drive."]
         }
       ]
     }
@@ -142,6 +184,12 @@
           "text": "Nie umiem pływać.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I don't know how to swim.",
+          "variants": ["I do not know how to swim."]
+        }
       ]
     }
   },
@@ -159,6 +207,12 @@
         {
           "text": "Nie umiem gotować.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I don't know how to cook.",
+          "variants": ["I do not know how to cook.", "I can't cook.", "I cannot cook."]
         }
       ]
     }
@@ -178,6 +232,12 @@
           "text": "Gram w piłkę nożną.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I play football.",
+          "variants": ["I play soccer.", "I am playing football.", "I'm playing football."]
+        }
       ]
     }
   },
@@ -195,6 +255,11 @@
         {
           "text": "Mogę ci pomóc.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I can help you."
         }
       ]
     }
@@ -214,6 +279,11 @@
           "text": "Czy możesz mi pomóc?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Can you help me?"
+        }
       ]
     }
   },
@@ -231,6 +301,11 @@
         {
           "text": "Czy możesz mi pomóc, proszę?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Can you help me, please?"
         }
       ]
     }
@@ -250,6 +325,11 @@
           "text": "Czy możesz zaśpiewać?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Can you sing?"
+        }
       ]
     }
   },
@@ -268,6 +348,12 @@
           "text": "Nie mogę pływać.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I can't swim.",
+          "variants": ["I cannot swim."]
+        }
       ]
     }
   },
@@ -285,6 +371,12 @@
         {
           "text": "Nie mogę ci pomóc.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I can't help you.",
+          "variants": ["I cannot help you.", "I am not able to help you."]
         }
       ]
     }

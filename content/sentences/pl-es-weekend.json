@@ -14,6 +14,11 @@
           "text": "W sobotę poszedłem na plażę.",
           "variants": ["W sobotę poszłam na plażę."]
         }
+      ],
+      "en": [
+        {
+          "text": "On Saturday I went to the beach."
+        }
       ]
     }
   },
@@ -31,6 +36,12 @@
         {
           "text": "W niedzielę poszedłem na imprezę.",
           "variants": ["W niedzielę poszłam na imprezę."]
+        }
+      ],
+      "en": [
+        {
+          "text": "On Sunday I went to the party.",
+          "variants": ["On Sunday I went to a party."]
         }
       ]
     }
@@ -50,6 +61,16 @@
           "text": "W weekend poszedłem do parku.",
           "variants": ["W weekend poszłam do parku."]
         }
+      ],
+      "en": [
+        {
+          "text": "At the weekend I went to the park.",
+          "variants": [
+            "On the weekend I went to the park.",
+            "I went to the park at the weekend.",
+            "I went to the park on the weekend."
+          ]
+        }
       ]
     }
   },
@@ -67,6 +88,11 @@
         {
           "text": "Ona poszła na plażę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She went to the beach."
         }
       ]
     }
@@ -86,6 +112,12 @@
           "text": "On poszedł na imprezę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He went to the party.",
+          "variants": ["He went to a party."]
+        }
       ]
     }
   },
@@ -103,6 +135,16 @@
         {
           "text": "Nie poszedłem na imprezę.",
           "variants": ["Nie poszłam na imprezę."]
+        }
+      ],
+      "en": [
+        {
+          "text": "I did not go to the party.",
+          "variants": [
+            "I didn't go to the party.",
+            "I did not go to a party.",
+            "I didn't go to a party."
+          ]
         }
       ]
     }
@@ -122,6 +164,12 @@
           "text": "W sobotę nie poszedłem na plażę.",
           "variants": ["W sobotę nie poszłam na plażę."]
         }
+      ],
+      "en": [
+        {
+          "text": "On Saturday I did not go to the beach.",
+          "variants": ["On Saturday I didn't go to the beach."]
+        }
       ]
     }
   },
@@ -139,6 +187,11 @@
         {
           "text": "Kupiłem koszulę.",
           "variants": ["Kupiłam koszulę."]
+        }
+      ],
+      "en": [
+        {
+          "text": "I bought a shirt."
         }
       ]
     }
@@ -158,6 +211,11 @@
           "text": "Kupiłem buty.",
           "variants": ["Kupiłam buty."]
         }
+      ],
+      "en": [
+        {
+          "text": "I bought shoes."
+        }
       ]
     }
   },
@@ -175,6 +233,11 @@
         {
           "text": "W sobotę kupiłem kurtkę.",
           "variants": ["W sobotę kupiłam kurtkę."]
+        }
+      ],
+      "en": [
+        {
+          "text": "On Saturday I bought a jacket."
         }
       ]
     }
@@ -194,6 +257,11 @@
           "text": "Piłem kawę.",
           "variants": ["Piłam kawę."]
         }
+      ],
+      "en": [
+        {
+          "text": "I drank coffee."
+        }
       ]
     }
   },
@@ -211,6 +279,11 @@
         {
           "text": "Piłem sok.",
           "variants": ["Piłam sok."]
+        }
+      ],
+      "en": [
+        {
+          "text": "I drank juice."
         }
       ]
     }
@@ -230,6 +303,11 @@
           "text": "Spałem dobrze.",
           "variants": ["Spałam dobrze."]
         }
+      ],
+      "en": [
+        {
+          "text": "I slept well."
+        }
       ]
     }
   },
@@ -248,6 +326,12 @@
           "text": "Nie spałem dobrze.",
           "variants": ["Nie spałam dobrze."]
         }
+      ],
+      "en": [
+        {
+          "text": "I did not sleep well.",
+          "variants": ["I didn't sleep well."]
+        }
       ]
     }
   },
@@ -265,6 +349,12 @@
         {
           "text": "Zrobiłem kolację.",
           "variants": ["Zrobiłam kolację."]
+        }
+      ],
+      "en": [
+        {
+          "text": "I made dinner.",
+          "variants": ["I made the dinner.", "I cooked dinner.", "I made supper."]
         }
       ]
     }

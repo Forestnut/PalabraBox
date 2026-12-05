@@ -15,6 +15,11 @@
         {
           "lemma": "pracowałem / pracowałam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I worked"
+        }
       ]
     }
   },
@@ -33,6 +38,11 @@
       "pl": [
         {
           "lemma": "pracował / pracowała"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he worked, she worked"
         }
       ]
     }
@@ -53,6 +63,11 @@
         {
           "lemma": "jadłem / jadłam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I ate"
+        }
       ]
     }
   },
@@ -71,6 +86,11 @@
       "pl": [
         {
           "lemma": "jadł / jadła"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he ate, she ate"
         }
       ]
     }
@@ -91,6 +111,11 @@
         {
           "lemma": "uczyłem się / uczyłam się"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I studied"
+        }
       ]
     }
   },
@@ -109,6 +134,11 @@
       "pl": [
         {
           "lemma": "tańczyłem / tańczyłam"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I danced"
         }
       ]
     }
@@ -129,6 +159,12 @@
         {
           "lemma": "byłem / byłam"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I was",
+          "note": "where you were"
+        }
       ]
     }
   },
@@ -147,6 +183,12 @@
       "pl": [
         {
           "lemma": "był / była"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he was, she was",
+          "note": "where someone was"
         }
       ]
     }

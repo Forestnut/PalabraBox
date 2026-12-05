@@ -1,0 +1,370 @@
+{
+  "slug": "can",
+  "cefr": "A1",
+  "icon": "dumbbell",
+  "title": {
+    "en": "I know how to, I can",
+    "es": "Sé y puedo"
+  },
+  "description": {
+    "en": "Say what you can do and ask for help.",
+    "es": "Di lo que sabes hacer y pide ayuda."
+  },
+  "lessons": [
+    {
+      "slug": "se-nadar",
+      "kind": "learn",
+      "title": {
+        "en": "I know how to swim",
+        "es": "Sé nadar"
+      },
+      "introduces": [
+        "saber-1sg",
+        "saber-2sg",
+        "saber-3sg",
+        "swim",
+        "sing",
+        "cook",
+        "dance",
+        "drive"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Two ways to say \"can\": saber and poder"
+          },
+          "body_md": {
+            "en": "English \"can\" covers two ideas that Spanish keeps apart. When you **learned** a skill (swimming, cooking, singing) use *saber* plus an infinitive: *Sé nadar*. The forms are *sé*, *sabes*, *sabe*."
+          },
+          "examples": [
+            {
+              "source": "I know how to swim.",
+              "target": "Sé nadar."
+            },
+            {
+              "source": "She knows how to sing.",
+              "target": "Ella sabe cantar."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "The infinitive ends in -ar, -er or -ir"
+          },
+          "body_md": {
+            "en": "Spanish infinitives look like *nadar*, *cantar*, *cocinar*, *bailar* (-ar) and *conducir* (-ir): the equivalent of English \"to swim\". After *sé* and *sabes* they stay in that form, so you change nothing."
+          },
+          "examples": [
+            {
+              "source": "You know how to dance.",
+              "target": "Sabes bailar."
+            },
+            {
+              "source": "He knows how to drive.",
+              "target": "Él sabe conducir."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "No before the verb"
+          },
+          "body_md": {
+            "en": "To say \"I can't\" put a small *no* right before the verb: *No sé cocinar* (\"I do not know how to cook\"). A question keeps the same order with *¿ ?*: *¿Sabes nadar?* English needs \"do\", Spanish does not."
+          },
+          "examples": [
+            {
+              "source": "I do not know how to cook.",
+              "target": "No sé cocinar."
+            },
+            {
+              "source": "Do you know how to swim?",
+              "target": "¿Sabes nadar?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "swim",
+          "distractors": ["sing", "cook", "dance"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "cook",
+          "distractors": ["swim", "sing", "drive"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "dance",
+          "distractors": ["swim", "sing", "cook"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "drive",
+          "distractors": ["swim", "dance", "cook"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-se-nadar",
+          "subject": "saber-1sg",
+          "distractors": ["saber-2sg", "saber-3sg", "ir-1sg"],
+          "blank_slot": "know-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-sabes-bailar",
+          "subject": "saber-2sg",
+          "distractors": ["saber-1sg", "saber-3sg", "ir-1sg"],
+          "blank_slot": "know-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-ella-sabe-cantar",
+          "subject": "saber-3sg",
+          "distractors": ["saber-1sg", "saber-2sg", "ir-3sg"],
+          "blank_slot": "know-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-se-cocinar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["sabes", "nadar"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-no-se-nadar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["sabe", "cantar"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-se-cantar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-el-sabe-conducir",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-no-se-cocinar",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-sabes-nadar"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-ella-sabe-cantar"
+        }
+      ]
+    },
+    {
+      "slug": "puedes-ayudarme",
+      "kind": "learn",
+      "title": {
+        "en": "Can you help me?",
+        "es": "¿Puedes ayudarme?"
+      },
+      "introduces": ["poder-1sg", "poder-2sg", "help", "jugar-1sg", "football"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Can: poder"
+          },
+          "body_md": {
+            "en": "To ask about a **possibility** or to ask for help use *poder*: *puedo* (I can), *puedes* (you can). The *o* turns into *ue* again. *No puedo nadar* means \"I can't swim (right now)\", while *No sé nadar* means \"I never learned how\"."
+          },
+          "examples": [
+            {
+              "source": "I can help you.",
+              "target": "Puedo ayudarte."
+            },
+            {
+              "source": "I can't swim.",
+              "target": "No puedo nadar."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "The pronoun sticks to the verb"
+          },
+          "body_md": {
+            "en": "In *ayudarme* (\"help me\") and *ayudarte* (\"help you\") the little words *me* and *te* attach to the end of the infinitive, while English keeps them separate. Add *por favor* at the end to be polite."
+          },
+          "examples": [
+            {
+              "source": "Can you help me?",
+              "target": "¿Puedes ayudarme?"
+            },
+            {
+              "source": "Can you help me, please?",
+              "target": "¿Puedes ayudarme, por favor?"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Playing a sport: jugar al"
+          },
+          "body_md": {
+            "en": "*Jugar* means \"to play\" and it changes its vowel too: *juego*. For a sport add *al* (a + el): *Juego al fútbol* is \"I play football\"."
+          },
+          "examples": [
+            {
+              "source": "I play football.",
+              "target": "Juego al fútbol."
+            },
+            {
+              "source": "Can you sing?",
+              "target": "¿Puedes cantar?"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "help",
+          "distractors": ["swim", "sing", "cook"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "help",
+          "distractors": ["swim", "sing", "dance"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-puedo-ayudarte",
+          "subject": "poder-1sg",
+          "distractors": ["poder-2sg", "saber-1sg", "ir-1sg"],
+          "blank_slot": "can-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-puedes-cantar",
+          "subject": "poder-2sg",
+          "distractors": ["poder-1sg", "saber-2sg", "ir-3sg"],
+          "blank_slot": "can-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "a-juego-futbol",
+          "subject": "jugar-1sg",
+          "distractors": ["poder-1sg", "saber-1sg", "ir-1sg"],
+          "blank_slot": "play-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-puedes-ayudarme",
+          "payload": {
+            "extra_tokens": {
+              "es": ["puedo", "sabes"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "a-no-puedo-nadar",
+          "payload": {
+            "extra_tokens": {
+              "es": ["puedes", "sé"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-puedo-ayudarte",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-puedes-ayudarme-favor",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-no-puedo-ayudarte",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "a-juego-futbol",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-puedes-ayudarme-favor"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "a-no-puedo-nadar"
+        }
+      ]
+    }
+  ]
+}
