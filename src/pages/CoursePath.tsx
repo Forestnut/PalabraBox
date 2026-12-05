@@ -8,6 +8,7 @@ import {
   faRotateLeft,
   faCheckDouble,
   faCheck,
+  faDumbbell,
   faFire,
   faLock,
   faPlay,
@@ -30,6 +31,7 @@ import { supabase } from '../lib/supabase'
 import { Button } from '../components/ui/Button'
 import { Mascot } from '../components/ui/Mascot'
 import { useCourseProgressStore } from '../store/courseProgressStore'
+import { missedCount, useMistakesStore } from '../store/mistakesStore'
 import { useProgressStore } from '../store/progressStore'
 import { cn } from '../utils/cn'
 
@@ -80,6 +82,7 @@ export default function CoursePath() {
   const [attempt, setAttempt] = useState(0)
   const progress = useCourseProgressStore((s) => s.lessons)
   const streakDays = useProgressStore((s) => s.streakDays)
+  const mistakes = useMistakesStore((s) => missedCount(s.missed, course.slug))
   const isAdmin = useIsAdmin()
   const recordMany = useCourseProgressStore((s) => s.recordMany)
   const replaceLessons = useCourseProgressStore((s) => s.replaceLessons)
@@ -331,6 +334,24 @@ export default function CoursePath() {
                   <Button className="mt-3 w-full" onClick={() => open(current)}>
                     <FontAwesomeIcon icon={faPlay} />
                     {t('start')}
+                  </Button>
+                </div>
+              )}
+              {mistakes > 0 && (
+                <div className="rounded-2xl bg-white p-5 shadow-glass border-2 border-pb-line">
+                  <p className="text-xs font-black uppercase tracking-widest text-pb-text-light">
+                    {t('practiceTitle')}
+                  </p>
+                  <p className="mt-0.5 text-lg font-extrabold text-pb-dark leading-snug">
+                    {t('practiceCardBody', { n: mistakes })}
+                  </p>
+                  <Button
+                    variant="ghost"
+                    className="mt-3 w-full"
+                    onClick={() => navigate('/practice')}
+                  >
+                    <FontAwesomeIcon icon={faDumbbell} />
+                    {t('practiceStart')}
                   </Button>
                 </div>
               )}

@@ -41,6 +41,7 @@ import { adminCompleteLesson } from '../admin/adminApi'
 import { useIsAdmin } from '../admin/useIsAdmin'
 import { AdminLessonBar } from '../components/admin/AdminLessonBar'
 import { useCourseProgressStore } from '../store/courseProgressStore'
+import { useMistakesStore } from '../store/mistakesStore'
 import { useProgressStore } from '../store/progressStore'
 import { shuffleArray } from '../utils/shuffle'
 
@@ -117,7 +118,16 @@ export default function LessonScreen() {
   return <LessonPlayer key={load.lesson.id} lesson={load.lesson} tree={load.tree} />
 }
 
-function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | null }) {
+/** A lesson, or (with `practice`) a mixed set of earlier mistakes that records no lesson progress. */
+export function LessonPlayer({
+  lesson,
+  tree,
+  practice = false,
+}: {
+  lesson: Lesson
+  tree: CourseTree | null
+  practice?: boolean
+}) {
   const navigate = useNavigate()
   const { uiLang, t } = useUiLang()
   const { playSound } = useAudio()
@@ -141,7 +151,7 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   const skipped = lesson.exercises.length - views.size
 
   const [state, dispatch] = useReducer(lessonReducer, undefined, () =>
-    createLessonState([...views.keys()], lesson.explanations.length),
+    createLessonState([...views.keys()], lesson.explanations.length, { practice }),
   )
 
   const currentId = state.phase === 'exercise' ? state.queue[state.position] : null
@@ -154,6 +164,16 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
   useEffect(() => {
     if (!finished || recorded.current) return
     recorded.current = true
+    const passedIds = Object.keys(state.firstTry).filter((id) => state.firstTry[id])
+    if (practice) {
+      // Practising earlier mistakes: the ones got right now are fixed; no lesson, streak or report.
+      useMistakesStore.getState().clear(passedIds)
+      playSound('celebration')
+      return
+    }
+    useMistakesStore
+      .getState()
+      .recordLesson(lesson.course.slug, lesson.id, summary.missed, passedIds)
     recordLesson(lesson.id, summary.accuracy)
     if (auth.userId) {
       const db = supabase as unknown as SupabaseClient
@@ -176,8 +196,12 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
     lesson.id,
     nextId,
     playSound,
+    practice,
     recordLesson,
+    state.firstTry,
     summary.accuracy,
+    summary.missed,
+    lesson.course.slug,
     uiLang,
     updateStreak,
   ])
@@ -221,25 +245,27 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
               <div className="absolute inset-x-2 top-1 h-1 rounded-full bg-white/40" />
             </motion.div>
           </div>
-          <div
-            className="flex items-center gap-1 text-pb-error"
-            role="img"
-            aria-label={`${t('heartsLabel')}: ${state.hearts}`}
-          >
-            {Array.from({ length: MAX_HEARTS }, (_, i) => (
-              <motion.span
-                key={i}
-                animate={i < state.hearts ? { scale: 1 } : { scale: 0.85 }}
-                transition={{ type: 'spring', stiffness: 400, damping: 14 }}
-              >
-                <FontAwesomeIcon
-                  icon={faHeart}
-                  className={i < state.hearts ? 'text-lg' : 'text-lg opacity-25'}
-                />
-              </motion.span>
-            ))}
-          </div>
-          {isAdmin && (
+          {!practice && (
+            <div
+              className="flex items-center gap-1 text-pb-error"
+              role="img"
+              aria-label={`${t('heartsLabel')}: ${state.hearts}`}
+            >
+              {Array.from({ length: MAX_HEARTS }, (_, i) => (
+                <motion.span
+                  key={i}
+                  animate={i < state.hearts ? { scale: 1 } : { scale: 0.85 }}
+                  transition={{ type: 'spring', stiffness: 400, damping: 14 }}
+                >
+                  <FontAwesomeIcon
+                    icon={faHeart}
+                    className={i < state.hearts ? 'text-lg' : 'text-lg opacity-25'}
+                  />
+                </motion.span>
+              ))}
+            </div>
+          )}
+          {isAdmin && !practice && (
             <AdminLessonBar
               key={`admin-${state.position}`}
               t={t}
@@ -323,10 +349,11 @@ function LessonPlayer({ lesson, tree }: { lesson: Lesson; tree: CourseTree | nul
         <main className="flex-1 overflow-y-auto flex flex-col">
           <LessonSummary
             summary={summary}
-            title={lesson.title}
+            title={practice ? null : lesson.title}
+            heading={practice ? 'practiceDone' : 'summaryTitle'}
             onBack={() => navigate('/learn')}
-            onNext={nextId ? () => navigate(`/lesson/${nextId}`) : null}
-            onSaveProgress={auth.status === 'guest' ? () => setSheetOpen(true) : null}
+            onNext={!practice && nextId ? () => navigate(`/lesson/${nextId}`) : null}
+            onSaveProgress={!practice && auth.status === 'guest' ? () => setSheetOpen(true) : null}
             t={t}
           />
           {skipped > 0 && (

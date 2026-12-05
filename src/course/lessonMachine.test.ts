@@ -193,6 +193,15 @@ describe('hearts', () => {
     expect(s.hearts).toBe(2)
   })
 
+  it('a practice session never costs a heart, so it never stops', () => {
+    let s = createLessonState(['a', 'b', 'c', 'd'], 0, { practice: true })
+    for (let i = 0; i < 4; i++) {
+      s = lessonReducer(lessonReducer(s, { type: 'answer', correct: false }), { type: 'continue' })
+    }
+    expect(s.hearts).toBe(3)
+    expect(s.phase).toBe('exercise')
+  })
+
   it('stops the lesson after the last heart, once the miss was shown', () => {
     let s = createLessonState(['a', 'b', 'c', 'd'], 0)
     s = wrong(wrong(s))

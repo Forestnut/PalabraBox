@@ -25,6 +25,7 @@ import {
   GameScreen,
   LegalPage,
   LessonScreen,
+  PracticeScreen,
   ProfilePage,
   ResultsScreen,
   SettingsScreen,
@@ -62,6 +63,7 @@ function AppRoutes() {
             <Route path="/menu" element={<MainMenu />} />
             <Route path="/learn" element={<CoursePath />} />
             <Route path="/lesson/:lessonId" element={<LessonScreen />} />
+            <Route path="/practice" element={<PracticeScreen />} />
             <Route path="/scenarios" element={<ScenarioSelect />} />
             <Route path="/game/:scenarioId" element={<GameScreen />} />
             <Route path="/cards" element={<CardsHub />} />

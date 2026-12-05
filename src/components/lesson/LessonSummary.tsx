@@ -11,6 +11,8 @@ import { SpeechBubble } from '../ui/SpeechBubble'
 interface LessonSummaryProps {
   summary: Summary
   title: string | null
+  /** Heading override, e.g. for a practice session. */
+  heading?: StringKey
   onBack: () => void
   onNext: (() => void) | null
   /** Shown to guests: opens the "save your progress" sheet. */
@@ -21,6 +23,7 @@ interface LessonSummaryProps {
 export function LessonSummary({
   summary,
   title,
+  heading = 'summaryTitle',
   onBack,
   onNext,
   onSaveProgress,
@@ -48,7 +51,7 @@ export function LessonSummary({
         </motion.div>
       </div>
       <div>
-        <h1 className="text-3xl sm:text-4xl font-black text-pb-dark">{t('summaryTitle')}</h1>
+        <h1 className="text-3xl sm:text-4xl font-black text-pb-dark">{t(heading)}</h1>
         {title && <p className="mt-1 text-lg font-bold text-pb-text-light">{title}</p>}
       </div>
       <div className="grid grid-cols-2 gap-3 w-full max-w-sm">
