@@ -1,0 +1,279 @@
+{
+  "slug": "greetings",
+  "cefr": "A1",
+  "icon": "wave",
+  "title": {
+    "pl": "Powitania i grzeczność",
+    "es": "Saludos y cortesía"
+  },
+  "description": {
+    "pl": "Przywitaj się, pożegnaj i bądź uprzejmy po hiszpańsku.",
+    "es": "Saluda, despídete y sé amable en español."
+  },
+  "lessons": [
+    {
+      "slug": "hello-goodbye",
+      "kind": "learn",
+      "title": {
+        "pl": "Cześć i do widzenia",
+        "es": "Hola y adiós"
+      },
+      "introduces": ["hello", "goodbye", "yes", "no", "please", "thank-you", "sorry"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Wykrzyknik do góry nogami"
+          },
+          "body_md": {
+            "pl": "*Hola* pasuje do każdego i o każdej porze dnia: i do kolegi, i do sąsiadki. Na pożegnanie powiedz *adiós*. W hiszpańskim wykrzyknik stawia się też *na początku* zdania, tylko odwrócony: *¡Hola!*"
+          },
+          "examples": [
+            {
+              "source": "Cześć!",
+              "target": "¡Hola!"
+            },
+            {
+              "source": "Do widzenia!",
+              "target": "¡Adiós!"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Nieme h"
+          },
+          "body_md": {
+            "pl": "Po polsku *h* się wymawia, po hiszpańsku jest nieme: *hola* czytasz jak „ola”. Wymawiaj więc po prostu *o-la*. Powiedz to na głos!"
+          },
+          "examples": [
+            {
+              "source": "Cześć.",
+              "target": "Hola. /ˈo.la/"
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Dziękuję i proszę"
+          },
+          "body_md": {
+            "pl": "*Gracias* to „dziękuję”, a *por favor* to „proszę” w prośbie. Uwaga na pułapkę: po polsku odpowiadasz na „dziękuję” słowem „proszę”, a po hiszpańsku powiesz wtedy *de nada* („nie ma za co”), nie *por favor*."
+          },
+          "examples": [
+            {
+              "source": "Tak, proszę.",
+              "target": "Sí, por favor."
+            },
+            {
+              "source": "Nie, dziękuję.",
+              "target": "No, gracias."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "hello",
+          "distractors": ["goodbye", "please", "sorry"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "thank-you",
+          "distractors": ["please", "sorry", "goodbye"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "goodbye",
+          "distractors": ["hello", "yes", "no"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sorry",
+          "distractors": ["please", "thank-you", "yes"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "thank-you-very-much",
+          "payload": {
+            "extra_tokens": {
+              "es": ["mucho", "favor"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "no-thank-you",
+          "payload": {
+            "extra_tokens": {
+              "es": ["sí", "favor"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "yes-please",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "thank-you-very-much",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "no-thank-you"
+        },
+        {
+          "type": "listen_choice",
+          "subject": "please",
+          "distractors": ["thank-you", "yes", "no"]
+        }
+      ]
+    },
+    {
+      "slug": "good-morning-good-night",
+      "kind": "practice",
+      "title": {
+        "pl": "Dzień dobry, dobranoc",
+        "es": "Buenos días, buenas noches"
+      },
+      "introduces": [
+        "good-morning",
+        "good-night",
+        "see-you-later",
+        "nice-to-meet-you",
+        "excuse-me"
+      ],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Dni i noce w liczbie mnogiej"
+          },
+          "body_md": {
+            "pl": "Hiszpanie życzą „dni” i „nocy” w liczbie mnogiej: *buenos días* (rano, do obiadu) i *buenas noches* (wieczorem i na dobranoc). Po polsku to jedno „dzień dobry”, po hiszpańsku rano i wieczorem mówisz co innego."
+          },
+          "examples": [
+            {
+              "source": "Dzień dobry!",
+              "target": "¡Buenos días!"
+            },
+            {
+              "source": "Dobranoc!",
+              "target": "¡Buenas noches!"
+            }
+          ]
+        },
+        {
+          "kind": "culture",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Do zobaczenia i miło mi"
+          },
+          "body_md": {
+            "pl": "*Hasta luego* znaczy „do zobaczenia” (też „na razie”). Przy poznawaniu kogoś powiesz *mucho gusto*, czyli „miło mi”. W Hiszpanii znajomi witają się często dwoma całusami w policzki (*dos besos*), a w oficjalnej sytuacji wystarczy uścisk dłoni."
+          },
+          "examples": [
+            {
+              "source": "Miło mi cię poznać.",
+              "target": "Mucho gusto."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "good-morning",
+          "distractors": ["good-night", "see-you-later", "nice-to-meet-you"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "good-night",
+          "distractors": ["good-morning", "see-you-later", "excuse-me"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "see-you-later",
+          "distractors": ["good-morning", "good-night", "excuse-me"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "nice-to-meet-you",
+          "distractors": ["good-morning", "good-night", "see-you-later"]
+        },
+        {
+          "type": "translate_choice",
+          "subject": "nice-to-meet-you",
+          "distractors": ["excuse-me", "good-morning", "see-you-later"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "good-morning-sentence",
+          "payload": {
+            "extra_tokens": {
+              "es": ["noches", "hola"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "see-you-later-sentence",
+          "payload": {
+            "extra_tokens": {
+              "es": ["noche", "días"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "good-night-sentence",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "nice-to-meet-you-sentence",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "excuse-me-sentence"
+        }
+      ]
+    }
+  ]
+}

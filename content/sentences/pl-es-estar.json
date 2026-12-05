@@ -1,0 +1,334 @@
+[
+  {
+    "slug": "estoy-cansado",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "tired"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy cansado.",
+          "variants": ["Yo estoy cansado."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem zmęczony.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estoy-contento",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "happy"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy contento.",
+          "variants": ["Yo estoy contento."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem zadowolony.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estas-enfermo",
+    "cefr": "A1",
+    "lexemes": ["estar-2sg", "ill-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estás enfermo.",
+          "variants": ["Tú estás enfermo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jesteś chory.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "esta-ocupado",
+    "cefr": "A1",
+    "lexemes": ["he", "estar-3sg", "busy"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él está ocupado."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On jest zajęty.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "como-estas",
+    "cefr": "A1",
+    "lexemes": ["how", "estar-2sg"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Cómo estás?",
+          "variants": ["¿Cómo estás tú?"]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jak się masz?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-contento",
+    "cefr": "A1",
+    "lexemes": ["estar", "happy"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estar contento."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Być zadowolonym.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estoy-bien",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "well"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy bien.",
+          "variants": ["Yo estoy bien."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mam się dobrze.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "donde-estas",
+    "cefr": "A1",
+    "lexemes": ["where", "estar-2sg"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Dónde estás?",
+          "variants": ["¿Dónde estás tú?"]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Gdzie jesteś?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estoy-en-la-escuela",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "en-loc", "school"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy en la escuela."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem w szkole.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estoy-en-el-parque",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "en-loc", "park"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy en el parque."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem w parku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estoy-en-el-supermercado",
+    "cefr": "A1",
+    "lexemes": ["estar-1sg", "en-loc", "supermarket"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estoy en el supermercado."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem w supermarkecie.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "el-esta-en-el-hotel",
+    "cefr": "A1",
+    "lexemes": ["he", "estar-3sg", "en-loc", "hotel"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él está en el hotel."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On jest w hotelu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ella-esta-en-la-tienda",
+    "cefr": "A1",
+    "lexemes": ["she", "estar-3sg", "en-loc", "shop"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella está en la tienda."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jest w sklepie.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ella-esta-en-el-hospital",
+    "cefr": "A1",
+    "lexemes": ["she", "estar-3sg", "en-loc", "hospital"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella está en el hospital."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jest w szpitalu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estamos-en-la-estacion",
+    "cefr": "A1",
+    "lexemes": ["estar-1pl", "en-loc", "station"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estamos en la estación.",
+          "variants": ["Nosotros estamos en la estación."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jesteśmy na dworcu.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estan-en-el-banco",
+    "cefr": "A1",
+    "lexemes": ["they", "estar-3pl", "en-loc", "bank"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos están en el banco."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni są w banku.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estamos-contentos",
+    "cefr": "A1",
+    "lexemes": ["estar-1pl", "happy"],
+    "texts": {
+      "es": [
+        {
+          "text": "Estamos contentos.",
+          "variants": ["Nosotros estamos contentos."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jesteśmy zadowoleni.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estan-cansados",
+    "cefr": "A1",
+    "lexemes": ["they", "estar-3pl", "tired"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos están cansados."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni są zmęczeni.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

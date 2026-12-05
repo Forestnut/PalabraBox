@@ -38,6 +38,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "szkoła",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -58,6 +64,12 @@
           "lemma": "tienda",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "sklep",
+          "gender": "m"
         }
       ]
     }
@@ -80,6 +92,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "bank",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -100,6 +118,12 @@
           "lemma": "parque",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "park",
+          "gender": "m"
         }
       ]
     }
@@ -122,6 +146,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "hotel",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -142,6 +172,12 @@
           "lemma": "estación",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "dworzec",
+          "gender": "m"
         }
       ]
     }
@@ -164,6 +200,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "szpital",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -184,6 +226,12 @@
           "lemma": "supermercado",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "supermarket",
+          "gender": "m"
         }
       ]
     }
@@ -298,6 +346,11 @@
       "es": [
         {
           "lemma": "dónde"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "gdzie"
         }
       ]
     }

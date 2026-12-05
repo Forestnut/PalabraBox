@@ -1,0 +1,243 @@
+[
+  {
+    "slug": "ser-medico",
+    "cefr": "A1",
+    "lexemes": ["ser", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ser médico."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Być lekarzem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "soy-profesor",
+    "cefr": "A1",
+    "lexemes": ["ser-1sg", "teacher"],
+    "texts": {
+      "es": [
+        {
+          "text": "Soy profesor.",
+          "variants": ["Yo soy profesor."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem nauczycielem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "soy-medica",
+    "cefr": "A1",
+    "lexemes": ["ser-1sg", "doctor-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Soy médica.",
+          "variants": ["Yo soy médica."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem lekarką.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "eres-medico",
+    "cefr": "A1",
+    "lexemes": ["ser-2sg", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Eres médico.",
+          "variants": ["Tú eres médico."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jesteś lekarzem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "el-es-profesor",
+    "cefr": "A1",
+    "lexemes": ["he", "ser-3sg", "teacher"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él es profesor."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On jest nauczycielem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ella-es-medica",
+    "cefr": "A1",
+    "lexemes": ["she", "ser-3sg", "doctor-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella es médica."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jest lekarką.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ella-es-profesora",
+    "cefr": "A1",
+    "lexemes": ["she", "ser-3sg", "teacher-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella es profesora."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jest nauczycielką.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "yo-soy-profesor",
+    "cefr": "A1",
+    "lexemes": ["i", "ser-1sg", "teacher"],
+    "texts": {
+      "es": [
+        {
+          "text": "Yo soy profesor.",
+          "variants": ["Soy profesor."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ja jestem nauczycielem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tu-eres-medico",
+    "cefr": "A1",
+    "lexemes": ["you", "ser-2sg", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tú eres médico.",
+          "variants": ["Eres médico."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ty jesteś lekarzem.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "somos-amigos",
+    "cefr": "A1",
+    "lexemes": ["ser-1pl", "friend"],
+    "texts": {
+      "es": [
+        {
+          "text": "Somos amigos.",
+          "variants": ["Nosotros somos amigos."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jesteśmy przyjaciółmi.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "somos-amigas",
+    "cefr": "A1",
+    "lexemes": ["ser-1pl", "friend-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Somos amigas.",
+          "variants": ["Nosotras somos amigas."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jesteśmy przyjaciółkami.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ellos-son-medicos",
+    "cefr": "A1",
+    "lexemes": ["they", "ser-3pl", "doctor-m"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellos son médicos."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Oni są lekarzami.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ellas-son-profesoras",
+    "cefr": "A1",
+    "lexemes": ["they-f", "ser-3pl", "teacher-f"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ellas son profesoras."
+        }
+      ],
+      "pl": [
+        {
+          "text": "One są nauczycielkami.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

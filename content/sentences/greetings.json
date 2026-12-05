@@ -50,6 +50,12 @@
         {
           "text": "Sí, por favor."
         }
+      ],
+      "pl": [
+        {
+          "text": "Tak, proszę.",
+          "variants": []
+        }
       ]
     }
   },
@@ -68,6 +74,12 @@
         {
           "text": "No, gracias."
         }
+      ],
+      "pl": [
+        {
+          "text": "Nie, dziękuję.",
+          "variants": []
+        }
       ]
     }
   },
@@ -84,7 +96,14 @@
       ],
       "es": [
         {
-          "text": "Muchas gracias."
+          "text": "Muchas gracias.",
+          "variants": ["Muchísimas gracias.", "Mil gracias."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Bardzo dziękuję.",
+          "variants": []
         }
       ]
     }
@@ -122,6 +141,12 @@
         {
           "text": "¡Buenos días!"
         }
+      ],
+      "pl": [
+        {
+          "text": "Dzień dobry!",
+          "variants": []
+        }
       ]
     }
   },
@@ -140,6 +165,12 @@
         {
           "text": "¡Buenas noches!"
         }
+      ],
+      "pl": [
+        {
+          "text": "Dobranoc!",
+          "variants": []
+        }
       ]
     }
   },
@@ -156,7 +187,14 @@
       ],
       "es": [
         {
-          "text": "¡Hasta luego!"
+          "text": "¡Hasta luego!",
+          "variants": ["¡Hasta pronto!", "¡Nos vemos!"]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Do zobaczenia!",
+          "variants": []
         }
       ]
     }
@@ -174,7 +212,14 @@
       ],
       "es": [
         {
-          "text": "Mucho gusto."
+          "text": "Mucho gusto.",
+          "variants": ["Encantado.", "Encantada.", "Mucho gusto."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Miło mi cię poznać.",
+          "variants": []
         }
       ]
     }
@@ -192,7 +237,14 @@
       ],
       "es": [
         {
-          "text": "¡Perdone!"
+          "text": "¡Perdone!",
+          "variants": ["¡Disculpe!", "¡Perdona!", "¡Disculpa!"]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Przepraszam!",
+          "variants": []
         }
       ]
     }
