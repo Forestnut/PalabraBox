@@ -15,7 +15,7 @@ export interface CourseInfo {
 export const COURSES: readonly CourseInfo[] = [
   { slug: 'es-en', source: 'es', target: 'en', available: true },
   { slug: 'pl-en', source: 'pl', target: 'en', available: false },
-  { slug: 'en-es', source: 'en', target: 'es', available: false },
+  { slug: 'en-es', source: 'en', target: 'es', available: true },
   { slug: 'pl-es', source: 'pl', target: 'es', available: true },
   { slug: 'en-pl', source: 'en', target: 'pl', available: false },
   { slug: 'es-pl', source: 'es', target: 'pl', available: false },
