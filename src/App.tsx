@@ -4,6 +4,7 @@ import { Suspense, useEffect, useState } from 'react'
 import { sfxService } from './services/sfxService'
 import { runMigrations } from './services/migrationService'
 import { useCardsSync } from './auth/useCardsSync'
+import { useMistakesSync } from './auth/useMistakesSync'
 import { useProgressSync } from './auth/useProgressSync'
 import { useWardrobeSync } from './auth/useWardrobeSync'
 
@@ -91,6 +92,7 @@ function AppRoutes() {
 export default function App() {
   useProgressSync()
   useCardsSync()
+  useMistakesSync()
   useWardrobeSync()
   const [isInitializing, setIsInitializing] = useState(true)
 

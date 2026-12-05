@@ -1,6 +1,6 @@
 /**
  * Exercises the learner got wrong on the first try, so "practice your mistakes" can bring them back.
- * Local only for now (like the flashcard cache before it synced); cleared on sign-out.
+ * Accounts sync it through `sync_mistakes` (see `mistakesSync.ts`); guests keep it only here. Cleared on sign-out.
  */
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
@@ -17,6 +17,8 @@ export const MAX_STORED_MISTAKES = 200
 
 interface MistakesState {
   missed: Record<string, MissedExercise>
+  /** Mistakes fixed on this device (exercise id -> when) that the account has not heard about yet. */
+  pendingClear: Record<string, string>
   /** A finished lesson: its first-try misses are added, what it got right the first time is cleared. */
   recordLesson: (
     course: string,
@@ -26,7 +28,17 @@ interface MistakesState {
     at?: string,
   ) => void
   /** Drop exercises that no longer exist (content was replaced) or were just practised. */
-  clear: (ids: readonly string[]) => void
+  clear: (ids: readonly string[], at?: string) => void
+  /**
+   * Take the merged list back from the account. `sentMissed` and `sentCleared` are what the call
+   * carried: a mistake it carried that is not coming back was fixed on another device (or its exercise
+   * is gone), and the fixes it carried are now known to the account.
+   */
+  applySync: (
+    remote: Record<string, MissedExercise>,
+    sentMissed: Record<string, MissedExercise>,
+    sentCleared: readonly string[],
+  ) => void
   resetLocal: () => void
 }
 
@@ -34,30 +46,66 @@ export function missedCount(missed: Record<string, MissedExercise>, course: stri
   return Object.values(missed).filter((m) => m.course === course).length
 }
 
+function newest(missed: Record<string, MissedExercise>): Record<string, MissedExercise> {
+  const entries = Object.entries(missed)
+  if (entries.length <= MAX_STORED_MISTAKES) return missed
+  entries.sort((a, b) => b[1].at.localeCompare(a[1].at))
+  return Object.fromEntries(entries.slice(0, MAX_STORED_MISTAKES))
+}
+
 export const useMistakesStore = create<MistakesState>()(
   persist(
     (set) => ({
       missed: {},
+      pendingClear: {},
       recordLesson: (course, lessonId, missedIds, passedIds, at = new Date().toISOString()) =>
         set((s) => {
           const missed = { ...s.missed }
-          for (const id of passedIds) delete missed[id]
-          for (const id of missedIds) missed[id] = { lessonId, course, at }
-          const entries = Object.entries(missed)
-          if (entries.length > MAX_STORED_MISTAKES) {
-            entries.sort((a, b) => b[1].at.localeCompare(a[1].at))
-            return { missed: Object.fromEntries(entries.slice(0, MAX_STORED_MISTAKES)) }
+          const pendingClear = { ...s.pendingClear }
+          for (const id of passedIds) {
+            if (missed[id]) pendingClear[id] = at
+            delete missed[id]
           }
-          return { missed }
+          for (const id of missedIds) {
+            missed[id] = { lessonId, course, at }
+            delete pendingClear[id]
+          }
+          return { missed: newest(missed), pendingClear }
         }),
-      clear: (ids) =>
+      clear: (ids, at = new Date().toISOString()) =>
         set((s) => {
           const missed = { ...s.missed }
-          for (const id of ids) delete missed[id]
-          return { missed }
+          const pendingClear = { ...s.pendingClear }
+          for (const id of ids) {
+            if (missed[id]) pendingClear[id] = at
+            delete missed[id]
+          }
+          return { missed, pendingClear }
         }),
-      resetLocal: () => set({ missed: {} }),
+      applySync: (remote, sentMissed, sentCleared) =>
+        set((s) => {
+          const pendingClear = { ...s.pendingClear }
+          for (const id of sentCleared) delete pendingClear[id]
+          const missed = { ...s.missed }
+          for (const [id, sent] of Object.entries(sentMissed)) {
+            // untouched since the call and not returned: fixed elsewhere
+            if (!remote[id] && missed[id]?.at === sent.at) delete missed[id]
+          }
+          for (const [id, theirs] of Object.entries(remote)) {
+            // A fix made while the call was in flight is not undone by the server's older copy
+            if (pendingClear[id] && pendingClear[id] >= theirs.at) continue
+            const mine = missed[id]
+            if (!mine || theirs.at > mine.at) missed[id] = theirs
+          }
+          return { missed: newest(missed), pendingClear }
+        }),
+      resetLocal: () => set({ missed: {}, pendingClear: {} }),
     }),
-    { name: 'palabrabox-mistakes', version: 1 },
+    {
+      name: 'palabrabox-mistakes',
+      version: 2,
+      // v1 had no pending fixes
+      migrate: (persisted) => ({ pendingClear: {}, ...(persisted as object) }) as MistakesState,
+    },
   ),
 )

@@ -39,3 +39,59 @@ describe('mistakesStore', () => {
     expect(Object.keys(useMistakesStore.getState().missed)).toEqual(['b'])
   })
 })
+
+describe('mistakesStore sync', () => {
+  const m = (at: string, lessonId = 'l1') => ({ lessonId, course: 'pl-es', at })
+
+  it('remembers fixes until the account has them', () => {
+    const { recordLesson } = useMistakesStore.getState()
+    recordLesson('pl-es', 'l1', ['a', 'b'], [], '2026-12-05T10:00:00Z')
+    recordLesson('pl-es', 'l1', [], ['a', 'zzz'], '2026-12-05T11:00:00Z')
+    const s = useMistakesStore.getState()
+    expect(s.pendingClear).toEqual({ a: '2026-12-05T11:00:00Z' }) // zzz was never a mistake
+    useMistakesStore.getState().applySync({ b: s.missed.b }, s.missed, ['a'])
+    expect(useMistakesStore.getState().pendingClear).toEqual({})
+  })
+
+  it('a new miss cancels a pending fix', () => {
+    const { recordLesson } = useMistakesStore.getState()
+    recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
+    recordLesson('pl-es', 'l1', [], ['a'], '2026-12-05T11:00:00Z')
+    recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T12:00:00Z')
+    expect(useMistakesStore.getState().pendingClear).toEqual({})
+  })
+
+  it('adds mistakes from another device and keeps the newer copy', () => {
+    useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
+    useMistakesStore
+      .getState()
+      .applySync({ a: m('2026-12-05T09:00:00Z', 'old'), b: m('2026-12-05T09:30:00Z') }, {}, [])
+    const { missed } = useMistakesStore.getState()
+    expect(missed.a.lessonId).toBe('l1')
+    expect(Object.keys(missed).sort()).toEqual(['a', 'b'])
+  })
+
+  it('drops a mistake the account no longer has (fixed on another device)', () => {
+    useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a', 'b'], [], '2026-12-05T10:00:00Z')
+    const sent = useMistakesStore.getState().missed
+    useMistakesStore.getState().applySync({ b: sent.b }, sent, [])
+    expect(Object.keys(useMistakesStore.getState().missed)).toEqual(['b'])
+  })
+
+  it('keeps a mistake made while the call was in flight', () => {
+    useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
+    const sent = useMistakesStore.getState().missed
+    useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:05:00Z')
+    useMistakesStore.getState().applySync({}, sent, [])
+    expect(Object.keys(useMistakesStore.getState().missed)).toEqual(['a'])
+  })
+
+  it('does not bring back a mistake fixed during the call', () => {
+    useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
+    const sent = useMistakesStore.getState().missed
+    useMistakesStore.getState().clear(['a'], '2026-12-05T10:05:00Z')
+    useMistakesStore.getState().applySync({ a: sent.a }, sent, [])
+    expect(useMistakesStore.getState().missed.a).toBeUndefined()
+    expect(useMistakesStore.getState().pendingClear.a).toBe('2026-12-05T10:05:00Z')
+  })
+})
