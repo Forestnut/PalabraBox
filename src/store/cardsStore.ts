@@ -29,13 +29,19 @@ export const useCardsStore = create<CardsState>()(
       review: (id, result, now = new Date()) =>
         set((s) => ({
           states: { ...s.states, [id]: grade(s.states[id] ?? newState(now), result, now) },
+          // A new review supersedes a reset that has not reached the account yet.
+          pendingForget: s.pendingForget.filter((x) => x !== id),
         })),
       restore: (id, state) =>
         set((s) => {
           const states = { ...s.states }
-          if (state) states[id] = state
-          else delete states[id]
-          return { states }
+          if (state) {
+            // Fresh stamp, so the undo wins over the already-synced graded state.
+            states[id] = { ...state, updatedAt: new Date().toISOString() }
+            return { states, pendingForget: s.pendingForget.filter((x) => x !== id) }
+          }
+          delete states[id]
+          return { states, pendingForget: [...new Set([...s.pendingForget, id])] }
         }),
       resetCards: (ids) =>
         set((s) => {

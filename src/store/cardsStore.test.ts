@@ -35,7 +35,11 @@ describe('cardsStore', () => {
     const before = useCardsStore.getState().states['lx-1']
     review('lx-1', 'easy', NOW)
     restore('lx-1', before)
-    expect(useCardsStore.getState().states['lx-1']).toEqual(before)
+    expect(useCardsStore.getState().states['lx-1']).toMatchObject({
+      box: before.box,
+      reps: before.reps,
+      dueAt: before.dueAt,
+    })
     restore('lx-1', undefined)
     expect('lx-1' in useCardsStore.getState().states).toBe(false)
   })
@@ -49,5 +53,32 @@ describe('cardsStore', () => {
     expect(useCardsStore.getState().pendingForget).toEqual(['lx-2'])
     resetLocal()
     expect(useCardsStore.getState().pendingForget).toEqual([])
+  })
+})
+
+describe('cardsStore undo and reset ordering', () => {
+  it('stamps a restored card freshly so the undo can sync', () => {
+    useCardsStore.getState().resetLocal()
+    const old = {
+      box: 1,
+      dueAt: '2026-01-01T00:00:00.000Z',
+      reps: 1,
+      lapses: 0,
+      updatedAt: '2026-01-01T00:00:00.000Z',
+    }
+    useCardsStore.getState().restore('a', old as never)
+    expect(useCardsStore.getState().states.a.updatedAt > old.updatedAt).toBe(true)
+  })
+  it('a new review cancels a pending forget', () => {
+    useCardsStore.getState().resetLocal()
+    useCardsStore.getState().resetCards(['a'])
+    useCardsStore.getState().review('a', 'good' as never)
+    expect(useCardsStore.getState().pendingForget).toEqual([])
+  })
+  it('undoing a first review forgets the card remotely too', () => {
+    useCardsStore.getState().resetLocal()
+    useCardsStore.getState().review('a', 'good' as never)
+    useCardsStore.getState().restore('a', undefined)
+    expect(useCardsStore.getState().pendingForget).toEqual(['a'])
   })
 })
