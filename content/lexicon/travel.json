@@ -16,6 +16,11 @@
           "lemma": "mañana",
           "note": "el día siguiente a hoy"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "jutro"
+        }
       ]
     }
   },
@@ -57,6 +62,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "pociąg",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -78,6 +89,12 @@
           "lemma": "autobús",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "autobus",
+          "gender": "m"
         }
       ]
     }
@@ -101,6 +118,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "samolot",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -122,6 +145,12 @@
           "lemma": "taxi",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "taksówka",
+          "gender": "f"
         }
       ]
     }
@@ -145,6 +174,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "bilet",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -166,6 +201,12 @@
           "lemma": "aeropuerto",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "lotnisko",
+          "gender": "n"
         }
       ]
     }
@@ -263,6 +304,11 @@
       "es": [
         {
           "lemma": "viajar"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "podróżować"
         }
       ]
     }

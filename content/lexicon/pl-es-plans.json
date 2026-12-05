@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "ir-a-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["going-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "voy a"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "zamierzam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ir-a-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["going-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "vas a"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "zamierzasz"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ir-a-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["going-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "va a"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "zamierza"
+        }
+      ]
+    }
+  }
+]
