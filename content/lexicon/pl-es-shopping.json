@@ -15,6 +15,11 @@
         {
           "lemma": "kupuję"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I buy"
+        }
       ]
     }
   },
@@ -34,6 +39,11 @@
         {
           "lemma": "płacę"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I pay"
+        }
       ]
     }
   },
@@ -52,6 +62,11 @@
       "pl": [
         {
           "lemma": "kosztuje"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "it costs"
         }
       ]
     }
@@ -73,6 +88,11 @@
           "lemma": "ile",
           "note": "ile sztuk, ile lat"
         }
+      ],
+      "en": [
+        {
+          "lemma": "how many"
+        }
       ]
     }
   },
@@ -92,6 +112,11 @@
         {
           "lemma": "ile",
           "note": "ile kosztuje"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "how much"
         }
       ]
     }

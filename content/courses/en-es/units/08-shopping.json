@@ -1,0 +1,333 @@
+{
+  "slug": "shopping",
+  "cefr": "A1",
+  "icon": "shopping-bag",
+  "title": {
+    "en": "Numbers and shopping",
+    "es": "Números y compras"
+  },
+  "description": {
+    "en": "Count, say your age and ask for a price.",
+    "es": "Cuenta, di tu edad y pregunta el precio."
+  },
+  "lessons": [
+    {
+      "slug": "cuantos-anos",
+      "kind": "learn",
+      "title": {
+        "en": "How old are you?",
+        "es": "¿Cuántos años tienes?"
+      },
+      "introduces": ["ten", "twenty", "thirty", "fifty", "hundred", "year", "euro", "how-many"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Age: you have years"
+          },
+          "body_md": {
+            "en": "English says \"I am twenty\", Spanish says \"I have twenty years\": *Tengo veinte años*. Use *tener*, not *ser* or *estar*. The question is *¿Cuántos años tienes?* (\"How old are you?\")."
+          },
+          "examples": [
+            {
+              "source": "I am twenty years old.",
+              "target": "Tengo veinte años."
+            },
+            {
+              "source": "How old are you?",
+              "target": "¿Cuántos años tienes?"
+            }
+          ]
+        },
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "The tens"
+          },
+          "body_md": {
+            "en": "*Diez* (10), *veinte* (20), *treinta* (30), *cincuenta* (50), *cien* (100). The noun after a number is plural: *años*, *euros*. English \"euros\" has an *s* too, so this will feel familiar."
+          },
+          "examples": [
+            {
+              "source": "I have fifty euros.",
+              "target": "Tengo cincuenta euros."
+            },
+            {
+              "source": "I have a hundred euros.",
+              "target": "Tengo cien euros."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "twenty",
+          "distractors": ["ten", "thirty", "fifty"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "fifty",
+          "distractors": ["twenty", "thirty", "hundred"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "thirty",
+          "distractors": ["twenty", "fifty", "hundred"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "ten",
+          "distractors": ["twelve", "twenty", "six"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-tengo-veinte-anos",
+          "subject": "tener-1sg",
+          "distractors": ["tener-2sg", "tener-3sg", "ir-1sg"],
+          "blank_slot": "have-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-ella-tiene-treinta",
+          "subject": "tener-3sg",
+          "distractors": ["tener-1sg", "tener-2sg", "ir-3sg"],
+          "blank_slot": "have-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-tengo-cien-euros",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tienes", "años"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-tengo-diez-euros",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tiene", "veinte"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-tengo-cincuenta-euros",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-ella-tiene-treinta",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-cuantos-anos",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-tengo-veinte-anos"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-cuantos-anos"
+        }
+      ]
+    },
+    {
+      "slug": "cuanto-cuesta",
+      "kind": "learn",
+      "title": {
+        "en": "How much does it cost?",
+        "es": "¿Cuánto cuesta?"
+      },
+      "introduces": [
+        "comprar-1sg",
+        "pagar-1sg",
+        "costar-3sg",
+        "how-much",
+        "cheap",
+        "expensive",
+        "shirt",
+        "jacket",
+        "shoes",
+        "hat"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Buy, pay, cost"
+          },
+          "body_md": {
+            "en": "*Comprar* (to buy) and *pagar* (to pay) in the first person: *compro*, *pago*. Ask the price with *¿Cuánto cuesta?* (\"How much does it cost?\"). In *cuesta* the *o* changes to *ue*, just like in *duermo*."
+          },
+          "examples": [
+            {
+              "source": "I buy a jacket.",
+              "target": "Compro una chaqueta."
+            },
+            {
+              "source": "It costs ten euros.",
+              "target": "Cuesta diez euros."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Adjectives agree with the noun"
+          },
+          "body_md": {
+            "en": "Spanish adjectives change to match the noun, English ones never do: *camisa barata* (feminine), *zapatos caros* (masculine plural). The endings are *-o*, *-a*, *-os*, *-as*. Also notice that the adjective usually comes after the noun."
+          },
+          "examples": [
+            {
+              "source": "The shirt is cheap.",
+              "target": "La camisa es barata."
+            },
+            {
+              "source": "The shoes are expensive.",
+              "target": "Los zapatos son caros."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "shirt",
+          "distractors": ["shoes", "hat", "jacket"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hat",
+          "distractors": ["shirt", "shoes", "jacket"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "jacket",
+          "distractors": ["shirt", "hat", "shoes"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-compro-camisa",
+          "subject": "comprar-1sg",
+          "distractors": ["pagar-1sg", "tener-1sg", "querer-1sg"],
+          "blank_slot": "buy-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-pago-veinte",
+          "subject": "pagar-1sg",
+          "distractors": ["comprar-1sg", "tener-1sg", "querer-1sg"],
+          "blank_slot": "pay-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "n-cuesta-diez",
+          "subject": "costar-3sg",
+          "distractors": ["ir-3sg", "trabajar-3sg", "dormir-3sg"],
+          "blank_slot": "cost-3sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-es-barato",
+          "payload": {
+            "extra_tokens": {
+              "es": ["caro", "son"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "n-zapatos-caros",
+          "payload": {
+            "extra_tokens": {
+              "es": ["baratos", "es"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-compro-chaqueta",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-compro-sombrero",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-camisa-barata",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-cuanto-cuesta",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "n-es-caro",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "n-zapatos-caros"
+        }
+      ]
+    }
+  ]
+}
