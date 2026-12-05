@@ -8,6 +8,7 @@ import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
 import { Card } from '../components/ui/Card'
 import { Button } from '../components/ui/Button'
+import { CountUp } from '../components/ui/CountUp'
 import { Mascot } from '../components/ui/Mascot'
 import { SaveProgressSheet } from '../components/auth/SaveProgressSheet'
 import { useAuth } from '../auth/AuthProvider'
@@ -165,21 +166,21 @@ export default function ProfilePage() {
                   {
                     icon: faFire,
                     label: t('profileStatStreak'),
-                    value: String(streakDays),
+                    value: <CountUp value={streakDays} />,
                     tint: 'text-pb-amber-ink',
                     tile: 'bg-orange-50 border-orange-200 shadow-[0_3px_0_0_#fed7aa]',
                   },
                   {
                     icon: faBookOpen,
                     label: t('profileStatLessons'),
-                    value: String(lessonCount),
+                    value: <CountUp value={lessonCount} />,
                     tint: 'text-pb-emerald',
                     tile: 'bg-emerald-50 border-emerald-200 shadow-[0_3px_0_0_#a7f3d0]',
                   },
                   {
                     icon: faCoins,
                     label: t('profileStatCoins'),
-                    value: coins === null ? '–' : String(coins),
+                    value: coins === null ? '–' : <CountUp value={coins} />,
                     tint: 'text-pb-amber-ink',
                     tile: 'bg-amber-50 border-amber-200 shadow-[0_3px_0_0_#fde68a]',
                   },

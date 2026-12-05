@@ -1,4 +1,7 @@
+import { useEffect } from 'react'
 import { motion } from 'motion/react'
+import { useCountUp } from '../../hooks/useCountUp'
+import { fireConfetti } from '../../utils/celebrate'
 import type { LessonSummary as Summary } from '../../course/lessonMachine'
 import type { StringKey } from '../../course/strings'
 import { Button } from '../ui/Button'
@@ -24,6 +27,14 @@ export function LessonSummary({
   t,
 }: LessonSummaryProps) {
   const percent = Math.round(summary.accuracy * 100)
+  const shownPercent = useCountUp(percent)
+  const great = percent >= 80
+
+  useEffect(() => {
+    if (!great) return
+    const id = window.setTimeout(fireConfetti, 350)
+    return () => window.clearTimeout(id)
+  }, [great])
   return (
     <div className="flex-1 flex flex-col items-center justify-center gap-6 px-5 py-10 text-center">
       <div className="flex flex-col items-center gap-3">
@@ -50,7 +61,7 @@ export function LessonSummary({
           <p className="text-xs font-black uppercase tracking-widest text-pb-amber-ink">
             {t('accuracy')}
           </p>
-          <p className="text-3xl font-black text-pb-dark">{percent}%</p>
+          <p className="text-3xl font-black text-pb-dark">{shownPercent}%</p>
         </motion.div>
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}

@@ -6,6 +6,7 @@ import { PageTransition } from '../components/layout/PageTransition'
 import { ScreenWrapper } from '../components/layout/ScreenWrapper'
 import { BackButton } from '../components/layout/BackButton'
 import { Button } from '../components/ui/Button'
+import { CountUp } from '../components/ui/CountUp'
 import { Mascot } from '../components/ui/Mascot'
 import { useAuth } from '../auth/AuthProvider'
 import { useUiLang } from '../course/useUiLang'
@@ -82,7 +83,7 @@ export default function ShopPage() {
               aria-label={t('brokeBalance', { n: balance })}
             >
               <FontAwesomeIcon icon={faCoins} />
-              {balance}
+              <CountUp value={balance} />
             </span>
           )}
         </header>
