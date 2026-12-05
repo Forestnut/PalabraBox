@@ -67,7 +67,7 @@ describe('cardsStore undo and reset ordering', () => {
       updatedAt: '2026-01-01T00:00:00.000Z',
     }
     useCardsStore.getState().restore('a', old as never)
-    expect(useCardsStore.getState().states.a.updatedAt > old.updatedAt).toBe(true)
+    expect((useCardsStore.getState().states.a?.updatedAt ?? '') > old.updatedAt).toBe(true)
   })
   it('a new review cancels a pending forget', () => {
     useCardsStore.getState().resetLocal()
