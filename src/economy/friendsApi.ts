@@ -171,3 +171,22 @@ export async function fetchWeeklyRanking(db: SupabaseClient): Promise<RankingRow
     return null
   }
 }
+
+const streakSchema = z.array(
+  z.object({ streak: z.number().int(), last_active: z.string().nullable() }),
+)
+
+/** The signed-in user's day streak as the server counts it; null when signed out, offline or refused. */
+export async function fetchMyStreak(
+  db: SupabaseClient,
+): Promise<{ streak: number; lastActive: string | null } | null> {
+  try {
+    const { data, error } = await db.rpc('get_my_streak')
+    if (error) return null
+    const rows = streakSchema.safeParse(data)
+    const row = rows.success ? rows.data[0] : undefined
+    return row ? { streak: row.streak, lastActive: row.last_active } : null
+  } catch {
+    return null
+  }
+}

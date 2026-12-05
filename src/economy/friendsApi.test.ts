@@ -3,6 +3,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import {
   fetchFriendCode,
   fetchFriends,
+  fetchMyStreak,
   fetchNewGifts,
   fetchWeeklyRanking,
   respondFriendRequest,
@@ -117,6 +118,25 @@ describe('weekly ranking', () => {
       await fetchWeeklyRanking(
         db(vi.fn().mockResolvedValue({ data: [{ lessons: 'x' }], error: null })),
       ),
+    ).toBeNull()
+  })
+})
+
+describe('fetchMyStreak', () => {
+  it('reads the server streak', async () => {
+    const rpc = vi
+      .fn()
+      .mockResolvedValue({ data: [{ streak: 4, last_active: '2026-12-05' }], error: null })
+    expect(await fetchMyStreak(db(rpc))).toEqual({ streak: 4, lastActive: '2026-12-05' })
+    expect(rpc).toHaveBeenCalledWith('get_my_streak')
+  })
+
+  it('is null when the call fails or the payload is malformed', async () => {
+    expect(
+      await fetchMyStreak(db(vi.fn().mockResolvedValue({ data: null, error: { message: 'x' } }))),
+    ).toBeNull()
+    expect(
+      await fetchMyStreak(db(vi.fn().mockResolvedValue({ data: [{ streak: 'x' }], error: null }))),
     ).toBeNull()
   })
 })

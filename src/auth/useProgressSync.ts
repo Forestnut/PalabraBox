@@ -2,7 +2,9 @@ import { useEffect } from 'react'
 import { supabase } from '../lib/supabase'
 import { syncProgress } from '../course/progressSync'
 import { flushQueue, pendingLessonIds } from '../course/reportQueue'
+import { fetchMyStreak } from '../economy/friendsApi'
 import { useCourseProgressStore } from '../store/courseProgressStore'
+import { useProgressStore } from '../store/progressStore'
 import { useAuth } from './AuthProvider'
 import type { SupabaseClient } from '@supabase/supabase-js'
 
@@ -27,6 +29,11 @@ export function useProgressSync() {
       )
       .then((merged) => {
         if (alive && merged) useCourseProgressStore.getState().replaceLessons(merged)
+        return fetchMyStreak(db)
+      })
+      .then((server) => {
+        if (alive && server)
+          useProgressStore.getState().applyServerStreak(server.streak, server.lastActive)
       })
     const retry = () => void flushQueue(db, userId)
     window.addEventListener('online', retry)

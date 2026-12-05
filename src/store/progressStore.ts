@@ -38,6 +38,8 @@ export interface ProgressState {
    * If gap > 1 day, resets streak to 1.
    */
   updateStreak: () => void
+  /** Adopts the server's count (signed-in users), so the streak survives a new device. */
+  applyServerStreak: (streak: number, lastActive: string | null) => void
   /**
    * Appends score points earned from an individual finished scenario to the total pool.
    * @param points - The score to add.
@@ -59,6 +61,12 @@ export interface ProgressState {
 /** Sums all earned stars (use outside React or as a plain selector helper). */
 export function selectOwnedStars(state: Pick<ProgressState, 'starsByScenario'>): number {
   return Object.values(state.starsByScenario).reduce((sum, stars) => sum + stars, 0)
+}
+
+function localDate(offsetDays: number): string {
+  const d = new Date()
+  d.setDate(d.getDate() + offsetDays)
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
 
 export const useProgressStore = create<ProgressState>()(
@@ -113,6 +121,18 @@ export const useProgressStore = create<ProgressState>()(
         }
 
         set({ streakDays: newStreak, lastActiveDate: today })
+      },
+
+      applyServerStreak: (streak, lastActive) => {
+        if (streak <= 0 || !lastActive) {
+          // The server knows of no run. Only a lesson finished today on this device (not synced yet)
+          // may outlive that; an older local streak is stale.
+          if (get().lastActiveDate !== localDate(0)) set({ streakDays: 0, lastActiveDate: null })
+          return
+        }
+        // lastActive is the newest day of the run in the profile's calendar, so later local updates
+        // count days from the same date the server counted.
+        set({ streakDays: streak, lastActiveDate: lastActive })
       },
 
       addPoints: (points: number) => {

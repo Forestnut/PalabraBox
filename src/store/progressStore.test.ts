@@ -84,4 +84,35 @@ describe('progressStore', () => {
 
     expect(selectOwnedStars(useProgressStore.getState())).toBe(4)
   })
+  it('adopts the server streak and keeps the next local day counting from it', () => {
+    fakeDate('2026-12-05T10:00:00')
+    useProgressStore.getState().applyServerStreak(5, '2026-12-04')
+    expect(useProgressStore.getState().streakDays).toBe(5)
+    expect(useProgressStore.getState().lastActiveDate).toBe('2026-12-04')
+    useProgressStore.getState().updateStreak()
+    expect(useProgressStore.getState().streakDays).toBe(6)
+  })
+
+  it('uses the server calendar date, not the browser one', () => {
+    fakeDate('2026-12-05T23:30:00')
+    useProgressStore.getState().applyServerStreak(3, '2026-12-05')
+    expect(useProgressStore.getState().lastActiveDate).toBe('2026-12-05')
+    useProgressStore.getState().updateStreak()
+    expect(useProgressStore.getState().streakDays).toBe(3)
+  })
+
+  it('keeps a local streak only when it comes from a lesson finished today', () => {
+    fakeDate('2026-12-05T10:00:00')
+    useProgressStore.setState({ streakDays: 2, lastActiveDate: '2026-12-05' })
+    useProgressStore.getState().applyServerStreak(0, null)
+    expect(useProgressStore.getState().streakDays).toBe(2)
+  })
+
+  it('clears a stale local streak when the server reports none', () => {
+    fakeDate('2026-12-05T10:00:00')
+    useProgressStore.setState({ streakDays: 7, lastActiveDate: '2026-11-20' })
+    useProgressStore.getState().applyServerStreak(0, null)
+    expect(useProgressStore.getState().streakDays).toBe(0)
+    expect(useProgressStore.getState().lastActiveDate).toBeNull()
+  })
 })
