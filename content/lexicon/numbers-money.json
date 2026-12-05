@@ -148,6 +148,11 @@
         {
           "lemma": "veinte"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "dwadzieścia"
+        }
       ]
     }
   },
@@ -166,6 +171,11 @@
       "es": [
         {
           "lemma": "treinta"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "trzydzieści"
         }
       ]
     }
@@ -186,6 +196,11 @@
         {
           "lemma": "cincuenta"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "pięćdziesiąt"
+        }
       ]
     }
   },
@@ -204,6 +219,11 @@
       "es": [
         {
           "lemma": "cien"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "sto"
         }
       ]
     }
@@ -225,6 +245,12 @@
           "lemma": "año",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "rok",
+          "gender": "m"
         }
       ]
     }
@@ -308,6 +334,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "euro",
+          "gender": "n"
+        }
       ]
     }
   },
@@ -327,6 +359,11 @@
         {
           "lemma": "barato"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "tani"
+        }
       ]
     }
   },
@@ -345,6 +382,11 @@
       "es": [
         {
           "lemma": "caro"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "drogi"
         }
       ]
     }
@@ -405,6 +447,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "koszula",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -425,6 +473,12 @@
           "lemma": "chaqueta",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "kurtka",
+          "gender": "f"
         }
       ]
     }
@@ -468,6 +522,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "kapelusz",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -488,6 +548,12 @@
           "lemma": "zapatos",
           "gender": "m",
           "article": "los"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "buty",
+          "gender": "m"
         }
       ]
     }
