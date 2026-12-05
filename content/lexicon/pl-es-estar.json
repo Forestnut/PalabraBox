@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "estar",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["estar-infinitive"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estar"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "być",
+          "note": "jak się czujesz, gdzie jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estoy"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jestem",
+          "note": "jak się czujesz, gdzie jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estás"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jesteś",
+          "note": "jak się czujesz, gdzie jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "está"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jest",
+          "note": "jak się czujesz, gdzie jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-1pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-1pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "estamos"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jesteśmy",
+          "note": "jak się czujesz, gdzie jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "estar-3pl",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["be-3pl"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "están"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "są",
+          "note": "jak się czujesz, gdzie jesteś"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ill-m",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["feeling"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "enfermo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "chory"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "busy",
+    "pos": "adjective",
+    "cefr": "A1",
+    "tags": ["feeling"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "ocupado"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "zajęty"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how",
+    "pos": "adverb",
+    "cefr": "A1",
+    "tags": ["question-manner"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "cómo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jak"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "well",
+    "pos": "adverb",
+    "cefr": "A1",
+    "tags": ["manner"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "bien"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "dobrze"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "en-loc",
+    "pos": "preposition",
+    "cefr": "A1",
+    "tags": ["place-at"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "en"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "w"
+        }
+      ]
+    }
+  }
+]

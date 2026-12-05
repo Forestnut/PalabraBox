@@ -13,7 +13,8 @@
       ],
       "pl": [
         {
-          "lemma": "być"
+          "lemma": "być",
+          "note": "kim ktoś jest, jaki jest"
         }
       ]
     }
@@ -32,7 +33,8 @@
       ],
       "pl": [
         {
-          "lemma": "jestem"
+          "lemma": "jestem",
+          "note": "kim ktoś jest, jaki jest"
         }
       ]
     }
@@ -51,7 +53,8 @@
       ],
       "pl": [
         {
-          "lemma": "jesteś"
+          "lemma": "jesteś",
+          "note": "kim ktoś jest, jaki jest"
         }
       ]
     }
@@ -70,7 +73,8 @@
       ],
       "pl": [
         {
-          "lemma": "jest"
+          "lemma": "jest",
+          "note": "kim ktoś jest, jaki jest"
         }
       ]
     }
@@ -89,7 +93,8 @@
       ],
       "pl": [
         {
-          "lemma": "jesteśmy"
+          "lemma": "jesteśmy",
+          "note": "kim ktoś jest, jaki jest"
         }
       ]
     }
@@ -108,7 +113,8 @@
       ],
       "pl": [
         {
-          "lemma": "są"
+          "lemma": "są",
+          "note": "kim ktoś jest, jaki jest"
         }
       ]
     }

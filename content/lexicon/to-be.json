@@ -235,6 +235,11 @@
         {
           "lemma": "contento"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "zadowolony"
+        }
       ]
     }
   },
@@ -253,6 +258,11 @@
       "es": [
         {
           "lemma": "cansado"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "zmęczony"
         }
       ]
     }
