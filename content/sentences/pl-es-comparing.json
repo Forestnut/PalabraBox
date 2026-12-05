@@ -1,0 +1,454 @@
+[
+  {
+    "slug": "cmp-hotel-grande",
+    "cefr": "A1",
+    "lexemes": ["hotel", "ser-3sg", "big"],
+    "texts": {
+      "es": [
+        {
+          "text": "El hotel es grande."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Hotel jest duży.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-gato-pequeno",
+    "cefr": "A1",
+    "lexemes": ["cat", "ser-3sg", "small"],
+    "texts": {
+      "es": [
+        {
+          "text": "El gato es pequeño."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kot jest mały.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-libro-nuevo",
+    "cefr": "A1",
+    "lexemes": ["book", "ser-3sg", "new"],
+    "texts": {
+      "es": [
+        {
+          "text": "El libro es nuevo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Książka jest nowa.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-sombrero-viejo",
+    "cefr": "A1",
+    "lexemes": ["hat", "ser-3sg", "old"],
+    "texts": {
+      "es": [
+        {
+          "text": "El sombrero es viejo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kapelusz jest stary.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-cafe-bueno",
+    "cefr": "A1",
+    "lexemes": ["coffee", "ser-3sg", "good"],
+    "texts": {
+      "es": [
+        {
+          "text": "El café es bueno.",
+          "variants": ["El café está bueno."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kawa jest dobra.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-cafe-malo",
+    "cefr": "A1",
+    "lexemes": ["coffee", "ser-3sg", "bad"],
+    "texts": {
+      "es": [
+        {
+          "text": "El café es malo.",
+          "variants": ["El café está malo."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kawa jest zła.",
+          "variants": ["Kawa jest niedobra.", "Kawa jest kiepska."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-no-grande",
+    "cefr": "A1",
+    "lexemes": ["cat", "no", "ser-3sg", "big"],
+    "texts": {
+      "es": [
+        {
+          "text": "El gato no es grande."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kot nie jest duży.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-mi-libro-nuevo",
+    "cefr": "A1",
+    "lexemes": ["mi", "book", "ser-3sg", "new"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi libro es nuevo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Moja książka jest nowa.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-profesor-bueno",
+    "cefr": "A1",
+    "lexemes": ["mi", "teacher", "ser-3sg", "good"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi profesor es bueno."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój nauczyciel jest dobry.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-parque-pequeno",
+    "cefr": "A1",
+    "lexemes": ["park", "ser-3sg", "small"],
+    "texts": {
+      "es": [
+        {
+          "text": "El parque es pequeño."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Park jest mały.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-hotel-mas-grande",
+    "cefr": "A1",
+    "lexemes": ["hotel", "ser-3sg", "bigger", "than", "bank"],
+    "texts": {
+      "es": [
+        {
+          "text": "El hotel es más grande que el banco."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Hotel jest większy niż bank.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-parque-mas-pequeno",
+    "cefr": "A1",
+    "lexemes": ["park", "ser-3sg", "smaller", "than", "hotel"],
+    "texts": {
+      "es": [
+        {
+          "text": "El parque es más pequeño que el hotel."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Park jest mniejszy niż hotel.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-pan-mas-barato",
+    "cefr": "A1",
+    "lexemes": ["bread", "ser-3sg", "cheaper", "than", "cheese"],
+    "texts": {
+      "es": [
+        {
+          "text": "El pan es más barato que el queso."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chleb jest tańszy niż ser.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-libro-mas-barato",
+    "cefr": "A1",
+    "lexemes": ["book", "ser-3sg", "cheaper", "than", "hat"],
+    "texts": {
+      "es": [
+        {
+          "text": "El libro es más barato que el sombrero."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Książka jest tańsza niż kapelusz.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-pollo-mas-caro",
+    "cefr": "A1",
+    "lexemes": ["chicken", "ser-3sg", "more", "expensive", "than", "fish"],
+    "texts": {
+      "es": [
+        {
+          "text": "El pollo es más caro que el pescado."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kurczak jest droższy niż ryba.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-cafe-mas-caro",
+    "cefr": "A1",
+    "lexemes": ["coffee", "ser-3sg", "more", "expensive", "than", "tea"],
+    "texts": {
+      "es": [
+        {
+          "text": "El café es más caro que el té."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kawa jest droższa niż herbata.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-hotel-mas-nuevo",
+    "cefr": "A1",
+    "lexemes": ["hotel", "ser-3sg", "more", "new", "than", "bank"],
+    "texts": {
+      "es": [
+        {
+          "text": "El hotel es más nuevo que el banco."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Hotel jest nowszy niż bank.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-gato-mas-pequeno",
+    "cefr": "A1",
+    "lexemes": ["mi", "cat", "ser-3sg", "smaller", "than", "tu"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi gato es más pequeño que tu gato."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój kot jest mniejszy niż twój kot.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-te-mejor",
+    "cefr": "A1",
+    "lexemes": ["tea", "ser-3sg", "better", "than", "coffee"],
+    "texts": {
+      "es": [
+        {
+          "text": "El té es mejor que el café."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Herbata jest lepsza niż kawa.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-cafe-peor",
+    "cefr": "A1",
+    "lexemes": ["coffee", "ser-3sg", "worse", "than", "tea"],
+    "texts": {
+      "es": [
+        {
+          "text": "El café es peor que el té."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kawa jest gorsza niż herbata.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-pescado-mejor",
+    "cefr": "A1",
+    "lexemes": ["fish", "ser-3sg", "better", "than", "chicken"],
+    "texts": {
+      "es": [
+        {
+          "text": "El pescado es mejor que el pollo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ryba jest lepsza niż kurczak.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-super-peor",
+    "cefr": "A1",
+    "lexemes": ["supermarket", "ser-3sg", "worse", "than", "shop"],
+    "texts": {
+      "es": [
+        {
+          "text": "El supermercado es peor que la tienda."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Supermarket jest gorszy niż sklep.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-mi-libro-mejor",
+    "cefr": "A1",
+    "lexemes": ["mi", "book", "ser-3sg", "better", "than", "tu"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi libro es mejor que tu libro."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Moja książka jest lepsza niż twoja książka.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-mi-gato-mejor",
+    "cefr": "A1",
+    "lexemes": ["mi", "cat", "ser-3sg", "better", "than", "tu"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi gato es mejor que tu gato."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój kot jest lepszy niż twój kot.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cmp-hotel-peor",
+    "cefr": "A1",
+    "lexemes": ["mi", "hotel", "ser-3sg", "worse", "than", "tu"],
+    "texts": {
+      "es": [
+        {
+          "text": "Mi hotel es peor que tu hotel."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Mój hotel jest gorszy niż twój hotel.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

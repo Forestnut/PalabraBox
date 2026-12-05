@@ -15,6 +15,11 @@
         {
           "lemma": "que (comparativo)"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "niż"
+        }
       ]
     }
   },
@@ -34,6 +39,11 @@
       "es": [
         {
           "lemma": "más grande"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "większy"
         }
       ]
     }
@@ -55,6 +65,11 @@
         {
           "lemma": "más pequeño"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "mniejszy"
+        }
       ]
     }
   },
@@ -74,6 +89,11 @@
       "es": [
         {
           "lemma": "más barato"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "tańszy"
         }
       ]
     }
@@ -133,6 +153,11 @@
       "es": [
         {
           "lemma": "más"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "bardziej"
         }
       ]
     }
@@ -194,6 +219,11 @@
         {
           "lemma": "bueno"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "dobry"
+        }
       ]
     }
   },
@@ -213,6 +243,11 @@
       "es": [
         {
           "lemma": "mejor"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "lepszy"
         }
       ]
     }
@@ -234,6 +269,11 @@
         {
           "lemma": "malo"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "zły"
+        }
       ]
     }
   },
@@ -253,6 +293,11 @@
       "es": [
         {
           "lemma": "peor"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "gorszy"
         }
       ]
     }
