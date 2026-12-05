@@ -39,4 +39,15 @@ describe('cardsStore', () => {
     restore('lx-1', undefined)
     expect('lx-1' in useCardsStore.getState().states).toBe(false)
   })
+
+  it('remembers reset cards until the account has been told, and clears them on sign-out', () => {
+    const { review, resetCards, applySync, resetLocal } = useCardsStore.getState()
+    review('lx-1', 'good', NOW)
+    resetCards(['lx-1', 'lx-2'])
+    expect(useCardsStore.getState().pendingForget).toEqual(['lx-1', 'lx-2'])
+    applySync({}, ['lx-1'])
+    expect(useCardsStore.getState().pendingForget).toEqual(['lx-2'])
+    resetLocal()
+    expect(useCardsStore.getState().pendingForget).toEqual([])
+  })
 })
