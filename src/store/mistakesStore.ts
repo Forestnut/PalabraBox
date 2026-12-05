@@ -37,7 +37,7 @@ interface MistakesState {
   applySync: (
     remote: Record<string, MissedExercise>,
     sentMissed: Record<string, MissedExercise>,
-    sentCleared: readonly string[],
+    sentCleared: Record<string, string>,
   ) => void
   resetLocal: () => void
 }
@@ -85,7 +85,9 @@ export const useMistakesStore = create<MistakesState>()(
       applySync: (remote, sentMissed, sentCleared) =>
         set((s) => {
           const pendingClear = { ...s.pendingClear }
-          for (const id of sentCleared) delete pendingClear[id]
+          // only the fixes still as sent: a newer fix of the same exercise made meanwhile stays queued
+          for (const [id, at] of Object.entries(sentCleared))
+            if (pendingClear[id] === at) delete pendingClear[id]
           const missed = { ...s.missed }
           for (const [id, sent] of Object.entries(sentMissed)) {
             // untouched since the call and not returned: fixed elsewhere

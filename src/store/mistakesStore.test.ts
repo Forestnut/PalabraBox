@@ -49,7 +49,9 @@ describe('mistakesStore sync', () => {
     recordLesson('pl-es', 'l1', [], ['a', 'zzz'], '2026-12-05T11:00:00Z')
     const s = useMistakesStore.getState()
     expect(s.pendingClear).toEqual({ a: '2026-12-05T11:00:00Z' }) // zzz was never a mistake
-    useMistakesStore.getState().applySync({ b: s.missed.b }, s.missed, ['a'])
+    useMistakesStore
+      .getState()
+      .applySync({ b: s.missed.b }, s.missed, { a: '2026-12-05T11:00:00Z' })
     expect(useMistakesStore.getState().pendingClear).toEqual({})
   })
 
@@ -65,7 +67,7 @@ describe('mistakesStore sync', () => {
     useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
     useMistakesStore
       .getState()
-      .applySync({ a: m('2026-12-05T09:00:00Z', 'old'), b: m('2026-12-05T09:30:00Z') }, {}, [])
+      .applySync({ a: m('2026-12-05T09:00:00Z', 'old'), b: m('2026-12-05T09:30:00Z') }, {}, {})
     const { missed } = useMistakesStore.getState()
     expect(missed.a.lessonId).toBe('l1')
     expect(Object.keys(missed).sort()).toEqual(['a', 'b'])
@@ -74,7 +76,7 @@ describe('mistakesStore sync', () => {
   it('drops a mistake the account no longer has (fixed on another device)', () => {
     useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a', 'b'], [], '2026-12-05T10:00:00Z')
     const sent = useMistakesStore.getState().missed
-    useMistakesStore.getState().applySync({ b: sent.b }, sent, [])
+    useMistakesStore.getState().applySync({ b: sent.b }, sent, {})
     expect(Object.keys(useMistakesStore.getState().missed)).toEqual(['b'])
   })
 
@@ -82,7 +84,7 @@ describe('mistakesStore sync', () => {
     useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
     const sent = useMistakesStore.getState().missed
     useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:05:00Z')
-    useMistakesStore.getState().applySync({}, sent, [])
+    useMistakesStore.getState().applySync({}, sent, {})
     expect(Object.keys(useMistakesStore.getState().missed)).toEqual(['a'])
   })
 
@@ -90,8 +92,22 @@ describe('mistakesStore sync', () => {
     useMistakesStore.getState().recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
     const sent = useMistakesStore.getState().missed
     useMistakesStore.getState().clear(['a'], '2026-12-05T10:05:00Z')
-    useMistakesStore.getState().applySync({ a: sent.a }, sent, [])
+    useMistakesStore.getState().applySync({ a: sent.a }, sent, {})
     expect(useMistakesStore.getState().missed.a).toBeUndefined()
     expect(useMistakesStore.getState().pendingClear.a).toBe('2026-12-05T10:05:00Z')
+  })
+
+  it('keeps a newer fix queued when an older one of the same exercise was acknowledged', () => {
+    const { recordLesson } = useMistakesStore.getState()
+    recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:00:00Z')
+    recordLesson('pl-es', 'l1', [], ['a'], '2026-12-05T10:01:00Z')
+    const sentCleared = { ...useMistakesStore.getState().pendingClear }
+    // meanwhile: missed again, then fixed again
+    recordLesson('pl-es', 'l1', ['a'], [], '2026-12-05T10:02:00Z')
+    recordLesson('pl-es', 'l1', [], ['a'], '2026-12-05T10:03:00Z')
+    useMistakesStore.getState().applySync({ a: m('2026-12-05T10:02:00Z') }, {}, sentCleared)
+    const s = useMistakesStore.getState()
+    expect(s.pendingClear.a).toBe('2026-12-05T10:03:00Z')
+    expect(s.missed.a).toBeUndefined()
   })
 })
