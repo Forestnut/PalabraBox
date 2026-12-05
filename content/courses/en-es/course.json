@@ -1,0 +1,16 @@
+{
+  "slug": "en-es",
+  "source_lang": "en",
+  "target_lang": "es",
+  "source_dialect": "en-GB",
+  "target_dialect": "es-ES",
+  "status": "draft",
+  "title": {
+    "en": "Spanish for English speakers",
+    "es": "Español para angloparlantes"
+  },
+  "description": {
+    "en": "Learn Spanish from scratch with Boxy, step by step.",
+    "es": "Aprende español desde cero con Cajita, paso a paso."
+  }
+}

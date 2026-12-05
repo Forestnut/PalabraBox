@@ -1,0 +1,513 @@
+{
+  "slug": "estar",
+  "cefr": "A1",
+  "icon": "map",
+  "title": {
+    "en": "Estar: how and where",
+    "es": "Estar: cómo y dónde"
+  },
+  "description": {
+    "en": "Say how you feel and where you are with the verb estar.",
+    "es": "Di cómo te sientes y dónde estás con el verbo estar."
+  },
+  "lessons": [
+    {
+      "slug": "como-estas",
+      "kind": "learn",
+      "title": {
+        "en": "How are you?",
+        "es": "¿Cómo estás?"
+      },
+      "introduces": [
+        "estar",
+        "estar-1sg",
+        "estar-2sg",
+        "estar-3sg",
+        "happy",
+        "tired",
+        "ill-m",
+        "busy",
+        "how",
+        "well"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "The second \"to be\": estar"
+          },
+          "body_md": {
+            "en": "The verb *estar* says **how someone feels right now** and **where they are**. The forms are *estoy*, *estás*, *está*. You can drop the pronoun again: *Estoy cansado*."
+          },
+          "examples": [
+            {
+              "source": "I am tired.",
+              "target": "Estoy cansado."
+            },
+            {
+              "source": "You are ill.",
+              "target": "Estás enfermo."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Ser or estar?"
+          },
+          "body_md": {
+            "en": "Think of it like this: *ser* is **who I am** and what I am like in general (job, character), while *estar* is **how I am today** (tired, happy, busy). *Soy médico* is a job. *Estoy cansado* is a passing state."
+          },
+          "examples": [
+            {
+              "source": "I am a doctor.",
+              "target": "Soy médico."
+            },
+            {
+              "source": "I am tired.",
+              "target": "Estoy cansado."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "How are you?"
+          },
+          "body_md": {
+            "en": "English asks \"How are you?\" and Spanish says it almost word for word: *¿Cómo estás?* A relaxed answer is *Estoy bien*. Notice the upside-down question mark at the start: *¿*."
+          },
+          "examples": [
+            {
+              "source": "How are you?",
+              "target": "¿Cómo estás?"
+            },
+            {
+              "source": "I am well.",
+              "target": "Estoy bien."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "tired",
+          "distractors": ["happy", "ill-m", "busy"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ill-m",
+          "distractors": ["tired", "happy", "busy"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "estar-2sg",
+          "distractors": ["estar-1sg", "estar-3sg", "estar"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "estoy-cansado",
+          "subject": "estar-1sg",
+          "distractors": ["estar-2sg", "estar-3sg", "estar"],
+          "blank_slot": "be-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "estas-enfermo",
+          "subject": "estar-2sg",
+          "distractors": ["estar-1sg", "estar-3sg", "estar"],
+          "blank_slot": "be-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "esta-ocupado",
+          "subject": "estar-3sg",
+          "distractors": ["estar-1sg", "estar-2sg", "estar"],
+          "blank_slot": "be-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estar-contento",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "como-estas",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "está"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "estoy-contento",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estás", "cansado"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estoy-bien",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estas-enfermo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "estoy-cansado"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "como-estas"
+        },
+        {
+          "type": "type_translation",
+          "sentence": "esta-ocupado",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "donde-estas",
+      "kind": "learn",
+      "title": {
+        "en": "Where are you?",
+        "es": "¿Dónde estás?"
+      },
+      "introduces": [
+        "en-loc",
+        "where",
+        "school",
+        "park",
+        "hotel",
+        "shop",
+        "station",
+        "bank",
+        "hospital",
+        "supermarket"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "Where? Estar plus en"
+          },
+          "body_md": {
+            "en": "For places use *estar*: *¿Dónde estás?* – *Estoy en la escuela*. The word *en* covers \"in\", \"at\" and \"on\" in one go: *Estoy en la estación* is \"I am at the station\"."
+          },
+          "examples": [
+            {
+              "source": "Where are you?",
+              "target": "¿Dónde estás?"
+            },
+            {
+              "source": "I am at the station.",
+              "target": "Estoy en la estación."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "The articles el and la"
+          },
+          "body_md": {
+            "en": "Like English \"the\", Spanish has articles, but they show gender: *el* (masculine) and *la* (feminine): *el parque*, *la escuela*. Learn each noun together with its article."
+          },
+          "examples": [
+            {
+              "source": "I am in the park.",
+              "target": "Estoy en el parque."
+            },
+            {
+              "source": "I am at school.",
+              "target": "Estoy en la escuela."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "El and la usually follow en"
+          },
+          "body_md": {
+            "en": "After *en* an article usually follows: *en el hotel*, *en la tienda*. English often drops it (\"at school\"), Spanish rarely does."
+          },
+          "examples": [
+            {
+              "source": "He is at the hotel.",
+              "target": "Él está en el hotel."
+            },
+            {
+              "source": "She is at the shop.",
+              "target": "Ella está en la tienda."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "school",
+          "distractors": ["shop", "station", "bank"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "hospital",
+          "distractors": ["hotel", "park", "supermarket"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "station",
+          "distractors": ["shop", "school", "bank"]
+        },
+        {
+          "type": "word_bank",
+          "sentence": "donde-estas",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "está"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "ella-esta-en-la-tienda",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estoy", "el", "hotel"]
+            }
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "park",
+          "distractors": ["bank", "hotel", "supermarket"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estoy-en-el-supermercado",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "ella-esta-en-el-hospital",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "el-esta-en-el-hotel",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "donde-estas"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "estoy-en-la-escuela"
+        }
+      ]
+    },
+    {
+      "slug": "estamos-estan",
+      "kind": "practice",
+      "title": {
+        "en": "We are, they are",
+        "es": "Estamos, están"
+      },
+      "introduces": ["estar-1pl", "estar-3pl"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "We and they: estamos, están"
+          },
+          "body_md": {
+            "en": "For \"we\" the verb is *estamos*, for \"they\" it is *están*. An adjective takes *-s* when you talk about several people: *contento → contentos*, *cansado → cansados*."
+          },
+          "examples": [
+            {
+              "source": "We are happy.",
+              "target": "Estamos contentos."
+            },
+            {
+              "source": "They are tired.",
+              "target": "Ellos están cansados."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "Ser versus estar: one person, two sentences"
+          },
+          "body_md": {
+            "en": "A job is *ser* and a place is *estar*. You can say both about one person: *Ella es médica* (what she is) and *Ella está en el hospital* (where she is)."
+          },
+          "examples": [
+            {
+              "source": "She is a doctor.",
+              "target": "Ella es médica."
+            },
+            {
+              "source": "She is at the hospital.",
+              "target": "Ella está en el hospital."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "estar-1pl",
+          "distractors": ["estar-3pl", "estar-1sg", "estar-2sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "busy",
+          "distractors": ["tired", "ill-m", "happy"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "estar-3pl",
+          "distractors": ["estar-1pl", "estar-3sg", "estar"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "estamos-contentos",
+          "subject": "estar-1pl",
+          "distractors": ["estar-3pl", "estar-1sg", "estar-3sg"],
+          "blank_slot": "be-1pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "estan-cansados",
+          "subject": "estar-3pl",
+          "distractors": ["estar-1pl", "estar-1sg", "estar-3sg"],
+          "blank_slot": "be-3pl",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "estamos-contentos",
+          "payload": {
+            "extra_tokens": {
+              "es": ["están", "cansados"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "estan-en-el-banco",
+          "payload": {
+            "extra_tokens": {
+              "es": ["estamos", "la"]
+            }
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "bank",
+          "distractors": ["park", "hotel", "supermarket"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estamos-en-la-estacion",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estan-cansados",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "estoy-contento",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "estamos-contentos"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "estan-en-el-banco"
+        }
+      ]
+    }
+  ]
+}

@@ -16,6 +16,12 @@
           "lemma": "być",
           "note": "jak się czujesz, gdzie jesteś"
         }
+      ],
+      "en": [
+        {
+          "lemma": "to be",
+          "note": "how you are, where you are"
+        }
       ]
     }
   },
@@ -35,6 +41,12 @@
         {
           "lemma": "jestem",
           "note": "jak się czujesz, gdzie jesteś"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "I am",
+          "note": "how you are, where you are"
         }
       ]
     }
@@ -56,6 +68,12 @@
           "lemma": "jesteś",
           "note": "jak się czujesz, gdzie jesteś"
         }
+      ],
+      "en": [
+        {
+          "lemma": "you are",
+          "note": "how you are, where you are"
+        }
       ]
     }
   },
@@ -75,6 +93,12 @@
         {
           "lemma": "jest",
           "note": "jak się czujesz, gdzie jesteś"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he is, she is",
+          "note": "how you are, where you are"
         }
       ]
     }
@@ -96,6 +120,12 @@
           "lemma": "jesteśmy",
           "note": "jak się czujesz, gdzie jesteś"
         }
+      ],
+      "en": [
+        {
+          "lemma": "we are",
+          "note": "how you are, where you are"
+        }
       ]
     }
   },
@@ -116,6 +146,12 @@
           "lemma": "są",
           "note": "jak się czujesz, gdzie jesteś"
         }
+      ],
+      "en": [
+        {
+          "lemma": "they are",
+          "note": "how you are, where you are"
+        }
       ]
     }
   },
@@ -134,6 +170,11 @@
       "pl": [
         {
           "lemma": "chory"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "ill"
         }
       ]
     }
@@ -154,6 +195,11 @@
         {
           "lemma": "zajęty"
         }
+      ],
+      "en": [
+        {
+          "lemma": "busy"
+        }
       ]
     }
   },
@@ -172,6 +218,11 @@
       "pl": [
         {
           "lemma": "jak"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "how"
         }
       ]
     }
@@ -192,6 +243,11 @@
         {
           "lemma": "dobrze"
         }
+      ],
+      "en": [
+        {
+          "lemma": "well"
+        }
       ]
     }
   },
@@ -210,6 +266,11 @@
       "pl": [
         {
           "lemma": "w"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "in, at, on"
         }
       ]
     }

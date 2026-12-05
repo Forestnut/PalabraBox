@@ -14,6 +14,11 @@
           "text": "Być lekarzem.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "To be a doctor."
+        }
       ]
     }
   },
@@ -32,6 +37,12 @@
         {
           "text": "Jestem nauczycielem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I am a teacher.",
+          "variants": ["I'm a teacher."]
         }
       ]
     }
@@ -52,6 +63,12 @@
           "text": "Jestem lekarką.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am a doctor.",
+          "variants": ["I'm a doctor."]
+        }
       ]
     }
   },
@@ -71,6 +88,12 @@
           "text": "Jesteś lekarzem.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "You are a doctor.",
+          "variants": ["You're a doctor."]
+        }
       ]
     }
   },
@@ -88,6 +111,12 @@
         {
           "text": "On jest nauczycielem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He is a teacher.",
+          "variants": ["He's a teacher."]
         }
       ]
     }
@@ -107,6 +136,12 @@
           "text": "Ona jest lekarką.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She is a doctor.",
+          "variants": ["She's a doctor."]
+        }
       ]
     }
   },
@@ -124,6 +159,12 @@
         {
           "text": "Ona jest nauczycielką.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She is a teacher.",
+          "variants": ["She's a teacher."]
         }
       ]
     }
@@ -144,6 +185,12 @@
           "text": "Ja jestem nauczycielem.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am a teacher.",
+          "variants": ["I'm a teacher."]
+        }
       ]
     }
   },
@@ -163,6 +210,12 @@
           "text": "Ty jesteś lekarzem.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "You are a doctor.",
+          "variants": ["You're a doctor."]
+        }
       ]
     }
   },
@@ -174,13 +227,19 @@
       "es": [
         {
           "text": "Somos amigos.",
-          "variants": ["Nosotros somos amigos."]
+          "variants": ["Nosotros somos amigos.", "Somos amigas."]
         }
       ],
       "pl": [
         {
           "text": "Jesteśmy przyjaciółmi.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "We are friends.",
+          "variants": ["We're friends."]
         }
       ]
     }
@@ -201,6 +260,12 @@
           "text": "Jesteśmy przyjaciółkami.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "We are friends.",
+          "variants": ["We're friends."]
+        }
       ]
     }
   },
@@ -219,6 +284,12 @@
           "text": "Oni są lekarzami.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "They are doctors.",
+          "variants": ["They're doctors."]
+        }
       ]
     }
   },
@@ -236,6 +307,12 @@
         {
           "text": "One są nauczycielkami.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "They are teachers.",
+          "variants": ["They're teachers."]
         }
       ]
     }

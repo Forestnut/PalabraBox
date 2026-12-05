@@ -1,0 +1,348 @@
+{
+  "slug": "family",
+  "cefr": "A1",
+  "icon": "users",
+  "title": {
+    "en": "Family",
+    "es": "La familia"
+  },
+  "description": {
+    "en": "Talk about your family and what you have with the verb tener.",
+    "es": "Habla de tu familia y de lo que tienes con el verbo tener."
+  },
+  "lessons": [
+    {
+      "slug": "tengo-hermano",
+      "kind": "learn",
+      "title": {
+        "en": "I have a brother",
+        "es": "Tengo un hermano"
+      },
+      "introduces": [
+        "tener",
+        "tener-1sg",
+        "tener-2sg",
+        "tener-3sg",
+        "mi",
+        "tu",
+        "brother",
+        "sister"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "To have is tener"
+          },
+          "body_md": {
+            "en": "\"I have\" is *tengo*. The forms of *tener* are *tengo*, *tienes*, *tiene*. You do not need the pronoun: *Tengo un hermano* means \"I have a brother\"."
+          },
+          "examples": [
+            {
+              "source": "I have a brother.",
+              "target": "Tengo un hermano."
+            },
+            {
+              "source": "You have a brother.",
+              "target": "Tienes un hermano."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "en": "Un and una: a, an"
+          },
+          "body_md": {
+            "en": "English \"a\" becomes *un* (masculine) or *una* (feminine): *un hermano*, *una hermana*. The gender comes from the noun, so learn it together with the word."
+          },
+          "examples": [
+            {
+              "source": "I have a brother.",
+              "target": "Tengo un hermano."
+            },
+            {
+              "source": "I have a sister.",
+              "target": "Tengo una hermana."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "en": "Mi and tu do not change"
+          },
+          "body_md": {
+            "en": "*Mi* (\"my\") and *tu* (\"your\") look the same for both genders: *mi hermano*, *mi hermana*, *tu hermano*, *tu hermana*. Just like English \"my\" and \"your\". Careful: *tú* with an accent means \"you\"."
+          },
+          "examples": [
+            {
+              "source": "My brother is a teacher.",
+              "target": "Mi hermano es profesor."
+            },
+            {
+              "source": "My sister is a doctor.",
+              "target": "Mi hermana es médica."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "brother",
+          "distractors": ["sister", "friend", "teacher"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "sister",
+          "distractors": ["brother", "friend-f", "teacher-f"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "tener-2sg",
+          "distractors": ["tener-1sg", "tener-3sg", "tener"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "tengo-hermano",
+          "subject": "tener-1sg",
+          "distractors": ["tener-2sg", "tener-3sg", "tener"],
+          "blank_slot": "have-1sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "tienes-hermano",
+          "subject": "tener-2sg",
+          "distractors": ["tener-1sg", "tener-3sg", "tener"],
+          "blank_slot": "have-2sg",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "el-tiene-hermano",
+          "subject": "tener-3sg",
+          "distractors": ["tener-1sg", "tener-2sg", "tener"],
+          "blank_slot": "have-3sg",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "tengo-hermana",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tiene", "un"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "mi-hermano-es-profesor",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tu", "soy"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "tengo-hermano",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "ella-tiene-hermana",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "mi-hermana-es-medica",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "tu-hermano-esta-cansado"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "tengo-hermana"
+        }
+      ]
+    },
+    {
+      "slug": "mi-madre",
+      "kind": "learn",
+      "title": {
+        "en": "My family",
+        "es": "Mi familia"
+      },
+      "introduces": ["mother", "father", "son", "daughter", "tener-1pl", "tener-3pl"],
+      "explanations": [
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "en": "Family"
+          },
+          "body_md": {
+            "en": "*Madre* and *padre* are mother and father, *hijo* is a son and *hija* a daughter. You can often see the gender in the ending: *-o* is usually masculine, *-a* feminine (*hijo*, *hija*)."
+          },
+          "examples": [
+            {
+              "source": "I have a son.",
+              "target": "Tengo un hijo."
+            },
+            {
+              "source": "I have a daughter.",
+              "target": "Tengo una hija."
+            }
+          ]
+        },
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "en": "We and they: tenemos, tienen"
+          },
+          "body_md": {
+            "en": "\"We have\" is *tenemos*, \"they have\" is *tienen*. Remember the *ie* in *tienen*, just like in *tienes* and *tiene*."
+          },
+          "examples": [
+            {
+              "source": "We have a daughter.",
+              "target": "Tenemos una hija."
+            },
+            {
+              "source": "They have a son.",
+              "target": "Ellos tienen un hijo."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "mother",
+          "distractors": ["father", "sister", "daughter"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "son",
+          "distractors": ["daughter", "brother", "father"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "daughter",
+          "distractors": ["son", "sister", "mother"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "tener-1pl",
+          "distractors": ["tener-3pl", "tener-1sg", "tener-3sg"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "tenemos-hijo",
+          "subject": "tener-1pl",
+          "distractors": ["tener-3pl", "tener-1sg", "tener-3sg"],
+          "blank_slot": "have-1pl",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "ellos-tienen-hija",
+          "subject": "tener-3pl",
+          "distractors": ["tener-1pl", "tener-2sg", "tener-3sg"],
+          "blank_slot": "have-3pl",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "mi-madre-es-profesora",
+          "payload": {
+            "extra_tokens": {
+              "es": ["mis", "padre"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "tenemos-hija",
+          "payload": {
+            "extra_tokens": {
+              "es": ["tienen", "un"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "mi-padre-es-medico",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "tengo-hija",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "ellos-tienen-hijo",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "mi-madre-esta-en-la-tienda",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "tu-padre-esta-en-el-hotel"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "tenemos-hijo"
+        }
+      ]
+    }
+  ]
+}
