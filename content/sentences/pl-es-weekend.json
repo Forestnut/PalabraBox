@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "w-sabado-playa",
+    "cefr": "A1",
+    "lexemes": ["saturday", "ir-1sg-past", "beach"],
+    "texts": {
+      "es": [
+        {
+          "text": "El sábado fui a la playa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "W sobotę poszedłem na plażę.",
+          "variants": ["W sobotę poszłam na plażę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-domingo-fiesta",
+    "cefr": "A1",
+    "lexemes": ["sunday", "ir-1sg-past", "party"],
+    "texts": {
+      "es": [
+        {
+          "text": "El domingo fui a la fiesta."
+        }
+      ],
+      "pl": [
+        {
+          "text": "W niedzielę poszedłem na imprezę.",
+          "variants": ["W niedzielę poszłam na imprezę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-weekend-parque",
+    "cefr": "A1",
+    "lexemes": ["weekend", "ir-1sg-past", "park"],
+    "texts": {
+      "es": [
+        {
+          "text": "El fin de semana fui al parque."
+        }
+      ],
+      "pl": [
+        {
+          "text": "W weekend poszedłem do parku.",
+          "variants": ["W weekend poszłam do parku."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-ella-playa",
+    "cefr": "A1",
+    "lexemes": ["she", "ir-3sg-past", "beach"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella fue a la playa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona poszła na plażę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-el-fue-fiesta",
+    "cefr": "A1",
+    "lexemes": ["he", "ir-3sg-past", "party"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él fue a la fiesta."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On poszedł na imprezę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-no-fui",
+    "cefr": "A1",
+    "lexemes": ["no", "ir-1sg-past", "party"],
+    "texts": {
+      "es": [
+        {
+          "text": "No fui a la fiesta."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie poszedłem na imprezę.",
+          "variants": ["Nie poszłam na imprezę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-sabado-no-fui",
+    "cefr": "A1",
+    "lexemes": ["saturday", "no", "ir-1sg-past", "beach"],
+    "texts": {
+      "es": [
+        {
+          "text": "El sábado no fui a la playa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "W sobotę nie poszedłem na plażę.",
+          "variants": ["W sobotę nie poszłam na plażę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-compre-camisa",
+    "cefr": "A1",
+    "lexemes": ["comprar-1sg-past", "shirt"],
+    "texts": {
+      "es": [
+        {
+          "text": "Compré una camisa."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kupiłem koszulę.",
+          "variants": ["Kupiłam koszulę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-compre-zapatos",
+    "cefr": "A1",
+    "lexemes": ["comprar-1sg-past", "shoes"],
+    "texts": {
+      "es": [
+        {
+          "text": "Compré zapatos."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Kupiłem buty.",
+          "variants": ["Kupiłam buty."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-sabado-compre",
+    "cefr": "A1",
+    "lexemes": ["saturday", "comprar-1sg-past", "jacket"],
+    "texts": {
+      "es": [
+        {
+          "text": "El sábado compré una chaqueta."
+        }
+      ],
+      "pl": [
+        {
+          "text": "W sobotę kupiłem kurtkę.",
+          "variants": ["W sobotę kupiłam kurtkę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-bebi-cafe",
+    "cefr": "A1",
+    "lexemes": ["beber-1sg-past", "coffee"],
+    "texts": {
+      "es": [
+        {
+          "text": "Bebí café."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Piłem kawę.",
+          "variants": ["Piłam kawę."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-bebi-zumo",
+    "cefr": "A1",
+    "lexemes": ["beber-1sg-past", "juice"],
+    "texts": {
+      "es": [
+        {
+          "text": "Bebí zumo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Piłem sok.",
+          "variants": ["Piłam sok."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-dormi-bien",
+    "cefr": "A1",
+    "lexemes": ["dormir-1sg-past", "well"],
+    "texts": {
+      "es": [
+        {
+          "text": "Dormí bien."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Spałem dobrze.",
+          "variants": ["Spałam dobrze."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-no-dormi",
+    "cefr": "A1",
+    "lexemes": ["no", "dormir-1sg-past", "well"],
+    "texts": {
+      "es": [
+        {
+          "text": "No dormí bien."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Nie spałem dobrze.",
+          "variants": ["Nie spałam dobrze."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "w-hice-cena",
+    "cefr": "A1",
+    "lexemes": ["hacer-1sg-past"],
+    "texts": {
+      "es": [
+        {
+          "text": "Hice la cena."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Zrobiłem kolację.",
+          "variants": ["Zrobiłam kolację."]
+        }
+      ]
+    }
+  }
+]

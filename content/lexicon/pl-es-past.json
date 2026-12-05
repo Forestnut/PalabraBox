@@ -13,7 +13,7 @@
       ],
       "pl": [
         {
-          "lemma": "pracowałem"
+          "lemma": "pracowałem / pracowałam"
         }
       ]
     }
@@ -32,7 +32,7 @@
       ],
       "pl": [
         {
-          "lemma": "pracował"
+          "lemma": "pracował / pracowała"
         }
       ]
     }
@@ -51,7 +51,7 @@
       ],
       "pl": [
         {
-          "lemma": "jadłem"
+          "lemma": "jadłem / jadłam"
         }
       ]
     }
@@ -70,7 +70,7 @@
       ],
       "pl": [
         {
-          "lemma": "jadł"
+          "lemma": "jadł / jadła"
         }
       ]
     }
@@ -89,7 +89,7 @@
       ],
       "pl": [
         {
-          "lemma": "uczyłem się"
+          "lemma": "uczyłem się / uczyłam się"
         }
       ]
     }
@@ -108,7 +108,7 @@
       ],
       "pl": [
         {
-          "lemma": "tańczyłem"
+          "lemma": "tańczyłem / tańczyłam"
         }
       ]
     }
@@ -127,7 +127,7 @@
       ],
       "pl": [
         {
-          "lemma": "byłem"
+          "lemma": "byłem / byłam"
         }
       ]
     }
@@ -146,7 +146,7 @@
       ],
       "pl": [
         {
-          "lemma": "był"
+          "lemma": "był / była"
         }
       ]
     }
