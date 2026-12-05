@@ -18,6 +18,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "weekend",
+          "gender": "m"
+        }
       ]
     }
   },
@@ -58,6 +64,12 @@
           "gender": "m",
           "article": "el"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "sobota",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -78,6 +90,12 @@
           "lemma": "domingo",
           "gender": "m",
           "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "niedziela",
+          "gender": "f"
         }
       ]
     }
@@ -101,6 +119,12 @@
           "gender": "f",
           "article": "la"
         }
+      ],
+      "pl": [
+        {
+          "lemma": "impreza",
+          "gender": "f"
+        }
       ]
     }
   },
@@ -122,6 +146,12 @@
           "lemma": "playa",
           "gender": "f",
           "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "plaża",
+          "gender": "f"
         }
       ]
     }

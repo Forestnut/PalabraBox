@@ -1,0 +1,387 @@
+{
+  "slug": "last-weekend",
+  "cefr": "A1",
+  "icon": "calendar-days",
+  "title": {
+    "pl": "Weekend",
+    "es": "El fin de semana"
+  },
+  "description": {
+    "pl": "Opowiedz, gdzie byłeś i co robiłeś w weekend.",
+    "es": "Cuenta dónde fuiste y qué hiciste el fin de semana."
+  },
+  "lessons": [
+    {
+      "slug": "fin-de-semana",
+      "kind": "learn",
+      "title": {
+        "pl": "W weekend poszedłem",
+        "es": "El fin de semana fui"
+      },
+      "introduces": [
+        "weekend",
+        "saturday",
+        "sunday",
+        "party",
+        "beach",
+        "ir-1sg-past",
+        "ir-3sg-past"
+      ],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Ir w przeszłości: fui, fue"
+          },
+          "body_md": {
+            "pl": "*Ir* („iść, jechać”) w czasie przeszłym to **fui** („poszedłem”) i **fue** („poszedł”). Po *fui* i *fue* dodajesz **a**: *Fui a la playa*. Gdy dalej stoi *el*, *a* i *el* łączą się w **al**: *Fui al parque*."
+          },
+          "examples": [
+            {
+              "source": "W sobotę poszedłem na plażę.",
+              "target": "El sábado fui a la playa."
+            },
+            {
+              "source": "W weekend poszedłem do parku.",
+              "target": "El fin de semana fui al parque."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "surprised",
+          "title": {
+            "pl": "Uwaga: fui to także czasownik ser"
+          },
+          "body_md": {
+            "pl": "Formy *fui* i *fue* są **identyczne** dla *ir* i *ser* („byłem”, „był”). Sens podpowiada reszta zdania: *Fui a la fiesta* to „poszedłem na imprezę”, a *Fue médico* to „był lekarzem”."
+          },
+          "examples": [
+            {
+              "source": "On poszedł na imprezę.",
+              "target": "Él fue a la fiesta."
+            },
+            {
+              "source": "Nie poszedłem na imprezę.",
+              "target": "No fui a la fiesta."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Dni tygodnia z el"
+          },
+          "body_md": {
+            "pl": "Przed dniem tygodnia stoi *el*: *el sábado* to „w sobotę”, *el domingo* to „w niedzielę”. Po hiszpańsku dni tygodnia piszesz małą literą, a *el fin de semana* znaczy „w weekend”."
+          },
+          "examples": [
+            {
+              "source": "W niedzielę poszedłem na imprezę.",
+              "target": "El domingo fui a la fiesta."
+            },
+            {
+              "source": "W sobotę nie poszedłem na plażę.",
+              "target": "El sábado no fui a la playa."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "weekend",
+          "distractors": ["morning", "night", "year"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "saturday",
+          "distractors": ["sunday", "weekend", "night"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "beach",
+          "distractors": ["park", "school", "shop"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "ir-1sg-past",
+          "distractors": ["ir-1sg", "ir-3sg-past", "estar-1sg-past"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "party",
+          "distractors": ["beach", "hotel", "school"]
+        },
+        {
+          "type": "listen_choice",
+          "subject": "beach",
+          "distractors": ["party", "park", "school"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "w-sabado-playa",
+          "subject": "ir-1sg-past",
+          "distractors": ["ir-1sg", "ir-3sg-past", "estar-1sg-past"],
+          "blank_slot": "go-1sg-past",
+          "payload": {
+            "blank_token_index": 2
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "w-ella-playa",
+          "subject": "ir-3sg-past",
+          "distractors": ["ir-3sg", "ir-1sg-past", "estar-3sg-past"],
+          "blank_slot": "go-3sg-past",
+          "payload": {
+            "blank_token_index": 1
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "w-domingo-fiesta",
+          "payload": {
+            "extra_tokens": {
+              "es": ["fue", "playa"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "w-no-fui",
+          "payload": {
+            "extra_tokens": {
+              "es": ["fue", "parque"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-weekend-parque",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-el-fue-fiesta",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-sabado-no-fui",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "w-ella-playa"
+        },
+        {
+          "type": "listen_type",
+          "sentence": "w-domingo-fiesta"
+        }
+      ]
+    },
+    {
+      "slug": "compre-y-bebi",
+      "kind": "learn",
+      "title": {
+        "pl": "Kupiłem, piłem, spałem",
+        "es": "Compré, bebí, dormí"
+      },
+      "introduces": ["comprar-1sg-past", "beber-1sg-past", "dormir-1sg-past", "hacer-1sg-past"],
+      "explanations": [
+        {
+          "kind": "rule",
+          "boxik_mood": "thinking",
+          "title": {
+            "pl": "Regularne -ar i -er/-ir"
+          },
+          "body_md": {
+            "pl": "Czasowniki na **-ar** mają dla „ja” końcówkę **-é**: *comprar → compré*. Czasowniki na **-er** i **-ir** mają **-í**: *beber → bebí*, *dormir → dormí*. Wszystkie trzy tak samo akcentujesz na końcu."
+          },
+          "examples": [
+            {
+              "source": "Kupiłem koszulę.",
+              "target": "Compré una camisa."
+            },
+            {
+              "source": "Piłem kawę.",
+              "target": "Bebí café."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "cheering",
+          "title": {
+            "pl": "Hacer jest nieregularne: hice"
+          },
+          "body_md": {
+            "pl": "*Hacer* („robić”) ma w przeszłości inny temat: **hice** („zrobiłem”). Takie formy po prostu zapamiętaj, tak jak *estuve* z poprzedniej jednostki: *Hice la cena*."
+          },
+          "examples": [
+            {
+              "source": "Zrobiłem kolację.",
+              "target": "Hice la cena."
+            },
+            {
+              "source": "Spałem dobrze.",
+              "target": "Dormí bien."
+            }
+          ]
+        },
+        {
+          "kind": "tip",
+          "boxik_mood": "happy",
+          "title": {
+            "pl": "Płeć znowu znika"
+          },
+          "body_md": {
+            "pl": "Polskie „kupiłem” i „kupiłam” różnią się płcią, ale *compré* jest jedno dla wszystkich. Przeczenie to *no* przed czasownikiem: *No dormí bien* („Nie spałem dobrze”)."
+          },
+          "examples": [
+            {
+              "source": "W sobotę kupiłem kurtkę.",
+              "target": "El sábado compré una chaqueta."
+            },
+            {
+              "source": "Nie spałem dobrze.",
+              "target": "No dormí bien."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "translate_choice",
+          "subject": "comprar-1sg-past",
+          "distractors": ["comprar-1sg", "beber-1sg-past", "pagar-1sg"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "beber-1sg-past",
+          "distractors": ["beber-1sg", "comprar-1sg-past", "comer-1sg-past"],
+          "payload": {
+            "direction": "target_to_source"
+          }
+        },
+        {
+          "type": "translate_choice",
+          "subject": "dormir-1sg-past",
+          "distractors": ["dormir-1sg", "comer-1sg-past", "bailar-1sg-past"],
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_choice",
+          "subject": "comprar-1sg-past",
+          "distractors": ["beber-1sg-past", "comer-1sg-past", "comprar-1sg"]
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "w-compre-camisa",
+          "subject": "comprar-1sg-past",
+          "distractors": ["comprar-1sg", "beber-1sg-past", "comer-1sg-past"],
+          "blank_slot": "buy-1sg-past",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "w-bebi-cafe",
+          "subject": "beber-1sg-past",
+          "distractors": ["beber-1sg", "comprar-1sg-past", "comer-1sg-past"],
+          "blank_slot": "drink-1sg-past",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "w-dormi-bien",
+          "subject": "dormir-1sg-past",
+          "distractors": ["dormir-1sg", "bailar-1sg-past", "comer-1sg-past"],
+          "blank_slot": "sleep-1sg-past",
+          "payload": {
+            "blank_token_index": 0
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "w-compre-zapatos",
+          "payload": {
+            "extra_tokens": {
+              "es": ["bebí", "camisa"]
+            }
+          }
+        },
+        {
+          "type": "word_bank",
+          "sentence": "w-bebi-zumo",
+          "payload": {
+            "extra_tokens": {
+              "es": ["compré", "café"]
+            }
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-compre-camisa",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-hice-cena",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-no-dormi",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "type_translation",
+          "sentence": "w-sabado-compre",
+          "payload": {
+            "direction": "source_to_target"
+          }
+        },
+        {
+          "type": "listen_type",
+          "sentence": "w-bebi-cafe"
+        }
+      ]
+    }
+  ]
+}

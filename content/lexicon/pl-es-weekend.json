@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "ir-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["go-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "fui"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "poszedłem / poszłam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ir-3sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["go-3sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "fue"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "poszedł / poszła"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "comprar-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["buy-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "compré"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "kupiłem / kupiłam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beber-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["drink-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "bebí"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "piłem / piłam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dormir-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["sleep-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "dormí"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "spałem / spałam"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hacer-1sg-past",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["do-1sg-past"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "hice"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "zrobiłem / zrobiłam"
+        }
+      ]
+    }
+  }
+]
