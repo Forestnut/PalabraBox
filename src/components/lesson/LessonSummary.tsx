@@ -28,7 +28,7 @@ export function LessonSummary({
 }: LessonSummaryProps) {
   const percent = Math.round(summary.accuracy * 100)
   const shownPercent = useCountUp(percent)
-  const great = percent >= 80
+  const great = percent >= 80 && summary.total > 0
 
   useEffect(() => {
     if (!great) return

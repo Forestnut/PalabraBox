@@ -11,6 +11,8 @@ export interface CardState {
   dueAt: string
   reps: number
   lapses: number
+  /** ISO time of the last change; the newer copy wins when a device and the account disagree. */
+  updatedAt?: string
 }
 
 /** Days until the next review per box. */
@@ -21,7 +23,7 @@ export const MASTERED_BOX = 3
 const DAY_MS = 86_400_000
 
 export function newState(now: Date = new Date()): CardState {
-  return { box: 0, dueAt: now.toISOString(), reps: 0, lapses: 0 }
+  return { box: 0, dueAt: now.toISOString(), reps: 0, lapses: 0, updatedAt: now.toISOString() }
 }
 
 export function grade(state: CardState, result: Grade, now: Date = new Date()): CardState {
@@ -35,6 +37,7 @@ export function grade(state: CardState, result: Grade, now: Date = new Date()): 
     dueAt: new Date(now.getTime() + INTERVAL_DAYS[box] * DAY_MS).toISOString(),
     reps: state.reps + 1,
     lapses: state.lapses + (result === 'again' ? 1 : 0),
+    updatedAt: now.toISOString(),
   }
 }
 
