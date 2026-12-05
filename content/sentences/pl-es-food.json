@@ -1,0 +1,384 @@
+[
+  {
+    "slug": "es-como-pan",
+    "cefr": "A1",
+    "lexemes": ["comer-1sg", "bread"],
+    "texts": {
+      "es": [
+        {
+          "text": "Como pan.",
+          "variants": ["Yo como pan."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jem chleb.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-bebo-cafe",
+    "cefr": "A1",
+    "lexemes": ["beber-1sg", "coffee"],
+    "texts": {
+      "es": [
+        {
+          "text": "Bebo café.",
+          "variants": ["Yo bebo café."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Piję kawę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-bebo-leche",
+    "cefr": "A1",
+    "lexemes": ["beber-1sg", "milk"],
+    "texts": {
+      "es": [
+        {
+          "text": "Bebo leche."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Piję mleko.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-bebo-zumo",
+    "cefr": "A1",
+    "lexemes": ["beber-1sg", "juice"],
+    "texts": {
+      "es": [
+        {
+          "text": "Bebo zumo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Piję sok.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-como-queso",
+    "cefr": "A1",
+    "lexemes": ["comer-1sg", "cheese"],
+    "texts": {
+      "es": [
+        {
+          "text": "Como queso."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jem ser.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-ella-bebe-te",
+    "cefr": "A1",
+    "lexemes": ["she", "beber-3sg", "tea"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella bebe té."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona pije herbatę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-el-come-queso",
+    "cefr": "A1",
+    "lexemes": ["he", "comer-3sg", "cheese"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él come queso."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On je ser.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-ella-come-pan",
+    "cefr": "A1",
+    "lexemes": ["she", "comer-3sg", "bread"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella come pan."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona je chleb.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-el-bebe-cafe",
+    "cefr": "A1",
+    "lexemes": ["he", "beber-3sg", "coffee"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él bebe café."
+        }
+      ],
+      "pl": [
+        {
+          "text": "On pije kawę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-como-pescado",
+    "cefr": "A1",
+    "lexemes": ["comer-1sg", "fish"],
+    "texts": {
+      "es": [
+        {
+          "text": "Como pescado."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jem rybę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-como-pollo",
+    "cefr": "A1",
+    "lexemes": ["comer-1sg", "chicken"],
+    "texts": {
+      "es": [
+        {
+          "text": "Como pollo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jem kurczaka.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-como-arroz",
+    "cefr": "A1",
+    "lexemes": ["comer-1sg", "rice"],
+    "texts": {
+      "es": [
+        {
+          "text": "Como arroz."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jem ryż.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-ella-come-pollo",
+    "cefr": "A1",
+    "lexemes": ["she", "comer-3sg", "chicken"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella come pollo."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona je kurczaka.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-quiero-cafe",
+    "cefr": "A1",
+    "lexemes": ["querer-1sg", "coffee"],
+    "texts": {
+      "es": [
+        {
+          "text": "Quiero café."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chcę kawę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-quiero-te",
+    "cefr": "A1",
+    "lexemes": ["querer-1sg", "tea"],
+    "texts": {
+      "es": [
+        {
+          "text": "Quiero té."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chcę herbatę.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-quieres-zumo",
+    "cefr": "A1",
+    "lexemes": ["querer-2sg", "juice"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Quieres zumo?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chcesz sok?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-quieres-pollo",
+    "cefr": "A1",
+    "lexemes": ["querer-2sg", "chicken"],
+    "texts": {
+      "es": [
+        {
+          "text": "¿Quieres pollo?"
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chcesz kurczaka?",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-tengo-hambre",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "hunger"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo hambre.",
+          "variants": ["Yo tengo hambre."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Jestem głodny.",
+          "variants": ["Jestem głodna."]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-tengo-sed",
+    "cefr": "A1",
+    "lexemes": ["tener-1sg", "thirst"],
+    "texts": {
+      "es": [
+        {
+          "text": "Tengo sed.",
+          "variants": ["Yo tengo sed."]
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chce mi się pić.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-ella-tiene-hambre",
+    "cefr": "A1",
+    "lexemes": ["she", "tener-3sg", "hunger"],
+    "texts": {
+      "es": [
+        {
+          "text": "Ella tiene hambre."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Ona jest głodna.",
+          "variants": []
+        }
+      ]
+    }
+  },
+  {
+    "slug": "es-el-tiene-sed",
+    "cefr": "A1",
+    "lexemes": ["he", "tener-3sg", "thirst"],
+    "texts": {
+      "es": [
+        {
+          "text": "Él tiene sed."
+        }
+      ],
+      "pl": [
+        {
+          "text": "Chce mu się pić.",
+          "variants": []
+        }
+      ]
+    }
+  }
+]

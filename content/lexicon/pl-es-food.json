@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "comer-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["eat-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "como"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "jem"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "comer-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["eat-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "come"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "je"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beber-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["drink-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "bebo"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "piję"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "beber-3sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["drink-3sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "bebe"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pije"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "querer-1sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["want-1sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "quiero"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "chcę"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "querer-2sg",
+    "pos": "verb",
+    "cefr": "A1",
+    "tags": ["want-2sg"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "quieres"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "chcesz"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hunger",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["feeling-noun"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "hambre",
+          "gender": "f",
+          "article": "el"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "głód",
+          "gender": "m"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "thirst",
+    "pos": "noun",
+    "cefr": "A1",
+    "tags": ["feeling-noun"],
+    "illustration": "none",
+    "forms": {
+      "es": [
+        {
+          "lemma": "sed",
+          "gender": "f",
+          "article": "la"
+        }
+      ],
+      "pl": [
+        {
+          "lemma": "pragnienie",
+          "gender": "n"
+        }
+      ]
+    }
+  }
+]
