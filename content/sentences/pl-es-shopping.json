@@ -15,6 +15,12 @@
           "text": "Mam dwadzieścia lat.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am twenty years old.",
+          "variants": ["I'm twenty years old.", "I am twenty.", "I'm twenty."]
+        }
       ]
     }
   },
@@ -32,6 +38,12 @@
         {
           "text": "Ona ma trzydzieści lat.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She is thirty years old.",
+          "variants": ["She's thirty years old.", "She is thirty.", "She's thirty."]
         }
       ]
     }
@@ -51,6 +63,11 @@
           "text": "Ile masz lat?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "How old are you?"
+        }
       ]
     }
   },
@@ -68,6 +85,12 @@
         {
           "text": "Mam pięćdziesiąt euro.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I have fifty euros.",
+          "variants": ["I've got fifty euros."]
         }
       ]
     }
@@ -87,6 +110,16 @@
           "text": "Mam sto euro.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I have a hundred euros.",
+          "variants": [
+            "I have one hundred euros.",
+            "I've got a hundred euros.",
+            "I've got one hundred euros."
+          ]
+        }
       ]
     }
   },
@@ -104,6 +137,12 @@
         {
           "text": "Mam dziesięć euro.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I have ten euros.",
+          "variants": ["I've got ten euros."]
         }
       ]
     }
@@ -123,6 +162,11 @@
           "text": "Płacę dwadzieścia euro.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I pay twenty euros."
+        }
       ]
     }
   },
@@ -140,6 +184,12 @@
         {
           "text": "Kupuję koszulę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I buy a shirt.",
+          "variants": ["I am buying a shirt.", "I'm buying a shirt."]
         }
       ]
     }
@@ -159,6 +209,12 @@
           "text": "Kupuję kurtkę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I buy a jacket.",
+          "variants": ["I am buying a jacket.", "I'm buying a jacket."]
+        }
       ]
     }
   },
@@ -176,6 +232,12 @@
         {
           "text": "Kupuję kapelusz.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I buy a hat.",
+          "variants": ["I am buying a hat.", "I'm buying a hat."]
         }
       ]
     }
@@ -195,6 +257,12 @@
           "text": "To tanie.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "It is cheap.",
+          "variants": ["It's cheap."]
+        }
       ]
     }
   },
@@ -212,6 +280,12 @@
         {
           "text": "To drogie.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "It is expensive.",
+          "variants": ["It's expensive."]
         }
       ]
     }
@@ -231,6 +305,11 @@
           "text": "Koszula jest tania.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The shirt is cheap."
+        }
       ]
     }
   },
@@ -248,6 +327,11 @@
         {
           "text": "Buty są drogie.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The shoes are expensive."
         }
       ]
     }
@@ -267,6 +351,12 @@
           "text": "Kosztuje dziesięć euro.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "It costs ten euros.",
+          "variants": ["It's ten euros.", "It is ten euros."]
+        }
       ]
     }
   },
@@ -284,6 +374,12 @@
         {
           "text": "Ile to kosztuje?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "How much does it cost?",
+          "variants": ["How much is it?"]
         }
       ]
     }

@@ -15,6 +15,11 @@
         {
           "lemma": "jem"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I eat"
+        }
       ]
     }
   },
@@ -33,6 +38,11 @@
       "pl": [
         {
           "lemma": "je"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he eats, she eats"
         }
       ]
     }
@@ -53,6 +63,11 @@
         {
           "lemma": "piję"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I drink"
+        }
       ]
     }
   },
@@ -71,6 +86,11 @@
       "pl": [
         {
           "lemma": "pije"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "he drinks, she drinks"
         }
       ]
     }
@@ -91,6 +111,11 @@
         {
           "lemma": "chcę"
         }
+      ],
+      "en": [
+        {
+          "lemma": "I want"
+        }
       ]
     }
   },
@@ -109,6 +134,11 @@
       "pl": [
         {
           "lemma": "chcesz"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "you want"
         }
       ]
     }
@@ -132,6 +162,11 @@
           "lemma": "głód",
           "gender": "m"
         }
+      ],
+      "en": [
+        {
+          "lemma": "hunger"
+        }
       ]
     }
   },
@@ -153,6 +188,11 @@
         {
           "lemma": "pragnienie",
           "gender": "n"
+        }
+      ],
+      "en": [
+        {
+          "lemma": "thirst"
         }
       ]
     }

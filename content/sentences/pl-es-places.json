@@ -14,6 +14,12 @@
           "text": "Jest bank.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "There is a bank.",
+          "variants": ["There's a bank."]
+        }
       ]
     }
   },
@@ -31,6 +37,12 @@
         {
           "text": "Jest park.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "There is a park.",
+          "variants": ["There's a park."]
         }
       ]
     }
@@ -50,6 +62,12 @@
           "text": "Jest sklep.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "There is a shop.",
+          "variants": ["There's a shop.", "There is a store.", "There's a store."]
+        }
       ]
     }
   },
@@ -67,6 +85,12 @@
         {
           "text": "Jest szkoła.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "There is a school.",
+          "variants": ["There's a school."]
         }
       ]
     }
@@ -86,6 +110,11 @@
           "text": "Czy jest hotel?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Is there a hotel?"
+        }
       ]
     }
   },
@@ -103,6 +132,11 @@
         {
           "text": "Gdzie jest bank?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Where is the bank?"
         }
       ]
     }
@@ -122,6 +156,11 @@
           "text": "Gdzie jest szkoła?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Where is the school?"
+        }
       ]
     }
   },
@@ -139,6 +178,11 @@
         {
           "text": "Gdzie jest szpital?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Where is the hospital?"
         }
       ]
     }
@@ -158,6 +202,11 @@
           "text": "Książka leży na stole.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The book is on the table."
+        }
       ]
     }
   },
@@ -175,6 +224,11 @@
         {
           "text": "Kot jest pod krzesłem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The cat is under the chair."
         }
       ]
     }
@@ -194,6 +248,11 @@
           "text": "Kot jest za krzesłem.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "The cat is behind the chair."
+        }
       ]
     }
   },
@@ -211,6 +270,12 @@
         {
           "text": "Torba jest obok stołu.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "The bag is next to the table.",
+          "variants": ["The bag is beside the table."]
         }
       ]
     }

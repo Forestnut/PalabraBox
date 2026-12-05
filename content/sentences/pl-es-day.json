@@ -14,6 +14,11 @@
           "text": "Pracuję rano.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I work in the morning."
+        }
       ]
     }
   },
@@ -31,6 +36,11 @@
         {
           "text": "Pracuję po południu.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I work in the afternoon."
         }
       ]
     }
@@ -50,6 +60,11 @@
           "text": "Uczę się rano.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I study in the morning."
+        }
       ]
     }
   },
@@ -67,6 +82,11 @@
         {
           "text": "Uczę się po południu.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I study in the afternoon."
         }
       ]
     }
@@ -86,6 +106,11 @@
           "text": "Czytam po południu.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I read in the afternoon."
+        }
       ]
     }
   },
@@ -103,6 +128,12 @@
         {
           "text": "Czytam wieczorem.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I read in the evening.",
+          "variants": ["I read at dusk."]
         }
       ]
     }
@@ -122,6 +153,11 @@
           "text": "Czytam w nocy.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I read at night."
+        }
       ]
     }
   },
@@ -139,6 +175,11 @@
         {
           "text": "Śpię w nocy.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I sleep at night."
         }
       ]
     }
@@ -158,6 +199,11 @@
           "text": "Śpię po południu.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I sleep in the afternoon."
+        }
       ]
     }
   },
@@ -175,6 +221,12 @@
         {
           "text": "Idę do szkoły.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I go to school.",
+          "variants": ["I go to the school.", "I am going to school.", "I'm going to school."]
         }
       ]
     }
@@ -212,6 +264,12 @@
           "text": "Idę do sklepu.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I go to the shop.",
+          "variants": ["I go to the store.", "I am going to the shop.", "I'm going to the shop."]
+        }
       ]
     }
   },
@@ -229,6 +287,16 @@
         {
           "text": "Ona idzie do szkoły.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She goes to school.",
+          "variants": [
+            "She goes to the school.",
+            "She is going to school.",
+            "She's going to school."
+          ]
         }
       ]
     }
@@ -248,6 +316,12 @@
           "text": "On idzie do banku.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He goes to the bank.",
+          "variants": ["He is going to the bank.", "He's going to the bank."]
+        }
       ]
     }
   },
@@ -265,6 +339,11 @@
         {
           "text": "Ona pracuje rano.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "She works in the morning."
         }
       ]
     }
@@ -284,6 +363,11 @@
           "text": "On śpi w nocy.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He sleeps at night."
+        }
       ]
     }
   },
@@ -301,6 +385,12 @@
         {
           "text": "Pracuję o ósmej.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I work at eight.",
+          "variants": ["I work at eight o'clock."]
         }
       ]
     }
@@ -320,6 +410,12 @@
           "text": "Idę do szkoły o siódmej.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I go to school at seven.",
+          "variants": ["I go to school at seven o'clock.", "I go to the school at seven."]
+        }
       ]
     }
   },
@@ -338,6 +434,12 @@
           "text": "Uczę się o dwunastej.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I study at twelve.",
+          "variants": ["I study at twelve o'clock.", "I study at noon."]
+        }
       ]
     }
   },
@@ -355,6 +457,12 @@
         {
           "text": "Czytam o szóstej.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I read at six.",
+          "variants": ["I read at six o'clock."]
         }
       ]
     }

@@ -15,6 +15,11 @@
           "text": "Jem chleb.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I eat bread."
+        }
       ]
     }
   },
@@ -34,6 +39,11 @@
           "text": "Piję kawę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I drink coffee."
+        }
       ]
     }
   },
@@ -51,6 +61,11 @@
         {
           "text": "Piję mleko.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I drink milk."
         }
       ]
     }
@@ -70,6 +85,11 @@
           "text": "Piję sok.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I drink juice."
+        }
       ]
     }
   },
@@ -87,6 +107,11 @@
         {
           "text": "Jem ser.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I eat cheese."
         }
       ]
     }
@@ -106,6 +131,11 @@
           "text": "Ona pije herbatę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She drinks tea."
+        }
       ]
     }
   },
@@ -123,6 +153,11 @@
         {
           "text": "On je ser.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He eats cheese."
         }
       ]
     }
@@ -142,6 +177,11 @@
           "text": "Ona je chleb.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She eats bread."
+        }
       ]
     }
   },
@@ -160,6 +200,11 @@
           "text": "On pije kawę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "He drinks coffee."
+        }
       ]
     }
   },
@@ -177,6 +222,11 @@
         {
           "text": "Jem rybę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I eat fish."
         }
       ]
     }
@@ -214,6 +264,11 @@
           "text": "Jem ryż.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I eat rice."
+        }
       ]
     }
   },
@@ -250,6 +305,11 @@
           "text": "Chcę kawę.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I want coffee."
+        }
       ]
     }
   },
@@ -267,6 +327,11 @@
         {
           "text": "Chcę herbatę.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "I want tea."
         }
       ]
     }
@@ -286,6 +351,11 @@
           "text": "Chcesz sok?",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "Do you want juice?"
+        }
       ]
     }
   },
@@ -303,6 +373,11 @@
         {
           "text": "Chcesz kurczaka?",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "Do you want chicken?"
         }
       ]
     }
@@ -323,6 +398,12 @@
           "text": "Jestem głodny.",
           "variants": ["Jestem głodna."]
         }
+      ],
+      "en": [
+        {
+          "text": "I am hungry.",
+          "variants": ["I'm hungry."]
+        }
       ]
     }
   },
@@ -342,6 +423,12 @@
           "text": "Chce mi się pić.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "I am thirsty.",
+          "variants": ["I'm thirsty."]
+        }
       ]
     }
   },
@@ -360,6 +447,12 @@
           "text": "Ona jest głodna.",
           "variants": []
         }
+      ],
+      "en": [
+        {
+          "text": "She is hungry.",
+          "variants": ["She's hungry."]
+        }
       ]
     }
   },
@@ -377,6 +470,12 @@
         {
           "text": "Chce mu się pić.",
           "variants": []
+        }
+      ],
+      "en": [
+        {
+          "text": "He is thirsty.",
+          "variants": ["He's thirsty."]
         }
       ]
     }
